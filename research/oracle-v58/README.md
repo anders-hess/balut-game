@@ -658,3 +658,59 @@ uncovered 8–10-turn window, retaining explicit cap and timeout failures.
 This gives stronger labels for a later candidate with a better way of
 nominating early and middle moves. Keep those phases unchanged until
 a policy produces gains on independent full-game tests.
+
+## Budgeted exact solver for 8–10 remaining turns
+
+`ORACLE_EXTENDED_INTEGER` is an additional research build flag for the
+existing native integer solver. It allows up to ten turns and uses
+448-bit unsigned magnitudes (signed only when writing root numerators)
+instead of 320 bits. The prior default flag still supports one to seven.
+The Bellman transition, state quotient and exact tie rules are unchanged.
+Since D = 7,776 < 2^13 and the shifted payoff is at most 34 < 2^6,
+even D^30 times the maximum payoff needs fewer than 396 bits; 448 bits
+provides a compile-time-checked margin. The wider denominator is stored
+as a decimal string and checked as a JavaScript BigInt, never converted
+to a floating-point integer for comparisons.
+
+`bash research/oracle-v58/run_extended_tail.sh --checks` verifies an exact
+negative ten-turn fixture with denominator above 320 bits, a nonconstant
+ten-turn fixture against native Float64, the old build's seven-turn
+parity, and explicit state-limit behavior. The default probe
+(`bash research/oracle-v58/run_extended_tail.sh`) samples four fresh
+V1 games starting at seed 591000 at 7–10 turns left and a preselected
+roll stage, using the accelerated guide for trace generation and actual
+V1 for each checkpoint's reference action. The 100,000-state primary cap
+and 18-second process limit are fixed. The first state-limit at each
+depth gets one 400,000-state, 40-second retry; these retries are reported
+separately. Timeout or exhausted states return no action values. Each
+completed position is checked against the exact two-adaptive-turn
+feasible bounds, and against the original integer build at seven turns
+or native Float64 at eight through ten. Float64 comparison is an
+arithmetic cross-check, not the proof. Neither this run nor the widened
+solver changes the app or the seven-turn policy benchmark.
+
+| Turns left | Solved at 100k | Solved after selected retry | Exact actions | Strict local gains vs V1 |
+| --- | ---: | ---: | ---: | ---: |
+| 7 | 4/4 | 4/4 | 62 | 2 |
+| 8 | 4/4 | 4/4 | 55 | 1 |
+| 9 | 2/4 | 3/4 | 91 | 0 |
+| 10 | 0/4 | 1/4 | 21 | 0 |
+
+All 62 seven-turn numerators matched the previous integer build. The
+additional 167 action values passed the rational lower-bound checks and
+agreed with Float64 within 2.05e-14 Big Points. The one strict gain past
+seven turns was +0.00908 expected final Big Points on an eight-turn
+decision to scratch Balut instead of Sixes. The widest solved position had ten turns left and
+required 103,651 states; the slowest solved call in the probe was about
+14.6 seconds with nine turns left. The four unresolved positions reached
+the primary state cap and were not retried under the fixed retry rule.
+The exact signed ten-turn fixtures also passed, independently of these
+four V1 traces. Timing and coverage are not worst-case, full-game or
+mobile guarantees. Frozen rows and explicit resource outcomes are in
+`extended-tail-results.json`.
+
+Next: test a sparse exact override at the eight-to-ten-turn boundary
+with an explicit per-decision budget and V1 fallback, paired against
+the existing seven-turn policy. Use failed states to guide faster
+state compression or provable action bounds rather than silently
+substituting estimates. No research policy is promoted yet.

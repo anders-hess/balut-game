@@ -11,12 +11,13 @@ const positive = (row) => row.filter((v) => v > 0).length;
 const epsilon = 1e-10; // only a comparison tolerance, not a proved rounding-error bound
 const qNumber = (n, denominator) => Number(n) / Number(denominator);
 
-export function nativeProbe(binary, position, stateCap, timeoutMs) {
+export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 7 } = {}) {
+  assert([7, 10].includes(maxTurns));
   assert(Number.isInteger(stateCap) && stateCap >= 1 && stateCap <= 1_000_000);
   assert(Number.isInteger(timeoutMs) && timeoutMs > 0);
   // This also validates the scorecard and gives the independent legal action set.
   const bounds = evaluate({ ...position, lookahead: 1 });
-  assert(bounds.remaining >= 1 && bounds.remaining <= 7, 'only 1–7 turns supported in this probe');
+  assert(bounds.remaining >= 1 && bounds.remaining <= maxTurns, 'position outside native probe turn budget');
   const { scorecard, currentDice, rollsRemaining } = position;
   const { totalSmall, categoryTotals } = calcTotals(scorecard);
   const args = [

@@ -1,0 +1,478 @@
+{
+  "games": 4,
+  "seedBase": 591000,
+  "cap": 100000,
+  "timeout": 18000,
+  "retryCap": 400000,
+  "retryTimeout": 40000,
+  "summary": {
+    "7": {
+      "positions": 4,
+      "solved": 4,
+      "primarySolved": 4,
+      "primaryStateLimit": 0,
+      "primaryTimeout": 0,
+      "retries": 0,
+      "legalActionsSolved": 62,
+      "strictLocalGains": 2,
+      "worstV1Regret": 0.10593493051223374,
+      "maxSolverMs": 2001.3616719999998
+    },
+    "8": {
+      "positions": 4,
+      "solved": 4,
+      "primarySolved": 4,
+      "primaryStateLimit": 0,
+      "primaryTimeout": 0,
+      "retries": 0,
+      "legalActionsSolved": 55,
+      "strictLocalGains": 1,
+      "worstV1Regret": 0.009083494163916458,
+      "maxSolverMs": 8136.021061999999
+    },
+    "9": {
+      "positions": 4,
+      "solved": 3,
+      "primarySolved": 2,
+      "primaryStateLimit": 2,
+      "primaryTimeout": 0,
+      "retries": 1,
+      "legalActionsSolved": 91,
+      "strictLocalGains": 0,
+      "worstV1Regret": 0,
+      "maxSolverMs": 14643.665782
+    },
+    "10": {
+      "positions": 4,
+      "solved": 1,
+      "primarySolved": 0,
+      "primaryStateLimit": 4,
+      "primaryTimeout": 0,
+      "retries": 1,
+      "legalActionsSolved": 21,
+      "strictLocalGains": 0,
+      "worstV1Regret": 0,
+      "maxSolverMs": 10125.053744
+    }
+  },
+  "rows": [
+    {
+      "seed": 591000,
+      "remaining": 7,
+      "dice": [
+        6,
+        6,
+        3,
+        4,
+        1
+      ],
+      "rollsRemaining": 1,
+      "baseline": "hold:000002",
+      "primary": {
+        "status": "SOLVED_INTEGER",
+        "states": 21004,
+        "solverMs": 2001.3616719999998
+      },
+      "exact": {
+        "legalActions": 27,
+        "denominatorBits": 246,
+        "best": [
+          "hold:000102"
+        ],
+        "v1RegretNumerator": "1435514706709275835974512499683321042501761086932775776555586820714923456",
+        "v1Regret": 0.01708593932248453,
+        "reference": "SOLVED_INTEGER",
+        "bitExactOriginalActions": 27
+      }
+    },
+    {
+      "seed": 591000,
+      "remaining": 8,
+      "dice": [
+        4,
+        4,
+        2,
+        6,
+        4
+      ],
+      "rollsRemaining": 0,
+      "baseline": "score:straight:0",
+      "primary": {
+        "status": "SOLVED_INTEGER",
+        "states": 30833,
+        "solverMs": 2919.054982
+      },
+      "exact": {
+        "legalActions": 4,
+        "denominatorBits": 272,
+        "best": [
+          "score:straight:0"
+        ],
+        "v1RegretNumerator": "0",
+        "v1Regret": 0,
+        "reference": "SOLVED_FLOAT64",
+        "maxFloatError": 6.217248937900877e-15
+      }
+    },
+    {
+      "seed": 591000,
+      "remaining": 9,
+      "dice": [
+        6,
+        2,
+        3,
+        2,
+        1
+      ],
+      "rollsRemaining": 2,
+      "baseline": "hold:000001",
+      "primary": {
+        "status": "SOLVED_INTEGER",
+        "states": 69466,
+        "solverMs": 6256.646025
+      },
+      "exact": {
+        "legalActions": 27,
+        "denominatorBits": 337,
+        "best": [
+          "hold:000001"
+        ],
+        "v1RegretNumerator": "0",
+        "v1Regret": 0,
+        "reference": "SOLVED_FLOAT64",
+        "maxFloatError": 7.105427357601002e-15
+      }
+    },
+    {
+      "seed": 591000,
+      "remaining": 10,
+      "dice": [
+        4,
+        6,
+        1,
+        4,
+        1
+      ],
+      "rollsRemaining": 1,
+      "baseline": "hold:000200",
+      "primary": {
+        "status": "STATE_LIMIT"
+      },
+      "retry": {
+        "status": "SOLVED_INTEGER",
+        "states": 103651,
+        "solverMs": 10125.053744
+      },
+      "exact": {
+        "legalActions": 21,
+        "denominatorBits": 362,
+        "best": [
+          "hold:000200"
+        ],
+        "v1RegretNumerator": "0",
+        "v1Regret": 0,
+        "reference": "SOLVED_FLOAT64",
+        "maxFloatError": 1.7763568394002505e-14
+      }
+    },
+    {
+      "seed": 591001,
+      "remaining": 7,
+      "dice": [
+        6,
+        6,
+        4,
+        2,
+        4
+      ],
+      "rollsRemaining": 0,
+      "baseline": "score:sixes:12",
+      "primary": {
+        "status": "SOLVED_INTEGER",
+        "states": 11643,
+        "solverMs": 1168.1046669999998
+      },
+      "exact": {
+        "legalActions": 4,
+        "denominatorBits": 233,
+        "best": [
+          "score:sixes:12"
+        ],
+        "v1RegretNumerator": "0",
+        "v1Regret": 0,
+        "reference": "SOLVED_INTEGER",
+        "bitExactOriginalActions": 4
+      }
+    },
+    {
+      "seed": 591001,
+      "remaining": 8,
+      "dice": [
+        1,
+        4,
+        3,
+        2,
+        4
+      ],
+      "rollsRemaining": 2,
+      "baseline": "hold:000200",
+      "primary": {
+        "status": "SOLVED_INTEGER",
+        "states": 23208,
+        "solverMs": 2091.380017
+      },
+      "exact": {
+        "legalActions": 27,
+        "denominatorBits": 298,
+        "best": [
+          "hold:000200"
+        ],
+        "v1RegretNumerator": "0",
+        "v1Regret": 0,
+        "reference": "SOLVED_FLOAT64",
+        "maxFloatError": 7.105427357601002e-15
+      }
+    },
+    {
+      "seed": 591001,
+      "remaining": 9,
+      "dice": [
+        6,
+        4,
+        4,
+        3,
+        1
+      ],
+      "rollsRemaining": 1,
+      "baseline": "hold:000200",
+      "primary": {
+        "status": "SOLVED_INTEGER",
+        "states": 90743,
+        "solverMs": 9057.136034
+      },
+      "exact": {
+        "legalActions": 28,
+        "denominatorBits": 324,
+        "best": [
+          "hold:000200"
+        ],
+        "v1RegretNumerator": "0",
+        "v1Regret": 0,
+        "reference": "SOLVED_FLOAT64",
+        "maxFloatError": 2.042810365310288e-14
+      }
+    },
+    {
+      "seed": 591001,
+      "remaining": 10,
+      "dice": [
+        5,
+        4,
+        5,
+        5,
+        2
+      ],
+      "rollsRemaining": 0,
+      "baseline": "score:fives:15",
+      "primary": {
+        "status": "STATE_LIMIT"
+      }
+    },
+    {
+      "seed": 591002,
+      "remaining": 7,
+      "dice": [
+        5,
+        5,
+        5,
+        1,
+        4
+      ],
+      "rollsRemaining": 2,
+      "baseline": "hold:000100",
+      "primary": {
+        "status": "SOLVED_INTEGER",
+        "states": 20385,
+        "solverMs": 1836.137044
+      },
+      "exact": {
+        "legalActions": 19,
+        "denominatorBits": 259,
+        "best": [
+          "hold:000030"
+        ],
+        "v1RegretNumerator": "69209262982828207951171235886676500592090388987632822619023763949505302006144",
+        "v1Regret": 0.10593493051223374,
+        "reference": "SOLVED_INTEGER",
+        "bitExactOriginalActions": 19
+      }
+    },
+    {
+      "seed": 591002,
+      "remaining": 8,
+      "dice": [
+        6,
+        4,
+        1,
+        6,
+        6
+      ],
+      "rollsRemaining": 1,
+      "baseline": "hold:000003",
+      "primary": {
+        "status": "SOLVED_INTEGER",
+        "states": 87156,
+        "solverMs": 8136.021061999999
+      },
+      "exact": {
+        "legalActions": 20,
+        "denominatorBits": 285,
+        "best": [
+          "hold:000003"
+        ],
+        "v1RegretNumerator": "0",
+        "v1Regret": 0,
+        "reference": "SOLVED_FLOAT64",
+        "maxFloatError": 5.329070518200751e-15
+      }
+    },
+    {
+      "seed": 591002,
+      "remaining": 9,
+      "dice": [
+        2,
+        3,
+        4,
+        6,
+        5
+      ],
+      "rollsRemaining": 1,
+      "baseline": "score:straight:20",
+      "primary": {
+        "status": "STATE_LIMIT"
+      },
+      "retry": {
+        "status": "SOLVED_INTEGER",
+        "states": 162442,
+        "solverMs": 14643.665782
+      },
+      "exact": {
+        "legalActions": 36,
+        "denominatorBits": 324,
+        "best": [
+          "score:straight:20"
+        ],
+        "v1RegretNumerator": "0",
+        "v1Regret": 0,
+        "reference": "SOLVED_FLOAT64",
+        "maxFloatError": 9.769962616701378e-15
+      }
+    },
+    {
+      "seed": 591002,
+      "remaining": 10,
+      "dice": [
+        6,
+        4,
+        3,
+        6,
+        2
+      ],
+      "rollsRemaining": 2,
+      "baseline": "hold:000002",
+      "primary": {
+        "status": "STATE_LIMIT"
+      }
+    },
+    {
+      "seed": 591003,
+      "remaining": 7,
+      "dice": [
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "rollsRemaining": 1,
+      "baseline": "hold:400000",
+      "primary": {
+        "status": "SOLVED_INTEGER",
+        "states": 6065,
+        "solverMs": 546.998566
+      },
+      "exact": {
+        "legalActions": 12,
+        "denominatorBits": 246,
+        "best": [
+          "hold:400000"
+        ],
+        "v1RegretNumerator": "0",
+        "v1Regret": 0,
+        "reference": "SOLVED_INTEGER",
+        "bitExactOriginalActions": 12
+      }
+    },
+    {
+      "seed": 591003,
+      "remaining": 8,
+      "dice": [
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rollsRemaining": 0,
+      "baseline": "score:sixes:0",
+      "primary": {
+        "status": "SOLVED_INTEGER",
+        "states": 22945,
+        "solverMs": 2063.9492659999996
+      },
+      "exact": {
+        "legalActions": 4,
+        "denominatorBits": 272,
+        "best": [
+          "score:balut:0"
+        ],
+        "v1RegretNumerator": "46146018067488672508011368684568723546736448297584407664628366413528418933512893",
+        "v1Regret": 0.009083494163916458,
+        "reference": "SOLVED_FLOAT64",
+        "maxFloatError": 4.440892098500626e-15
+      }
+    },
+    {
+      "seed": 591003,
+      "remaining": 9,
+      "dice": [
+        3,
+        2,
+        6,
+        6,
+        3
+      ],
+      "rollsRemaining": 2,
+      "baseline": "hold:002002",
+      "primary": {
+        "status": "STATE_LIMIT"
+      }
+    },
+    {
+      "seed": 591003,
+      "remaining": 10,
+      "dice": [
+        6,
+        1,
+        1,
+        4,
+        2
+      ],
+      "rollsRemaining": 1,
+      "baseline": "hold:000001",
+      "primary": {
+        "status": "STATE_LIMIT"
+      }
+    }
+  ]
+}

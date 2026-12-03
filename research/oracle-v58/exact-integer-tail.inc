@@ -3,17 +3,26 @@
 // arithmetic, scaling and maximization below are exact.
 namespace integer_tail {
 constexpr unsigned D=7776;
+#ifdef ORACLE_EXTENDED_INTEGER
+constexpr int MAX_TURNS=10;
+constexpr int LIMBS=7;
+#else
+constexpr int MAX_TURNS=7;
+constexpr int LIMBS=5;
+#endif
+// D < 2^13 and the shifted physical Big Points reward is < 2^6.
+static_assert(64*LIMBS >= 13*3*MAX_TURNS+6);
 struct Wide {
- array<uint64_t,5> w{};
+ array<uint64_t,LIMBS> w{};
  explicit Wide(uint64_t u=0){w[0]=u;}
  bool operator<(Wide const& rhs) const{
-  for(int i=4;i>=0;i--)if(w[i]!=rhs.w[i])return w[i]<rhs.w[i];
+  for(int i=LIMBS-1;i>=0;i--)if(w[i]!=rhs.w[i])return w[i]<rhs.w[i];
   return false;
  }
  bool operator==(Wide const& rhs) const{return w==rhs.w;}
  void addScaled(Wide const& x,unsigned m){
   unsigned __int128 carry=0;
-  for(int i=0;i<5;i++){
+  for(int i=0;i<LIMBS;i++){
    carry+=static_cast<unsigned __int128>(x.w[i])*m+w[i];
    w[i]=static_cast<uint64_t>(carry);carry>>=64;
   }
@@ -22,7 +31,7 @@ struct Wide {
  Wide scaled(unsigned m)const{Wide r;r.addScaled(*this,m);return r;}
  Wide minus(Wide const& rhs)const{
   Wide r;unsigned borrow=0;
-  for(int i=0;i<5;i++){
+  for(int i=0;i<LIMBS;i++){
    unsigned __int128 sub=static_cast<unsigned __int128>(rhs.w[i])+borrow;
    r.w[i]=static_cast<uint64_t>(static_cast<unsigned __int128>(w[i])-sub);
    borrow=static_cast<unsigned __int128>(w[i])<sub;
@@ -34,7 +43,7 @@ struct Wide {
   Wide n=*this;string out;
   do{
    unsigned __int128 rem=0;
-   for(int i=4;i>=0;i--){
+   for(int i=LIMBS-1;i>=0;i--){
     unsigned __int128 t=(rem<<64)|n.w[i];
     n.w[i]=static_cast<uint64_t>(t/10);rem=t%10;
    }
@@ -46,7 +55,7 @@ struct Wide {
 
 constexpr array<unsigned,6> POW6={1,6,36,216,1296,7776};
 using Values=array<Wide,252>;
-array<Wide,22> denom;
+array<Wide,3*MAX_TURNS+1> denom;
 unordered_map<State,Wide,Hash> memo;
 size_t active=0;
 Wide value(State const& s);
@@ -111,7 +120,7 @@ int solve(Input const& input,Hist const& hist,int r,chrono::steady_clock::time_p
     input.ba<0||input.ba>4-input.k[6]||input.total<0||input.total>820||limitStates<=0)
   throw runtime_error("invalid integer-tail input");
  State s=shape(input);int n=remaining(s);
- if(n<1||n>7)throw runtime_error("integer-tail solver supports 1 to 7 turns");
+ if(n<1||n>MAX_TURNS)throw runtime_error("integer-tail solver supports 1 to "+to_string(MAX_TURNS)+" turns");
  int id=diceID.at(hist);
  denom[0]=Wide(1);
  for(size_t i=1;i<denom.size();i++)denom[i]=denom[i-1].scaled(D);
