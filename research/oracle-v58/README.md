@@ -635,3 +635,26 @@ use distinct simulation seed blocks as well as fresh realized seeds.
 Run `node research/oracle-v58/rollout-one-shot-checks.mjs` to check trace
 parity, independent draw blocks, and exactly one attempted override.
 This is a sparse policy test, not a proposal to change the live app.
+
+| Phase | Checkpoints checked | Eligible games / total | Accepted | Paired final result |
+| --- | ---: | ---: | ---: | ---: |
+| Early | 27 | 7/16 | 0 | All 16 tied V1 |
+| Middle | 27 | 7/16 | 0 | All 16 tied V1 |
+
+All 226 top action IDs on the first three complete V1 traces matched.
+All seven eligible early estimates were negative (−0.859 to −0.063
+Big Points). Middle estimates ranged from −0.250 to +0.203; three were
+positive, but all seven intervals crossed zero. The p95 screen time
+in this research run was 40.9 seconds early and 27.6 seconds in the
+middle, including nomination and sampling. Frozen results include
+every realized pair and the screening estimate and interval per tested
+candidate. The final-score record is flat because the screen never
+changed a move, **not** because the competing moves are equivalent.
+There was no evidence to promote the approach. Do not tune the gate
+on these games.
+
+Next: extend the budgeted exact integer solver into the currently
+uncovered 8–10-turn window, retaining explicit cap and timeout failures.
+This gives stronger labels for a later candidate with a better way of
+nominating early and middle moves. Keep those phases unchanged until
+a policy produces gains on independent full-game tests.
