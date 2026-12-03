@@ -116,13 +116,27 @@ void stopValues(State const& s,vector<double>& stop){
  }
 }
 vector<double> rerollPass(vector<double> const& previous,vector<double> const& stop){
+#ifdef ORACLE_REUSE_HOLDS
+ // Q(hold) depends only on the held multiset, not on the unheld dice.
+ // Preserve the exact Float64 summation order; only share identical work.
+ array<double,210> holdQ;
+ for(int hi=0;hi<(int)holds.size();hi++){
+  auto const& h=holds[hi];double sum=0;
+  for(auto [di,m]:h.out)sum+=m*previous[di];
+  holdQ[hi]=sum*h.inv;
+ }
+#endif
  vector<double> next(252);
  for(int i=0;i<252;i++){
   double best=stop[i];
   for(int hi:holdIds[i]){
+#ifdef ORACLE_REUSE_HOLDS
+   best=max(best,holdQ[hi]);
+#else
    auto const& h=holds[hi];double sum=0;
    for(auto [di,m]:h.out)sum+=m*previous[di];
    best=max(best,sum*h.inv);
+#endif
   }
   next[i]=best;
  }

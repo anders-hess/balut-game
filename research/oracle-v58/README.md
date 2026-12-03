@@ -162,3 +162,58 @@ the four-turn policy's visited positions; the regret amounts must not be
 added up as a claimed average gain per game. The realized −3 loss on one
 stream does not contradict an optimal expected-value choice. Earlier turns
 are identical to V1 by design and were not improved in this experiment.
+
+## Budgeted native solver at five to seven turns
+
+The existing v47 native solver can calculate the full terminal-horizon
+Bellman recurrence using Float64. An opt-in `ORACLE_REUSE_HOLDS` build
+computes each hold's expectation once per reroll pass. Given the same
+scorecard and number of rerolls, a hold's value depends only on the held
+dice multiset; any unheld values are replaced by independent throws.
+Both builds take the same weighted sum in the same order and the same
+maxima over legal actions. This removes repeated work without changing
+the recurrence or the traversal of board states.
+
+Use `bash research/oracle-v58/run_native_probe.sh --checks` to validate the
+native adapter and resource exits. Use the same command without `--checks`
+for the reproducible probe. The optional positional parameters are game
+count, seed base, state cap, timeout in milliseconds, and a larger retry
+cap (zero disables retries). The default probes the first decision of turns
+with 4–7 remaining on eight simulated V1 games, seeds 582000–582007, with a
+50,000-state cap and 12-second per-process timeout. If the state cap is hit,
+a separate 200,000-state research retry is allowed. Exhaustion and timeout
+return explicit states without Q values or a recommendation. Unexpected
+subprocess failures throw instead of being called budget failures.
+
+All solved actions are checked against the live-rule legal set and the
+independent one-turn rational bounds (with a tolerance for float comparisons).
+At four remaining turns, the probe also compares both builds bit for bit and
+cross-checks against full-horizon BigInt values. Five-to-seven-turn results
+are **full-horizon Float64 calculations**, not rational certificates. Counts
+of improving moves use a numerical tolerance and do not establish realized
+game-level uplift or phone latency. The source and production app never
+invoke this opt-in experiment.
+
+| Turns left | Solved at 50k | Solved after retry | Largest V1 regret among all solved |
+| --- | ---: | ---: | ---: |
+| 4 | 8/8 | 8/8 | 0.115 Big Points |
+| 5 | 8/8 | 8/8 | 0.130 Big Points |
+| 6 | 8/8 | 8/8 | 0.200 Big Points |
+| 7 | 6/8 | 8/8 | 0.150 Big Points |
+
+At four turns, 198 action values matched bit-for-bit between native builds;
+maximum difference from the independent integers was 1.16e-14 Big Points.
+Hold reuse was about **39× faster at the median** on these eight measured
+four-turn states (internal solver time only, excluding process startup).
+Both seven-turn retries solved on the measured machine at 56,009 and
+70,641 states, taking about 0.80 and 1.00 seconds. In the 24 positions with
+five to seven turns left, nine V1 actions had positive numerical regret
+after retries; all nine were reroll choices. This first-decision sample
+does not measure later-roll category and scratch choices. The raw sample
+is in `native-tail-probe-results.json`; state and timing results are not
+a worst-case guarantee.
+
+Next: validate or enclose the native arithmetic at this depth before using
+it as a certifier. Test time budgets on held-out positions with all roll
+stages and scorecard types, then benchmark an isolated deeper-tail policy
+against unmodified V1. This change does not solve earlier phases.
