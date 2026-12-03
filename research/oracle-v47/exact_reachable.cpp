@@ -38,8 +38,20 @@ void canonicalize(State& s){
  }
  for(int j=0;j<4;j++){
   int c=j<3?j:5;
+#ifdef ORACLE_COMPACT_REWARD_STATE
+  // Threshold already paid and threshold unreachable both have exactly
+  // zero future category increments. The accrued root payment is read
+  // separately from Input and the crossing edge is paid before shaping.
+  if(s.p[j]>=T[j] || s.p[j]+s.k[c]*M[c]<T[j])s.p[j]=DEAD;
+#else
   if(s.p[j]<T[j] && s.p[j]+s.k[c]*M[c]<T[j])s.p[j]=DEAD;
+#endif
  }
+#ifdef ORACLE_COMPACT_REWARD_STATE
+ // A closed category cannot have another scoring edge.
+ if(!s.k[3])s.alive&=~1;
+ if(!s.k[4])s.alive&=~2;
+#endif
 }
 State shape(Input const& x){
  State s;for(int c=0;c<7;c++)s.k[c]=x.k[c];for(int j=0;j<4;j++)s.p[j]=min(T[j],x.p[j]);

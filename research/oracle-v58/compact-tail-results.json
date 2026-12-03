@@ -1,0 +1,1681 @@
+{
+  "stateCap": 100000,
+  "timeoutMs": 12000,
+  "seedBase": 594000,
+  "summary": {
+    "8": {
+      "positions": 8,
+      "previouslySolved": 8,
+      "compactSolved": 8,
+      "exactParityActions": 209,
+      "oldStatesOnPairs": 380544,
+      "compactStatesOnPairs": 256657,
+      "compactStateLimit": 0,
+      "compactTimeout": 0
+    },
+    "9": {
+      "positions": 8,
+      "previouslySolved": 4,
+      "compactSolved": 7,
+      "exactParityActions": 91,
+      "oldStatesOnPairs": 242166,
+      "compactStatesOnPairs": 185018,
+      "compactStateLimit": 1,
+      "compactTimeout": 0
+    },
+    "10": {
+      "positions": 8,
+      "previouslySolved": 1,
+      "compactSolved": 2,
+      "exactParityActions": 35,
+      "oldStatesOnPairs": 93912,
+      "compactStatesOnPairs": 84216,
+      "compactStateLimit": 6,
+      "compactTimeout": 0
+    }
+  },
+  "elapsedMs": 216526,
+  "rows": [
+    {
+      "seed": 594000,
+      "remaining": 10,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "fives": [
+            15,
+            15,
+            5,
+            null
+          ],
+          "sixes": [
+            12,
+            18,
+            null,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            21,
+            20,
+            null,
+            null
+          ],
+          "choice": [
+            27,
+            25,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          1,
+          4,
+          1,
+          3,
+          5
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 10
+      },
+      "old": {
+        "status": "STATE_LIMIT"
+      },
+      "compact": {
+        "status": "STATE_LIMIT"
+      }
+    },
+    {
+      "seed": 594000,
+      "remaining": 9,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "fives": [
+            15,
+            15,
+            5,
+            10
+          ],
+          "sixes": [
+            12,
+            18,
+            null,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            21,
+            20,
+            null,
+            null
+          ],
+          "choice": [
+            27,
+            25,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          1,
+          2,
+          6,
+          4
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 9
+      },
+      "old": {
+        "status": "STATE_LIMIT"
+      },
+      "compact": {
+        "status": "EXACT",
+        "states": 95971,
+        "solverMs": 9112.593706
+      },
+      "newlySolved": true,
+      "strictImprovementVsV1": false
+    },
+    {
+      "seed": 594000,
+      "remaining": 8,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "fives": [
+            15,
+            15,
+            5,
+            10
+          ],
+          "sixes": [
+            12,
+            18,
+            null,
+            24
+          ],
+          "straight": [
+            0,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            21,
+            20,
+            null,
+            null
+          ],
+          "choice": [
+            27,
+            25,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          1,
+          3,
+          6,
+          3,
+          2
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 8
+      },
+      "old": {
+        "status": "EXACT",
+        "states": 89507,
+        "solverMs": 8486.343298
+      },
+      "compact": {
+        "status": "EXACT",
+        "states": 49700,
+        "solverMs": 4544.501434
+      },
+      "exactParityActions": 28
+    },
+    {
+      "seed": 594001,
+      "remaining": 10,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            null,
+            16
+          ],
+          "fives": [
+            10,
+            5,
+            10,
+            null
+          ],
+          "sixes": [
+            18,
+            12,
+            null,
+            24
+          ],
+          "straight": [
+            15,
+            20,
+            20,
+            20
+          ],
+          "fullHouse": [
+            17,
+            21,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          1,
+          4,
+          4,
+          5
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 10
+      },
+      "old": {
+        "status": "STATE_LIMIT"
+      },
+      "compact": {
+        "status": "STATE_LIMIT"
+      }
+    },
+    {
+      "seed": 594001,
+      "remaining": 9,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            16,
+            16
+          ],
+          "fives": [
+            10,
+            5,
+            10,
+            null
+          ],
+          "sixes": [
+            18,
+            12,
+            null,
+            24
+          ],
+          "straight": [
+            15,
+            20,
+            20,
+            20
+          ],
+          "fullHouse": [
+            17,
+            21,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          4,
+          5,
+          4,
+          5,
+          3
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 9
+      },
+      "old": {
+        "status": "STATE_LIMIT"
+      },
+      "compact": {
+        "status": "STATE_LIMIT"
+      }
+    },
+    {
+      "seed": 594001,
+      "remaining": 8,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            16,
+            16
+          ],
+          "fives": [
+            10,
+            5,
+            10,
+            null
+          ],
+          "sixes": [
+            18,
+            12,
+            null,
+            24
+          ],
+          "straight": [
+            15,
+            20,
+            20,
+            20
+          ],
+          "fullHouse": [
+            17,
+            21,
+            22,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          5,
+          2,
+          1,
+          6
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 8
+      },
+      "old": {
+        "status": "EXACT",
+        "states": 88013,
+        "solverMs": 8383.076913
+      },
+      "compact": {
+        "status": "EXACT",
+        "states": 56539,
+        "solverMs": 5268.379045
+      },
+      "exactParityActions": 28
+    },
+    {
+      "seed": 594002,
+      "remaining": 10,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            4,
+            null
+          ],
+          "fives": [
+            15,
+            10,
+            20,
+            20
+          ],
+          "sixes": [
+            12,
+            12,
+            18,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            19,
+            22,
+            22,
+            18
+          ],
+          "choice": [
+            29,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            45,
+            35,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          5,
+          4,
+          2,
+          1
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 10
+      },
+      "old": {
+        "status": "EXACT",
+        "states": 93912,
+        "solverMs": 8819.680257
+      },
+      "compact": {
+        "status": "EXACT",
+        "states": 84216,
+        "solverMs": 7654.814121
+      },
+      "exactParityActions": 35
+    },
+    {
+      "seed": 594002,
+      "remaining": 9,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            4,
+            null
+          ],
+          "fives": [
+            15,
+            10,
+            20,
+            20
+          ],
+          "sixes": [
+            12,
+            12,
+            18,
+            24
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            19,
+            22,
+            22,
+            18
+          ],
+          "choice": [
+            29,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            45,
+            35,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          1,
+          1,
+          6,
+          2,
+          2
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 9
+      },
+      "old": {
+        "status": "EXACT",
+        "states": 63909,
+        "solverMs": 5952.044915
+      },
+      "compact": {
+        "status": "EXACT",
+        "states": 55891,
+        "solverMs": 5119.140676
+      },
+      "exactParityActions": 21
+    },
+    {
+      "seed": 594002,
+      "remaining": 8,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            4,
+            8
+          ],
+          "fives": [
+            15,
+            10,
+            20,
+            20
+          ],
+          "sixes": [
+            12,
+            12,
+            18,
+            24
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            19,
+            22,
+            22,
+            18
+          ],
+          "choice": [
+            29,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            45,
+            35,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          1,
+          1,
+          5,
+          6,
+          3
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 8
+      },
+      "old": {
+        "status": "EXACT",
+        "states": 13496,
+        "solverMs": 1198.2756709999999
+      },
+      "compact": {
+        "status": "EXACT",
+        "states": 11555,
+        "solverMs": 1057.1633
+      },
+      "exactParityActions": 26
+    },
+    {
+      "seed": 594003,
+      "remaining": 10,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            12,
+            null
+          ],
+          "fives": [
+            15,
+            10,
+            20,
+            20
+          ],
+          "sixes": [
+            12,
+            null,
+            null,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            7,
+            26,
+            18,
+            19
+          ],
+          "choice": [
+            25,
+            26,
+            null,
+            null
+          ],
+          "balut": [
+            45,
+            40,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          1,
+          6,
+          6,
+          2,
+          1
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 10
+      },
+      "old": {
+        "status": "STATE_LIMIT"
+      },
+      "compact": {
+        "status": "STATE_LIMIT"
+      }
+    },
+    {
+      "seed": 594003,
+      "remaining": 9,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            12,
+            null
+          ],
+          "fives": [
+            15,
+            10,
+            20,
+            20
+          ],
+          "sixes": [
+            12,
+            18,
+            null,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            7,
+            26,
+            18,
+            19
+          ],
+          "choice": [
+            25,
+            26,
+            null,
+            null
+          ],
+          "balut": [
+            45,
+            40,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          2,
+          2,
+          5,
+          6
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 9
+      },
+      "old": {
+        "status": "EXACT",
+        "states": 72204,
+        "solverMs": 6594.484772999999
+      },
+      "compact": {
+        "status": "EXACT",
+        "states": 47902,
+        "solverMs": 4578.495461
+      },
+      "exactParityActions": 22
+    },
+    {
+      "seed": 594003,
+      "remaining": 8,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            12,
+            8
+          ],
+          "fives": [
+            15,
+            10,
+            20,
+            20
+          ],
+          "sixes": [
+            12,
+            18,
+            null,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            7,
+            26,
+            18,
+            19
+          ],
+          "choice": [
+            25,
+            26,
+            null,
+            null
+          ],
+          "balut": [
+            45,
+            40,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          4,
+          4,
+          1,
+          2
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 8
+      },
+      "old": {
+        "status": "EXACT",
+        "states": 21448,
+        "solverMs": 1807.5392530000001
+      },
+      "compact": {
+        "status": "EXACT",
+        "states": 15706,
+        "solverMs": 1389.0698260000001
+      },
+      "exactParityActions": 27
+    },
+    {
+      "seed": 594004,
+      "remaining": 10,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            4,
+            8
+          ],
+          "fives": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "sixes": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "straight": [
+            0,
+            0,
+            null,
+            null
+          ],
+          "fullHouse": [
+            8,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            25,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          2,
+          4,
+          5,
+          6
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 10
+      },
+      "old": {
+        "status": "STATE_LIMIT"
+      },
+      "compact": {
+        "status": "STATE_LIMIT"
+      }
+    },
+    {
+      "seed": 594004,
+      "remaining": 9,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            4,
+            8
+          ],
+          "fives": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "sixes": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "straight": [
+            0,
+            0,
+            null,
+            null
+          ],
+          "fullHouse": [
+            8,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            29,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            25,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          5,
+          3,
+          3,
+          4
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 9
+      },
+      "old": {
+        "status": "STATE_LIMIT"
+      },
+      "compact": {
+        "status": "EXACT",
+        "states": 94551,
+        "solverMs": 8587.500955
+      },
+      "newlySolved": true,
+      "strictImprovementVsV1": false
+    },
+    {
+      "seed": 594004,
+      "remaining": 8,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            4,
+            8
+          ],
+          "fives": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "sixes": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "straight": [
+            0,
+            0,
+            0,
+            null
+          ],
+          "fullHouse": [
+            8,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            29,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            25,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          6,
+          5,
+          5,
+          5
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 8
+      },
+      "old": {
+        "status": "EXACT",
+        "states": 66225,
+        "solverMs": 6232.530862
+      },
+      "compact": {
+        "status": "EXACT",
+        "states": 53889,
+        "solverMs": 4910.775669000001
+      },
+      "exactParityActions": 19
+    },
+    {
+      "seed": 594005,
+      "remaining": 10,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            null,
+            16
+          ],
+          "fives": [
+            10,
+            10,
+            15,
+            null
+          ],
+          "sixes": [
+            18,
+            12,
+            12,
+            12
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            28,
+            19,
+            21,
+            17
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          5,
+          4,
+          6,
+          1
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 10
+      },
+      "old": {
+        "status": "STATE_LIMIT"
+      },
+      "compact": {
+        "status": "STATE_LIMIT"
+      }
+    },
+    {
+      "seed": 594005,
+      "remaining": 9,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            null,
+            16
+          ],
+          "fives": [
+            10,
+            10,
+            15,
+            10
+          ],
+          "sixes": [
+            18,
+            12,
+            12,
+            12
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            28,
+            19,
+            21,
+            17
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          2,
+          2,
+          3,
+          4
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 9
+      },
+      "old": {
+        "status": "EXACT",
+        "states": 56473,
+        "solverMs": 5131.068619
+      },
+      "compact": {
+        "status": "EXACT",
+        "states": 44141,
+        "solverMs": 4015.8743689999997
+      },
+      "exactParityActions": 27
+    },
+    {
+      "seed": 594005,
+      "remaining": 8,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            null,
+            16
+          ],
+          "fives": [
+            10,
+            10,
+            15,
+            10
+          ],
+          "sixes": [
+            18,
+            12,
+            12,
+            12
+          ],
+          "straight": [
+            null,
+            null,
+            20,
+            20
+          ],
+          "fullHouse": [
+            28,
+            19,
+            21,
+            17
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          5,
+          1,
+          1,
+          1
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 8
+      },
+      "old": {
+        "status": "EXACT",
+        "states": 33484,
+        "solverMs": 3042.881789
+      },
+      "compact": {
+        "status": "EXACT",
+        "states": 25461,
+        "solverMs": 2249.1547180000002
+      },
+      "exactParityActions": 19
+    },
+    {
+      "seed": 594006,
+      "remaining": 10,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            null,
+            16
+          ],
+          "fives": [
+            15,
+            15,
+            15,
+            20
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            24,
+            8,
+            27,
+            19
+          ],
+          "choice": [
+            26,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            50,
+            50,
+            50
+          ]
+        },
+        "currentDice": [
+          5,
+          1,
+          2,
+          3,
+          1
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 10
+      },
+      "old": {
+        "status": "STATE_LIMIT"
+      },
+      "compact": {
+        "status": "STATE_LIMIT"
+      }
+    },
+    {
+      "seed": 594006,
+      "remaining": 9,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            null,
+            16
+          ],
+          "fives": [
+            15,
+            15,
+            15,
+            20
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            24
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            24,
+            8,
+            27,
+            19
+          ],
+          "choice": [
+            26,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            50,
+            50,
+            50
+          ]
+        },
+        "currentDice": [
+          5,
+          6,
+          1,
+          3,
+          3
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 9
+      },
+      "old": {
+        "status": "STATE_LIMIT"
+      },
+      "compact": {
+        "status": "EXACT",
+        "states": 59181,
+        "solverMs": 5228.513088
+      },
+      "newlySolved": true,
+      "strictImprovementVsV1": true
+    },
+    {
+      "seed": 594006,
+      "remaining": 8,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            null,
+            16
+          ],
+          "fives": [
+            15,
+            15,
+            15,
+            20
+          ],
+          "sixes": [
+            6,
+            null,
+            null,
+            24
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            24,
+            8,
+            27,
+            19
+          ],
+          "choice": [
+            26,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            50,
+            50,
+            50
+          ]
+        },
+        "currentDice": [
+          6,
+          3,
+          2,
+          4,
+          1
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 8
+      },
+      "old": {
+        "status": "EXACT",
+        "states": 51092,
+        "solverMs": 4592.66063
+      },
+      "compact": {
+        "status": "EXACT",
+        "states": 29069,
+        "solverMs": 2716.183213
+      },
+      "exactParityActions": 35
+    },
+    {
+      "seed": 594007,
+      "remaining": 10,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            16,
+            16
+          ],
+          "fives": [
+            10,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            12,
+            12,
+            24
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            22,
+            20,
+            16,
+            16
+          ],
+          "choice": [
+            26,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            40,
+            40,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          1,
+          6,
+          3,
+          3
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 10
+      },
+      "old": {
+        "status": "STATE_LIMIT"
+      },
+      "compact": {
+        "status": "EXACT",
+        "states": 92572,
+        "solverMs": 8161.308374000001
+      },
+      "newlySolved": true,
+      "strictImprovementVsV1": true
+    },
+    {
+      "seed": 594007,
+      "remaining": 9,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            16,
+            16
+          ],
+          "fives": [
+            10,
+            10,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            12,
+            12,
+            24
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            22,
+            20,
+            16,
+            16
+          ],
+          "choice": [
+            26,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            40,
+            40,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          2,
+          4,
+          4,
+          3
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 9
+      },
+      "old": {
+        "status": "EXACT",
+        "states": 49580,
+        "solverMs": 4363.47792
+      },
+      "compact": {
+        "status": "EXACT",
+        "states": 37084,
+        "solverMs": 3421.805085
+      },
+      "exactParityActions": 21
+    },
+    {
+      "seed": 594007,
+      "remaining": 8,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            16,
+            16
+          ],
+          "fives": [
+            10,
+            10,
+            5,
+            null
+          ],
+          "sixes": [
+            12,
+            12,
+            12,
+            24
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            22,
+            20,
+            16,
+            16
+          ],
+          "choice": [
+            26,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            40,
+            40,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          3,
+          2,
+          1,
+          5
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 8
+      },
+      "old": {
+        "status": "EXACT",
+        "states": 17279,
+        "solverMs": 1477.261945
+      },
+      "compact": {
+        "status": "EXACT",
+        "states": 14738,
+        "solverMs": 1312.800969
+      },
+      "exactParityActions": 27
+    }
+  ]
+}

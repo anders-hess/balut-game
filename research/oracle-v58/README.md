@@ -780,3 +780,63 @@ test merging the two stored states. Also test masking completion flags
 when their category is closed. Require root-by-root integer numerator
 parity wherever the old solver finishes, then measure state-cap coverage
 on the same roots before tuning a policy on fresh games.
+
+## Exact quotient of spent category rewards
+
+The research-only `ORACLE_COMPACT_REWARD_STATE` build flag merges
+a paid category threshold and an unreachable threshold into the same
+memo state. Both have zero future threshold increments on every
+sequence of legal scoring actions: a paid threshold cannot pay twice,
+and a physically unreachable threshold cannot become reachable after
+spending a slot at or below its physical maximum. Encounters with a
+live threshold still compute and pay the crossing edge before
+canonicalizing the successor. Similarly, a Straight or Full House
+completion bit cannot affect any future score once its category has no
+open slots, so the bit is erased there. Neither change alters the legal
+actions, dice distributions, Small Points phase or accrued Big Points
+read from the uncompressed input. Thus equivalent states have identical
+edge increments and equivalent successors, so backward induction
+preserves the full Bellman value and all root action numerators.
+
+`bash research/oracle-v58/run_compact_tail.sh --checks` checks 169 exact
+action numerators against both the existing native engine and independent
+JS BigInt. The fixtures explicitly cover a paid versus unreachable
+threshold with the same Small Points, closed perfect versus failed
+Straight, scoring that crosses a live threshold, the final qualifying
+Straight score, and the explicit state cap.
+
+`bash research/oracle-v58/run_compact_tail.sh` reconstructs the original
+eight-game sparse policy's 24 first-roll roots with 8–10 turns left.
+Cached decisions are not imported: it reruns the original engine at the
+13 solved roots, checks exact action parity and identical divergence
+from V1, and follows the original V1 fallback at the 11 recorded caps.
+The compact build is tested on every identical root at 100,000 states
+and a 12-second process cap. Solving an originally capped root does
+not change that frozen game's later root. This is a fixed-state
+comparison, not a new game-policy benchmark.
+
+| Turns left | Previously solved | Compact solved | Identical exact action Qs on overlap | States on overlap, original → compact |
+| --- | ---: | ---: | ---: | ---: |
+| 8 | 8/8 | 8/8 | 209 | 380,544 → 256,657 |
+| 9 | 4/8 | 7/8 | 91 | 242,166 → 185,018 |
+| 10 | 1/8 | 2/8 | 35 | 93,912 → 84,216 |
+
+Overall, the compact build solved 17/24 instead of 13/24. It visited
+26.6% fewer states across the 13 positions solved by both binaries,
+where all 335 integer numerators are identical. Four former caps now
+solve; two of those have a strictly better action than V1 by exact Q
+under optimal continuation. The other seven positions still hit the
+state cap; there were no timeouts. Slowest of the four recovered solves
+was about 9.11 seconds. The other phase policies and deployed app are
+unchanged; these timings do not make a case for mobile use.
+
+A separate `--cross-check` reran the first recovered root with a larger
+budget for the original engine. It needed 192,555 states versus 95,971
+for the compact engine; all 28 integer action numerators match. See
+`compact-tail-crosscheck-results.json`.
+
+Next: rerun the sparse extension with the compact build on independent
+full games, with the same seven-turn comparison and no phase changes.
+Report exact coverage separately from realized score gain. Keep the
+newly solved positions as exact training or validation labels for
+future earlier-phase policies rather than declaring early/midgame gains.
