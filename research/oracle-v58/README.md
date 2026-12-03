@@ -138,3 +138,27 @@ and validation at overlapping horizons), profile exact computation for
 five-to-seven-turn boards, and separately develop middle- and early-game
 policy candidates. Do not equate exactness at the end with evidence that the
 overall app is stronger.
+
+### Paired tail-depth experiment
+
+Run `node research/oracle-v58/paired-benchmark.mjs 32 581000 2` and repeat
+with `4` as the last argument. Frozen results are in `paired-tail-depth.json`.
+Both runs had the same V1 scores on all 32 dice streams. Final differences:
+
+| Policy | Mean Big Points vs V1 | Wins / ties / losses vs V1 |
+| --- | ---: | ---: |
+| Exact last 2 turns | +0.03125 | 1 / 31 / 0 |
+| Exact last 4 turns | +0.18750 | 4 / 27 / 1 |
+
+The four-turn option gained **+0.15625 Big Points** over the two-turn option
+on these same streams (3 wins, 28 ties, 1 loss; approximate paired 95% interval
+−0.228 to +0.541). The sample is small, with many ties, so neither the
+estimated uplift nor the simple normal interval should be taken as decisive.
+The four-turn policy improved 43 of 350 observed exact choices under
+optimal continuation: 25 of 223 V1 rerolls, 13 of 39 proposed scratches and
+5 of 88 positive scores. The largest local gain was 1.493 expected Big Points
+on a proposed scratch with four turns left. These are local comparisons at
+the four-turn policy's visited positions; the regret amounts must not be
+added up as a claimed average gain per game. The realized −3 loss on one
+stream does not contradict an optimal expected-value choice. Earlier turns
+are identical to V1 by design and were not improved in this experiment.
