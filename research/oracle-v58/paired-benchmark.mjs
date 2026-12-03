@@ -52,9 +52,10 @@ export function applyReroll(current, held, innovation) {
 const firstMaximum = (actions, value) =>
   actions.reduce((best, action) => best === null || value(action) > value(best) ? action : best, null);
 
-export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, midPolicy) {
+export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, schedulePolicy) {
   assert(Number.isInteger(tailTurns) && tailTurns >= 1 && tailTurns <= (deepSolver ? 7 : 4));
-  assert(mode === 'v1' || mode === 'exact-tail' || (mode === 'mid-experiment' && midPolicy));
+  const schedulePhase = mode === 'mid-experiment' ? 'middle' : mode === 'early-experiment' ? 'early' : null;
+  assert(mode === 'v1' || mode === 'exact-tail' || (schedulePhase && schedulePolicy));
   let scorecard = empty();
   const phases = {};
   const exactComparisons = {};
@@ -72,7 +73,7 @@ export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, midPo
       const position = { scorecard, currentDice, rollsRemaining, turnsRemaining };
       let v1;
       if ((mode === 'exact-tail' && turnsRemaining > tailTurns) ||
-          (mode === 'mid-experiment' && label === 'early')) {
+          (schedulePhase === 'middle' && label === 'early')) {
         const baseline = traceShared[t][step];
         assert.deepEqual(baseline.dice, currentDice);
         v1 = baseline.action;
@@ -124,8 +125,8 @@ export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, midPo
       } else if (mode === 'exact-tail') {
         metrics.v1Fallback++;
       }
-      if (mode === 'mid-experiment' && label === 'middle') {
-        const out = midPolicy(position);
+      if (schedulePhase === label) {
+        const out = schedulePolicy(position);
         assert.equal(out.status, 'FEASIBLE_LOWER');
         const baseline = out.actions.find(({ id }) => id === actionId(v1));
         assert(baseline, 'V1 action not in schedule action set');

@@ -442,3 +442,25 @@ samples. Next: isolate and measure the same candidate in early play,
 test the middle strategy on a larger untouched sample, and compare with
 a V1-guided rollout strategy. Keep thresholds or model tuning separate
 from evaluation seeds.
+
+## Phase-isolated validation: early versus middle
+
+Run `node research/oracle-v58/schedule-phase-paired.mjs 16 587000` for the
+larger, untouched validation set. Each seed has three complete games using
+the same random dice innovations: V1, an early-only override (20–28 turns
+left), and a middle-only override (11–19 turns left). Both override arms
+rank by the same two-adaptive-turn feasible bounds; outside the assigned
+phase their decision rule is unchanged V1. Changing an earlier decision
+can still change the later board, so these are separate policy ablations,
+not additive estimates for a combined rollout. Both use V1 in the tail
+to avoid counting the exact solver's gain as an early or middle gain.
+
+The comparison uses final Big Points and paired game differences. Action
+counts are classified by V1's proposed reroll, zero/scratch or positive
+score at positions visited by the tested arm. These are counts of changed
+recommendations, not counts of mathematically better moves. Internal
+evaluation timings (including JavaScript cost and cache behavior on the
+test machine) are reported separately and do not predict phone latency.
+`node research/oracle-v58/schedule-phase-checks.mjs` verifies phase
+boundaries and fallback to V1 on equal bounds. The legacy paired harness
+check remains valid. No live or default behavior is changed.
