@@ -52,24 +52,24 @@ export function suffixScore(root, forced, innovations, continuation = v1) {
   return calcTotals(scorecard).totalBig;
 }
 
-function memoV1() {
+function memoV1(guide) {
   const cache = new Map();
   return (position) => {
     // Preserve dice order and actual scorecard layout, including V1's ties.
     const key = position.currentDice.join('') + ':' + position.rollsRemaining + ':' +
       CATEGORIES.map((cat) => position.scorecard[cat].join(',')).join('|');
-    if (!cache.has(key)) cache.set(key, v1(position));
+    if (!cache.has(key)) cache.set(key, guide(position));
     return cache.get(key);
   };
 }
 
-export function pairedRollouts(position, baseline, challenger, n, seedBase) {
+export function pairedRollouts(position, baseline, challenger, n, seedBase, guide = v1) {
   assert(Number.isInteger(n) && n >= 2 && n <= 1024);
   assert(Number.isInteger(seedBase) && seedBase >= 0 && seedBase + n <= 2 ** 32);
   assert(Number.isInteger(position.rollsRemaining) && position.rollsRemaining >= 0 && position.rollsRemaining <= 2);
   assert.equal(position.turnsRemaining,
     CATEGORIES.reduce((s, cat) => s + position.scorecard[cat].filter((x) => x === null).length, 0));
-  const continuation = memoV1();
+  const continuation = memoV1(guide);
   const pairs = [];
   for (let i = 0; i < n; i++) {
     const innovation = fairRollStream(seedBase + i);
@@ -80,7 +80,7 @@ export function pairedRollouts(position, baseline, challenger, n, seedBase) {
   return { n, seedBase, ...summarize(pairs.map(({ delta }) => delta)), pairs };
 }
 
-export function rolloutScreen(position, n, seedBase) {
+export function rolloutScreen(position, n, seedBase, guide = v1) {
   const start = performance.now();
   const out = evaluateFeasibleSchedule({ ...position, adaptiveTurns: 2 });
   const baseId = actionId(v1(position));
@@ -92,7 +92,7 @@ export function rolloutScreen(position, n, seedBase) {
   }
   // Selection uses only the fixed schedule, never the rollout dice. Both
   // finalists run the same unmodified V1 policy after the forced root move.
-  const paired = pairedRollouts(position, baseline, best, n, seedBase);
+  const paired = pairedRollouts(position, baseline, best, n, seedBase, guide);
   const choose = paired.mean >= 0.1 && (paired.approx95?.[0] ?? -Infinity) > 0;
   return { status: choose ? 'ESTIMATED_OVERRIDE' : 'KEEP_V1',
     baseline, challenger: best, chosen: choose ? best : baseline, paired, ms: performance.now() - start };

@@ -547,3 +547,43 @@ only the research V1 continuation (reuse repeated hold expectations and
 skip display-only work), prove top-action parity against the deployed
 V1 source, and rerun the original paired streams before expanding to an
 independent sample. Keep the exact native endgame untouched.
+
+## Faster offline V1 continuation for rollout experiments
+
+`fast-v1-guide.mjs` returns the deployed V1 top scoring or reroll choice
+without generating tooltips, tables, descriptions or all ranked actions.
+It calls the original BPIV scorer once per distinct (category, Small
+Points) pair per board. For a fixed board and turn count, BPIV uses dice
+only through that immediate score. The guide precomputes where each held
+multiset can lead and computes its expectation once per reroll pass.
+It preserves the referenced probability weights and summation order,
+the original root's physical-dice subset enumeration, score-before-hold
+tie order, and the final forced scoring shortcut. The V1 maximum is
+in its displayed set even if V1 hides nonpositive alternatives. No
+application sources or default reference-continuation behavior changed.
+
+Run `node research/oracle-v58/fast-v1-checks.mjs` to compare the
+first-action ID and Float64 BPIV against V1 across all roll stages,
+and compare a conditional paired game sample. To repeat the previous
+probe with the faster guide, run
+`bash research/oracle-v58/run_rollout_probe.sh 6 588000 32 8 fast`.
+For a deliberately exploratory larger follow-up at the same roots but
+new continuation streams, run
+`bash research/oracle-v58/run_rollout_probe.sh 6 588000 256 96 fast 1000000`.
+The offset shifts only the continuation draws and does not change the
+root nominees, gate, or held-out status of the original root games.
+This is a research acceleration, not a change to the strategy or a
+promised mobile runtime.
+
+Pass the accelerated output and the original frozen file to
+`node research/oracle-v58/verify-rollout-replay.mjs
+research/oracle-v58/rollout-probe-results.json /tmp/fast-replay.json`
+to compare every payoff and recommendation (ignoring timing). All 162
+action IDs and BPIV values in the parity test matched exactly. In the
+frozen replay all 288 paired rollout outcomes on 12 positions were
+identical. Summed screen time on the research machine fell from about
+540 seconds to 7.1 seconds; phase speedups were approximately 137× at
+five to seven turns, 52× in the middle and 38× early. These runs include
+fixed schedule nomination but exclude the initial V1 game generation
+and the native Q cross-check. They are coarse research measurements, not
+mobile service-level promises.
