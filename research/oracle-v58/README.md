@@ -464,3 +464,26 @@ test machine) are reported separately and do not predict phone latency.
 `node research/oracle-v58/schedule-phase-checks.mjs` verifies phase
 boundaries and fallback to V1 on equal bounds. The legacy paired harness
 check remains valid. No live or default behavior is changed.
+
+| Override phase | Mean final Big Points vs V1 | Wins / ties / losses | Approx. 95% interval |
+| --- | ---: | ---: | ---: |
+| Early (20–28 turns left) | −0.50 | 4 / 2 / 10 | −2.00 to +1.00 |
+| Middle (11–19 turns left) | −0.19 | 5 / 3 / 8 | −1.56 to +1.19 |
+
+The frozen data are in `schedule-phase-results.json`. Early recommendations
+changed 107/261 rerolls, 11/14 scratches and 21/130 positive scores. Middle
+recommendations changed 78/271 rerolls, 7/34 scratches and 22/110 positive
+scores. These interventions did not produce the targeted gains. Both
+intervals include zero, and the original +0.75 middle smoke result did not
+replicate on the new seeds. The early evaluation was also slower (p95
+506 ms across 405 calls, versus p95 211 ms across 415 middle calls in the
+research runtime). Keep the admissible bounds, but **do not promote direct
+lower-bound ranking** for either phase. The exact seven-turn result is
+unchanged and was not used in these test arms.
+
+Next: estimate the differences between competing actions by rolling them
+out with the same future dice under a fixed adaptive continuation, starting
+with V1 as the continuation. Compare first on exact tail reference boards
+and then on untouched early/middle games. Use separate data for any tuning,
+label the rollout values as estimates, keep the direct policy as a control,
+and measure worst losses as well as mean gain and compute time.
