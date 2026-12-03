@@ -24,7 +24,7 @@ export function applyScore(card, dice, action) {
   return { ...card, [cat]: row };
 }
 
-export function suffixScore(root, forced, innovations, continuation = v1) {
+export function suffixScore(root, forced, innovations, continuation = v1, onDecision) {
   let scorecard = root.scorecard;
   const start = 28 - root.turnsRemaining;
   let first = true;
@@ -34,11 +34,11 @@ export function suffixScore(root, forced, innovations, continuation = v1) {
     const startStep = t === start ? 2 - root.rollsRemaining : 0;
     for (let j = startStep; j < 3; j++) {
       const rollsRemaining = 2 - j;
-      const action = first ? forced : continuation({
-        scorecard, currentDice: dice, rollsRemaining, turnsRemaining: 28 - t,
-      });
+      const position = { scorecard, currentDice: dice, rollsRemaining, turnsRemaining: 28 - t };
+      const action = first ? forced : continuation(position);
       first = false;
       assert(action);
+      onDecision?.(position, action);
       if (action.type === 'SCORE_NOW') {
         scorecard = applyScore(scorecard, dice, action);
         break;

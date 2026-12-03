@@ -606,3 +606,32 @@ Next: test a sparse one-shot rollout override on a fresh set of full
 games, retaining V1 for other moves and keeping early/middle results
 separate. Record eligibility, accepted changes, sample cost and final
 Big Points; don't tune the gate on the validation streams.
+
+## Sparse rollout override on complete paired games
+
+Run `node research/oracle-v58/rollout-one-shot.mjs 16 589500 64` for the
+first held-out end-to-end rollout comparison. Each of the 16 fresh game
+streams produces a V1 game, an early-only trial, and a middle-only trial.
+At the first roll of turns with 24 or 20 turns remaining (early), or 16 or
+12 remaining (middle), the phase may screen the first differently ranked
+schedule nominee. With no nominee it may proceed to the next listed turn.
+A rejected screen ends that arm's opportunity; an accepted screen changes
+only that root action. The rest of the realized trajectory uses V1 even if
+the intermediate board diverges. No exact-tail gain is included.
+
+Each eligible screen uses 64 paired continuations on disjoint simulation
+seed blocks, never the realized test-game innovations. Nomination and the
+gate (at least +0.10 estimated Big Points and a positive approximate paired
+interval lower end) are unchanged from the position probe. Realized V1
+end scores and the candidate's realized branches are computed with the
+same dice innovations, without conditioning analysis on acceptance.
+The research guide generates the shared V1 baseline; the first three
+complete game traces are validated against deployed-source V1, and any
+accepted branch is replayed with actual V1 after the candidate move.
+Realized gains and losses are final-score outcomes across all games, not
+estimated Q differences or proofs. Different experimental batches must
+use distinct simulation seed blocks as well as fresh realized seeds.
+
+Run `node research/oracle-v58/rollout-one-shot-checks.mjs` to check trace
+parity, independent draw blocks, and exactly one attempted override.
+This is a sparse policy test, not a proposal to change the live app.
