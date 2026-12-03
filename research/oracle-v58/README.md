@@ -104,3 +104,37 @@ move. No useful uncertainty estimate is available for this tiny, all-tie sample,
 and it is not evidence that the full v2 beats V1. Early and middle were deliberately
 identical. Use a larger independent set and add phase-isolated experimental
 policies before drawing performance conclusions.
+
+## Exact three- and four-turn research option
+
+Pass `lookahead: 3` or `lookahead: 4` to the Bellman evaluator. The default
+still only computes the final two turns exactly; the deeper research option
+may take seconds and is not enabled in the app. A position with three or four
+unfilled slots respectively has exact Qs, not an estimate, when run to its
+terminal horizon. Earlier positions evaluated to those frontiers are bounded.
+
+Two optimizations keep deeper exact arithmetic workable. At a scoring node,
+each distinct score in each open category is evaluated once, then reused for
+all roll histograms yielding that score. The memo key keeps open-slot counts,
+category sum progress or positive-score counts as appropriate, and combined
+Small Points. For the live rules, these determine the terminal reward and the
+effect of any legal future category score. Filling left versus right changes
+the displayed column but not available categories or future updates. Thus equal
+keys have the same continuation value by induction on the remaining turns, for
+both terminal payoff and the coordinate-wise frontier completions. The root
+still reports the concrete column selected by the real scorer.
+
+The extended check compared all 406 legal-action values on 24 three/four-turn
+positions against the independent v47 C++ solver. Maximum difference was
+1.43e-14 Big Points; reversing scorecard columns left the exact
+integer action values unchanged. V1 had strictly positive regret on two of the
+24 positions. The slowest of these sampled evaluations was about 2.4 seconds
+in the research environment while other benchmarks were running; this is
+neither a latency envelope nor a measurement on a phone. Source tests (151)
+and the app build still pass.
+
+Next: measure direct use of the native deeper tail (with explicit state limits
+and validation at overlapping horizons), profile exact computation for
+five-to-seven-turn boards, and separately develop middle- and early-game
+policy candidates. Do not equate exactness at the end with evidence that the
+overall app is stronger.

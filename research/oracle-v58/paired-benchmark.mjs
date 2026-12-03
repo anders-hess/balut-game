@@ -52,10 +52,12 @@ export function applyReroll(current, held, innovation) {
 const firstMaximum = (actions, value) =>
   actions.reduce((best, action) => best === null || value(action) > value(best) ? action : best, null);
 
-export function play(stream, mode, traceShared) {
+export function play(stream, mode, traceShared, tailTurns = 2) {
+  assert([1, 2, 3, 4].includes(tailTurns));
   assert(mode === 'v1' || mode === 'exact-tail');
   let scorecard = empty();
   const phases = {};
+  const exactComparisons = {};
   const trace = [];
   for (let t = 0; t < 28; t++) {
     const turnsRemaining = 28 - t;
@@ -67,7 +69,7 @@ export function play(stream, mode, traceShared) {
       const rollsRemaining = 2 - step;
       const position = { scorecard, currentDice, rollsRemaining, turnsRemaining };
       let v1;
-      if (mode === 'exact-tail' && turnsRemaining > 2) {
+      if (mode === 'exact-tail' && turnsRemaining > tailTurns) {
         const baseline = traceShared[t][step];
         assert.deepEqual(baseline.dice, currentDice);
         v1 = baseline.action;
@@ -77,18 +79,27 @@ export function play(stream, mode, traceShared) {
       assert(v1, 'v1 must return a legal move');
       metrics.decisions++;
       let action = v1;
-      if (mode === 'exact-tail' && turnsRemaining <= 2) {
-        const out = evaluate(position);
+      if (mode === 'exact-tail' && turnsRemaining <= tailTurns) {
+        const out = evaluate({ ...position, lookahead: tailTurns });
         assert.equal(out.status, 'EXACT');
         const baselineQ = out.actions.find((a) => a.id === actionId(v1));
         assert(baselineQ, 'v1 action missing from exact action set: ' + actionId(v1));
         const best = firstMaximum(out.actions, (a) => a.lower);
         assert(best.lower >= baselineQ.lower);
         metrics.exact++;
+        const kind = baselineQ.type === 'REROLL' ? 'reroll' : baselineQ.score === 0 ? 'scratch' : 'score';
+        const stratum = exactComparisons[turnsRemaining + ':' + kind] ??= {
+          decisions: 0, overrides: 0, regretSum: 0, maxRegret: 0,
+        };
+        stratum.decisions++;
+        const regret = Number(best.lower - baselineQ.lower) / Number(out.denominator);
         if (best.lower > baselineQ.lower) {
           action = best;
           metrics.strictOverrides++;
-          metrics.exactAdvantageSum += Number(best.lower - baselineQ.lower) / Number(out.denominator);
+          metrics.exactAdvantageSum += regret;
+          stratum.overrides++;
+          stratum.regretSum += regret;
+          stratum.maxRegret = Math.max(stratum.maxRegret, regret);
         }
       } else if (mode === 'exact-tail') {
         metrics.v1Fallback++;
@@ -114,7 +125,7 @@ export function play(stream, mode, traceShared) {
     }
   }
   assert(CATEGORIES.every((cat) => scorecard[cat].every((x) => x !== null)));
-  return { ...calcTotals(scorecard), phases, trace };
+  return { ...calcTotals(scorecard), phases, trace, exactComparisons };
 }
 
 function summarize(values) {
@@ -126,22 +137,28 @@ function summarize(values) {
     approx95: se === null || se === 0 ? null : [mean - 1.96 * se, mean + 1.96 * se] };
 }
 
-export function pairedBenchmark(games, seedBase) {
+export function pairedBenchmark(games, seedBase, tailTurns = 2) {
   assert(Number.isInteger(games) && games > 0 && games <= 5000);
   assert(Number.isInteger(seedBase) && seedBase >= 0 && seedBase + games <= 2 ** 32);
   const started = performance.now();
   const pairs = [];
   const metrics = { v1: {}, exactTailHybrid: {} };
+  const exactComparisons = {};
   for (let g = 0; g < games; g++) {
     const seed = seedBase + g;
     const stream = fairRollStream(seed);
     const baseline = play(stream, 'v1');
-    const hybrid = play(stream, 'exact-tail', baseline.trace);
-    assert.deepEqual(baseline.trace.slice(0, 26).map((turn) => turn.map(({ id }) => id)),
-      hybrid.trace.slice(0, 26).map((turn) => turn.map(({ id }) => id)),
+    const hybrid = play(stream, 'exact-tail', baseline.trace, tailTurns);
+    assert.deepEqual(baseline.trace.slice(0, 28 - tailTurns).map((turn) => turn.map(({ id }) => id)),
+      hybrid.trace.slice(0, 28 - tailTurns).map((turn) => turn.map(({ id }) => id)),
       'pre-tail play should be identical');
     pairs.push({ seed, v1: baseline.totalBig, hybrid: hybrid.totalBig,
       delta: hybrid.totalBig - baseline.totalBig });
+    for (const [key, values] of Object.entries(hybrid.exactComparisons)) {
+      const row = exactComparisons[key] ??= { decisions: 0, overrides: 0, regretSum: 0, maxRegret: 0 };
+      for (const k of ['decisions', 'overrides', 'regretSum']) row[k] += values[k];
+      row.maxRegret = Math.max(row.maxRegret, values.maxRegret);
+    }
     for (const [arm, game] of [['v1', baseline], ['exactTailHybrid', hybrid]]) {
       for (const [p, entry] of Object.entries(game.phases)) {
         const totals = metrics[arm][p] ??= {};
@@ -149,16 +166,17 @@ export function pairedBenchmark(games, seedBase) {
       }
     }
   }
-  return { experiment: 'Exact 1–2 turn tail only; v1 fallback elsewhere', games, seedBase,
+  return { experiment: 'Exact 1–' + tailTurns + ' turn tail only; v1 fallback elsewhere',
+    games, seedBase, tailTurns,
     deltaBigPoints: summarize(pairs.map((p) => p.delta)),
     wins: pairs.filter((p) => p.delta > 0).length,
     ties: pairs.filter((p) => p.delta === 0).length,
     losses: pairs.filter((p) => p.delta < 0).length,
-    metrics, elapsedMs: Math.round(performance.now() - started), pairs };
+    metrics, exactComparisons, elapsedMs: Math.round(performance.now() - started), pairs };
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const [games = '32', base = '580200'] = process.argv.slice(2);
-  console.log(JSON.stringify(pairedBenchmark(Number(games), Number(base)), null, 2));
+  const [games = '32', base = '580200', tail = '2'] = process.argv.slice(2);
+  console.log(JSON.stringify(pairedBenchmark(Number(games), Number(base), Number(tail)), null, 2));
 }
 

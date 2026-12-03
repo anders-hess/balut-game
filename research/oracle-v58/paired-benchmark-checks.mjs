@@ -22,4 +22,16 @@ assert.equal(run.metrics.exactTailHybrid.early.exact, 0);
 assert.equal(run.metrics.exactTailHybrid.middle.exact, 0);
 assert(run.metrics.exactTailHybrid.late.exact >= 2);
 assert.equal(run.deltaBigPoints.approx95, null);
+const extended = pairedBenchmark(1, 581000, 4);
+assert.equal(extended.tailTurns, 4);
+assert.equal(extended.metrics.exactTailHybrid.late.v1Fallback +
+  extended.metrics.exactTailHybrid.late.exact, extended.metrics.exactTailHybrid.late.decisions);
+assert.equal(Object.values(extended.exactComparisons).reduce((a, r) => a + r.decisions, 0),
+  extended.metrics.exactTailHybrid.late.exact);
+assert.equal(Object.values(extended.exactComparisons).reduce((a, r) => a + r.overrides, 0),
+  extended.metrics.exactTailHybrid.late.strictOverrides);
+for (const n of [1, 2, 3, 4]) {
+  assert(Object.keys(extended.exactComparisons).some((k) => k.startsWith(n + ':')));
+}
+assert.throws(() => pairedBenchmark(1, 581000, 5));
 console.log('PASS: shared dice, reroll validity, complete 28-turn paired play and phase accounting');

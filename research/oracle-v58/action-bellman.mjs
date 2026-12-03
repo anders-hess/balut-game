@@ -1,4 +1,4 @@
-import { CATEGORIES, NUM_COLUMNS } from '../../src/logic/gameConstants.js';
+import { BIG_POINT_RULES, CATEGORIES, NUM_COLUMNS } from '../../src/logic/gameConstants.js';
 import { calculateScore, calcTotals, getTargetColumn } from '../../src/logic/scoring.js';
 import { DIST } from '../../src/logic/oracle/probabilities.js';
 
@@ -15,6 +15,7 @@ const ROLL_INDEX = new Map(ROLLS.map((dice, index) => [keyOf(dice), index]));
 const SCORES = ROLLS.map((dice) => CATEGORIES.map((cat) => calculateScore(cat, dice) ?? 0));
 // Imported scorecards may include a historical Choice scratch (0); future
 // actions still use exactly the scores offered by the live game reducer.
+const MAX_HORIZON = 4;
 const SPAN = CATEGORIES.map((_, c) => {
   const scores = new Set(SCORES.map((row) => row[c]));
   return { scores, min: Math.min(...scores), max: Math.max(...scores) };
@@ -58,13 +59,52 @@ function advance(stop, rolls) {
   return stop.map((value, i) => VALID_HOLDS[i]
     .reduce((best, j) => max(best, held[j]), value));
 }
+// Two boards are equivalent for future Big Points if they have the same
+// open slots per category, sum-category progress, filled-category positive
+// counts, Balut count and total Small Points. Column selection cannot change
+// any of these updates; at the observed root we still report the live column.
+function boardKey(card) {
+  let totalSmall = 0;
+  let key = '';
+  for (const cat of CATEGORIES) {
+    let open = 0;
+    let sum = 0;
+    let positive = 0;
+    for (const n of card[cat]) {
+      if (n === null) open++;
+      else if (n > 0) { sum += n; positive++; }
+    }
+    totalSmall += sum;
+    key += open + ':' + (BIG_POINT_RULES[cat].type === 'sum' ? sum : positive) + ',';
+  }
+  return key + totalSmall;
+}
+
 function solveSide(card, diceIndex, rerolls, horizon, side, memo) {
+  function stopValues(board, turnsAfter) {
+    const values = Array(ROLLS.length).fill(null);
+    for (const [c, cat] of CATEGORIES.entries()) {
+      if (!board[cat].includes(null)) continue;
+      const byScore = new Map();
+      for (const score of SPAN[c].scores) {
+        const col = getTargetColumn(board, cat, score);
+        const row = board[cat].slice();
+        row[col] = score;
+        byScore.set(score, leaf({ ...board, [cat]: row }, turnsAfter));
+      }
+      for (let i = 0; i < ROLLS.length; i++) {
+        const q = byScore.get(SCORES[i][c]);
+        values[i] = values[i] === null ? q : max(values[i], q);
+      }
+    }
+    return values;
+  }
+
   function leaf(board, turns) {
     if (turns === 0) return total(fill(board, side));
-    const key = turns + ':' + JSON.stringify(board);
+    const key = turns + ':' + boardKey(board);
     if (memo.has(key)) return memo.get(key);
-    const stop = ROLLS.map((_, i) => stops(board, i)
-      .map(({ next }) => leaf(next, turns - 1)).reduce(max));
+    const stop = stopValues(board, turns - 1);
     const once = advance(stop.map((n) => n * D), stop);
     const twice = advance(stop.map((n) => n * D ** 2n), once);
     const result = twice.reduce((sum, value, i) => sum + value * FIRST[i], 0n);
@@ -73,12 +113,10 @@ function solveSide(card, diceIndex, rerolls, horizon, side, memo) {
   }
 
   const scale = D ** BigInt(rerolls);
-  const stopActions = stops(card, diceIndex);
-  const out = stopActions.map(({ next, ...action }) =>
+  const out = stops(card, diceIndex).map(({ next, ...action }) =>
     ({ ...action, value: leaf(next, horizon - 1) * scale }));
   if (rerolls) {
-    const stop = ROLLS.map((_, i) => stops(card, i)
-      .map(({ next }) => leaf(next, horizon - 1)).reduce(max));
+    const stop = stopValues(card, horizon - 1);
     const continuation = rerolls === 2 ? advance(stop.map((n) => n * D), stop) : stop;
     for (const i of VALID_HOLDS[diceIndex]) {
       const hold = HOLDS[i];
@@ -90,8 +128,8 @@ function solveSide(card, diceIndex, rerolls, horizon, side, memo) {
 
 /**
  * Research-only. Enumerate all category outcomes (including legal zeroes) and
- * unique reroll multisets. Evaluate the present turn and optionally one further
- * turn. Intervals use exact integer arithmetic with one common denominator.
+ * unique reroll multisets. Evaluate the present turn and optionally up to three further
+ * turns. Intervals use exact integer arithmetic with one common denominator.
  * There is no connection to the deployed app or the existing exact router.
  */
 export function evaluate({ scorecard, currentDice, rollsRemaining, lookahead }) {
@@ -109,7 +147,9 @@ export function evaluate({ scorecard, currentDice, rollsRemaining, lookahead }) 
   }
   if (remaining === 0) return { status: 'TERMINAL', totalBigPoints: Number(total(scorecard)), actions: [] };
   const horizon = Math.min(lookahead ?? (remaining <= 2 ? 2 : 1), remaining);
-  if (![1, 2].includes(horizon)) throw new RangeError('Supported lookahead is 1–2 turns');
+  if (!Number.isInteger(horizon) || horizon < 1 || horizon > MAX_HORIZON) {
+    throw new RangeError('Supported lookahead is 1–4 turns');
+  }
   const diceIndex = ROLL_INDEX.get(keyOf(currentDice));
   const lows = solveSide(scorecard, diceIndex, rollsRemaining, horizon, 'min', new Map());
   const highs = remaining === horizon ? lows :

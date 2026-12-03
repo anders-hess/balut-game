@@ -124,6 +124,45 @@ for (const remaining of [1, 2, 3, 4]) {
 }
 late.meanV1Regret /= (late.positions - late.v1MissingActions);
 
+const extended = { positions: 0, actions: 0, maxFloatDiff: 0, maxMs: 0, strictV1Regret: 0 };
+for (const remaining of [3, 4]) {
+  for (let i = 0; i < 12; i++) {
+    // Half are randomized; half keep several bonuses live with 3-4 open cells.
+    const scorecard = i < 6 ? makeCard(remaining) : {
+      fours: [20, 16, 16, null],
+      fives: [15, 20, 20, null],
+      sixes: [24, 24, 24, remaining === 4 ? null : 0],
+      straight: [15, 15, 20, 0],
+      fullHouse: [0, 0, 0, 0],
+      choice: [25, 26, 27, null],
+      balut: i % 2 === 0 ? [0, 0, 0, 0] : [30, 0, 0, 0],
+    };
+    const position = { scorecard, currentDice: dice(), rollsRemaining: i % 3 };
+    const exact = reference(position);
+    const start = performance.now();
+    const out = evaluate({ ...position, lookahead: remaining });
+    extended.maxMs = Math.max(extended.maxMs, performance.now() - start);
+    assert.equal(out.status, 'EXACT');
+    assert.deepEqual(out.actions.map((a) => a.id).sort(), Object.keys(exact).sort());
+    const permuted = Object.fromEntries(CATEGORIES.map((cat) => [cat, scorecard[cat].slice().reverse()]));
+    const other = evaluate({ ...position, scorecard: permuted, lookahead: remaining });
+    assert.deepEqual(out.actions.map(({ id, lower }) => [id, lower]),
+      other.actions.map(({ id, lower }) => [id, lower]));
+    for (const a of out.actions) {
+      assert.equal(a.lower, a.upper);
+      const diff = Math.abs(asNumber(a.lower, out) - exact[a.id]);
+      assert(diff <= 1e-10, [a.id, asNumber(a.lower, out), exact[a.id]].join(' '));
+      extended.maxFloatDiff = Math.max(extended.maxFloatDiff, diff);
+      extended.actions++;
+    }
+    const v1 = idOfV1(recommend(position).actions[0]);
+    const baseline = out.actions.find(({ id }) => id === v1);
+    assert(baseline, v1);
+    if (out.actions[0].lower > baseline.lower) extended.strictV1Regret++;
+    extended.positions++;
+  }
+}
+
 const terminal = makeCard(0);
 assert.deepEqual(evaluate({ ...opening, scorecard: terminal }), {
   status: 'TERMINAL', totalBigPoints: calcTotals(terminal).totalBig, actions: [],
@@ -132,5 +171,5 @@ assert.throws(() => evaluate({ ...opening, currentDice: [1, 2, 3, 4, 7] }), Type
 assert.equal(evaluate({ ...opening, scorecard: { ...empty(), choice: [0, null, null, null] } }).remaining, 27);
 assert.throws(() => evaluate({ ...opening, scorecard: { ...empty(), choice: [1, null, null, null] } }), TypeError);
 console.log(JSON.stringify({ opening: { actions: op.actions.length, certified: op.optimalActionIds.length,
-  pruned: op.strictlyPruned.length }, late, remaining3To4: medium, largestDiff,
+  pruned: op.strictlyPruned.length }, late, remaining3To4: medium, extended, largestDiff,
   elapsedSeconds: (performance.now() - started) / 1000 }, null, 2));
