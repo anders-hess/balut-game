@@ -84,3 +84,23 @@ ordinary 28-turn opening remains uncertified.
   Vitest run discovers two pre-existing standalone research scripts (v41/v42)
   as suites and fails them with “No test suite found”; this iteration doesn't
   alter those scripts or the app test configuration.
+
+## Paired full-game comparison runner
+
+`node research/oracle-v58/paired-benchmark.mjs 8 580200` plays both policies
+over complete 28-turn games with identical seeded dice innovations indexed by
+turn, roll and die position. `node research/oracle-v58/paired-benchmark-checks.mjs`
+checks deterministic streams, valid rerolls, phase accounting and a full paired
+game. V1 calls the actual deployed-source recommend function. The experimental
+arm also uses V1 for turns 1–26, then replaces a V1 move only if exact final Big
+Points expectations strictly favor another action. This cleanly isolates the
+last-two-turn contribution, not the strength of a complete Oracle v2.
+
+The frozen eight-pair smoke test (`paired-smoke.json`) had eight equal final
+scores. The candidate evaluated 42 decisions with exact Q, overriding V1 once
+with +0.005365 expected final Big Points under optimal continuation. The same
+dice realization can produce equal results even after an expectation-improving
+move. No useful uncertainty estimate is available for this tiny, all-tie sample,
+and it is not evidence that the full v2 beats V1. Early and middle were deliberately
+identical. Use a larger independent set and add phase-isolated experimental
+policies before drawing performance conclusions.
