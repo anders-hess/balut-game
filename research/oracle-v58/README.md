@@ -522,3 +522,28 @@ choices against true native integer Q, but makes no exact claims for
 early or middle moves. This is a position-level feasibility test, not a
 full-game estimate of a rollout-based policy. No changes were made to
 the current app.
+
+| Phase | Checkpoints scanned | Schedule disagreements | Screened | V1 replaced |
+| --- | ---: | ---: | ---: | ---: |
+| Exact overlap (5–7 left) | 53 | 11 | 8 | 0 |
+| Middle (16 or 12 left) | 30 | 4 | 2 | 0 |
+| Early (24 or 20 left) | 32 | 10 | 2 | 0 |
+
+In the exact overlap, six screened challengers were mathematically better
+than V1, with gains from +0.021 to +0.366 expected Big Points, and two were
+worse. The gate ruled out both losses but also missed all six gains. In
+one exact case the estimated rollout gain was +0.281, yet its true
+optimal-continuation gain was −0.118. Neither the simulated mean alone nor
+a tiny sample is reliable enough for promotion. The early estimates were
++0.75 and +1.00 BP and the middle estimates −1.125 and −0.125 BP, all with
+intervals spanning zero. These are individual conditional positions,
+not independent full-game effect measurements.
+
+Each screen took about 25–70 seconds on this research machine (32 paired
+continuations per exact-overlap root and eight per earlier root). The
+frozen diagnostic pairs are in `rollout-probe-results.json`. The current
+approach is too slow and inconclusive to replace V1. Next: accelerate
+only the research V1 continuation (reuse repeated hold expectations and
+skip display-only work), prove top-action parity against the deployed
+V1 source, and rerun the original paired streams before expanding to an
+independent sample. Keep the exact native endgame untouched.
