@@ -53,7 +53,7 @@ const firstMaximum = (actions, value) =>
   actions.reduce((best, action) => best === null || value(action) > value(best) ? action : best, null);
 
 export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, schedulePolicy) {
-  assert(Number.isInteger(tailTurns) && tailTurns >= 1 && tailTurns <= (deepSolver ? 7 : 4));
+  assert(Number.isInteger(tailTurns) && tailTurns >= 1 && tailTurns <= (deepSolver ? 10 : 4));
   const schedulePhase = mode === 'mid-experiment' ? 'middle' : mode === 'early-experiment' ? 'early' : null;
   assert(mode === 'v1' || mode === 'exact-tail' || (schedulePhase && schedulePolicy));
   let scorecard = empty();
@@ -86,20 +86,21 @@ export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, sched
       if (mode === 'exact-tail' && turnsRemaining <= tailTurns) {
         const deep = turnsRemaining > 4 ? deepSolver(position) : null;
         if (deep) {
-          assert(['EXACT', 'STATE_LIMIT', 'TIMEOUT'].includes(deep.status));
+          assert(['EXACT', 'STATE_LIMIT', 'TIMEOUT', 'SKIPPED'].includes(deep.status));
           const row = deepRoutes[turnsRemaining + ':' + rollsRemaining] ??= {
-            exact: 0, stateLimit: 0, timeout: 0, maxSolverMs: 0, maxStates: 0,
+            exact: 0, stateLimit: 0, timeout: 0, skipped: 0, maxSolverMs: 0, maxStates: 0,
           };
           if (deep.status === 'EXACT') {
             row.exact++;
             row.maxSolverMs = Math.max(row.maxSolverMs, deep.solverMs);
             row.maxStates = Math.max(row.maxStates, deep.states);
           } else if (deep.status === 'STATE_LIMIT') row.stateLimit++;
-          else row.timeout++;
+          else if (deep.status === 'TIMEOUT') row.timeout++;
+          else row.skipped++;
         }
         const out = deep ?? evaluate({ ...position, lookahead: Math.min(tailTurns, 4) });
         if (out.status !== 'EXACT') {
-          assert(deep, 'only a budget-limited deep solve may fall back');
+          assert(deep, 'only a skipped or budget-limited deep solve may fall back');
           metrics.v1Fallback++;
         } else {
           const baselineQ = out.actions.find((a) => a.id === actionId(v1));

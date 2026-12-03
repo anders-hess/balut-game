@@ -714,3 +714,69 @@ with an explicit per-decision budget and V1 fallback, paired against
 the existing seven-turn policy. Use failed states to guide faster
 state compression or provable action bounds rather than silently
 substituting estimates. No research policy is promoted yet.
+
+## Sparse exact 8–10-turn extension in full games
+
+`bash research/oracle-v58/run_extended_paired.sh` builds both native
+binaries and compares three policies on eight paired full games starting
+at the previously unused seed 594000. The V1 policy is unchanged.
+Both exact policies use the original seven-turn solver from five to
+seven turns and the independent JS solver from one to four. The
+extension additionally attempts the wider integer solver on the first
+decision of each turn with 8–10 turns left. On any state cap or timeout
+there, or on later rolls of those same turns, it plays V1. Each native
+attempt is capped at 100,000 states and a 12-second process timeout; no
+selective retries. An exact tie also preserves V1. Both policies follow
+V1 before their respective windows, and all arms see the same fair
+dice innovations indexed by turn, roll, and die position. No policy
+sees future rolls when choosing.
+
+The integer Q comparisons are exact under **optimal** continuation.
+The sparse policy itself is not globally optimal because continuation
+can use V1. Realized final score deltas are estimates from paired games,
+not mathematical bounds or proof of policy superiority. Identical
+successful common-tail solves are reused across arms for the same
+scorecard, dice, and roll stage; failures are not cached. Native solver
+timings are research measurements, not user-facing latency.
+
+`bash research/oracle-v58/run_extended_paired.sh --checks` verifies one
+attempt at each new depth, normal V1 behavior on later rolls, deterministic
+fallback under injected cap and timeout failures, and exact replay parity
+with the same seven-turn solver when no added choices are made.
+
+| First decision with turns left | Exact | State cap | Timeout | Strict overrides |
+| --- | ---: | ---: | ---: | ---: |
+| 8 | 8/8 | 0 | 0 | 3 |
+| 9 | 4/8 | 4 | 0 | 2 |
+| 10 | 1/8 | 7 | 0 | 0 |
+
+All five new overrides were on decisions where V1 would reroll; the
+largest exact Q advantage was +0.069 expected final Big Points under
+optimal continuation. All common-tail native calls completed. The slowest
+completed 8–10-turn solve took 8.51 seconds; the full benchmark took
+about 341 seconds.
+
+| Paired comparison | Mean final Big Points | Wins / ties / losses | Normal approx. 95% interval |
+| --- | ---: | ---: | ---: |
+| Sparse extension vs exact final seven | +1.00 | 2 / 6 / 0 | −0.48 to +2.48 |
+| Sparse extension vs V1 | +1.50 | 6 / 1 / 1 | +0.22 to +2.78 |
+| Exact final seven vs V1 | +0.50 | 4 / 2 / 2 | −0.78 to +1.78 |
+
+Two pairs account for all realized extension gains (+2 and +6).
+Normal intervals are descriptive and fragile at n=8; the direct
+extension comparison still includes zero. This is a promising
+late-game pilot, not a basis to promote the policy or claim it helps
+earlier phases. See `extended-paired-results.json` for the scores,
+attempt outcomes and observed timings. Its six divergences from the
+original V1 trace include a downstream difference after an earlier
+override. The five strict overrides are instead counted against V1
+evaluated on the extension's current scorecard. Retest on independent
+seeds.
+
+Next: compress the exact memo state on the observed capped roots.
+Already earned and unreachable category thresholds both have zero
+future threshold increments; keep their accrued rewards separate and
+test merging the two stored states. Also test masking completion flags
+when their category is closed. Require root-by-root integer numerator
+parity wherever the old solver finishes, then measure state-cap coverage
+on the same roots before tuning a policy on fresh games.

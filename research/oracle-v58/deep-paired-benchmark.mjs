@@ -3,9 +3,9 @@ import { fileURLToPath } from 'node:url';
 import { fairRollStream, play, summarize } from './paired-benchmark.mjs';
 import { nativeProbe } from './native-tail-probe.mjs';
 
-export function makeDeepSolver(binary, stateCap, timeoutMs) {
+export function makeDeepSolver(binary, stateCap, timeoutMs, { maxTurns = 7 } = {}) {
   return (position) => {
-    const run = nativeProbe(binary, position, stateCap, timeoutMs);
+    const run = nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns });
     if (run.status === 'STATE_LIMIT' || run.status === 'TIMEOUT') return { status: run.status };
     assert.equal(run.status, 'SOLVED_INTEGER');
     const actions = Object.entries(run.actions).map(([id, lower]) => {
@@ -24,7 +24,7 @@ export function makeDeepSolver(binary, stateCap, timeoutMs) {
   };
 }
 
-function addTable(target, source) {
+export function addTable(target, source) {
   for (const [key, values] of Object.entries(source)) {
     const row = target[key] ??= {};
     for (const [field, n] of Object.entries(values)) {
