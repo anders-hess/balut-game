@@ -487,3 +487,38 @@ with V1 as the continuation. Compare first on exact tail reference boards
 and then on untouched early/middle games. Use separate data for any tuning,
 label the rollout values as estimates, keep the direct policy as a control,
 and measure worst losses as well as mean gain and compute time.
+
+## Rollout screen: compare two legal moves under adaptive continuation
+
+The next research screen fixes two finalists *before* sampling: the V1
+recommendation and the best two-adaptive-turn schedule action, when the
+latter has a strictly higher lower bound. After forcing the first move,
+both branches play the unmodified V1 policy to the end. A shared stream
+of independent fair dice is indexed by turn, roll stage and die position.
+For a root during a turn, the observed dice are held fixed and only future
+innovations are used; a score-now branch may skip rolls used by its
+challenger. The comparison averages paired **final Big Points** differences
+and preserves the real scoring, legal holds and scratch actions.
+
+Unlike the fixed schedule calculation, these are **estimates under a
+fixed V1 continuation**, not exact Bellman action values or certified
+bounds. Even noiseless comparisons under that continuation could disagree
+with optimal continuation. A simple diagnostic override gate requires
+a sample mean gain of at least 0.10 Big Points and a positive lower end
+of the approximate paired 95% interval. Zero-variance and nonpositive
+lower intervals do not trigger a move. This is a conservative screening
+rule, not a proof of improvement or a reliable significance test at
+eight samples. It does not search the remaining moves if V1 ties the
+schedule maximum.
+
+Run `bash research/oracle-v58/run_rollout_probe.sh --checks` to verify V1
+replay through actual roll checkpoints, conditional rerolls, scorecard
+immutability and pairing. Run without the flag for the default probe:
+six V1 games starting at seed 588000, first eligible disagreements at
+predeclared turns (up to eight exact-tail, two early and two middle).
+The seed streams for these conditional rollouts differ from the streams
+that generated the root positions. The probe compares exact-tail
+choices against true native integer Q, but makes no exact claims for
+early or middle moves. This is a position-level feasibility test, not a
+full-game estimate of a rollout-based policy. No changes were made to
+the current app.
