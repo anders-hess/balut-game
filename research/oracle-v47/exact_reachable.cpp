@@ -152,6 +152,9 @@ double exactValue(State const& s){
  cache.emplace(s,v);computations--;return v;
 }
 Hist histFromArgs(char** argv,int off){Hist d{};for(int i=0;i<5;i++){int f=atoi(argv[off+i]);if(f<1||f>6)throw runtime_error("invalid die");d[f-1]++;}return d;}
+#ifdef ORACLE_EXACT_INTEGER
+#include "../oracle-v58/exact-integer-tail.inc"
+#endif
 int main(int argc,char** argv){
  try{
   if(argc!=23){cerr<<"Usage: shaped k0..k6 p0..p3 st fh ba total die1..die5 rerolls statecap\n";return 2;}
@@ -159,6 +162,9 @@ int main(int argc,char** argv){
   Hist hist=histFromArgs(argv,off);off+=5;int r=atoi(argv[off++]);limitStates=atoi(argv[off++]);
   if(r<0||r>2)throw runtime_error("rerolls 0..2 only");
   init();auto started=chrono::steady_clock::now();
+#ifdef ORACLE_EXACT_INTEGER
+  return integer_tail::solve(input,hist,r,started);
+#endif
   State s=shape(input);int id=diceID.at(hist);double accrued=secured(input);
   map<string,double> actionQ;
   for(int c=0;c<7;c++)if(s.k[c]){

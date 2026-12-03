@@ -33,13 +33,31 @@ export function nativeProbe(binary, position, stateCap, timeoutMs) {
   }
   assert.equal(result.status, 0, result.stderr || String(result.signal));
   const raw = JSON.parse(result.stdout);
-  assert.equal(raw.status, 'EXACT_FLOAT64');
   assert.equal(raw.remaining, bounds.remaining);
   assert(Number.isInteger(raw.states) && raw.states >= 0 && raw.states <= stateCap);
-  const actions = Object.fromEntries(Object.entries(raw.actions).map(([id, q]) => [
-    id.replace(/^score:(\d):/, (_, n) => 'score:' + CATEGORIES[Number(n)] + ':'), q,
-  ]));
-  assert.deepEqual(Object.keys(actions).sort(), bounds.actions.map(({ id }) => id).sort());
+  assert(Number.isFinite(raw.seconds) && raw.seconds >= 0);
+  const rename = (id) => id.replace(/^score:(\d):/, (_, n) => 'score:' + CATEGORIES[Number(n)] + ':');
+  const expectedIds = bounds.actions.map(({ id }) => id).sort();
+  if (raw.status === 'EXACT_INTEGER') {
+    assert.match(raw.denominator, /^[1-9]\d*$/);
+    const denominator = BigInt(raw.denominator);
+    assert.equal(denominator, 7776n ** BigInt(3 * (bounds.remaining - 1) + rollsRemaining));
+    const actions = Object.fromEntries(Object.entries(raw.numerators).map(([id, q]) => {
+      assert.match(q, /^-?(0|[1-9]\d*)$/);
+      return [rename(id), BigInt(q)];
+    }));
+    assert.deepEqual(Object.keys(actions).sort(), expectedIds);
+    for (const { id, lower, upper } of bounds.actions) {
+      const q = actions[id] * bounds.denominator;
+      assert(q >= lower * denominator && q <= upper * denominator,
+        'integer value outside independent bounds: ' + id);
+    }
+    return { status: 'SOLVED_INTEGER', states: raw.states, solverMs: raw.seconds * 1000,
+      denominator, actions };
+  }
+  assert.equal(raw.status, 'EXACT_FLOAT64');
+  const actions = Object.fromEntries(Object.entries(raw.actions).map(([id, q]) => [rename(id), q]));
+  assert.deepEqual(Object.keys(actions).sort(), expectedIds);
   for (const { id, lower, upper } of bounds.actions) {
     const q = actions[id];
     assert(Number.isFinite(q) && q + epsilon >= qNumber(lower, bounds.denominator) &&

@@ -217,3 +217,72 @@ Next: validate or enclose the native arithmetic at this depth before using
 it as a certifier. Test time budgets on held-out positions with all roll
 stages and scorecard types, then benchmark an isolated deeper-tail policy
 against unmodified V1. This change does not solve earlier phases.
+
+## Exact native integers through seven turns (budgeted research)
+
+The opt-in `ORACLE_EXACT_INTEGER` build replaces native Float64 probability
+arithmetic with checked 320-bit integer arithmetic. Compile and verify with
+`bash research/oracle-v58/run_integer_tail.sh --checks`, or run the held-out
+probe with `bash research/oracle-v58/run_integer_tail.sh` (optional game count,
+seed base, state cap, and process timeout in milliseconds). The default is
+eight V1-simulated games beginning with seed 583000, at varying roll stages,
+with at most 200,000 live/memoized board states and 25 seconds per solver call.
+The app does not load or invoke this build.
+
+For D = 7,776, every five-dice histogram has integer probability mass over D.
+When retaining dice, multiply the reroll histogram's ordered multiplicity by
+`6^(number of held dice)` to obtain the same denominator. A future complete turn
+consumes one roll and up to two rerolls, so a pre-roll value with n turns left
+is represented over D^(3n). A current action with r rerolls left uses
+D^(3(n−1)+r). Scoring now and paths stopping sooner are padded by powers of D.
+The recurrence therefore uses only integer addition, multiplication by
+integer masses and maxima. Ties and strict regret are decided by numerators,
+not by converting to decimal or comparing against a tolerance.
+
+This uses the v47 state quotient. Each transition books exactly the change
+in secured Big Points: newly crossed sum threshold, completed qualifying
+Straight or Full House, new Balut, or the change in Small Points bonus.
+Capacity and threshold progress are retained, and Straight/Full House
+remain eligible only while all prior entries are positive. Above 450 Small
+Points, whole increments of 50 have already been booked, so only the residue
+affects future bonus increments. If even the remaining maximum cannot reach
+the next threshold, the future increment is identically zero. These updates
+depend only on the quotient state and the action, so they telescope to final
+Big Points and preserve the Bellman optimum. A common +2 shift accommodates
+negative root values; it is removed in each signed numerator. Even at D^21
+the coefficient needs fewer than 280 bits because the shifted physical
+reward is at most 34; 320 bits also leaves ample headroom. Overflow is treated
+as an error, not saturation.
+
+Every solved action is checked against independently computed rational
+one-turn bounds. Three/four-turn positions also require numerator-for-
+numerator equality with the independent JavaScript BigInt evaluator. The
+Float64 result is a separate arithmetic cross-check, not the proof. A state
+limit or timeout produces no exact values (no silent fallback). Proving an
+action optimal within a solved position is not the same as claiming a
+latency envelope or proving every board with seven turns left will solve
+within the budget.
+
+| Turns left | Solved | Exact action values | Strict local gains vs V1 | Slowest solver call |
+| --- | ---: | ---: | ---: | ---: |
+| 3 | 8/8 | 100 | 0 | 22 ms |
+| 4 | 8/8 | 130 | 4 | 62 ms |
+| 5 | 8/8 | 134 | 3 | 145 ms |
+| 6 | 8/8 | 129 | 1 | 463 ms |
+| 7 | 8/8 | 117 | 3 | 1,678 ms |
+
+Raw results are in `integer-tail-results.json`. All 230 overlap actions
+matched JS numerators exactly; another 170 matched on the independent
+short-horizon fixture suite. Maximum difference from the native Float64
+comparison was 8.89e-15 Big Points. With five to seven turns left, V1 was
+strictly worse on 6/16 tested rerolls and 1/7 tested positive scores; the
+single scratch tested was optimal. The largest strictly better choice
+gained about 0.405 expected final Big Points under exact optimal continuation.
+There was no timeout or state-limit in this sample, but the explicit cap
+test passed. The measured solver times exclude process startup and are not
+mobile or worst-case guarantees.
+
+Next: pair the bounded deep-exact policy against V1 on full games, separately
+reporting timeouts and fallback choices. Then use exact labels and sound
+bounds to test candidate policies for earlier phases. No merge or migration
+is implied by these research results.

@@ -1,0 +1,1121 @@
+{
+  "games": 8,
+  "seedBase": 583000,
+  "stateCap": 200000,
+  "timeoutMs": 25000,
+  "summary": {
+    "3": {
+      "positions": 8,
+      "solved": 8,
+      "timeout": 0,
+      "stateLimit": 0,
+      "actionValues": 100,
+      "strictLocalGains": 0,
+      "maxLocalGain": 0,
+      "maxStates": 349,
+      "maxSolverMs": 22
+    },
+    "4": {
+      "positions": 8,
+      "solved": 8,
+      "timeout": 0,
+      "stateLimit": 0,
+      "actionValues": 130,
+      "strictLocalGains": 4,
+      "maxLocalGain": 0.18657115405956667,
+      "maxStates": 981,
+      "maxSolverMs": 62
+    },
+    "5": {
+      "positions": 8,
+      "solved": 8,
+      "timeout": 0,
+      "stateLimit": 0,
+      "actionValues": 134,
+      "strictLocalGains": 3,
+      "maxLocalGain": 0.09025551876987027,
+      "maxStates": 2072,
+      "maxSolverMs": 145
+    },
+    "6": {
+      "positions": 8,
+      "solved": 8,
+      "timeout": 0,
+      "stateLimit": 0,
+      "actionValues": 129,
+      "strictLocalGains": 1,
+      "maxLocalGain": 0.008081910216085635,
+      "maxStates": 7594,
+      "maxSolverMs": 463
+    },
+    "7": {
+      "positions": 8,
+      "solved": 8,
+      "timeout": 0,
+      "stateLimit": 0,
+      "actionValues": 117,
+      "strictLocalGains": 3,
+      "maxLocalGain": 0.4052077458341148,
+      "maxStates": 23429,
+      "maxSolverMs": 1678
+    }
+  },
+  "rows": [
+    {
+      "seed": 583000,
+      "remaining": 7,
+      "v1": "score:choice:26",
+      "dice": [
+        6,
+        6,
+        6,
+        6,
+        2
+      ],
+      "rollsRemaining": 0,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 13411,
+        "solverMs": 924.729781
+      },
+      "optimal": [
+        "score:choice:26"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "10804695562359870518299193703899148848724015728610899282651377959960576",
+      "v1Regret": 0,
+      "actionValues": 3,
+      "floatMaxError": 5.329070518200751e-15
+    },
+    {
+      "seed": 583000,
+      "remaining": 6,
+      "v1": "hold:300000",
+      "dice": [
+        1,
+        6,
+        1,
+        1,
+        3
+      ],
+      "rollsRemaining": 1,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 7244,
+        "solverMs": 463.459251
+      },
+      "optimal": [
+        "hold:300000"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "178689910246017054531432477289437798228285773001601743140683776",
+      "v1Regret": 0,
+      "actionValues": 18,
+      "floatMaxError": 7.105427357601002e-15
+    },
+    {
+      "seed": 583000,
+      "remaining": 5,
+      "v1": "hold:202000",
+      "dice": [
+        4,
+        3,
+        1,
+        1,
+        3
+      ],
+      "rollsRemaining": 2,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 2072,
+        "solverMs": 145.45608700000003
+      },
+      "optimal": [
+        "hold:000000"
+      ],
+      "v1RegretNumerator": "90993688531642806753678394179080160691765759194341600",
+      "denominator": "2955204414547681244658707659790455381671329323051646976",
+      "v1Regret": 0.030790996414226102,
+      "actionValues": 19,
+      "floatMaxError": 5.329070518200751e-15
+    },
+    {
+      "seed": 583000,
+      "remaining": 4,
+      "v1": "score:fullHouse:21",
+      "dice": [
+        6,
+        3,
+        3,
+        6,
+        3
+      ],
+      "rollsRemaining": 2,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 981,
+        "solverMs": 62.419335
+      },
+      "optimal": [
+        "hold:000002"
+      ],
+      "v1RegretNumerator": "1172636124484674176906629957682922770144256",
+      "denominator": "6285195213566005335561053533150026217291776",
+      "v1Regret": 0.18657115405956667,
+      "actionValues": 13,
+      "bitExactJsActions": 13,
+      "floatMaxError": 3.552713678800501e-15
+    },
+    {
+      "seed": 583000,
+      "remaining": 3,
+      "v1": "score:choice:27",
+      "dice": [
+        6,
+        6,
+        6,
+        4,
+        5
+      ],
+      "rollsRemaining": 1,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 349,
+        "solverMs": 22.186622999999997
+      },
+      "optimal": [
+        "score:choice:27"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "1719070799748422591028658176",
+      "v1Regret": 0,
+      "actionValues": 17,
+      "bitExactJsActions": 17,
+      "floatMaxError": 5.329070518200751e-15
+    },
+    {
+      "seed": 583001,
+      "remaining": 7,
+      "v1": "hold:010101",
+      "dice": [
+        6,
+        4,
+        2,
+        6,
+        4
+      ],
+      "rollsRemaining": 2,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 23429,
+        "solverMs": 1677.5885509999998
+      },
+      "optimal": [
+        "hold:000002"
+      ],
+      "v1RegretNumerator": "139591383809039293379849266686055726632804944797831851973742289100494152763264",
+      "denominator": "653318623500070906096690267158057820537143710472954871543071966369497141477376",
+      "v1Regret": 0.2136650920207912,
+      "actionValues": 21,
+      "floatMaxError": 3.552713678800501e-15
+    },
+    {
+      "seed": 583001,
+      "remaining": 6,
+      "v1": "score:sixes:6",
+      "dice": [
+        4,
+        2,
+        5,
+        6,
+        1
+      ],
+      "rollsRemaining": 0,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 5913,
+        "solverMs": 417.262846
+      },
+      "optimal": [
+        "score:sixes:6"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "22979669527522769358466110762530581047876256816049606885376",
+      "v1Regret": 0,
+      "actionValues": 4,
+      "floatMaxError": 7.105427357601002e-15
+    },
+    {
+      "seed": 583001,
+      "remaining": 5,
+      "v1": "hold:010101",
+      "dice": [
+        6,
+        4,
+        2,
+        1,
+        1
+      ],
+      "rollsRemaining": 1,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 1708,
+        "solverMs": 113.16693599999999
+      },
+      "optimal": [
+        "hold:000101"
+      ],
+      "v1RegretNumerator": "34300862590793689740904440333836792136142141487880",
+      "denominator": "380041719977839666236973721680871319659378770968576",
+      "v1Regret": 0.09025551876987027,
+      "actionValues": 26,
+      "floatMaxError": 4.440892098500626e-15
+    },
+    {
+      "seed": 583001,
+      "remaining": 4,
+      "v1": "hold:001011",
+      "dice": [
+        5,
+        6,
+        1,
+        3,
+        6
+      ],
+      "rollsRemaining": 2,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 269,
+        "solverMs": 18.28372
+      },
+      "optimal": [
+        "hold:000012"
+      ],
+      "v1RegretNumerator": "694268087813497764685510926319482709981824",
+      "denominator": "6285195213566005335561053533150026217291776",
+      "v1Regret": 0.11046086306356645,
+      "actionValues": 25,
+      "bitExactJsActions": 25,
+      "floatMaxError": 4.440892098500626e-15
+    },
+    {
+      "seed": 583001,
+      "remaining": 3,
+      "v1": "score:choice:24",
+      "dice": [
+        5,
+        6,
+        5,
+        4,
+        4
+      ],
+      "rollsRemaining": 0,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 24,
+        "solverMs": 1.434393
+      },
+      "optimal": [
+        "score:choice:24"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "221073919720733357899776",
+      "v1Regret": 0,
+      "actionValues": 1,
+      "bitExactJsActions": 1,
+      "floatMaxError": 0
+    },
+    {
+      "seed": 583002,
+      "remaining": 7,
+      "v1": "hold:000003",
+      "dice": [
+        3,
+        6,
+        6,
+        6,
+        3
+      ],
+      "rollsRemaining": 1,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 2224,
+        "solverMs": 149.788247
+      },
+      "optimal": [
+        "hold:000003"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "84017312692910353150294530241519781447677946305678352821897115016653438976",
+      "v1Regret": 0,
+      "actionValues": 14,
+      "floatMaxError": 3.552713678800501e-15
+    },
+    {
+      "seed": 583002,
+      "remaining": 6,
+      "v1": "hold:011110",
+      "dice": [
+        4,
+        2,
+        3,
+        2,
+        5
+      ],
+      "rollsRemaining": 2,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 838,
+        "solverMs": 54.110752999999995
+      },
+      "optimal": [
+        "hold:011110"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "1389492742073028616036418943402668319023150170860455154661957042176",
+      "v1Regret": 0,
+      "actionValues": 26,
+      "floatMaxError": 1.7763568394002505e-15
+    },
+    {
+      "seed": 583002,
+      "remaining": 5,
+      "v1": "score:sixes:18",
+      "dice": [
+        6,
+        6,
+        4,
+        1,
+        6
+      ],
+      "rollsRemaining": 0,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 324,
+        "solverMs": 23.031315
+      },
+      "optimal": [
+        "score:sixes:18"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "48873677980689257489322752273774603865660850176",
+      "v1Regret": 0,
+      "actionValues": 3,
+      "floatMaxError": 1.7763568394002505e-15
+    },
+    {
+      "seed": 583002,
+      "remaining": 4,
+      "v1": "hold:001010",
+      "dice": [
+        5,
+        5,
+        1,
+        3,
+        1
+      ],
+      "rollsRemaining": 1,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 71,
+        "solverMs": 4.625108
+      },
+      "optimal": [
+        "hold:001010"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "808281277464764060643139600456536293376",
+      "v1Regret": 0,
+      "actionValues": 19,
+      "bitExactJsActions": 19,
+      "floatMaxError": 1.7763568394002505e-15
+    },
+    {
+      "seed": 583002,
+      "remaining": 3,
+      "v1": "hold:000300",
+      "dice": [
+        6,
+        5,
+        4,
+        4,
+        4
+      ],
+      "rollsRemaining": 2,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 28,
+        "solverMs": 1.740335
+      },
+      "optimal": [
+        "hold:000300"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "13367494538843734067838845976576",
+      "v1Regret": 0,
+      "actionValues": 17,
+      "bitExactJsActions": 17,
+      "floatMaxError": 1.7763568394002505e-15
+    },
+    {
+      "seed": 583003,
+      "remaining": 7,
+      "v1": "score:sixes:24",
+      "dice": [
+        6,
+        1,
+        6,
+        6,
+        6
+      ],
+      "rollsRemaining": 0,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 6878,
+        "solverMs": 460.48241099999996
+      },
+      "optimal": [
+        "score:sixes:24"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "10804695562359870518299193703899148848724015728610899282651377959960576",
+      "v1Regret": 0,
+      "actionValues": 4,
+      "floatMaxError": 1.7763568394002505e-15
+    },
+    {
+      "seed": 583003,
+      "remaining": 6,
+      "v1": "hold:000100",
+      "dice": [
+        3,
+        4,
+        1,
+        3,
+        6
+      ],
+      "rollsRemaining": 1,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 3463,
+        "solverMs": 231.632334
+      },
+      "optimal": [
+        "hold:000100"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "178689910246017054531432477289437798228285773001601743140683776",
+      "v1Regret": 0,
+      "actionValues": 27,
+      "floatMaxError": 1.7763568394002505e-15
+    },
+    {
+      "seed": 583003,
+      "remaining": 5,
+      "v1": "hold:000020",
+      "dice": [
+        3,
+        3,
+        5,
+        6,
+        5
+      ],
+      "rollsRemaining": 2,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 1648,
+        "solverMs": 106.829854
+      },
+      "optimal": [
+        "hold:000020"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "2955204414547681244658707659790455381671329323051646976",
+      "v1Regret": 0,
+      "actionValues": 21,
+      "floatMaxError": 1.7763568394002505e-15
+    },
+    {
+      "seed": 583003,
+      "remaining": 4,
+      "v1": "score:sixes:18",
+      "dice": [
+        3,
+        6,
+        6,
+        2,
+        6
+      ],
+      "rollsRemaining": 0,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 155,
+        "solverMs": 9.452186
+      },
+      "optimal": [
+        "score:sixes:18"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "103945637534048876111514866313854976",
+      "v1Regret": 0,
+      "actionValues": 3,
+      "bitExactJsActions": 3,
+      "floatMaxError": 3.552713678800501e-15
+    },
+    {
+      "seed": 583003,
+      "remaining": 3,
+      "v1": "hold:000100",
+      "dice": [
+        3,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rollsRemaining": 1,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 49,
+        "solverMs": 2.909678
+      },
+      "optimal": [
+        "hold:000100"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "1719070799748422591028658176",
+      "v1Regret": 0,
+      "actionValues": 25,
+      "bitExactJsActions": 25,
+      "floatMaxError": 1.7763568394002505e-15
+    },
+    {
+      "seed": 583004,
+      "remaining": 7,
+      "v1": "hold:000010",
+      "dice": [
+        2,
+        2,
+        4,
+        5,
+        6
+      ],
+      "rollsRemaining": 2,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 8999,
+        "solverMs": 648.557686
+      },
+      "optimal": [
+        "hold:000011"
+      ],
+      "v1RegretNumerator": "65323276504286343897062351511934130459543428247968875361406836602966955020288",
+      "denominator": "653318623500070906096690267158057820537143710472954871543071966369497141477376",
+      "v1Regret": 0.09998685810351655,
+      "actionValues": 26,
+      "floatMaxError": 8.881784197001252e-15
+    },
+    {
+      "seed": 583004,
+      "remaining": 6,
+      "v1": "score:balut:0",
+      "dice": [
+        5,
+        6,
+        4,
+        1,
+        1
+      ],
+      "rollsRemaining": 0,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 1477,
+        "solverMs": 97.08342
+      },
+      "optimal": [
+        "score:balut:0"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "22979669527522769358466110762530581047876256816049606885376",
+      "v1Regret": 0,
+      "actionValues": 2,
+      "floatMaxError": 1.7763568394002505e-15
+    },
+    {
+      "seed": 583004,
+      "remaining": 5,
+      "v1": "hold:000022",
+      "dice": [
+        6,
+        1,
+        6,
+        5,
+        5
+      ],
+      "rollsRemaining": 1,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 826,
+        "solverMs": 66.091193
+      },
+      "optimal": [
+        "hold:000022"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "380041719977839666236973721680871319659378770968576",
+      "v1Regret": 0,
+      "actionValues": 19,
+      "floatMaxError": 3.552713678800501e-15
+    },
+    {
+      "seed": 583004,
+      "remaining": 4,
+      "v1": "hold:000011",
+      "dice": [
+        6,
+        1,
+        2,
+        1,
+        5
+      ],
+      "rollsRemaining": 2,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 431,
+        "solverMs": 32.123250999999996
+      },
+      "optimal": [
+        "hold:000011"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "6285195213566005335561053533150026217291776",
+      "v1Regret": 0,
+      "actionValues": 25,
+      "bitExactJsActions": 25,
+      "floatMaxError": 3.552713678800501e-15
+    },
+    {
+      "seed": 583004,
+      "remaining": 3,
+      "v1": "score:choice:25",
+      "dice": [
+        6,
+        1,
+        6,
+        6,
+        6
+      ],
+      "rollsRemaining": 0,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 44,
+        "solverMs": 2.779292
+      },
+      "optimal": [
+        "score:choice:25"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "221073919720733357899776",
+      "v1Regret": 0,
+      "actionValues": 2,
+      "bitExactJsActions": 2,
+      "floatMaxError": 1.7763568394002505e-15
+    },
+    {
+      "seed": 583005,
+      "remaining": 7,
+      "v1": "hold:111010",
+      "dice": [
+        2,
+        5,
+        2,
+        1,
+        3
+      ],
+      "rollsRemaining": 1,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 6089,
+        "solverMs": 389.133158
+      },
+      "optimal": [
+        "hold:111010"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "84017312692910353150294530241519781447677946305678352821897115016653438976",
+      "v1Regret": 0,
+      "actionValues": 26,
+      "floatMaxError": 5.329070518200751e-15
+    },
+    {
+      "seed": 583005,
+      "remaining": 6,
+      "v1": "hold:000011",
+      "dice": [
+        5,
+        3,
+        3,
+        2,
+        6
+      ],
+      "rollsRemaining": 2,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 2448,
+        "solverMs": 160.15592
+      },
+      "optimal": [
+        "hold:000011"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "1389492742073028616036418943402668319023150170860455154661957042176",
+      "v1Regret": 0,
+      "actionValues": 26,
+      "floatMaxError": 3.552713678800501e-15
+    },
+    {
+      "seed": 583005,
+      "remaining": 5,
+      "v1": "score:choice:25",
+      "dice": [
+        5,
+        6,
+        3,
+        5,
+        6
+      ],
+      "rollsRemaining": 0,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 539,
+        "solverMs": 36.228483
+      },
+      "optimal": [
+        "score:choice:25"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "48873677980689257489322752273774603865660850176",
+      "v1Regret": 0,
+      "actionValues": 2,
+      "floatMaxError": 1.7763568394002505e-15
+    },
+    {
+      "seed": 583005,
+      "remaining": 4,
+      "v1": "hold:000021",
+      "dice": [
+        6,
+        2,
+        4,
+        5,
+        5
+      ],
+      "rollsRemaining": 1,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 470,
+        "solverMs": 30.926996
+      },
+      "optimal": [
+        "hold:000121"
+      ],
+      "v1RegretNumerator": "25298592154698239585019309292920663552",
+      "denominator": "808281277464764060643139600456536293376",
+      "v1Regret": 0.03129924304822352,
+      "actionValues": 25,
+      "bitExactJsActions": 25,
+      "floatMaxError": 7.105427357601002e-15
+    },
+    {
+      "seed": 583005,
+      "remaining": 3,
+      "v1": "hold:000022",
+      "dice": [
+        1,
+        6,
+        5,
+        6,
+        5
+      ],
+      "rollsRemaining": 2,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 66,
+        "solverMs": 4.047104
+      },
+      "optimal": [
+        "hold:000022"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "13367494538843734067838845976576",
+      "v1Regret": 0,
+      "actionValues": 18,
+      "bitExactJsActions": 18,
+      "floatMaxError": 5.329070518200751e-15
+    },
+    {
+      "seed": 583006,
+      "remaining": 7,
+      "v1": "score:fives:10",
+      "dice": [
+        6,
+        5,
+        3,
+        4,
+        5
+      ],
+      "rollsRemaining": 0,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 8308,
+        "solverMs": 537.630024
+      },
+      "optimal": [
+        "score:choice:23"
+      ],
+      "v1RegretNumerator": "4378146333247706105270000728698692144469345630593115115333190728666752",
+      "denominator": "10804695562359870518299193703899148848724015728610899282651377959960576",
+      "v1Regret": 0.4052077458341148,
+      "actionValues": 3,
+      "floatMaxError": 8.881784197001252e-15
+    },
+    {
+      "seed": 583006,
+      "remaining": 6,
+      "v1": "hold:000030",
+      "dice": [
+        5,
+        6,
+        5,
+        5,
+        4
+      ],
+      "rollsRemaining": 1,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 3597,
+        "solverMs": 222.488674
+      },
+      "optimal": [
+        "hold:000031"
+      ],
+      "v1RegretNumerator": "1444155811128710691010089472933904093267995493020905135955968",
+      "denominator": "178689910246017054531432477289437798228285773001601743140683776",
+      "v1Regret": 0.008081910216085635,
+      "actionValues": 18,
+      "floatMaxError": 3.552713678800501e-15
+    },
+    {
+      "seed": 583006,
+      "remaining": 5,
+      "v1": "hold:000002",
+      "dice": [
+        6,
+        4,
+        4,
+        3,
+        6
+      ],
+      "rollsRemaining": 2,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 845,
+        "solverMs": 55.835127
+      },
+      "optimal": [
+        "hold:000002"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "2955204414547681244658707659790455381671329323051646976",
+      "v1Regret": 0,
+      "actionValues": 19,
+      "floatMaxError": 3.552713678800501e-15
+    },
+    {
+      "seed": 583006,
+      "remaining": 4,
+      "v1": "score:choice:24",
+      "dice": [
+        6,
+        4,
+        5,
+        4,
+        5
+      ],
+      "rollsRemaining": 0,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 69,
+        "solverMs": 4.373397000000001
+      },
+      "optimal": [
+        "score:choice:24"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "103945637534048876111514866313854976",
+      "v1Regret": 0,
+      "actionValues": 1,
+      "bitExactJsActions": 1,
+      "floatMaxError": 1.7763568394002505e-15
+    },
+    {
+      "seed": 583006,
+      "remaining": 3,
+      "v1": "score:choice:24",
+      "dice": [
+        6,
+        5,
+        4,
+        5,
+        4
+      ],
+      "rollsRemaining": 1,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 68,
+        "solverMs": 4.278403
+      },
+      "optimal": [
+        "score:choice:24"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "1719070799748422591028658176",
+      "v1Regret": 0,
+      "actionValues": 18,
+      "bitExactJsActions": 18,
+      "floatMaxError": 3.552713678800501e-15
+    },
+    {
+      "seed": 583007,
+      "remaining": 7,
+      "v1": "hold:000002",
+      "dice": [
+        1,
+        4,
+        4,
+        6,
+        6
+      ],
+      "rollsRemaining": 2,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 15093,
+        "solverMs": 1071.9682619999999
+      },
+      "optimal": [
+        "hold:000002"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "653318623500070906096690267158057820537143710472954871543071966369497141477376",
+      "v1Regret": 0,
+      "actionValues": 20,
+      "floatMaxError": 5.329070518200751e-15
+    },
+    {
+      "seed": 583007,
+      "remaining": 6,
+      "v1": "score:balut:30",
+      "dice": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "rollsRemaining": 1,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 7594,
+        "solverMs": 451.94016
+      },
+      "optimal": [
+        "score:balut:30"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "178689910246017054531432477289437798228285773001601743140683776",
+      "v1Regret": 0,
+      "actionValues": 8,
+      "floatMaxError": 3.552713678800501e-15
+    },
+    {
+      "seed": 583007,
+      "remaining": 5,
+      "v1": "hold:000001",
+      "dice": [
+        5,
+        3,
+        1,
+        6,
+        5
+      ],
+      "rollsRemaining": 1,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 1321,
+        "solverMs": 77.035974
+      },
+      "optimal": [
+        "hold:000021"
+      ],
+      "v1RegretNumerator": "16192808722604374158572283623201552725408308047448",
+      "denominator": "380041719977839666236973721680871319659378770968576",
+      "v1Regret": 0.042607976628325384,
+      "actionValues": 25,
+      "floatMaxError": 5.329070518200751e-15
+    },
+    {
+      "seed": 583007,
+      "remaining": 4,
+      "v1": "hold:000000",
+      "dice": [
+        3,
+        5,
+        1,
+        3,
+        5
+      ],
+      "rollsRemaining": 2,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 489,
+        "solverMs": 50.916035
+      },
+      "optimal": [
+        "hold:000020"
+      ],
+      "v1RegretNumerator": "203732244889871931567415934893852466097044",
+      "denominator": "6285195213566005335561053533150026217291776",
+      "v1Regret": 0.03241462483935821,
+      "actionValues": 19,
+      "bitExactJsActions": 19,
+      "floatMaxError": 5.329070518200751e-15
+    },
+    {
+      "seed": 583007,
+      "remaining": 3,
+      "v1": "score:sixes:6",
+      "dice": [
+        2,
+        6,
+        4,
+        3,
+        2
+      ],
+      "rollsRemaining": 0,
+      "integer": {
+        "status": "SOLVED_INTEGER",
+        "states": 49,
+        "solverMs": 2.786624
+      },
+      "optimal": [
+        "score:sixes:6"
+      ],
+      "v1RegretNumerator": "0",
+      "denominator": "221073919720733357899776",
+      "v1Regret": 0,
+      "actionValues": 2,
+      "bitExactJsActions": 2,
+      "floatMaxError": 3.552713678800501e-15
+    }
+  ]
+}
