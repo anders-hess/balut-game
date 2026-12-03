@@ -389,3 +389,56 @@ rollout candidate on a fresh set of paired seeds and report sampling
 uncertainty separately. Consider restricted adaptive category groups to
 recover switching flexibility without losing the exact lower-bound property.
 Do not tune or claim success on the same eight diagnostic games.
+
+## Two adaptive turns before the fixed schedule
+
+Pass `adaptiveTurns: 2` to allow a second full adaptive turn before the
+fixed per-category assignments. This second turn can react to its throws,
+choose a hold, score in any open category or intentionally score zero.
+The exact rational Bellman update for that turn uses the schedule value
+only after its category choice. Its future values are memoized by the
+same open slots, category progress and total Small Points as the exact
+solver. The denominator for each root action is unchanged: every future
+turn still accounts for three chance opportunities, padding shorter paths.
+
+For each fixed current action, the two-turn family includes the original
+schedule: choose its next scheduled category, use the same focused roll
+policy, and carry out the remaining schedule. Maximizing over the larger
+family can only raise the feasible lower bound. If only two turns remain,
+there is no fixed tail and this flag is exact. A higher lower bound for
+one action than another remains insufficient to certify their ordering.
+
+The extended `run_schedule_checks.sh` tests exact two-turn parity for all
+three reroll stages and verifies pointwise that the two-turn bound is no
+smaller than the one-turn bound and no greater than the exact action
+value on the native reference sample. For the fresh full-game comparison
+run `node research/oracle-v58/schedule-paired.mjs 8 586000 1` and repeat with
+`2` as the last argument. Both experiments modify only mid-game decisions
+with 11–19 turns left, and retain V1 on equal bounds.
+
+Across the 16 exact reference positions, the deeper schedule tightened
+177/242 action bounds, with no violations. It chose an exact-optimal
+action in 15/16, versus 14/16 for the single adaptive turn and 13/16 for
+V1. Mean exact regret was 0.00086, versus 0.00598 and 0.00690 Big Points,
+respectively. These are near-end synthetic positions and do not establish
+strength in the middle. At the locked opening, the best feasible lower
+bound rose from −0.622 to −0.400 Big Points; no optimal move was certified.
+
+| Middle-only comparison on eight fresh pairs | Mean final Big Points gain | Wins / ties / losses | Approx. 95% interval |
+| --- | ---: | ---: | ---: |
+| One adaptive turn vs V1 | +0.25 | 5 / 1 / 2 | −1.27 to +1.77 |
+| Two adaptive turns vs V1 | +0.75 | 4 / 3 / 1 | −0.62 to +2.12 |
+| Two adaptive turns vs one | +0.50 | 3 / 4 / 1 | −0.55 to +1.55 |
+
+The frozen data are in `schedule-adaptive-results.json`. Both experiments
+had matching V1 scores on all eight seeds. The deeper candidate changed
+45/130 V1 rerolls, 2/10 proposed scratches, and 6/63 positive scoring choices.
+These counts are decisions changed under the lower-bound ranking, not
+proven improvements at mid-game positions. The larger lower bounds are
+proved; the average full-game gain is only an estimate with an interval
+spanning zero. Note that the one-turn policy also changed sign relative to
+the earlier eight-seed smoke test. Do not promote either on these small
+samples. Next: isolate and measure the same candidate in early play,
+test the middle strategy on a larger untouched sample, and compare with
+a V1-guided rollout strategy. Keep thresholds or model tuning separate
+from evaluation seeds.

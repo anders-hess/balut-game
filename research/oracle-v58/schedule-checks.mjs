@@ -57,12 +57,28 @@ for (const focus of CATEGORIES) {
   assert.equal(a.lower, expected);
 }
 
+const twoCard = structuredClone(full);
+twoCard.fours[3] = twoCard.choice[3] = null;
+for (const rollsRemaining of [0, 1, 2]) {
+  const pos = { scorecard: twoCard, currentDice: roll, rollsRemaining };
+  const fullTwo = evaluateFeasibleSchedule({ ...pos, adaptiveTurns: 2 });
+  const expected = evaluate(pos);
+  assert.equal(fullTwo.status, 'EXACT');
+  assert.equal(fullTwo.denominator, expected.denominator);
+  assert.deepEqual(fullTwo.actions.map(({ id, lower }) => [id, lower]),
+    expected.actions.map(({ id, lower }) => [id, lower]));
+}
+
 let state = 0x585001;
 const rnd = (n) => { state = (Math.imul(state, 1664525) + 1013904223) >>> 0; return Math.floor(state / 2 ** 32 * n); };
 const dice = () => Array.from({ length: 5 }, () => rnd(6) + 1);
 const result = { positions: 0, actions: 0, improvedPhysicalLower: 0,
   scheduleBestExact: 0, v1BestExact: 0, betterThanV1: 0, worseThanV1: 0, tiedV1: 0,
   maxScheduleRegret: 0, maxV1Regret: 0 };
+const adaptive = { actions: 0, tighter: 0, bestExact: 0, betterThanV1: 0, worseThanV1: 0, tiedV1: 0,
+  maxRegret: 0, meanRegret: 0 };
+let scheduleRegretSum = 0;
+let baselineRegretSum = 0;
 for (const remaining of [4, 5, 6, 7]) for (let i = 0; i < 4; i++) {
   // Alternate a deliberately near-threshold sheet and legal randomized scores.
   const card = i % 2 === 0 ? structuredClone(full) :
@@ -76,6 +92,9 @@ for (const remaining of [4, 5, 6, 7]) for (let i = 0; i < 4; i++) {
   }
   const position = { scorecard: card, currentDice: dice(), rollsRemaining: i % 3, turnsRemaining: remaining };
   const lower = evaluateFeasibleSchedule(position);
+  const two = evaluateFeasibleSchedule({ ...position, adaptiveTurns: 2 });
+  assert.equal(two.denominator, lower.denominator);
+  const twoById = new Map(two.actions.map((a) => [a.id, a.lower]));
   const frontier = evaluate({ ...position, lookahead: 1 });
   const exact = nativeProbe(native, position, 200000, 25000);
   assert.equal(exact.status, 'SOLVED_INTEGER');
@@ -85,6 +104,10 @@ for (const remaining of [4, 5, 6, 7]) for (let i = 0; i < 4; i++) {
     const b = frontier.actions.find(({ id }) => id === a.id);
     assert(a.lower * frontier.denominator >= b.lower * lower.denominator);
     assert(a.lower <= exact.actions[a.id]);
+    assert(a.lower <= twoById.get(a.id));
+    assert(twoById.get(a.id) <= exact.actions[a.id]);
+    adaptive.actions++;
+    if (twoById.get(a.id) > a.lower) adaptive.tighter++;
     if (a.lower * frontier.denominator > b.lower * lower.denominator) result.improvedPhysicalLower++;
     result.actions++;
   }
@@ -102,11 +125,29 @@ for (const remaining of [4, 5, 6, 7]) for (let i = 0; i < 4; i++) {
   else result.tiedV1++;
   result.maxScheduleRegret = Math.max(result.maxScheduleRegret, Number(best - ours) / Number(exact.denominator));
   result.maxV1Regret = Math.max(result.maxV1Regret, Number(best - base) / Number(exact.denominator));
+  const deepId = two.actions[0].lower > twoById.get(v1) ? two.actions[0].id : v1;
+  const deep = exact.actions[deepId];
+  if (deep === best) adaptive.bestExact++;
+  if (deep > base) adaptive.betterThanV1++;
+  else if (deep < base) adaptive.worseThanV1++;
+  else adaptive.tiedV1++;
+  const regret = Number(best - deep) / Number(exact.denominator);
+  adaptive.meanRegret += regret;
+  adaptive.maxRegret = Math.max(adaptive.maxRegret, regret);
+  scheduleRegretSum += Number(best - ours) / Number(exact.denominator);
+  baselineRegretSum += Number(best - base) / Number(exact.denominator);
   result.positions++;
 }
 const opening = evaluateFeasibleSchedule({ scorecard: empty(), currentDice: roll, rollsRemaining: 2 });
 assert.equal(opening.status, 'FEASIBLE_LOWER');
 assert.equal(opening.actions.length, 30);
 assert(opening.actions[0].lower > -2n * opening.denominator);
-console.log(JSON.stringify({ ...result, openingBestLowerDecimal: Number(
-  opening.actions[0].lower * 1000000n / opening.denominator) / 1000000 }, null, 2));
+const opening2 = evaluateFeasibleSchedule({
+  scorecard: empty(), currentDice: roll, rollsRemaining: 2, adaptiveTurns: 2,
+});
+assert(opening2.actions.every(({ id, lower }) => lower >= opening.actions.find((a) => a.id === id).lower));
+const bp = (out) => Number(out.actions[0].lower * 1000000n / out.denominator) / 1000000;
+adaptive.meanRegret /= result.positions;
+console.log(JSON.stringify({ ...result, adaptive,
+  meanScheduleRegret: scheduleRegretSum / result.positions, meanV1Regret: baselineRegretSum / result.positions,
+  openingBestLowerDecimal: bp(opening), adaptiveOpeningBestLowerDecimal: bp(opening2) }, null, 2));

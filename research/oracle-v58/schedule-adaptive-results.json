@@ -1,0 +1,336 @@
+{
+  "adaptive1": {
+    "games": 8,
+    "seedBase": 586000,
+    "adaptiveTurns": 1,
+    "delta": {
+      "mean": 0.25,
+      "min": -3,
+      "max": 3,
+      "approx95": [
+        -1.26594854793954,
+        1.76594854793954
+      ]
+    },
+    "wins": 5,
+    "ties": 1,
+    "losses": 2,
+    "comparisons": {
+      "19:reroll": {
+        "decisions": 13,
+        "overrides": 9
+      },
+      "19:score": {
+        "decisions": 8,
+        "overrides": 1
+      },
+      "18:reroll": {
+        "decisions": 15,
+        "overrides": 9
+      },
+      "18:scratch": {
+        "decisions": 2,
+        "overrides": 1
+      },
+      "17:reroll": {
+        "decisions": 14,
+        "overrides": 5
+      },
+      "17:score": {
+        "decisions": 7,
+        "overrides": 2
+      },
+      "16:reroll": {
+        "decisions": 16,
+        "overrides": 3
+      },
+      "16:score": {
+        "decisions": 7,
+        "overrides": 1
+      },
+      "15:reroll": {
+        "decisions": 16,
+        "overrides": 2
+      },
+      "15:score": {
+        "decisions": 7,
+        "overrides": 0
+      },
+      "14:score": {
+        "decisions": 8,
+        "overrides": 0
+      },
+      "13:reroll": {
+        "decisions": 15,
+        "overrides": 3
+      },
+      "13:score": {
+        "decisions": 6,
+        "overrides": 1
+      },
+      "12:reroll": {
+        "decisions": 16,
+        "overrides": 5
+      },
+      "12:score": {
+        "decisions": 8,
+        "overrides": 2
+      },
+      "11:reroll": {
+        "decisions": 12,
+        "overrides": 5
+      },
+      "11:score": {
+        "decisions": 5,
+        "overrides": 1
+      },
+      "14:reroll": {
+        "decisions": 13,
+        "overrides": 5
+      },
+      "11:scratch": {
+        "decisions": 3,
+        "overrides": 1
+      },
+      "18:score": {
+        "decisions": 6,
+        "overrides": 1
+      },
+      "17:scratch": {
+        "decisions": 1,
+        "overrides": 0
+      },
+      "19:scratch": {
+        "decisions": 1,
+        "overrides": 0
+      },
+      "13:scratch": {
+        "decisions": 2,
+        "overrides": 1
+      },
+      "16:scratch": {
+        "decisions": 1,
+        "overrides": 1
+      },
+      "15:scratch": {
+        "decisions": 1,
+        "overrides": 0
+      }
+    },
+    "pairs": [
+      {
+        "seed": 586000,
+        "v1": 2,
+        "candidate": 3,
+        "delta": 1
+      },
+      {
+        "seed": 586001,
+        "v1": 1,
+        "candidate": 2,
+        "delta": 1
+      },
+      {
+        "seed": 586002,
+        "v1": 4,
+        "candidate": 6,
+        "delta": 2
+      },
+      {
+        "seed": 586003,
+        "v1": 13,
+        "candidate": 10,
+        "delta": -3
+      },
+      {
+        "seed": 586004,
+        "v1": 4,
+        "candidate": 5,
+        "delta": 1
+      },
+      {
+        "seed": 586005,
+        "v1": 12,
+        "candidate": 15,
+        "delta": 3
+      },
+      {
+        "seed": 586006,
+        "v1": -2,
+        "candidate": -2,
+        "delta": 0
+      },
+      {
+        "seed": 586007,
+        "v1": 15,
+        "candidate": 12,
+        "delta": -3
+      }
+    ]
+  },
+  "adaptive2": {
+    "games": 8,
+    "seedBase": 586000,
+    "adaptiveTurns": 2,
+    "delta": {
+      "mean": 0.75,
+      "min": -3,
+      "max": 3,
+      "approx95": [
+        -0.6234991809244008,
+        2.1234991809244006
+      ]
+    },
+    "wins": 4,
+    "ties": 3,
+    "losses": 1,
+    "comparisons": {
+      "19:reroll": {
+        "decisions": 13,
+        "overrides": 9
+      },
+      "19:score": {
+        "decisions": 9,
+        "overrides": 1
+      },
+      "18:reroll": {
+        "decisions": 15,
+        "overrides": 9
+      },
+      "18:scratch": {
+        "decisions": 2,
+        "overrides": 1
+      },
+      "17:reroll": {
+        "decisions": 13,
+        "overrides": 2
+      },
+      "17:scratch": {
+        "decisions": 2,
+        "overrides": 0
+      },
+      "16:reroll": {
+        "decisions": 16,
+        "overrides": 6
+      },
+      "16:score": {
+        "decisions": 7,
+        "overrides": 2
+      },
+      "15:reroll": {
+        "decisions": 16,
+        "overrides": 7
+      },
+      "15:score": {
+        "decisions": 7,
+        "overrides": 1
+      },
+      "14:score": {
+        "decisions": 8,
+        "overrides": 0
+      },
+      "13:reroll": {
+        "decisions": 15,
+        "overrides": 2
+      },
+      "13:score": {
+        "decisions": 6,
+        "overrides": 1
+      },
+      "12:reroll": {
+        "decisions": 15,
+        "overrides": 6
+      },
+      "12:score": {
+        "decisions": 8,
+        "overrides": 0
+      },
+      "11:reroll": {
+        "decisions": 13,
+        "overrides": 2
+      },
+      "11:score": {
+        "decisions": 6,
+        "overrides": 0
+      },
+      "17:score": {
+        "decisions": 6,
+        "overrides": 0
+      },
+      "14:reroll": {
+        "decisions": 14,
+        "overrides": 2
+      },
+      "18:score": {
+        "decisions": 6,
+        "overrides": 1
+      },
+      "11:scratch": {
+        "decisions": 2,
+        "overrides": 0
+      },
+      "16:scratch": {
+        "decisions": 1,
+        "overrides": 1
+      },
+      "15:scratch": {
+        "decisions": 1,
+        "overrides": 0
+      },
+      "13:scratch": {
+        "decisions": 2,
+        "overrides": 0
+      }
+    },
+    "pairs": [
+      {
+        "seed": 586000,
+        "v1": 2,
+        "candidate": 4,
+        "delta": 2
+      },
+      {
+        "seed": 586001,
+        "v1": 1,
+        "candidate": 4,
+        "delta": 3
+      },
+      {
+        "seed": 586002,
+        "v1": 4,
+        "candidate": 4,
+        "delta": 0
+      },
+      {
+        "seed": 586003,
+        "v1": 13,
+        "candidate": 10,
+        "delta": -3
+      },
+      {
+        "seed": 586004,
+        "v1": 4,
+        "candidate": 5,
+        "delta": 1
+      },
+      {
+        "seed": 586005,
+        "v1": 12,
+        "candidate": 15,
+        "delta": 3
+      },
+      {
+        "seed": 586006,
+        "v1": -2,
+        "candidate": -2,
+        "delta": 0
+      },
+      {
+        "seed": 586007,
+        "v1": 15,
+        "candidate": 15,
+        "delta": 0
+      }
+    ]
+  }
+}

@@ -281,35 +281,77 @@ function newScheduleEvaluator() {
   };
 }
 
-/**
- * Exact expected payoff of a restricted continuation: assign each remaining
- * slot its own independent turn, using a fixed category-focused policy on
- * each turn. The current turn can still freely reroll or select a category.
- * The resulting per-action values are feasible lower bounds, NOT exact
- * optimal action values, except when the current turn is the last one.
- */
-export function evaluateFeasibleSchedule({ scorecard, currentDice, rollsRemaining }) {
-  const remaining = validatePosition(scorecard, currentDice, rollsRemaining);
-  if (remaining === 0) return { status: 'TERMINAL', totalBigPoints: Number(total(scorecard)), actions: [] };
-  const open = CATEGORIES.map((cat) => scorecard[cat].filter((v) => v === null).length);
-  const scheduledValue = newScheduleEvaluator();
-  const byCategory = CATEGORIES.map((cat, c) => {
-    if (!open[c]) return null;
-    const counts = open.slice();
-    counts[c]--;
+const openCounts = (card) => CATEGORIES.map((cat) => card[cat].filter((v) => v === null).length);
+
+function categoryScoreValues(card, valueAfterScore) {
+  return CATEGORIES.map((cat, c) => {
+    if (!card[cat].includes(null)) return null;
     return new Map([...SPAN[c].scores].map((score) => {
-      const row = scorecard[cat].slice();
-      row[getTargetColumn(scorecard, cat, score)] = score;
-      return [score, scheduledValue({ ...scorecard, [cat]: row }, remaining - 1, counts)];
+      const row = card[cat].slice();
+      row[getTargetColumn(card, cat, score)] = score;
+      return [score, valueAfterScore({ ...card, [cat]: row })];
     }));
   });
+}
+
+function histogramStopValues(byCategory) {
+  return SCORES.map((row) => {
+    let best;
+    for (let c = 0; c < row.length; c++) {
+      if (!byCategory[c]) continue;
+      const v = byCategory[c].get(row[c]);
+      if (best === undefined || v > best) best = v;
+    }
+    return best;
+  });
+}
+
+/**
+ * Exact expected payoff of a restricted continuation: play one or two
+ * adaptive turns, then assign each remaining slot its own independent
+ * category-focused turn. Per-action values are feasible lower bounds,
+ * not exact optimal values unless the adaptive window reaches terminal.
+ */
+export function evaluateFeasibleSchedule({
+  scorecard, currentDice, rollsRemaining, adaptiveTurns = 1,
+}) {
+  if (![1, 2].includes(adaptiveTurns)) throw new RangeError('Supported adaptive window is 1–2 turns');
+  const remaining = validatePosition(scorecard, currentDice, rollsRemaining);
+  if (remaining === 0) return { status: 'TERMINAL', totalBigPoints: Number(total(scorecard)), actions: [] };
+  const horizon = Math.min(remaining, adaptiveTurns);
+  const scheduledValue = newScheduleEvaluator();
+  // Same board quotient as the original Bellman evaluator. Open slots,
+  // category counts/subtotals and total Small Points determine the payoff
+  // under the fixed schedule as well as future legal transitions.
+  const scheduledMemo = new Map(), adaptiveMemo = new Map();
+  function scheduled(card, slots) {
+    if (slots === 0) return total(card);
+    const key = boardKey(card);
+    if (!scheduledMemo.has(key)) scheduledMemo.set(key, scheduledValue(card, slots, openCounts(card)));
+    return scheduledMemo.get(key);
+  }
+
+  function afterPresentTurn(card) {
+    if (horizon === 1) return scheduled(card, remaining - 1);
+    const key = boardKey(card);
+    if (adaptiveMemo.has(key)) return adaptiveMemo.get(key);
+    const catValues = categoryScoreValues(card, (next) => scheduled(next, remaining - 2));
+    const stop = histogramStopValues(catValues);
+    const once = advance(stop.map((n) => n * D), stop);
+    const twice = advance(stop.map((n) => n * D ** 2n), once);
+    const value = twice.reduce((sum, n, j) => sum + n * FIRST[j], 0n);
+    adaptiveMemo.set(key, value);
+    return value;
+  }
+
   const i = ROLL_INDEX.get(keyOf(currentDice));
   const scale = D ** BigInt(rollsRemaining);
+  const byCategory = rollsRemaining ? categoryScoreValues(scorecard, afterPresentTurn) : null;
   const actions = stops(scorecard, i).map(({ next, ...action }) =>
-    ({ ...action, lower: byCategory[CATEGORIES.indexOf(action.category)].get(action.score) * scale }));
+    ({ ...action, lower: (byCategory ? byCategory[CATEGORIES.indexOf(action.category)].get(action.score) :
+      afterPresentTurn(next)) * scale }));
   if (rollsRemaining) {
-    const stop = SCORES.map((row) => row.flatMap((score, c) =>
-      byCategory[c] ? [byCategory[c].get(score)] : []).reduce(max));
+    const stop = histogramStopValues(byCategory);
     const continuation = rollsRemaining === 2 ? advance(stop.map((n) => n * D), stop) : stop;
     for (const j of VALID_HOLDS[i]) {
       const hold = HOLDS[j];
@@ -317,6 +359,6 @@ export function evaluateFeasibleSchedule({ scorecard, currentDice, rollsRemainin
     }
   }
   actions.sort((a, b) => a.lower === b.lower ? a.id.localeCompare(b.id) : a.lower > b.lower ? -1 : 1);
-  return { status: remaining === 1 ? 'EXACT' : 'FEASIBLE_LOWER', remaining,
+  return { status: remaining === horizon ? 'EXACT' : 'FEASIBLE_LOWER', remaining, horizon,
     denominator: FOCUS_TURN_DENOMINATOR ** BigInt(remaining - 1) * scale, actions };
 }
