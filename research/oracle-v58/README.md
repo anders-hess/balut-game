@@ -286,3 +286,48 @@ Next: pair the bounded deep-exact policy against V1 on full games, separately
 reporting timeouts and fallback choices. Then use exact labels and sound
 bounds to test candidate policies for earlier phases. No merge or migration
 is implied by these research results.
+
+## Paired full games with a budgeted seven-turn tail
+
+Run `bash research/oracle-v58/run_deep_paired.sh` (optional: games, seed
+base, state cap, timeout in milliseconds). The default compares V1, the
+exact four-turn policy, and a budgeted exact seven-turn policy over the same
+16 full games (seeds 584000–584015). Both experimental arms use the existing
+JavaScript exact scorer at one to four turns. The deeper arm additionally
+uses the exact native solver at five to seven turns, capped at 100,000
+states and 12 seconds per process. V1 is used before each arm's tail, and
+at an individual deep decision on state limit or timeout; unexpected
+errors fail the experiment. No approximate values are called exact.
+V1 is also kept if it attains the exact maximum. Otherwise, among equal
+maxima, the stable action-ID rule matches the four-turn benchmark.
+
+The report separates realized full-game differences, exact local regret
+where computed, and coverage/fallbacks at each remaining-turn and
+remaining-reroll combination. A favorable local choice does not imply
+a win on the realized dice stream, and observed pairs are the unit of
+analysis, not individual decisions. Run
+`bash research/oracle-v58/run_deep_paired.sh --checks` to verify that a real
+forced state cap and an injected timeout both recover the four-turn policy.
+No app entry point was changed.
+
+| Paired comparison | Mean final Big Points gain | Wins / ties / losses | Approx. 95% interval |
+| --- | ---: | ---: | ---: |
+| Last 4 exact vs V1 | +0.375 | 4 / 10 / 2 | −0.402 to +1.152 |
+| Last 7 exact vs V1 | +0.688 | 6 / 7 / 3 | −0.482 to +1.857 |
+| Last 7 exact vs last 4 exact | +0.313 | 5 / 9 / 2 | −0.540 to +1.165 |
+
+The frozen run (`deep-paired-results.json`) solved **135/135** deep decisions
+without fallback. Slowest internal native solve: 1.79 seconds and the largest
+cache held 24,533 states; neither is a worst-case or mobile measurement.
+With five to seven turns left, V1 was strictly below the exact maximum at
+30 of 88 observed reroll decisions, 10 of 22 proposed scratches, and 2 of
+25 positive scores. Maximum local advantages by type were +0.320, +0.710,
+and +0.786 expected final Big Points. The sample is small and the paired
+intervals include zero. It does not show improvement in early or middle
+play, which is deliberately unchanged, nor settle whether to ship.
+The app's 151 source tests and build still pass.
+
+Next: start testing policy candidates for late-middle and middle turns
+outside the exact tail. Use the exact tail as a reference at overlapping
+positions, compare on held-out paired full games, and keep estimated
+advantages separate from admissible bounds and exact scores.

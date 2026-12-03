@@ -52,12 +52,13 @@ export function applyReroll(current, held, innovation) {
 const firstMaximum = (actions, value) =>
   actions.reduce((best, action) => best === null || value(action) > value(best) ? action : best, null);
 
-export function play(stream, mode, traceShared, tailTurns = 2) {
-  assert([1, 2, 3, 4].includes(tailTurns));
+export function play(stream, mode, traceShared, tailTurns = 2, deepSolver) {
+  assert(Number.isInteger(tailTurns) && tailTurns >= 1 && tailTurns <= (deepSolver ? 7 : 4));
   assert(mode === 'v1' || mode === 'exact-tail');
   let scorecard = empty();
   const phases = {};
   const exactComparisons = {};
+  const deepRoutes = {};
   const trace = [];
   for (let t = 0; t < 28; t++) {
     const turnsRemaining = 28 - t;
@@ -80,26 +81,43 @@ export function play(stream, mode, traceShared, tailTurns = 2) {
       metrics.decisions++;
       let action = v1;
       if (mode === 'exact-tail' && turnsRemaining <= tailTurns) {
-        const out = evaluate({ ...position, lookahead: tailTurns });
-        assert.equal(out.status, 'EXACT');
-        const baselineQ = out.actions.find((a) => a.id === actionId(v1));
-        assert(baselineQ, 'v1 action missing from exact action set: ' + actionId(v1));
-        const best = firstMaximum(out.actions, (a) => a.lower);
-        assert(best.lower >= baselineQ.lower);
-        metrics.exact++;
-        const kind = baselineQ.type === 'REROLL' ? 'reroll' : baselineQ.score === 0 ? 'scratch' : 'score';
-        const stratum = exactComparisons[turnsRemaining + ':' + kind] ??= {
-          decisions: 0, overrides: 0, regretSum: 0, maxRegret: 0,
-        };
-        stratum.decisions++;
-        const regret = Number(best.lower - baselineQ.lower) / Number(out.denominator);
-        if (best.lower > baselineQ.lower) {
-          action = best;
-          metrics.strictOverrides++;
-          metrics.exactAdvantageSum += regret;
-          stratum.overrides++;
-          stratum.regretSum += regret;
-          stratum.maxRegret = Math.max(stratum.maxRegret, regret);
+        const deep = turnsRemaining > 4 ? deepSolver(position) : null;
+        if (deep) {
+          assert(['EXACT', 'STATE_LIMIT', 'TIMEOUT'].includes(deep.status));
+          const row = deepRoutes[turnsRemaining + ':' + rollsRemaining] ??= {
+            exact: 0, stateLimit: 0, timeout: 0, maxSolverMs: 0, maxStates: 0,
+          };
+          if (deep.status === 'EXACT') {
+            row.exact++;
+            row.maxSolverMs = Math.max(row.maxSolverMs, deep.solverMs);
+            row.maxStates = Math.max(row.maxStates, deep.states);
+          } else if (deep.status === 'STATE_LIMIT') row.stateLimit++;
+          else row.timeout++;
+        }
+        const out = deep ?? evaluate({ ...position, lookahead: Math.min(tailTurns, 4) });
+        if (out.status !== 'EXACT') {
+          assert(deep, 'only a budget-limited deep solve may fall back');
+          metrics.v1Fallback++;
+        } else {
+          const baselineQ = out.actions.find((a) => a.id === actionId(v1));
+          assert(baselineQ, 'v1 action missing from exact action set: ' + actionId(v1));
+          const best = firstMaximum(out.actions, (a) => a.lower);
+          assert(best.lower >= baselineQ.lower);
+          metrics.exact++;
+          const kind = baselineQ.type === 'REROLL' ? 'reroll' : baselineQ.score === 0 ? 'scratch' : 'score';
+          const stratum = exactComparisons[turnsRemaining + ':' + kind] ??= {
+            decisions: 0, overrides: 0, regretSum: 0, maxRegret: 0,
+          };
+          stratum.decisions++;
+          const regret = Number(best.lower - baselineQ.lower) / Number(out.denominator);
+          if (best.lower > baselineQ.lower) {
+            action = best;
+            metrics.strictOverrides++;
+            metrics.exactAdvantageSum += regret;
+            stratum.overrides++;
+            stratum.regretSum += regret;
+            stratum.maxRegret = Math.max(stratum.maxRegret, regret);
+          }
         }
       } else if (mode === 'exact-tail') {
         metrics.v1Fallback++;
@@ -125,10 +143,10 @@ export function play(stream, mode, traceShared, tailTurns = 2) {
     }
   }
   assert(CATEGORIES.every((cat) => scorecard[cat].every((x) => x !== null)));
-  return { ...calcTotals(scorecard), phases, trace, exactComparisons };
+  return { ...calcTotals(scorecard), phases, trace, exactComparisons, deepRoutes };
 }
 
-function summarize(values) {
+export function summarize(values) {
   const n = values.length;
   const mean = values.reduce((a, b) => a + b, 0) / n;
   const se = n < 2 ? null :
