@@ -1,5 +1,5 @@
 import { BIG_POINT_RULES, CATEGORIES, NUM_COLUMNS } from '../../src/logic/gameConstants.js';
-import { calculateScore, calcTotals, getTargetColumn } from '../../src/logic/scoring.js';
+import { calcBonus, calculateScore, calcTotals, getTargetColumn } from '../../src/logic/scoring.js';
 import { DIST } from '../../src/logic/oracle/probabilities.js';
 
 const D = 7776n;
@@ -126,13 +126,7 @@ function solveSide(card, diceIndex, rerolls, horizon, side, memo) {
   return out;
 }
 
-/**
- * Research-only. Enumerate all category outcomes (including legal zeroes) and
- * unique reroll multisets. Evaluate the present turn and optionally up to three further
- * turns. Intervals use exact integer arithmetic with one common denominator.
- * There is no connection to the deployed app or the existing exact router.
- */
-export function evaluate({ scorecard, currentDice, rollsRemaining, lookahead }) {
+function validatePosition(scorecard, currentDice, rollsRemaining) {
   if (!Array.isArray(currentDice) || currentDice.length !== 5 ||
     !currentDice.every((die) => Number.isInteger(die) && die >= 1 && die <= 6) ||
     ![0, 1, 2].includes(rollsRemaining)) throw new TypeError('Expected five fair dice and 0–2 rerolls');
@@ -145,6 +139,17 @@ export function evaluate({ scorecard, currentDice, rollsRemaining, lookahead }) 
     }
     remaining += row.filter((n) => n === null).length;
   }
+  return remaining;
+}
+
+/**
+ * Research-only. Enumerate all category outcomes (including legal zeroes) and
+ * unique reroll multisets. Evaluate the present turn and optionally up to three further
+ * turns. Intervals use exact integer arithmetic with one common denominator.
+ * There is no connection to the deployed app or the existing exact router.
+ */
+export function evaluate({ scorecard, currentDice, rollsRemaining, lookahead }) {
+  const remaining = validatePosition(scorecard, currentDice, rollsRemaining);
   if (remaining === 0) return { status: 'TERMINAL', totalBigPoints: Number(total(scorecard)), actions: [] };
   const horizon = Math.min(lookahead ?? (remaining <= 2 ? 2 : 1), remaining);
   if (!Number.isInteger(horizon) || horizon < 1 || horizon > MAX_HORIZON) {
@@ -170,4 +175,148 @@ export function evaluate({ scorecard, currentDice, rollsRemaining, lookahead }) 
     status: remaining === horizon ? 'EXACT' : optimalActionIds.length ? 'CERTIFIED' : 'BOUNDED',
     denominator, horizon, remaining, actions, optimalActionIds, strictlyPruned,
   };
+}
+
+// These are frequencies with a common denominator, never rounded probabilities.
+export const FOCUS_TURN_DENOMINATOR = D ** 3n;
+function addMass(out, dist, weight) {
+  for (let k = 0; k < dist.length; k++) if (dist[k]) out[k] += dist[k] * weight;
+}
+
+function categoryFocus(c) {
+  const size = SPAN[c].max + 1;
+  let previous = SCORES.map((row) => {
+    const mass = Array(size).fill(0n);
+    mass[row[c]] = 1n;
+    return { mass, expectedScore: BigInt(row[c]) };
+  });
+  for (const scale of [D, D ** 2n]) {
+    const expected = previous.map((entry) => entry.expectedScore);
+    const held = HOLDS.map((hold) => chance(hold, expected));
+    const prior = previous;
+    previous = SCORES.map((row, i) => {
+      let expectedScore = BigInt(row[c]) * scale;
+      let best = -1;
+      for (const h of VALID_HOLDS[i]) {
+        if (held[h] > expectedScore) { expectedScore = held[h]; best = h; }
+      }
+      const mass = Array(size).fill(0n);
+      if (best === -1) mass[row[c]] = scale;
+      else for (const [j, w] of HOLDS[best].outcomes) addMass(mass, prior[j].mass, w);
+      return { mass, expectedScore };
+    });
+  }
+  const distribution = Array(size).fill(0n);
+  previous.forEach(({ mass }, i) => addMass(distribution, mass, FIRST[i]));
+  return distribution;
+}
+
+let focusCache;
+function focused() { return focusCache ??= CATEGORIES.map((_, c) => categoryFocus(c)); }
+
+export function dedicatedScoreMass(category) {
+  const c = CATEGORIES.indexOf(category);
+  if (c === -1) throw new RangeError('Illegal category');
+  return focused()[c].slice();
+}
+
+function convolve(a, b) {
+  const out = Array(a.length + b.length - 1).fill(0n);
+  for (let i = 0; i < a.length; i++) if (a[i]) {
+    for (let j = 0; j < b.length; j++) if (b[j]) out[i + j] += a[i] * b[j];
+  }
+  return out;
+}
+
+let rowDistributions;
+function newScheduleEvaluator() {
+  const focus = focused();
+  rowDistributions ??= focus.map((dist) => {
+    const powers = [[1n]];
+    for (let n = 0; n < NUM_COLUMNS; n++) powers.push(convolve(powers.at(-1), dist));
+    return powers;
+  });
+  const bonusCache = new Map();
+  return (card, remaining, open) => {
+    const den = FOCUS_TURN_DENOMINATOR ** BigInt(remaining);
+    let accruedSmall = 0;
+    let categoryNumerator = 0n;
+    for (const [c, cat] of CATEGORIES.entries()) {
+      const row = card[cat];
+      const sum = row.reduce((a, n) => a + (n ?? 0), 0);
+      accruedSmall += sum;
+      const positive = row.filter((v) => v > 0).length;
+      const slots = open[c];
+      const rowDen = FOCUS_TURN_DENOMINATOR ** BigInt(slots);
+      const rule = BIG_POINT_RULES[cat];
+      let rowQ;
+      if (rule.type === 'sum') {
+        const dist = rowDistributions[c][slots];
+        const from = Math.max(0, rule.threshold - sum);
+        rowQ = dist.slice(from).reduce((a, n) => a + n, 0n);
+      } else if (rule.type === 'filled') {
+        rowQ = positive + slots === NUM_COLUMNS
+          ? (FOCUS_TURN_DENOMINATOR - focus[c][0]) ** BigInt(slots) : 0n;
+      } else {
+        if (rule.type !== 'perBalut') throw new Error('Unsupported category rule');
+        rowQ = BigInt(positive) * rowDen;
+        if (slots) rowQ += BigInt(slots) * (FOCUS_TURN_DENOMINATOR - focus[c][0]) *
+          (FOCUS_TURN_DENOMINATOR ** BigInt(slots - 1));
+      }
+      categoryNumerator += rowQ * BigInt(rule.points) * (den / rowDen);
+    }
+    const key = open.join('');
+    if (!bonusCache.has(key)) {
+      const distribution = rowDistributions.reduce((dist, powers, c) =>
+        convolve(dist, powers[open[c]]), [1n]);
+      bonusCache.set(key, { distribution, shiftedBonus: new Map() });
+    }
+    const { distribution, shiftedBonus } = bonusCache.get(key);
+    if (!shiftedBonus.has(accruedSmall)) {
+      const q = distribution.reduce((sum, mass, n) =>
+        sum + mass * BigInt(calcBonus(accruedSmall + n)), 0n);
+      shiftedBonus.set(accruedSmall, q);
+    }
+    return categoryNumerator + shiftedBonus.get(accruedSmall);
+  };
+}
+
+/**
+ * Exact expected payoff of a restricted continuation: assign each remaining
+ * slot its own independent turn, using a fixed category-focused policy on
+ * each turn. The current turn can still freely reroll or select a category.
+ * The resulting per-action values are feasible lower bounds, NOT exact
+ * optimal action values, except when the current turn is the last one.
+ */
+export function evaluateFeasibleSchedule({ scorecard, currentDice, rollsRemaining }) {
+  const remaining = validatePosition(scorecard, currentDice, rollsRemaining);
+  if (remaining === 0) return { status: 'TERMINAL', totalBigPoints: Number(total(scorecard)), actions: [] };
+  const open = CATEGORIES.map((cat) => scorecard[cat].filter((v) => v === null).length);
+  const scheduledValue = newScheduleEvaluator();
+  const byCategory = CATEGORIES.map((cat, c) => {
+    if (!open[c]) return null;
+    const counts = open.slice();
+    counts[c]--;
+    return new Map([...SPAN[c].scores].map((score) => {
+      const row = scorecard[cat].slice();
+      row[getTargetColumn(scorecard, cat, score)] = score;
+      return [score, scheduledValue({ ...scorecard, [cat]: row }, remaining - 1, counts)];
+    }));
+  });
+  const i = ROLL_INDEX.get(keyOf(currentDice));
+  const scale = D ** BigInt(rollsRemaining);
+  const actions = stops(scorecard, i).map(({ next, ...action }) =>
+    ({ ...action, lower: byCategory[CATEGORIES.indexOf(action.category)].get(action.score) * scale }));
+  if (rollsRemaining) {
+    const stop = SCORES.map((row) => row.flatMap((score, c) =>
+      byCategory[c] ? [byCategory[c].get(score)] : []).reduce(max));
+    const continuation = rollsRemaining === 2 ? advance(stop.map((n) => n * D), stop) : stop;
+    for (const j of VALID_HOLDS[i]) {
+      const hold = HOLDS[j];
+      actions.push({ id: hold.id, type: 'REROLL', held: hold.held.slice(), lower: chance(hold, continuation) });
+    }
+  }
+  actions.sort((a, b) => a.lower === b.lower ? a.id.localeCompare(b.id) : a.lower > b.lower ? -1 : 1);
+  return { status: remaining === 1 ? 'EXACT' : 'FEASIBLE_LOWER', remaining,
+    denominator: FOCUS_TURN_DENOMINATOR ** BigInt(remaining - 1) * scale, actions };
 }

@@ -331,3 +331,61 @@ Next: start testing policy candidates for late-middle and middle turns
 outside the exact tail. Use the exact tail as a reference at overlapping
 positions, compare on held-out paired full games, and keep estimated
 advantages separate from admissible bounds and exact scores.
+
+## Mid-game candidate: feasible fixed-category schedule
+
+This research candidate evaluates all present-turn holds and category
+choices, then commits the continuation to one dedicated turn per remaining
+scorecard slot. During each dedicated turn it maximizes expected Small
+Points in that category alone, with the exact dice probabilities and up
+to two rerolls. It records the whole score distribution of that policy,
+not just its average. The future rolls on different turns are independent
+and column placement does not affect the legal categories or payout. Thus
+convolution gives the distribution of eventual total Small Points and the
+expectation of the real nonlinear bonus. The four sum-category awards, the
+two four-positive categories, and per-Balut points are evaluated separately;
+linearity of expectation does not require these awards to be independent
+of the bonus. The Bellman pass over the current turn uses these future
+values, including chances of legal zero scores, and keeps integer masses
+over one common denominator.
+
+This computes **a feasible lower bound for each optimal action value**.
+It does not prove that the greatest lower bound identifies the optimal
+action, except on the final turn where the schedule is empty. The
+experimental mid-game arm ranks by these bounds and keeps V1 on ties.
+The arm switches to V1 rather than actually following the restricted
+continuation after the middle phase, so the bound is on the mathematical
+optimum, not a guaranteed value of the experimental hybrid. Fixed
+allocation loses the option to switch categories in future turns; that
+effect can be especially severe early in the game.
+
+`bash research/oracle-v58/run_schedule_checks.sh` checks the single-category
+dice distributions against binomial counts for Fours, Fives and Sixes,
+terminal parity for all seven categories, and final payoff sums for one
+dedicated future slot. In 16 sampled four-to-seven-turn positions, the
+schedule bounded all 242 legal actions from below against the exact native
+solver, improving 177 of the physical-minimum lower bounds. Its selected
+action was optimal on 14 of 16, versus 13 for V1; one strict improvement
+and 15 ties under exact Q. This small, synthetic overlap check is not
+evidence of mid-game strength. At the locked opening all 30 actions
+received lower bounds; the largest was −0.622 Big Points for the fixed
+continuation. It certifies no opening move.
+
+For the held-out smoke test, run
+`node research/oracle-v58/schedule-paired.mjs 8 585000`. The two arms use V1
+for early and late decisions, so only turns with 11–19 remaining change policy
+(late decisions can differ because the boards differ). Compared with V1, the
+candidate averaged **−0.75 final Big Points** in eight paired games: two wins,
+no ties, six losses (approximate paired 95% interval −2.77 to +1.27). It changed
+59/132 V1 rerolls, 3/17 proposed scratches, and 10/56 positive scores in the
+middle phase. The frozen results are in `schedule-paired-results.json`.
+This sample is too small to determine the true effect, but it does not
+meet the promotion gate. Do not use the fixed schedule as the replacement
+policy; keep it as a valid bound and negative benchmark. The existing
+v58 exact/bounds and paired harness checks passed.
+
+Next: test a small portfolio of adaptive continuations. Compare a V1-guided
+rollout candidate on a fresh set of paired seeds and report sampling
+uncertainty separately. Consider restricted adaptive category groups to
+recover switching flexibility without losing the exact lower-bound property.
+Do not tune or claim success on the same eight diagnostic games.

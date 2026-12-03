@@ -52,13 +52,14 @@ export function applyReroll(current, held, innovation) {
 const firstMaximum = (actions, value) =>
   actions.reduce((best, action) => best === null || value(action) > value(best) ? action : best, null);
 
-export function play(stream, mode, traceShared, tailTurns = 2, deepSolver) {
+export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, midPolicy) {
   assert(Number.isInteger(tailTurns) && tailTurns >= 1 && tailTurns <= (deepSolver ? 7 : 4));
-  assert(mode === 'v1' || mode === 'exact-tail');
+  assert(mode === 'v1' || mode === 'exact-tail' || (mode === 'mid-experiment' && midPolicy));
   let scorecard = empty();
   const phases = {};
   const exactComparisons = {};
   const deepRoutes = {};
+  const scheduleComparisons = {};
   const trace = [];
   for (let t = 0; t < 28; t++) {
     const turnsRemaining = 28 - t;
@@ -70,7 +71,8 @@ export function play(stream, mode, traceShared, tailTurns = 2, deepSolver) {
       const rollsRemaining = 2 - step;
       const position = { scorecard, currentDice, rollsRemaining, turnsRemaining };
       let v1;
-      if (mode === 'exact-tail' && turnsRemaining > tailTurns) {
+      if ((mode === 'exact-tail' && turnsRemaining > tailTurns) ||
+          (mode === 'mid-experiment' && label === 'early')) {
         const baseline = traceShared[t][step];
         assert.deepEqual(baseline.dice, currentDice);
         v1 = baseline.action;
@@ -122,6 +124,17 @@ export function play(stream, mode, traceShared, tailTurns = 2, deepSolver) {
       } else if (mode === 'exact-tail') {
         metrics.v1Fallback++;
       }
+      if (mode === 'mid-experiment' && label === 'middle') {
+        const out = midPolicy(position);
+        assert.equal(out.status, 'FEASIBLE_LOWER');
+        const baseline = out.actions.find(({ id }) => id === actionId(v1));
+        assert(baseline, 'V1 action not in schedule action set');
+        const best = firstMaximum(out.actions, (a) => a.lower);
+        const kind = baseline.type === 'REROLL' ? 'reroll' : baseline.score === 0 ? 'scratch' : 'score';
+        const row = scheduleComparisons[turnsRemaining + ':' + kind] ??= { decisions: 0, overrides: 0 };
+        row.decisions++;
+        if (best.lower > baseline.lower) { action = best; row.overrides++; }
+      }
       (trace[t] ??= []).push({ dice: currentDice.slice(), id: actionId(action), action });
       if (action.type === 'SCORE_NOW') {
         const cat = action.category;
@@ -143,7 +156,7 @@ export function play(stream, mode, traceShared, tailTurns = 2, deepSolver) {
     }
   }
   assert(CATEGORIES.every((cat) => scorecard[cat].every((x) => x !== null)));
-  return { ...calcTotals(scorecard), phases, trace, exactComparisons, deepRoutes };
+  return { ...calcTotals(scorecard), phases, trace, exactComparisons, deepRoutes, scheduleComparisons };
 }
 
 export function summarize(values) {
