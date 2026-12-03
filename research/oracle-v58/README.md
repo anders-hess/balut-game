@@ -587,3 +587,22 @@ five to seven turns, 52× in the middle and 38× early. These runs include
 fixed schedule nomination but exclude the initial V1 game generation
 and the native Q cross-check. They are coarse research measurements, not
 mobile service-level promises.
+
+With 256 draws per exact-overlap position and 96 per early or middle
+position on new streams at the same roots, the unchanged gate found
+one of six exact improvements and accepted neither of the two exact
+losses. It replaced a six-turn V1 Sixes scoring move with Choice, with
+estimated +0.355 Big Points (approximate paired interval +0.209 to +0.502)
+and independently exact optimal-continuation gain +0.366. Five other
+exact gains remained unselected. The early estimates were +0.177 and
++0.010 and the middle estimates −0.198 and −0.083; those intervals still
+spanned zero and none changed policy. Per-position evaluation with
+this higher sample count took about 2.7–25.9 seconds. This is diagnostic
+evidence from the same 12 roots, not an independent full-game benefit
+or a proposed replacement. Timing, parity totals and expanded paired
+difference histograms are frozen in `fast-v1-rollout-results.json`.
+
+Next: test a sparse one-shot rollout override on a fresh set of full
+games, retaining V1 for other moves and keeping early/middle results
+separate. Record eligibility, accepted changes, sample cost and final
+Big Points; don't tune the gate on the validation streams.
