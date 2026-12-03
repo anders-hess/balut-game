@@ -1,0 +1,86 @@
+# Oracle 2.0 v58 — action-level Bellman baseline
+
+Research only, based on the cumulative v57 branch. This does not change the live
+recommendation engine, app, exact 1–7 research router, or deployment.
+
+## Objective and release gate
+
+Maximize **expected final Big Points** under optimal adaptive play. Compare v2
+against the actual v1 recommendation on the same positions and full-game dice
+streams, not against a recreated heuristic. V2 must improve across early
+(20–28 turns left), middle (11–19) and late (1–10), not hide weak phases behind
+an overall average. Stratify by score-now/category, zero/scratch, keep/reroll,
+rolls left, contest between open categories, and threshold/bonus situations.
+Tie where both engines already choose optimal moves. Report losses instead of
+claiming universal dominance. Keep latency, memory, timeout and legal-action
+coverage as separate gates; evaluate phone latency before proposing any release.
+
+- Where exact reference Q values exist, publish regret against optimal Q for
+  both engines, all-action coverage, top ties and worst losses by stratum.
+- Else use paired, fixed-seed, held-out **full games** and checkpoint rollouts.
+  Couple dice streams, record paired differences and uncertainty by complete
+  game/seed, and distinguish performance evidence from mathematical proof.
+- Use exact Bellman when within the validated resource envelope. At other
+  roots expose sound intervals/certification where available, and separately
+  label any estimate used to rank unresolved moves. Do not silently downgrade.
+- Do not merge to main, migrate, or deploy without Anders's approval.
+
+## What v58 adds
+
+Propagates the v57 physical lower/upper rewards through one or two turns using
+the live app's scoring and column selection, including zero scores for invalid
+combinations. Uses every distinct hold of fewer than five dice; keeping all
+five without a reroll is represented by score-now or an equivalent later state.
+Equal-valued physical dice are interchangeable. On the locked opening
+1–3–4–4–5 there are 23 reroll multisets + 7 score actions = 30; the old
+v57 27-type result erroneously included hold-all and omitted four score zeroes.
+
+At the frontier, replace every remaining slot by its category's minimum or
+maximum score (derived from the real scorer). Final reward is monotone in
+each cell: category awards and the nonlinear total Small Points bonus are
+nondecreasing. These completions thus bound every continuation path. Maximizing
+over legal choices and taking nonnegative weighted averages preserve the
+inequality, so the resulting action intervals enclose the true optimum. With
+no unfilled slots at the frontier the bounds coincide with actual terminal
+Big Points and the computation is exact. Each dice transition has mass
+6^5 = 7,776 after integer normalization, and shorter paths are padded by
+multiplying by the same denominator. No floating-point comparisons are used
+to certify an action. A proved best action may tie; a full ranking is not
+claimed merely because a best action is certified.
+
+The default evaluates the final one or two turns exactly and otherwise the
+current turn as a bounded calculation. Two-turn lookahead is optional at
+earlier roots. These bounds are a building block, not a competitive early-game
+policy. The current research component does not supersede the existing native
+exact solver or previous v51 opening bounds.
+
+## Reproduce
+
+From the repository root, run `bash research/oracle-v58/run_checks.sh` (recent
+Node.js and g++ with C++20; no npm dependencies). This uses the independent
+v47 native Float64 solver for action-set and Q cross-checks, exact two-turn
+and bounded three/four-turn cases, and calls the unmodified v1 recommendation
+on the endgame suite. Cases are synthetic and seeded; they are not a
+representative estimate of gameplay performance. Run the existing v51 suite
+separately with `bash research/oracle-v51/run_checks.sh`.
+
+Next: combine the existing exact tail and tighter admissible intervals in a
+research-only comparison runner, then stratify paired v1/v2 games. The locked
+ordinary 28-turn opening remains uncertified.
+
+## First measured baseline
+
+- Last 1–2 turns: 60 positions and 881 action Qs agree with the separate native
+  solver (maximum absolute difference < 4e-15 Big Points). One position chose
+  a strictly better move than v1, and 59 tied under exact Q. In the non-tie
+  (5–3–2–3–6, no rerolls, two turns left), scoring Fives instead of Choice
+  improves expected final Big Points by about 0.136.
+- 3–4 turns left: 110/110 actions on eight positions enclose native exact Q;
+  two-turn lookahead tightens 56 intervals over one-turn lookahead.
+- Locked opening: 30/30 legal actions included, 0 pruned, 0 top certificates.
+  The previous v51 suite still passes its 92 prior Q checks and 30 opening
+  upper-bound regression checks.
+- Current app source tests: 151 pass, and the app builds. The unfiltered
+  Vitest run discovers two pre-existing standalone research scripts (v41/v42)
+  as suites and fails them with “No test suite found”; this iteration doesn't
+  alter those scripts or the app test configuration.
