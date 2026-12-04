@@ -313,8 +313,9 @@ function histogramStopValues(byCategory) {
  * not exact optimal values unless the adaptive window reaches terminal.
  */
 export function evaluateFeasibleSchedule({
-  scorecard, currentDice, rollsRemaining, adaptiveTurns = 1,
+  scorecard, currentDice, rollsRemaining, adaptiveTurns = 1, withStopValues = false,
 }) {
+  if (withStopValues && rollsRemaining !== 1) throw new RangeError('Stop-value export requires one roll left');
   if (![1, 2].includes(adaptiveTurns)) throw new RangeError('Supported adaptive window is 1–2 turns');
   const remaining = validatePosition(scorecard, currentDice, rollsRemaining);
   if (remaining === 0) return { status: 'TERMINAL', totalBigPoints: Number(total(scorecard)), actions: [] };
@@ -360,5 +361,7 @@ export function evaluateFeasibleSchedule({
   }
   actions.sort((a, b) => a.lower === b.lower ? a.id.localeCompare(b.id) : a.lower > b.lower ? -1 : 1);
   return { status: remaining === horizon ? 'EXACT' : 'FEASIBLE_LOWER', remaining, horizon,
-    denominator: FOCUS_TURN_DENOMINATOR ** BigInt(remaining - 1) * scale, actions };
+    denominator: FOCUS_TURN_DENOMINATOR ** BigInt(remaining - 1) * scale, actions,
+    ...(withStopValues ? { stopValues: Object.fromEntries(byCategory.flatMap((values,c)=>
+      values ? [...values].map(([score,q])=>['score:'+CATEGORIES[c]+':'+score,q]) : [])) } : {}) };
 }

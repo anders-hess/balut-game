@@ -1688,3 +1688,44 @@ new candidate before changing a research policy. No app change.
 
 `node research/oracle-v58/earlier-last-hold-checks.mjs --frozen` checks
 successor mass cancellation, sampling and paired suffix accounting.
+
+### Why two early and middle hold rankings reversed
+
+`node research/oracle-v58/earlier-hold-decompose.mjs` fixes both
+archived hold pairs. The feasible evaluator has an opt-in
+category/score value export for a single remaining reroll. The export
+reuses already computed future values and leaves default action
+numerators unchanged. Enumerating all ordered final rolls recovers
+the original feasible hold Qs exactly, then replaces model-optimal
+scoring with V1 scoring while retaining the same feasible values for
+the resulting scorecard. Finally it replaces those downstream
+values with a new 256 paired V1 continuation sample. This separates
+the exact difference due to the scorer within the model from the
+estimated difference due to the longer continuation. The two
+archived roots are a diagnostic, not a phase-wide calibration set.
+
+| Phase | Original feasible margin | With V1 scoring, same model | Independent V1 continuation | Downstream shift |
+| --- | ---: | ---: | ---: | ---: |
+| Early | +0.0054 | −0.0034 | −0.1003 | −0.0968 |
+| Middle | +0.0859 | +0.1067 | −0.3527 | −0.4594 |
+
+Changing just the final scorer flips the tiny early feasible
+margin but explains only −0.0088 BP. In the midgame root that
+change makes the flawed margin **more** positive (+0.0208 BP).
+The larger discrepancy in both roots is downstream scorecard
+valuation. Independent replays remained negative in both; only
+the middle root clears the prespecified −0.10 margin over its
+whole approximate three-SE interval (−0.570 to −0.136). These
+are empirical downstream differences under V1, not errors
+relative to the mathematically optimal continuation.
+
+Next: test a downstream-matched reroll shortlist (V1 plus up to
+three two-turn feasible holds). Share sampled future innovations
+across distinct scored successors, rank holds under fixed V1
+scoring, and independently confirm a challenger on unused
+streams before allowing a change. Use new early/middle roots
+rather than the two debug cases to judge lift. No app change.
+
+`node research/oracle-v58/earlier-hold-decompose-checks.mjs --frozen`
+validates unchanged default values, score-table scaling, and the
+decomposition algebra.

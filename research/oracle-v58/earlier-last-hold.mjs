@@ -56,9 +56,10 @@ function roots(phase,seedStart,turnsRemaining){
   return rows;
 }
 
-function estimate(position,signed,seedBase){
+export function estimateEarlierContinuation(position,signed,seedBase,n=DESIGN.pairs){
+  assert(Number.isInteger(n) && n>=2 && n<=1024);
   const next=position.turnsRemaining-1;
-  const samples=Array.from({length:DESIGN.pairs},(_,i)=>{
+  const samples=Array.from({length:n},(_,i)=>{
     const stream=fairRollStream(seedBase+i), starting=stream[28-next][0];
     const weighted=signed.reduce((sum,{diff,scorecard})=>{
       const root={scorecard,currentDice:starting,rollsRemaining:2,turnsRemaining:next};
@@ -101,7 +102,7 @@ function study(){
     const signed=signedSuccessors(a,b);
     const seedBase=DESIGN.pathSeed+i*1024;
     const result={...out,signed:signed.map(({id,diff})=>({id,diff})),baseSize:a.size,altSize:b.size,
-      ...(signed.length?{estimated:estimate(position,signed,seedBase)}:{distributionTie:true})};
+      ...(signed.length?{estimated:estimateEarlierContinuation(position,signed,seedBase)}:{distributionTie:true})};
     if(process.env.ORACLE_PROGRESS) console.error(row.phase,row.seed,signed.length,result.estimated?.mean??0,result.estimated?.verdict);
     return result;
   });
