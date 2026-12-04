@@ -1457,3 +1457,43 @@ before returning to earlier phase estimates. No app change.
 
 `node research/oracle-v58/scratch-score-paired-checks.mjs --frozen`
 validates the exercised branch, seed accounting and paired totals.
+
+### Last reroll: change the hold, or stop rolling?
+
+`bash research/oracle-v58/run_last_reroll_audit.sh` selects four
+previously unused V1 reroll roots and four V1 stop-and-score roots
+per turn count (8–10 remaining). Each root has one reroll available.
+Selection uses the V1 trace and its action type, before feasible or
+exact evaluation. This stratified sample intentionally does not track
+how often either family occurs in games. The compact integer solver
+uses the existing 100,000-state and 12-second per-root caps.
+
+The exact audit separates regret within V1's family from regret due
+to choosing the wrong family. It also values the best candidate in
+each family under the two-turn feasible schedule; a correct family
+does not guarantee a good candidate. The strict feasible comparison
+between the best candidate lower bounds is a diagnostic only, never
+a proof of the family's optimality.
+
+| Turns left | Exact V1 reroll roots | Exact V1 score roots | V1 family was strictly better | Better hold within the reroll family |
+| --- | ---: | ---: | ---: | ---: |
+| 8 | 4/4 | 4/4 | 8/8 | 3 |
+| 9 | 0/4 | 4/4 | 4/4 | No reroll roots solved |
+| 10 | 1/4 | 0/4 | 1/1 | 0 |
+
+All 13 solved roots agreed with V1 on whether to reroll, but three
+distinct 8-turn reroll roots preferred a different hold by +0.052,
++0.112 and +0.253 expected BP. The best feasible hold was globally
+optimal in all five solved V1-reroll roots and was the actual V1 hold
+in the two remaining cases. The feasible family screen did not favor
+a different family on any root, including the 11 that hit the cap.
+This is a small discovery sample, not a population-wide validation;
+the 9–10-turn hold coverage is especially weak.
+
+Next: validate the two-turn feasible *hold* nominee on independent
+8-turn last-reroll positions, keeping V1's reroll-versus-score decision
+fixed. Grade every changed hold against exact values. Measure any
+losses before considering whole-game use. Keep 9–10-turn coverage
+separate; the current capped sample does not support a policy there.
+`node research/oracle-v58/last-reroll-audit-checks.mjs --frozen` checks
+family labels, regret identities and sampled strata. No app change.
