@@ -1344,3 +1344,41 @@ Next: investigate **whether** to scratch, not just where. Build a
 separate scratch-versus-positive-score diagnostic with the four known
 exact misses and additional labeled roots, then consider earlier
 simulations before another whole-game intervention. No app change.
+
+### Scratch versus positive scoring, with no rerolls left
+
+`bash research/oracle-v58/run_scratch_score_contrast.sh` replays the
+previous 12 boundary positions, then labels 24 fresh mixed-action
+positions from V1 traces starting at seed 630000. Each fresh stratum
+takes the first four eligible roots per V1 action family and turn
+count (8, 9, 10); it is deliberately balanced, not representative
+of how often V1 scratches. A mixed position has at least one legal
+zero and one legal positive action, with no rerolls left. The compact
+integer solver uses a 100,000-state/12-second budget with no numerical
+fallback. Unsolved rows receive no exact label.
+
+The diagnostic distinguishes the exact gap between the two best action
+families, V1's exact regret over all eligible actions, and the gain or
+loss of the *specific* challenger selected by the two-turn feasible
+ranking. A family can be correct even if its nominee is worse than V1.
+The screen chooses a different family only when its best feasible
+lower bound exceeds the other family's, keeping V1 on ties. The
+screen is an audit of a heuristic, not a certificate.
+
+| Cohort | Solved | Exact different-family optima | Strict screen switches on solved rows |
+| --- | ---: | --- | --- |
+| Archived V1 scratch | 9/12 | 4 scratch → positive, +0.067 to +0.399 BP | 1 gain, no losses |
+| Fresh V1 scratch | 10/12 | 4 scratch → positive, +0.086 to +0.373 BP | 4 gains, no losses |
+| Fresh V1 positive | 8/12 | 0 positive → scratch | No switches |
+
+The highest feasible positive nominee was also globally exact-optimal
+on all eight solved scratch-to-positive opportunities. But the screen
+missed three archived wins, and six fresh roots hit the state cap; zero
+observed losses does not certify the gate. There is no evidence for a
+positive-to-scratch intervention. Next: lock a scratch-to-positive-only
+gate, take previously unused 8–10-turn position seeds, measure gate
+precision and exact regret before trying a full-game intervention. Do
+not recycle these discovery positions to count a validation gain.
+`node research/oracle-v58/scratch-score-contrast-checks.mjs --frozen`
+validates the family comparisons, directed candidate gains and counts.
+No app change.
