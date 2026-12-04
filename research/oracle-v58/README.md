@@ -1799,3 +1799,40 @@ before allowing a change. No app change.
 
 `node research/oracle-v58/earlier-hold-all-checks.mjs --frozen` checks
 the full action set, exact nesting and separate confirmation pools.
+
+### All positive score categories at early and middle final rolls
+
+`bash research/oracle-v58/run_earlier_positive_scores.sh` selects
+ten new V1 positive-score positions per phase (22 and 16 turns
+remaining; seed ranges 720000 and 721000). Every root has no rerolls
+and at least two legal positive categories. This intentionally
+excludes scratches and forced categories; it is not representative
+of every scoring decision. Each alternative has one deterministic
+successor. The evaluator shares 64 V1 continuation streams across
+all categories, then reruns only the selected challenger with 256
+new streams using the previously frozen thresholds.
+
+| Phase | Roots | Legal alternatives | Nominated / accepted |
+| --- | ---: | ---: | ---: |
+| Early | 10 | 19 | 0 / 0 |
+| Middle | 10 | 13 | 1 / 0 |
+
+No candidate met the independent confirmation bar. The middle
+nominee, Sixes:6 instead of Fours:4, moved from +0.297 BP in
+screening to +0.070 in confirmation (three-SE interval −0.203 to
++0.344). Another middle alternative also screened +0.297 but did
+not meet the positive lower-endpoint requirement. This is a
+negative test of the policy, not proof that V1's categories are
+always optimal. All choices remain unchanged.
+
+Next: target a distinct late-midgame category-pressure stratum with
+11–14 turns left: two positive alternatives, at least one move
+immediately crossing a category's Big Points threshold, and an
+alternative without an immediate threshold gain. Use shared future
+innovations to see whether V1 misprices banked points versus
+retaining options. Keep that targeted sample separate from
+phase-wide performance. No app change.
+
+`node research/oracle-v58/earlier-positive-scores-checks.mjs --frozen`
+validates the full positive action sets, exact deterministic
+successors and independent confirmation.
