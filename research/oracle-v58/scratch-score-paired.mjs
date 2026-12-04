@@ -37,7 +37,11 @@ function compare(pairs,a,b) {
     ties:delta.filter(x=>x===0).length, losses:delta.filter(x=>x<0).length };
 }
 
-export function pairedScratch(commonSolver, { games, seedBase } = DESIGN) {
+export function pairedScratch(commonSolver, run = DESIGN) {
+  return pairedPreTailGate(commonSolver,run,makeFrozenScratchPolicy,{scratchToPositive:true});
+}
+
+export function pairedPreTailGate(commonSolver,{ games,seedBase },makePolicy,playOptions) {
   assert(Number.isInteger(games) && games >= 1 && games <= 100);
   assert(Number.isInteger(seedBase) && seedBase >= 650000 && seedBase+games<1000000);
   const started=performance.now(), pairs=[];
@@ -53,8 +57,8 @@ export function pairedScratch(commonSolver, { games, seedBase } = DESIGN) {
     };
     const v1=play(stream,'v1');
     const tail7=play(stream,'exact-tail',v1.trace,7,common);
-    const policy=makeFrozenScratchPolicy();
-    const gate=play(stream,'exact-tail',v1.trace,7,common,undefined,policy.choose,{scratchToPositive:true});
+    const policy=makePolicy();
+    const gate=play(stream,'exact-tail',v1.trace,7,common,undefined,policy.choose,playOptions);
     const diagnostic=policy.diagnostic(), switches=diagnostic.tests.filter(x=>x.switched);
     const jointFailures=countBudgetFailures(tail7)+countBudgetFailures(gate);
     const a=timeline(tail7), b=timeline(gate);
@@ -88,15 +92,15 @@ function summarizeScratch({games,seedBase,pairs,phaseMetrics,deepRoutes,elapsedM
     elapsedMs};
 }
 
-export function mergeScratchBatches(batches, elapsedMs) {
+export function mergeScratchBatches(batches, elapsedMs, design=DESIGN) {
   const phaseMetrics={v1:{},tail7:{},gate:{}}, deepRoutes={tail7:{},gate:{}};
   const pairs=batches.flatMap(b=>b.pairs).sort((a,b)=>a.seed-b.seed);
-  assert.deepEqual(pairs.map(r=>r.seed),Array.from({length:DESIGN.games},(_,i)=>DESIGN.seedBase+i));
+  assert.deepEqual(pairs.map(r=>r.seed),Array.from({length:design.games},(_,i)=>design.seedBase+i));
   for (const batch of batches) {
     for (const k of Object.keys(phaseMetrics)) addTable(phaseMetrics[k],batch.phaseMetrics[k]);
     for (const k of Object.keys(deepRoutes)) addTable(deepRoutes[k],batch.deepRoutes[k]);
   }
-  return summarizeScratch({games:DESIGN.games,seedBase:DESIGN.seedBase,pairs,phaseMetrics,deepRoutes,elapsedMs});
+  return summarizeScratch({games:design.games,seedBase:design.seedBase,pairs,phaseMetrics,deepRoutes,elapsedMs});
 }
 
 if (process.argv[1]===fileURLToPath(import.meta.url)) {

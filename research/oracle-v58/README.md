@@ -1563,3 +1563,41 @@ from the subset with changed holds. No app change.
 
 `node research/oracle-v58/last-hold-continuation-checks.mjs --frozen`
 checks multiplicities, parity, and exact gain accounting.
+
+### Frozen last-hold gate, paired whole games
+
+`bash research/oracle-v58/run_last_hold_paired.sh` selects 48 new
+whole games (seeds 680000–680047), independent of the exact-label
+fixtures and without selecting on gate activation. A separate
+research callback tests the unchanged hold-only gate at exactly eight
+turns remaining and one reroll available. The final score after that
+roll is still chosen by V1. Both arms use the same seven-turn exact
+tail, retain V1 on exact ties, and share successful results on
+identical scorecards/dice. V1 alone is a secondary reference. The
+primary outcome is the paired final Big Points difference over all
+48 games; the triggered subset and category awards are descriptive.
+
+| Paired comparison | Mean final Big Points | Wins / ties / losses | Approximate 95% interval |
+| --- | ---: | ---: | --- |
+| Frozen hold gate vs exact final seven | +0.0208 | 1 / 47 / 0 | −0.0200 to +0.0617 |
+| Exact final seven vs V1 | +0.9375 | 21 / 23 / 4 | +0.350 to +1.525 |
+| Frozen hold gate vs V1 | +0.9583 | 22 / 22 / 4 | +0.372 to +1.545 |
+
+The gate checked 40 eligible roots and changed nine games. Eight
+changed games tied in every award; one earned +1 from the Small
+Points bonus. Neither exact-tail arm hit a resource limit. The hold
+gate's observed lift is one realized point and is not statistically
+settled; most of the gap versus V1 was attributable to the common
+exact tail. This separate holdout does not settle the earlier mixed
+estimates for the exact tail either.
+
+Next: reconstruct the nine switched roots from their V1 seed prefixes
+and enumerate continuations with the real V1 score and exact-seven
+handoff. Assign zero change to the other 39 games. The mean of those
+conditional expectations estimates the frozen gate's effect on the
+same pre-gate distribution without the particular post-gate dice
+noise; report harmful roots and any unlabelled switches rather than
+assuming the one realized win generalizes. No app change.
+
+`node research/oracle-v58/last-hold-paired-checks.mjs --frozen` checks
+first divergence, V1 score handoff, phase isolation and paired totals.

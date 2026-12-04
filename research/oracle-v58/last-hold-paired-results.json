@@ -1,0 +1,2792 @@
+{
+  "design": {
+    "games": 48,
+    "seedBase": 680000,
+    "stateCap": 100000,
+    "timeoutMs": 12000
+  },
+  "games": 48,
+  "seedBase": 680000,
+  "pairs": [
+    {
+      "seed": 680000,
+      "scores": {
+        "v1": 6,
+        "tail7": 8,
+        "gate": 8
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 2,
+          "bonus": 1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000020",
+            "nominee": "hold:000020",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680001,
+      "scores": {
+        "v1": 10,
+        "tail7": 10,
+        "gate": 10
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 1
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 1
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000003",
+            "nominee": "hold:000003",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680002,
+      "scores": {
+        "v1": 7,
+        "tail7": 5,
+        "gate": 5
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": 0
+        },
+        "gate": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": 0
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:111010",
+            "nominee": "hold:111010",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680003,
+      "scores": {
+        "v1": 9,
+        "tail7": 15,
+        "gate": 15
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 2,
+          "bonus": 2
+        },
+        "gate": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 2,
+          "bonus": 2
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000300",
+            "nominee": "hold:000300",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680004,
+      "scores": {
+        "v1": 9,
+        "tail7": 10,
+        "gate": 10
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 1
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 1
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:400000",
+            "nominee": "hold:400000",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680005,
+      "scores": {
+        "v1": 5,
+        "tail7": 5,
+        "gate": 5
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000040",
+            "nominee": "hold:000040",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680006,
+      "scores": {
+        "v1": 10,
+        "tail7": 13,
+        "gate": 13
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 6,
+          "bonus": 2
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 6,
+          "bonus": 2
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000011",
+            "nominee": "hold:000011",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680007,
+      "scores": {
+        "v1": 4,
+        "tail7": 4,
+        "gate": 4
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": -1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": -1
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": -1
+        }
+      },
+      "diagnostic": {
+        "eligible": 0,
+        "tests": []
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680008,
+      "scores": {
+        "v1": 7,
+        "tail7": 10,
+        "gate": 10
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 1
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 1
+        }
+      },
+      "diagnostic": {
+        "eligible": 0,
+        "tests": []
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680009,
+      "scores": {
+        "v1": 10,
+        "tail7": 10,
+        "gate": 10
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        },
+        "gate": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000002",
+            "nominee": "hold:000012",
+            "switched": true
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680010,
+      "scores": {
+        "v1": 6,
+        "tail7": 6,
+        "gate": 7
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": -1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": -1
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000002",
+            "nominee": "hold:000022",
+            "switched": true
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680011,
+      "scores": {
+        "v1": 7,
+        "tail7": 12,
+        "gate": 12
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 2,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 2,
+          "bonus": 1
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 2,
+          "bonus": 1
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:010111",
+            "nominee": "hold:010111",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680012,
+      "scores": {
+        "v1": 7,
+        "tail7": 7,
+        "gate": 7
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "gate": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000012",
+            "nominee": "hold:000012",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680013,
+      "scores": {
+        "v1": 6,
+        "tail7": 8,
+        "gate": 8
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 0,
+          "choice": 0,
+          "balut": 4,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 0,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 0
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 0,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 0
+        }
+      },
+      "diagnostic": {
+        "eligible": 0,
+        "tests": []
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680014,
+      "scores": {
+        "v1": 10,
+        "tail7": 10,
+        "gate": 10
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000100",
+            "nominee": "hold:110110",
+            "switched": true
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680015,
+      "scores": {
+        "v1": 7,
+        "tail7": 8,
+        "gate": 8
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        }
+      },
+      "diagnostic": {
+        "eligible": 0,
+        "tests": []
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680016,
+      "scores": {
+        "v1": 4,
+        "tail7": 1,
+        "gate": 1
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": -1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 0,
+          "choice": 0,
+          "balut": 0,
+          "bonus": -1
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 0,
+          "choice": 0,
+          "balut": 0,
+          "bonus": -1
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:030000",
+            "nominee": "hold:030000",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680017,
+      "scores": {
+        "v1": 7,
+        "tail7": 7,
+        "gate": 7
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000021",
+            "nominee": "hold:000021",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680018,
+      "scores": {
+        "v1": 7,
+        "tail7": 7,
+        "gate": 7
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": 0
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": 0
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000021",
+            "nominee": "hold:000021",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680019,
+      "scores": {
+        "v1": 7,
+        "tail7": 12,
+        "gate": 12
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:010111",
+            "nominee": "hold:000112",
+            "switched": true
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680020,
+      "scores": {
+        "v1": 14,
+        "tail7": 14,
+        "gate": 14
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 2,
+          "fives": 2,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 2,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        },
+        "gate": {
+          "fours": 2,
+          "fives": 2,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000040",
+            "nominee": "hold:000040",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680021,
+      "scores": {
+        "v1": 7,
+        "tail7": 7,
+        "gate": 7
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000000",
+            "nominee": "hold:000010",
+            "switched": true
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680022,
+      "scores": {
+        "v1": 5,
+        "tail7": 1,
+        "gate": 1
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 0,
+          "choice": 0,
+          "balut": 0,
+          "bonus": -1
+        },
+        "gate": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 0,
+          "choice": 0,
+          "balut": 0,
+          "bonus": -1
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:011101",
+            "nominee": "hold:011101",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680023,
+      "scores": {
+        "v1": 10,
+        "tail7": 10,
+        "gate": 10
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 2,
+          "bonus": 1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 2,
+          "bonus": 1
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 2,
+          "bonus": 1
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000010",
+            "nominee": "hold:000010",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680024,
+      "scores": {
+        "v1": 7,
+        "tail7": 7,
+        "gate": 7
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:011100",
+            "nominee": "hold:011100",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680025,
+      "scores": {
+        "v1": 7,
+        "tail7": 7,
+        "gate": 7
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 4,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 4,
+          "bonus": 0
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 4,
+          "bonus": 0
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000021",
+            "nominee": "hold:000021",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680026,
+      "scores": {
+        "v1": 10,
+        "tail7": 13,
+        "gate": 13
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 4,
+          "bonus": 1
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 2
+        },
+        "gate": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 2
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000002",
+            "nominee": "hold:000002",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680027,
+      "scores": {
+        "v1": 4,
+        "tail7": 4,
+        "gate": 4
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": -1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": -1
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": -1
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:022000",
+            "nominee": "hold:022000",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680028,
+      "scores": {
+        "v1": 4,
+        "tail7": 10,
+        "gate": 10
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": -1
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        },
+        "gate": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000010",
+            "nominee": "hold:000010",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680029,
+      "scores": {
+        "v1": 6,
+        "tail7": 7,
+        "gate": 7
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": -1
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "gate": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000003",
+            "nominee": "hold:000003",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680030,
+      "scores": {
+        "v1": 7,
+        "tail7": 7,
+        "gate": 7
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "gate": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:011101",
+            "nominee": "hold:000101",
+            "switched": true
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680031,
+      "scores": {
+        "v1": 15,
+        "tail7": 14,
+        "gate": 14
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 2,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 2
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 1
+        },
+        "gate": {
+          "fours": 2,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 1
+        }
+      },
+      "diagnostic": {
+        "eligible": 0,
+        "tests": []
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680032,
+      "scores": {
+        "v1": 5,
+        "tail7": 5,
+        "gate": 5
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": 0
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": 0
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:004000",
+            "nominee": "hold:004000",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680033,
+      "scores": {
+        "v1": 1,
+        "tail7": 2,
+        "gate": 2
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": -2
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": -1
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": -1
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:002002",
+            "nominee": "hold:002002",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680034,
+      "scores": {
+        "v1": 11,
+        "tail7": 12,
+        "gate": 12
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        },
+        "gate": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:011110",
+            "nominee": "hold:011110",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680035,
+      "scores": {
+        "v1": 6,
+        "tail7": 6,
+        "gate": 6
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": -1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": -1
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": -1
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000200",
+            "nominee": "hold:000202",
+            "switched": true
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680036,
+      "scores": {
+        "v1": 5,
+        "tail7": 11,
+        "gate": 11
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 2
+        },
+        "gate": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 2
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000012",
+            "nominee": "hold:000012",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680037,
+      "scores": {
+        "v1": 12,
+        "tail7": 12,
+        "gate": 12
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        },
+        "gate": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000021",
+            "nominee": "hold:000121",
+            "switched": true
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680038,
+      "scores": {
+        "v1": 10,
+        "tail7": 11,
+        "gate": 11
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": 1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000300",
+            "nominee": "hold:000300",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680039,
+      "scores": {
+        "v1": 9,
+        "tail7": 10,
+        "gate": 10
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:011011",
+            "nominee": "hold:000011",
+            "switched": true
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680040,
+      "scores": {
+        "v1": 5,
+        "tail7": 8,
+        "gate": 8
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 1
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 1
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:003100",
+            "nominee": "hold:003100",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680041,
+      "scores": {
+        "v1": 15,
+        "tail7": 15,
+        "gate": 15
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 2
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 2
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 2
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:020020",
+            "nominee": "hold:020020",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680042,
+      "scores": {
+        "v1": 12,
+        "tail7": 13,
+        "gate": 13
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 2
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 2
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000001",
+            "nominee": "hold:000001",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680043,
+      "scores": {
+        "v1": 9,
+        "tail7": 9,
+        "gate": 9
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        }
+      },
+      "diagnostic": {
+        "eligible": 0,
+        "tests": []
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680044,
+      "scores": {
+        "v1": 9,
+        "tail7": 9,
+        "gate": 9
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:000002",
+            "nominee": "hold:000002",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680045,
+      "scores": {
+        "v1": 10,
+        "tail7": 10,
+        "gate": 10
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 2,
+          "bonus": 1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 2,
+          "bonus": 1
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 2,
+          "bonus": 1
+        }
+      },
+      "diagnostic": {
+        "eligible": 0,
+        "tests": []
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680046,
+      "scores": {
+        "v1": 6,
+        "tail7": 7,
+        "gate": 7
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": -1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": 0
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": 0
+        }
+      },
+      "diagnostic": {
+        "eligible": 0,
+        "tests": []
+      },
+      "jointFailures": 0
+    },
+    {
+      "seed": 680047,
+      "scores": {
+        "v1": 8,
+        "tail7": 10,
+        "gate": 10
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": 1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 1
+        },
+        "gate": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 1
+        }
+      },
+      "diagnostic": {
+        "eligible": 1,
+        "tests": [
+          {
+            "turnsRemaining": 8,
+            "rollsRemaining": 1,
+            "baseline": "hold:011101",
+            "nominee": "hold:011101",
+            "switched": false
+          }
+        ]
+      },
+      "jointFailures": 0
+    }
+  ],
+  "phaseMetrics": {
+    "v1": {
+      "early": {
+        "decisions": 1202,
+        "exact": 0,
+        "v1Fallback": 0,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 32,
+        "scored": 432,
+        "rerolls": 770
+      },
+      "middle": {
+        "decisions": 1216,
+        "exact": 0,
+        "v1Fallback": 0,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 85,
+        "scored": 432,
+        "rerolls": 784
+      },
+      "late": {
+        "decisions": 1356,
+        "exact": 0,
+        "v1Fallback": 0,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 171,
+        "scored": 480,
+        "rerolls": 876
+      }
+    },
+    "tail7": {
+      "early": {
+        "decisions": 1202,
+        "exact": 0,
+        "v1Fallback": 1202,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 32,
+        "scored": 432,
+        "rerolls": 770
+      },
+      "middle": {
+        "decisions": 1216,
+        "exact": 0,
+        "v1Fallback": 1216,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 85,
+        "scored": 432,
+        "rerolls": 784
+      },
+      "late": {
+        "decisions": 1351,
+        "exact": 946,
+        "v1Fallback": 405,
+        "strictOverrides": 190,
+        "exactAdvantageSum": 22.466720027704316,
+        "scratches": 159,
+        "scored": 480,
+        "rerolls": 871
+      }
+    },
+    "gate": {
+      "early": {
+        "decisions": 1202,
+        "exact": 0,
+        "v1Fallback": 1202,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 32,
+        "scored": 432,
+        "rerolls": 770
+      },
+      "middle": {
+        "decisions": 1216,
+        "exact": 0,
+        "v1Fallback": 1216,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 85,
+        "scored": 432,
+        "rerolls": 784
+      },
+      "late": {
+        "decisions": 1350,
+        "exact": 945,
+        "v1Fallback": 405,
+        "strictOverrides": 189,
+        "exactAdvantageSum": 22.33484652575393,
+        "scratches": 159,
+        "scored": 480,
+        "rerolls": 870
+      }
+    }
+  },
+  "deepRoutes": {
+    "tail7": {
+      "7:2": {
+        "exact": 48,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 3833.046131,
+        "maxStates": 45524
+      },
+      "7:1": {
+        "exact": 48,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 3688.694549,
+        "maxStates": 45524
+      },
+      "7:0": {
+        "exact": 42,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 2632.160823,
+        "maxStates": 35551
+      },
+      "6:2": {
+        "exact": 48,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 1247.234277,
+        "maxStates": 15559
+      },
+      "6:1": {
+        "exact": 48,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 1143.1148449999998,
+        "maxStates": 15559
+      },
+      "5:2": {
+        "exact": 48,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 391.250275,
+        "maxStates": 4781
+      },
+      "5:1": {
+        "exact": 47,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 372.13858,
+        "maxStates": 4781
+      },
+      "5:0": {
+        "exact": 42,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 257.127907,
+        "maxStates": 2988
+      },
+      "6:0": {
+        "exact": 40,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 848.041571,
+        "maxStates": 11146
+      }
+    },
+    "gate": {
+      "7:2": {
+        "exact": 48,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 3833.046131,
+        "maxStates": 45524
+      },
+      "7:1": {
+        "exact": 48,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 3688.694549,
+        "maxStates": 45524
+      },
+      "7:0": {
+        "exact": 41,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 2632.160823,
+        "maxStates": 35551
+      },
+      "6:2": {
+        "exact": 48,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 1247.234277,
+        "maxStates": 15559
+      },
+      "6:1": {
+        "exact": 48,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 1143.1148449999998,
+        "maxStates": 15559
+      },
+      "5:2": {
+        "exact": 48,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 391.250275,
+        "maxStates": 4781
+      },
+      "5:1": {
+        "exact": 47,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 372.13858,
+        "maxStates": 4781
+      },
+      "5:0": {
+        "exact": 43,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 257.127907,
+        "maxStates": 2988
+      },
+      "6:0": {
+        "exact": 40,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 848.041571,
+        "maxStates": 11146
+      }
+    }
+  },
+  "triggeredGames": 9,
+  "comparisons": {
+    "gate_vs_tail7": {
+      "mean": 0.020833333333333332,
+      "min": 0,
+      "max": 1,
+      "approx95": [
+        -0.020000000000000014,
+        0.061666666666666675
+      ],
+      "wins": 1,
+      "ties": 47,
+      "losses": 0
+    },
+    "gate_vs_v1": {
+      "mean": 0.9583333333333334,
+      "min": -4,
+      "max": 6,
+      "approx95": [
+        0.3719621654097187,
+        1.544704501256948
+      ],
+      "wins": 22,
+      "ties": 22,
+      "losses": 4
+    },
+    "tail7_vs_v1": {
+      "mean": 0.9375,
+      "min": -4,
+      "max": 6,
+      "approx95": [
+        0.34982951017604336,
+        1.5251704898239566
+      ],
+      "wins": 21,
+      "ties": 23,
+      "losses": 4
+    },
+    "triggered_only": {
+      "mean": 0.1111111111111111,
+      "min": 0,
+      "max": 1,
+      "approx95": [
+        -0.10666666666666672,
+        0.3288888888888889
+      ],
+      "wins": 1,
+      "ties": 8,
+      "losses": 0
+    }
+  },
+  "elapsedMs": 200546
+}
