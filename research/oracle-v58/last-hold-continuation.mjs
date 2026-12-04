@@ -8,7 +8,7 @@ import { nativeProbe } from './native-tail-probe.mjs';
 import { actionId } from './rollout-screen.mjs';
 import { diceFromKey } from './whole-turn-plan.mjs';
 
-export function exactHeldContinuations(position,id,scoreValues,guide=recommend) {
+export function enumerateLastRoll(position,id,visit) {
   assert.equal(position.rollsRemaining,1);
   assert.match(id,/^hold:[0-4]{6}$/);
   const held=diceFromKey(id.slice(5));
@@ -26,14 +26,24 @@ export function exactHeldContinuations(position,id,scoreValues,guide=recommend) 
     return x;
   });
   const count=available.length, complete=slots.slice();
-  let forced=0n, optimal=0n, outcomes=0, lowerScoreChoices=0;
+  let outcomes=0;
   function enumerate(i){
     if(i<5){
       if(slots[i]!==null)enumerate(i+1);
       else for(let d=1;d<=6;d++){complete[i]=d;enumerate(i+1);}
       return;
     }
-    const p={...position,currentDice:complete.slice(),rollsRemaining:0};
+    visit({...position,currentDice:complete.slice(),rollsRemaining:0});
+    outcomes++;
+  }
+  enumerate(0);
+  assert.equal(outcomes,6**count);
+  return {outcomes,weight:6**(5-count)};
+}
+
+export function exactHeldContinuations(position,id,scoreValues,guide=recommend) {
+  let forced=0n, optimal=0n, lowerScoreChoices=0;
+  const {outcomes,weight}=enumerateLastRoll(position,id,p=>{
     const action=guide(p).actions[0];
     assert.equal(action.type,'SCORE_NOW');
     assert(p.scorecard[action.category]?.includes(null));
@@ -43,12 +53,10 @@ export function exactHeldContinuations(position,id,scoreValues,guide=recommend) 
       scoreValues['score:'+cat+':'+(calculateScore(cat,p.currentDice)??0)]);
     assert(all.length&&all.every(x=>typeof x==='bigint')&&typeof chosen==='bigint'&&all.includes(chosen));
     const best=all.reduce((a,b)=>a>b?a:b);
-    forced+=chosen;optimal+=best;outcomes++;
+    forced+=chosen;optimal+=best;
     if(chosen<best)lowerScoreChoices++;
-  }
-  enumerate(0);
-  assert.equal(outcomes,6**count);
-  const scale=BigInt(6**(5-count));
+  });
+  const scale=BigInt(weight);
   return {forced:forced*scale,optimal:optimal*scale,outcomes,lowerScoreChoices};
 }
 

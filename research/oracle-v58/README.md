@@ -1645,3 +1645,46 @@ category/score successors; distinguish any estimated improvement from
 the exact labels above. `node research/oracle-v58/last-hold-conditional-checks.mjs
 --frozen` checks seed reconstruction, outcome accounting, and the
 unconditional rational mean.
+
+### Earlier last rerolls: integrate the immediate scoring transition
+
+`node research/oracle-v58/earlier-last-hold.mjs` takes the first
+12 eligible V1 last-reroll roots at 22 turns remaining and 12 at
+16 turns, on distinct new seed ranges. It proposes the same strict
+two-turn-feasible hold override without changing V1's reroll-or-score
+choice. For each changed hold, all ordered immediate dice outcomes are
+enumerated under the real V1 final scoring decision. Identical
+category/score successors are grouped with integer probability mass
+out of 7776. Shared mass cancels exactly because both sides use the
+same scorecard continuation.
+
+Starting next turn, the weighted differences are estimated over 256
+independent paired future dice streams per changed root, using the
+parity-tested fast V1 implementation for all subsequent actions.
+This integrates out the current final-roll noise, not the rest of the
+game. Root intervals use three standard errors and are described as
+positive/negative only past ±0.10 BP; the heuristic is not an exact
+test or a guarantee across comparisons. The sample is conditional on
+V1 last reroll and is not an estimate of lift per full game.
+
+| Phase | Eligible / changed | Estimated BP for the changed hold | Approximate three-SE interval |
+| --- | ---: | ---: | --- |
+| Early (22 turns) | 12 / 1 | −0.157 | −0.261 to −0.053 |
+| Middle (16 turns) | 12 / 1 | −0.434 | −0.639 to −0.229 |
+
+The early hold did not clear the prespecified negative threshold of
+−0.10 across the full interval; the middle hold did. Averaging the
+changed hold and 11 exact no-change values per phase gives −0.013
+and −0.036 BP per *eligible root* in these two samples. The feasible
+margin was positive for both overrides (+0.005 and +0.086), so neither
+margin is evidence of a true gain under V1's future play. Do not extend
+the late-game gate to these phases.
+
+Next: expose category/score continuation values of the two-turn feasible
+model and quantify whether those two reversals stem mainly from a
+different final scoring choice or different valuations of the resulting
+scorecards. Keep the two archived holds fixed; independently confirm any
+new candidate before changing a research policy. No app change.
+
+`node research/oracle-v58/earlier-last-hold-checks.mjs --frozen` checks
+successor mass cancellation, sampling and paired suffix accounting.
