@@ -1,0 +1,3499 @@
+{
+  "boundary": [
+    {
+      "seed": 604000,
+      "remaining": 8,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            8,
+            8
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "sixes": [
+            12,
+            12,
+            null,
+            null
+          ],
+          "straight": [
+            15,
+            20,
+            20,
+            20
+          ],
+          "fullHouse": [
+            22,
+            16,
+            26,
+            15
+          ],
+          "choice": [
+            25,
+            29,
+            null,
+            null
+          ],
+          "balut": [
+            25,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          4,
+          4,
+          2,
+          6
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 8
+      },
+      "baseline": "hold:000001",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 604001,
+      "remaining": 8,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            4,
+            8
+          ],
+          "fives": [
+            15,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            18,
+            12,
+            null,
+            24
+          ],
+          "straight": [
+            20,
+            20,
+            20,
+            20
+          ],
+          "fullHouse": [
+            22,
+            19,
+            7,
+            null
+          ],
+          "choice": [
+            27,
+            24,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            50,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          5,
+          6,
+          2,
+          6
+        ],
+        "rollsRemaining": 1,
+        "turnsRemaining": 8
+      },
+      "baseline": "hold:000003",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 604002,
+      "remaining": 8,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            8,
+            16
+          ],
+          "fives": [
+            15,
+            15,
+            10,
+            null
+          ],
+          "sixes": [
+            18,
+            12,
+            24,
+            24
+          ],
+          "straight": [
+            0,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            21,
+            18,
+            27,
+            21
+          ],
+          "choice": [
+            27,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            50,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          2,
+          5,
+          5,
+          5
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 8
+      },
+      "baseline": "score:fives:15",
+      "reason": "NEWLY_ELIGIBLE",
+      "original": null,
+      "scoreOnly": "score:choice:20",
+      "gate": {
+        "baseline": "score:fives:15",
+        "nominee": "score:choice:20",
+        "screenSeed": 16104096,
+        "confirmSeed": 16104352,
+        "extraSeed": 16104608,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "score:choice:20",
+              "mean": -0.5,
+              "min": -5,
+              "max": 2,
+              "approx95": [
+                -0.9572956973761175,
+                -0.04270430262388242
+              ]
+            }
+          ],
+          "leader": "score:choice:20",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "score:fives:15"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "score:fives:15"
+        },
+        "baseMs": 104,
+        "extraMs": 0,
+        "trajectories": 64
+      },
+      "exact": {
+        "direction": -1,
+        "optimal": false,
+        "gain": -0.7753665744614385
+      }
+    },
+    {
+      "seed": 604002,
+      "remaining": 9,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            8,
+            16
+          ],
+          "fives": [
+            15,
+            15,
+            10,
+            null
+          ],
+          "sixes": [
+            18,
+            12,
+            null,
+            24
+          ],
+          "straight": [
+            0,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            21,
+            18,
+            27,
+            21
+          ],
+          "choice": [
+            27,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            50,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          1,
+          6,
+          6,
+          6
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 9
+      },
+      "baseline": "hold:000004",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 604003,
+      "remaining": 8,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            12,
+            null
+          ],
+          "fives": [
+            15,
+            10,
+            10,
+            10
+          ],
+          "sixes": [
+            12,
+            18,
+            24,
+            24
+          ],
+          "straight": [
+            0,
+            0,
+            null,
+            null
+          ],
+          "fullHouse": [
+            22,
+            16,
+            20,
+            28
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            45,
+            40,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          4,
+          6,
+          3,
+          5
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 8
+      },
+      "baseline": "score:straight:20",
+      "reason": "NEWLY_ELIGIBLE",
+      "original": null,
+      "scoreOnly": "score:fours:4",
+      "gate": {
+        "baseline": "score:straight:20",
+        "nominee": "score:fours:4",
+        "screenSeed": 16108192,
+        "confirmSeed": 16108448,
+        "extraSeed": 16108704,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "score:fours:4",
+              "mean": -0.34375,
+              "min": -4,
+              "max": 4,
+              "approx95": [
+                -0.8834635123407842,
+                0.19596351234078424
+              ]
+            }
+          ],
+          "leader": "score:fours:4",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "score:straight:20"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "score:straight:20"
+        },
+        "baseMs": 99,
+        "extraMs": 0,
+        "trajectories": 64
+      },
+      "exact": {
+        "direction": -1,
+        "optimal": false,
+        "gain": -0.3687692389671723
+      }
+    },
+    {
+      "seed": 604003,
+      "remaining": 9,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            10,
+            10,
+            10
+          ],
+          "sixes": [
+            12,
+            18,
+            24,
+            24
+          ],
+          "straight": [
+            0,
+            0,
+            null,
+            null
+          ],
+          "fullHouse": [
+            22,
+            16,
+            20,
+            28
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            45,
+            40,
+            null
+          ]
+        },
+        "currentDice": [
+          4,
+          1,
+          2,
+          4,
+          4
+        ],
+        "rollsRemaining": 1,
+        "turnsRemaining": 9
+      },
+      "baseline": "hold:000300",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 604003,
+      "remaining": 10,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            10,
+            10,
+            10
+          ],
+          "sixes": [
+            12,
+            18,
+            24,
+            24
+          ],
+          "straight": [
+            0,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            22,
+            16,
+            20,
+            28
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            45,
+            40,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          6,
+          5,
+          2,
+          1
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 10
+      },
+      "baseline": "score:straight:0",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 604004,
+      "remaining": 8,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            null,
+            16
+          ],
+          "fives": [
+            15,
+            10,
+            10,
+            10
+          ],
+          "sixes": [
+            12,
+            18,
+            12,
+            18
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            26,
+            16,
+            23,
+            7
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            45,
+            30,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          3,
+          2,
+          6,
+          6
+        ],
+        "rollsRemaining": 1,
+        "turnsRemaining": 8
+      },
+      "baseline": "hold:011011",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 604004,
+      "remaining": 9,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            10,
+            10,
+            10
+          ],
+          "sixes": [
+            12,
+            18,
+            12,
+            18
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            26,
+            16,
+            23,
+            7
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            45,
+            30,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 9
+      },
+      "baseline": "score:fours:16",
+      "reason": "NEWLY_ELIGIBLE",
+      "original": null,
+      "scoreOnly": "score:choice:17",
+      "gate": {
+        "baseline": "score:fours:16",
+        "nominee": "score:choice:17",
+        "screenSeed": 16116384,
+        "confirmSeed": 16116640,
+        "extraSeed": 16116896,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "score:choice:17",
+              "mean": -0.28125,
+              "min": -6,
+              "max": 4,
+              "approx95": [
+                -0.9974873331087327,
+                0.4349873331087327
+              ]
+            }
+          ],
+          "leader": "score:choice:17",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "score:fours:16"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "score:fours:16"
+        },
+        "baseMs": 114,
+        "extraMs": 0,
+        "trajectories": 64
+      },
+      "exact": {
+        "direction": -1,
+        "optimal": false,
+        "gain": -0.5042277652009896
+      }
+    },
+    {
+      "seed": 604005,
+      "remaining": 8,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            12,
+            4,
+            8
+          ],
+          "fives": [
+            15,
+            10,
+            10,
+            null
+          ],
+          "sixes": [
+            12,
+            12,
+            12,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            18,
+            18,
+            26,
+            20
+          ],
+          "choice": [
+            28,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          4,
+          2,
+          6,
+          5
+        ],
+        "rollsRemaining": 1,
+        "turnsRemaining": 8
+      },
+      "baseline": "score:straight:20",
+      "reason": "NEWLY_ELIGIBLE",
+      "original": null,
+      "scoreOnly": "score:fives:5",
+      "gate": {
+        "baseline": "score:straight:20",
+        "nominee": "score:fives:5",
+        "screenSeed": 16118432,
+        "confirmSeed": 16118688,
+        "extraSeed": 16118944,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "score:fives:5",
+              "mean": -1.40625,
+              "min": -6,
+              "max": 2,
+              "approx95": [
+                -2.147072035516258,
+                -0.6654279644837422
+              ]
+            }
+          ],
+          "leader": "score:fives:5",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "score:straight:20"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "score:straight:20"
+        },
+        "baseMs": 90,
+        "extraMs": 0,
+        "trajectories": 64
+      },
+      "exact": {
+        "direction": -1,
+        "optimal": false,
+        "gain": -1.4513212691061246
+      }
+    },
+    {
+      "seed": 604005,
+      "remaining": 9,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            12,
+            4,
+            8
+          ],
+          "fives": [
+            15,
+            10,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            12,
+            12,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            18,
+            18,
+            26,
+            20
+          ],
+          "choice": [
+            28,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          1,
+          3,
+          5,
+          3,
+          2
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 9
+      },
+      "baseline": "hold:000010",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 604006,
+      "remaining": 8,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            12,
+            12,
+            12
+          ],
+          "fives": [
+            15,
+            15,
+            10,
+            10
+          ],
+          "sixes": [
+            6,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            0,
+            0,
+            null,
+            20
+          ],
+          "fullHouse": [
+            13,
+            21,
+            19,
+            7
+          ],
+          "choice": [
+            27,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            30,
+            null
+          ]
+        },
+        "currentDice": [
+          4,
+          2,
+          2,
+          5,
+          1
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 8
+      },
+      "baseline": "hold:000000",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 604006,
+      "remaining": 9,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            12,
+            12,
+            12
+          ],
+          "fives": [
+            15,
+            15,
+            10,
+            10
+          ],
+          "sixes": [
+            6,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            0,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            13,
+            21,
+            19,
+            7
+          ],
+          "choice": [
+            27,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            30,
+            null
+          ]
+        },
+        "currentDice": [
+          1,
+          3,
+          3,
+          4,
+          3
+        ],
+        "rollsRemaining": 1,
+        "turnsRemaining": 9
+      },
+      "baseline": "hold:003000",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 604007,
+      "remaining": 8,
+      "position": {
+        "scorecard": {
+          "fours": [
+            0,
+            12,
+            8,
+            null
+          ],
+          "fives": [
+            10,
+            10,
+            10,
+            20
+          ],
+          "sixes": [
+            18,
+            18,
+            24,
+            24
+          ],
+          "straight": [
+            15,
+            15,
+            20,
+            20
+          ],
+          "fullHouse": [
+            16,
+            27,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          2,
+          4,
+          6,
+          4
+        ],
+        "rollsRemaining": 1,
+        "turnsRemaining": 8
+      },
+      "baseline": "hold:000200",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 604007,
+      "remaining": 9,
+      "position": {
+        "scorecard": {
+          "fours": [
+            0,
+            12,
+            8,
+            null
+          ],
+          "fives": [
+            10,
+            10,
+            10,
+            20
+          ],
+          "sixes": [
+            18,
+            18,
+            24,
+            24
+          ],
+          "straight": [
+            15,
+            null,
+            20,
+            20
+          ],
+          "fullHouse": [
+            16,
+            27,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          2,
+          4,
+          1,
+          3
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 9
+      },
+      "baseline": "score:straight:15",
+      "reason": "ALREADY_ELIGIBLE",
+      "original": "score:fours:4",
+      "scoreOnly": "score:fours:4",
+      "gate": {
+        "baseline": "score:straight:15",
+        "nominee": "score:fours:4",
+        "screenSeed": 16128672,
+        "confirmSeed": 16128928,
+        "extraSeed": 16129184,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "score:fours:4",
+              "mean": -1.84375,
+              "min": -11,
+              "max": 3,
+              "approx95": [
+                -2.7961317501316745,
+                -0.8913682498683256
+              ]
+            }
+          ],
+          "leader": "score:fours:4",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "score:straight:15"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "score:straight:15"
+        },
+        "baseMs": 202,
+        "extraMs": 0,
+        "trajectories": 64
+      },
+      "exact": {
+        "direction": -1,
+        "optimal": false,
+        "gain": -1.7609533067705656
+      }
+    }
+  ],
+  "midgame": [
+    {
+      "seed": 616000,
+      "remaining": 19,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            4,
+            12
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            18,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            20,
+            9,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          4,
+          2,
+          2,
+          5,
+          6
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 19
+      },
+      "baseline": "score:balut:0",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616000,
+      "remaining": 17,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            4,
+            12
+          ],
+          "fives": [
+            10,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            18,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            20,
+            9,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          2,
+          6,
+          3,
+          3
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 17
+      },
+      "baseline": "hold:002002",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616000,
+      "remaining": 14,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            4,
+            12
+          ],
+          "fives": [
+            10,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            18,
+            12,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            20,
+            9,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          2,
+          3,
+          2,
+          2
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 14
+      },
+      "baseline": "hold:030000",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616000,
+      "remaining": 11,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            4,
+            12
+          ],
+          "fives": [
+            10,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            18,
+            12,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            20,
+            20
+          ],
+          "fullHouse": [
+            20,
+            9,
+            14,
+            27
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          2,
+          2,
+          3,
+          5
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 11
+      },
+      "baseline": "hold:011011",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616001,
+      "remaining": 19,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            null,
+            null,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            27,
+            13,
+            17,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          1,
+          6,
+          5,
+          3
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 19
+      },
+      "baseline": "hold:000020",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616001,
+      "remaining": 17,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            8,
+            null
+          ],
+          "fives": [
+            15,
+            10,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            null,
+            null,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            27,
+            13,
+            17,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          1,
+          6,
+          5,
+          3,
+          6
+        ],
+        "rollsRemaining": 1,
+        "turnsRemaining": 17
+      },
+      "baseline": "hold:000002",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616001,
+      "remaining": 14,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            8,
+            8
+          ],
+          "fives": [
+            15,
+            10,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            12,
+            null,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            27,
+            13,
+            17,
+            null
+          ],
+          "choice": [
+            27,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          4,
+          6,
+          3,
+          6
+        ],
+        "rollsRemaining": 1,
+        "turnsRemaining": 14
+      },
+      "baseline": "hold:000002",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616001,
+      "remaining": 11,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            8,
+            8
+          ],
+          "fives": [
+            15,
+            10,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            12,
+            12,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            27,
+            13,
+            17,
+            null
+          ],
+          "choice": [
+            27,
+            27,
+            27,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          6,
+          2,
+          6,
+          1
+        ],
+        "rollsRemaining": 1,
+        "turnsRemaining": 11
+      },
+      "baseline": "hold:000003",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616002,
+      "remaining": 19,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            15,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            12,
+            12,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            24,
+            27,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          2,
+          1,
+          5,
+          2
+        ],
+        "rollsRemaining": 1,
+        "turnsRemaining": 19
+      },
+      "baseline": "hold:000010",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616002,
+      "remaining": 17,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            15,
+            10,
+            null
+          ],
+          "sixes": [
+            12,
+            12,
+            12,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            24,
+            27,
+            24,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          4,
+          5,
+          4,
+          4,
+          5
+        ],
+        "rollsRemaining": 1,
+        "turnsRemaining": 17
+      },
+      "baseline": "score:fullHouse:22",
+      "reason": "NEWLY_ELIGIBLE",
+      "original": null,
+      "scoreOnly": "score:fours:12",
+      "gate": {
+        "baseline": "score:fullHouse:22",
+        "nominee": "score:fours:12",
+        "screenSeed": 16218432,
+        "confirmSeed": 16218688,
+        "extraSeed": 16218944,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "score:fours:12",
+              "mean": -0.3125,
+              "min": -5,
+              "max": 3,
+              "approx95": [
+                -0.7734857513017358,
+                0.1484857513017358
+              ]
+            }
+          ],
+          "leader": "score:fours:12",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "score:fullHouse:22"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "score:fullHouse:22"
+        },
+        "baseMs": 252,
+        "extraMs": 0,
+        "trajectories": 64
+      },
+      "replay": {
+        "n": 512,
+        "seed": 16809216,
+        "mean": -0.484375,
+        "min": -7,
+        "max": 5,
+        "approx95": [
+          -0.6368754386081723,
+          -0.3318745613918277
+        ],
+        "familyInterval": [
+          -0.717794038685978,
+          -0.250955961314022
+        ],
+        "verdict": "NEGATIVE",
+        "wins": 61,
+        "ties": 316,
+        "losses": 135
+      }
+    },
+    {
+      "seed": 616002,
+      "remaining": 14,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            15,
+            10,
+            null
+          ],
+          "sixes": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            24,
+            27,
+            24,
+            22
+          ],
+          "choice": [
+            27,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          3,
+          3,
+          1,
+          3
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 14
+      },
+      "baseline": "score:straight:0",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616002,
+      "remaining": 11,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            8,
+            null
+          ],
+          "fives": [
+            15,
+            15,
+            10,
+            20
+          ],
+          "sixes": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "straight": [
+            0,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            24,
+            27,
+            24,
+            22
+          ],
+          "choice": [
+            27,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          6,
+          3,
+          3,
+          3
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 11
+      },
+      "baseline": "score:straight:0",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616003,
+      "remaining": 19,
+      "position": {
+        "scorecard": {
+          "fours": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            10,
+            10,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            12,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            15,
+            20,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            40,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          4,
+          6,
+          6,
+          4
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 19
+      },
+      "baseline": "score:sixes:12",
+      "reason": "ALREADY_ELIGIBLE",
+      "original": "score:fours:8",
+      "scoreOnly": "score:fours:8",
+      "gate": {
+        "baseline": "score:sixes:12",
+        "nominee": "score:fours:8",
+        "screenSeed": 16224576,
+        "confirmSeed": 16224832,
+        "extraSeed": 16225088,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "score:fours:8",
+              "mean": 0.03125,
+              "min": -3,
+              "max": 6,
+              "approx95": [
+                -0.636002393063065,
+                0.698502393063065
+              ]
+            }
+          ],
+          "leader": "score:fours:8",
+          "trajectories": 128,
+          "confirmed": {
+            "n": 32,
+            "mean": 0.09375,
+            "min": -5,
+            "max": 7,
+            "approx95": [
+              -0.7966374824769342,
+              0.9841374824769342
+            ]
+          },
+          "chosen": "score:sixes:12"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "score:sixes:12"
+        },
+        "baseMs": 740,
+        "extraMs": 0,
+        "trajectories": 128
+      }
+    },
+    {
+      "seed": 616003,
+      "remaining": 17,
+      "position": {
+        "scorecard": {
+          "fours": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            10,
+            10,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            12,
+            12,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            15,
+            20,
+            19,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            40,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          2,
+          2,
+          5,
+          3
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 17
+      },
+      "baseline": "hold:011010",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616003,
+      "remaining": 14,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            10,
+            10,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            12,
+            12,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            20,
+            20
+          ],
+          "fullHouse": [
+            15,
+            20,
+            19,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            40,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          1,
+          1,
+          2,
+          1,
+          6
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 14
+      },
+      "baseline": "hold:010000",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616003,
+      "remaining": 11,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            10,
+            10,
+            5,
+            10
+          ],
+          "sixes": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "straight": [
+            null,
+            null,
+            20,
+            20
+          ],
+          "fullHouse": [
+            15,
+            20,
+            19,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            40,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          1,
+          4,
+          4,
+          5
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 11
+      },
+      "baseline": "hold:110110",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616004,
+      "remaining": 19,
+      "position": {
+        "scorecard": {
+          "fours": [
+            null,
+            null,
+            null,
+            16
+          ],
+          "fives": [
+            15,
+            10,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            20,
+            22,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          4,
+          5,
+          2,
+          1,
+          6
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 19
+      },
+      "baseline": "hold:000100",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616004,
+      "remaining": 17,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            null,
+            null,
+            16
+          ],
+          "fives": [
+            15,
+            10,
+            10,
+            null
+          ],
+          "sixes": [
+            12,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            20,
+            22,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          2,
+          3,
+          1,
+          6
+        ],
+        "rollsRemaining": 1,
+        "turnsRemaining": 17
+      },
+      "baseline": "hold:000002",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616004,
+      "remaining": 14,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            null,
+            16
+          ],
+          "fives": [
+            15,
+            10,
+            10,
+            15
+          ],
+          "sixes": [
+            12,
+            12,
+            null,
+            null
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            20,
+            22,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          3,
+          5,
+          2,
+          6
+        ],
+        "rollsRemaining": 1,
+        "turnsRemaining": 14
+      },
+      "baseline": "hold:011011",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616004,
+      "remaining": 11,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            null,
+            16
+          ],
+          "fives": [
+            15,
+            10,
+            10,
+            15
+          ],
+          "sixes": [
+            12,
+            12,
+            null,
+            null
+          ],
+          "straight": [
+            15,
+            15,
+            null,
+            20
+          ],
+          "fullHouse": [
+            20,
+            22,
+            18,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          1,
+          4,
+          5,
+          3,
+          5
+        ],
+        "rollsRemaining": 1,
+        "turnsRemaining": 11
+      },
+      "baseline": "hold:101110",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616005,
+      "remaining": 19,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            null,
+            null,
+            16
+          ],
+          "fives": [
+            10,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            18,
+            18,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            27,
+            22,
+            17,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          4,
+          2,
+          3,
+          5
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 19
+      },
+      "baseline": "score:straight:20",
+      "reason": "NEWLY_ELIGIBLE",
+      "original": null,
+      "scoreOnly": "score:fives:5",
+      "gate": {
+        "baseline": "score:straight:20",
+        "nominee": "score:fives:5",
+        "screenSeed": 16240960,
+        "confirmSeed": 16241216,
+        "extraSeed": 16241472,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "score:fives:5",
+              "mean": -1.59375,
+              "min": -6,
+              "max": 5,
+              "approx95": [
+                -2.557248931775359,
+                -0.6302510682246409
+              ]
+            }
+          ],
+          "leader": "score:fives:5",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "score:straight:20"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "score:straight:20"
+        },
+        "baseMs": 318,
+        "extraMs": 0,
+        "trajectories": 64
+      },
+      "replay": {
+        "n": 512,
+        "seed": 16820480,
+        "mean": -1.548828125,
+        "min": -9,
+        "max": 8,
+        "approx95": [
+          -1.821208494840581,
+          -1.276447755159419
+        ],
+        "familyInterval": [
+          -1.965736854347828,
+          -1.131919395652172
+        ],
+        "verdict": "NEGATIVE",
+        "wins": 120,
+        "ties": 84,
+        "losses": 308
+      }
+    },
+    {
+      "seed": 616005,
+      "remaining": 17,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            null,
+            null,
+            16
+          ],
+          "fives": [
+            10,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            18,
+            18,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            27,
+            22,
+            17,
+            null
+          ],
+          "choice": [
+            26,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          3,
+          6,
+          5,
+          2
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 17
+      },
+      "baseline": "score:fives:10",
+      "reason": "NEWLY_ELIGIBLE",
+      "original": null,
+      "scoreOnly": "score:sixes:6",
+      "gate": {
+        "baseline": "score:fives:10",
+        "nominee": "score:sixes:6",
+        "screenSeed": 16243008,
+        "confirmSeed": 16243264,
+        "extraSeed": 16243520,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "score:sixes:6",
+              "mean": -0.1875,
+              "min": -6,
+              "max": 5,
+              "approx95": [
+                -1.010432281735612,
+                0.635432281735612
+              ]
+            }
+          ],
+          "leader": "score:sixes:6",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "score:fives:10"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "score:fives:10"
+        },
+        "baseMs": 287,
+        "extraMs": 0,
+        "trajectories": 64
+      },
+      "replay": {
+        "n": 512,
+        "seed": 16821504,
+        "mean": -0.30078125,
+        "min": -10,
+        "max": 7,
+        "approx95": [
+          -0.5038948701040392,
+          -0.09766762989596076
+        ],
+        "familyInterval": [
+          -0.6116694440367947,
+          0.01010694403679474
+        ],
+        "verdict": "UNRESOLVED",
+        "wins": 112,
+        "ties": 229,
+        "losses": 171
+      }
+    },
+    {
+      "seed": 616005,
+      "remaining": 14,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            null,
+            null,
+            16
+          ],
+          "fives": [
+            10,
+            10,
+            20,
+            20
+          ],
+          "sixes": [
+            12,
+            18,
+            18,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            27,
+            22,
+            17,
+            null
+          ],
+          "choice": [
+            26,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          5,
+          6,
+          6,
+          3
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 14
+      },
+      "baseline": "score:choice:25",
+      "reason": "ALREADY_ELIGIBLE",
+      "original": "score:sixes:12",
+      "scoreOnly": "score:sixes:12",
+      "gate": {
+        "baseline": "score:choice:25",
+        "nominee": "score:sixes:12",
+        "screenSeed": 16245056,
+        "confirmSeed": 16245312,
+        "extraSeed": 16245568,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "score:sixes:12",
+              "mean": -0.65625,
+              "min": -4,
+              "max": 3,
+              "approx95": [
+                -1.2374226448699743,
+                -0.07507735513002567
+              ]
+            }
+          ],
+          "leader": "score:sixes:12",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "score:choice:25"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "score:choice:25"
+        },
+        "baseMs": 217,
+        "extraMs": 0,
+        "trajectories": 64
+      }
+    },
+    {
+      "seed": 616005,
+      "remaining": 11,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            null,
+            16
+          ],
+          "fives": [
+            10,
+            10,
+            20,
+            20
+          ],
+          "sixes": [
+            12,
+            18,
+            18,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            20,
+            20
+          ],
+          "fullHouse": [
+            27,
+            22,
+            17,
+            null
+          ],
+          "choice": [
+            26,
+            25,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          5,
+          6,
+          6,
+          6
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 11
+      },
+      "baseline": "score:choice:29",
+      "reason": "ALREADY_ELIGIBLE",
+      "original": "score:sixes:24",
+      "scoreOnly": "score:sixes:24",
+      "gate": {
+        "baseline": "score:choice:29",
+        "nominee": "score:sixes:24",
+        "screenSeed": 16247104,
+        "confirmSeed": 16247360,
+        "extraSeed": 16247616,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "score:sixes:24",
+              "mean": -0.75,
+              "min": -6,
+              "max": 2,
+              "approx95": [
+                -1.3135171806637538,
+                -0.18648281933624622
+              ]
+            }
+          ],
+          "leader": "score:sixes:24",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "score:choice:29"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "score:choice:29"
+        },
+        "baseMs": 154,
+        "extraMs": 0,
+        "trajectories": 64
+      }
+    },
+    {
+      "seed": 616006,
+      "remaining": 19,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            12,
+            null,
+            16
+          ],
+          "fives": [
+            10,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            22,
+            23,
+            20,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          4,
+          4,
+          4,
+          4
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 19
+      },
+      "baseline": "score:fours:16",
+      "reason": "NEWLY_ELIGIBLE",
+      "original": null,
+      "scoreOnly": "score:choice:19",
+      "gate": {
+        "baseline": "score:fours:16",
+        "nominee": "score:choice:19",
+        "screenSeed": 16249152,
+        "confirmSeed": 16249408,
+        "extraSeed": 16249664,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "score:choice:19",
+              "mean": -0.5625,
+              "min": -6,
+              "max": 5,
+              "approx95": [
+                -1.4597250005505327,
+                0.33472500055053267
+              ]
+            }
+          ],
+          "leader": "score:choice:19",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "score:fours:16"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "score:fours:16"
+        },
+        "baseMs": 316,
+        "extraMs": 0,
+        "trajectories": 64
+      },
+      "replay": {
+        "n": 512,
+        "seed": 16824576,
+        "mean": -1.06640625,
+        "min": -12,
+        "max": 6,
+        "approx95": [
+          -1.2802967019642235,
+          -0.8525157980357766
+        ],
+        "familyInterval": [
+          -1.393789594843199,
+          -0.7390229051568009
+        ],
+        "verdict": "NEGATIVE",
+        "wins": 105,
+        "ties": 114,
+        "losses": 293
+      }
+    },
+    {
+      "seed": 616006,
+      "remaining": 17,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            12,
+            16,
+            16
+          ],
+          "fives": [
+            10,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            18,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            22,
+            23,
+            20,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          3,
+          2,
+          1,
+          2
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 17
+      },
+      "baseline": "hold:000000",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616006,
+      "remaining": 14,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            12,
+            16,
+            16
+          ],
+          "fives": [
+            10,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            18,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            22,
+            23,
+            20,
+            16
+          ],
+          "choice": [
+            28,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          4,
+          4,
+          1,
+          5,
+          2
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 14
+      },
+      "baseline": "hold:000010",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616006,
+      "remaining": 11,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            12,
+            16,
+            16
+          ],
+          "fives": [
+            10,
+            15,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            18,
+            18,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            22,
+            23,
+            20,
+            16
+          ],
+          "choice": [
+            28,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          4,
+          4,
+          5,
+          4
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 11
+      },
+      "baseline": "hold:000300",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616007,
+      "remaining": 19,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            8,
+            null
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            18,
+            18,
+            24,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            21,
+            9,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          3,
+          4,
+          3,
+          1
+        ],
+        "rollsRemaining": 2,
+        "turnsRemaining": 19
+      },
+      "baseline": "hold:000100",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616007,
+      "remaining": 17,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            8,
+            4
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            18,
+            18,
+            24,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            21,
+            9,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          5,
+          3,
+          2,
+          5
+        ],
+        "rollsRemaining": 1,
+        "turnsRemaining": 17
+      },
+      "baseline": "hold:000030",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616007,
+      "remaining": 14,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            8,
+            4
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            18,
+            18,
+            24,
+            24
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            21,
+            9,
+            21,
+            null
+          ],
+          "choice": [
+            25,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          4,
+          5,
+          3,
+          4
+        ],
+        "rollsRemaining": 1,
+        "turnsRemaining": 14
+      },
+      "baseline": "hold:011110",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    },
+    {
+      "seed": 616007,
+      "remaining": 11,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            8,
+            4
+          ],
+          "fives": [
+            10,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            18,
+            18,
+            24,
+            24
+          ],
+          "straight": [
+            15,
+            15,
+            null,
+            null
+          ],
+          "fullHouse": [
+            21,
+            9,
+            21,
+            null
+          ],
+          "choice": [
+            25,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          1,
+          5,
+          4,
+          2
+        ],
+        "rollsRemaining": 1,
+        "turnsRemaining": 11
+      },
+      "baseline": "hold:110110",
+      "reason": "BASELINE_NOT_POSITIVE_SCORE",
+      "original": null,
+      "scoreOnly": null
+    }
+  ],
+  "summary": {
+    "boundary": {
+      "roots": 15,
+      "oldCoverage": 1,
+      "newCoverage": 5,
+      "gateOverrides": 0,
+      "newlyEligibleOverrides": 0,
+      "exactGainsNominated": 0,
+      "exactLossesNominated": 5,
+      "newlyPositive": 0,
+      "newlyNegative": 0,
+      "newlyUnresolved": 0
+    },
+    "midgame": {
+      "roots": 32,
+      "oldCoverage": 3,
+      "newCoverage": 7,
+      "gateOverrides": 0,
+      "newlyEligibleOverrides": 0,
+      "exactGainsNominated": 0,
+      "exactLossesNominated": 0,
+      "newlyPositive": 0,
+      "newlyNegative": 3,
+      "newlyUnresolved": 1
+    }
+  }
+}

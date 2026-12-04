@@ -1257,3 +1257,45 @@ scoring alternative when studying a scoring-only intervention,
 instead of skipping a scoring question whenever a reroll or scratch
 ranks first overall. Compare nomination quality and coverage on
 fresh states; do not broaden the acceptance gate or change the app.
+
+## Score-only nomination coverage
+
+`node research/oracle-v58/scoring-nomination-study.mjs` compares the
+original rule (drop the scoring question if the leading overall
+alternative is a reroll or scratch) with selecting the highest-ranked
+positive scoring alternative. Both require V1 itself to score a
+positive amount, and do not propose the same category action. A
+previously eligible position keeps exactly the same nominee. Rank
+comes from the two-turn feasible policy, not from later simulations.
+
+The benchmark freezes 32 fresh midgame positions, one predetermined
+observed stage per checkpoint at 19, 17, 14 and 11 turns left on eight
+traces, and uses the existing 15 exact boundary fixtures for a weaker
+transfer check. It applies the same one-nominee gate with the same
+selective extra confirmation. All newly eligible midgame nominees are
+also replayed on separate 512-pair V1-continuation streams, whether
+their gate accepts them or not. Those are conditional estimates under
+V1, not whole-game gains or exact midgame values.
+
+| Position set | Old coverage | Score-only coverage | Newly screened with evidence of a gain |
+| --- | ---: | ---: | ---: |
+| 15 exact boundary fixtures | 1 | 5 | 0 |
+| 32 independent midgame roots | 3 | 7 | 0 |
+
+All five nominees on the boundary were mathematically worse than V1
+by −0.369 to −1.761 expected Big Points, including the four added
+nominees. In the midgame, the four added nominees averaged −0.484,
+−1.549, −0.301 and −1.066 on their separate paired V1-continuation
+replays. Three met the wider negative criterion; one was unresolved.
+The gate accepted no move and escalated none. Broader coverage here
+mostly surfaced worse moves, so do not adopt the broader scoring
+nomination or relax the gate. Scratch and reroll choices are
+deliberately outside this study.
+
+`node research/oracle-v58/scoring-nomination-checks.mjs --frozen` checks
+coverage, nominee invariance and replay counts. Next: move beyond the
+scoring-only candidate family. Build a separate scratch diagnostic
+that compares V1's category choice with legal scratches, verifies
+ranking against exact late labels, and measures conditional estimates
+on independent earlier roots before considering another game policy.
+No app change.
