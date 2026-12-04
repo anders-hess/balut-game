@@ -52,22 +52,28 @@ export function exactHeldContinuations(position,id,scoreValues,guide=recommend) 
   return {forced:forced*scale,optimal:optimal*scale,outcomes,lowerScoreChoices};
 }
 
+export function evaluateHeldPair(binary,position,gate,{stateCap=100000,timeoutMs=12000}={}){
+  const run=nativeProbe(binary,position,stateCap,timeoutMs,{maxTurns:10,withStopValues:true});
+  if(run.status!=='SOLVED_INTEGER')return {status:run.status};
+  const a=exactHeldContinuations(position,gate.baseline,run.stopValues);
+  const b=exactHeldContinuations(position,gate.nominee,run.stopValues);
+  assert.equal(a.optimal,run.actions[gate.baseline]);
+  assert.equal(b.optimal,run.actions[gate.nominee]);
+  const d=run.denominator,bp=n=>Number(n)/Number(d);
+  const optimal=b.optimal-a.optimal, forced=b.forced-a.forced;
+  const summary=x=>({outcomes:x.outcomes,suboptimalScores:x.lowerScoreChoices,scoringCostBP:bp(x.optimal-x.forced)});
+  return {status:run.status,baseline:gate.baseline,nominee:gate.nominee,stopValueCount:Object.keys(run.stopValues).length,
+    exact:{optimalGainBP:bp(optimal),v1ScoringGainBP:bp(forced),gainNumerator:String(forced),denominator:String(d)},
+    baselineOutcomes:summary(a),nomineeOutcomes:summary(b)};
+}
+
 function study(binary){
   const archive=JSON.parse(readFileSync(new URL('./last-hold-holdout-results.json',import.meta.url)));
   return archive.rows.filter(r=>r.gate.wouldSwitch).map(({seed,position,gate,exact:prior})=>{
-    const run=nativeProbe(binary,position,100000,12000,{maxTurns:10,withStopValues:true});
-    assert.equal(run.status,'SOLVED_INTEGER');
-    const a=exactHeldContinuations(position,gate.baseline,run.stopValues);
-    const b=exactHeldContinuations(position,gate.nominee,run.stopValues);
-    assert.equal(a.optimal,run.actions[gate.baseline]);
-    assert.equal(b.optimal,run.actions[gate.nominee]);
-    const d=run.denominator,bp=n=>Number(n)/Number(d);
-    const optimal=b.optimal-a.optimal, forced=b.forced-a.forced;
-    assert.equal(bp(optimal),prior.gateGainBP);
-    const summary=x=>({outcomes:x.outcomes,suboptimalScores:x.lowerScoreChoices,scoringCostBP:bp(x.optimal-x.forced)});
-    return {seed,baseline:gate.baseline,nominee:gate.nominee,stopValueCount:Object.keys(run.stopValues).length,
-      exact:{optimalGainBP:bp(optimal),v1ScoringGainBP:bp(forced),gainNumerator:String(forced),denominator:String(d)},
-      baselineOutcomes:summary(a),nomineeOutcomes:summary(b)};
+    const {status,...result}=evaluateHeldPair(binary,position,gate);
+    assert.equal(status,'SOLVED_INTEGER');
+    assert.equal(result.exact.optimalGainBP,prior.gateGainBP);
+    return {seed,...result};
   });
 }
 if(process.argv[1]===fileURLToPath(import.meta.url)){

@@ -1601,3 +1601,47 @@ assuming the one realized win generalizes. No app change.
 
 `node research/oracle-v58/last-hold-paired-checks.mjs --frozen` checks
 first divergence, V1 score handoff, phase isolation and paired totals.
+
+### Last-hold whole-game holdout with post-gate dice integrated out
+
+`bash research/oracle-v58/run_last_hold_conditional.sh` reconstructs
+the identical V1 prefix on all nine switched seeds and checks that
+each gate decision matches the frozen benchmark. The other 39 seeds
+remain in the estimate. For each changed hold it integrates all ordered last-roll
+outcomes, using V1 scoring and the exact seven-turn continuation.
+It also verifies the alternative optimal scoring calculation against
+the native hold Q numerators. Inactive seeds have an exact zero
+increment because both policies take the same action. Capped
+switched roots would be reported as unlabeled, not imputed as zero.
+
+This is the expectation conditional on the sampled pre-gate rolls,
+not a new independent sample and not a proof over all future games.
+It removes the variance of the realized post-gate dice from the
+policy comparison, but leaves variation across pre-gate states. The
+target continuation is mathematically exact under the game objective;
+no claim is made about deployments or arbitrary solver fallback.
+
+All nine switches solved under the existing cap. With V1 scoring and
+the common exact tail, all nine gain in exact conditional expectation
+(range +0.00021 to +0.05789 BP). Including the 39 unchanged seeds, the
+post-roll-integrated estimate is **+0.00590 expected BP per game**
+(normal approximation +0.00149 to +0.01030 across sampled prefixes).
+The realized comparison on these same seeds was +0.02083. The
+positive conditional signal is modest and applies only to this
+frozen late-game rule and its continuation, not a population-wide
+guarantee.
+
+One root (680014) is instructive: the nominee loses −0.00933 BP if
+both holds use optimal scoring immediately, but gains +0.00021 BP
+when both use V1 scoring. This is why labels must match the
+continuation being judged. The other eight improve under either
+scorer. Keep the app unchanged.
+
+Next: apply the same fixed-scorer decomposition before the exact-tail
+boundary, starting with distinct early and midgame *last-reroll*
+samples. Integrate the immediate dice exactly and estimate the longer
+continuation under V1 with paired innovations by grouping identical
+category/score successors; distinguish any estimated improvement from
+the exact labels above. `node research/oracle-v58/last-hold-conditional-checks.mjs
+--frozen` checks seed reconstruction, outcome accounting, and the
+unconditional rational mean.
