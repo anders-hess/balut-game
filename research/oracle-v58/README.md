@@ -897,3 +897,47 @@ ties. That removes the first-roll/within-turn continuation mismatch
 without another native solve after each reroll. The later-turn
 continuation is still budgeted; only a new paired benchmark can show
 whether the strategy helps.
+
+## Exact plan for later rolls of a solved turn
+
+`ORACLE_WHOLE_TURN_PLAN` is a new opt-in research flag in the native
+integer solver. At a first-roll root that finishes within budget, it
+includes the exact co-optimal action sets for every possible five-die
+histogram with zero or one reroll left: 252 histograms per stage. It
+preserves the root's usual exact Q numerators. No plan is produced on a
+cap or timeout, or when starting after the first roll.
+
+With no rerolls, compare each legal score against the memoized stop
+optimum. With one reroll, scale each score by 7,776 and compare it and
+each legal hold against the existing one-roll Bellman optimum over
+the stop table. All comparisons are native integer comparisons on
+the same denominator and accrued offsets cancel within a stage.
+The serializer asserts that no additional memo states were generated.
+The JS research adapter validates completeness and legal moves, rejects
+a plan reused after changing the scorecard, and preserves V1 when it
+belongs to the exact optimum set. Otherwise it uses the same canonical
+action-id order as the earlier research adapter. Only dice already
+observed are used to look up a decision.
+
+`bash research/oracle-v58/run_whole_turn_checks.sh` verified:
+
+- 79 root action numerators match the ordinary compact solver, with
+  identical memo state counts across three fixtures.
+- All 504 later-stage action sets of a nonconstant fixture match
+  standalone compact solves. In an independent cross-check, all
+  numerators at 22 of those positions match JS BigInt.
+- All 504 later-stage entries of a flat payoff fixture retain every
+  legal tie and V1 is preserved. These entries are also the largest
+  observed plan in these fixtures (81,583 bytes).
+- One real scorecard with nine turns remaining produced a 12,123-byte
+  table from the same 95,971 memo states. A one-state cap yields no plan.
+- Four executed example turns use the plan through scoring, including
+  a turn that rerolls twice; each reached later action matches the
+  standalone optimum.
+
+The table only solves the within-turn inconsistency of the sparse
+extension. Later turns can still reach a budget cap or use V1, so a
+policy with this table is not automatically globally optimal or
+empirically better. Next: use the table in a paired full-game arm and
+compare with both the first-roll-only and final-seven arms, measuring
+actual score and coverage separately. No app or default solver change.

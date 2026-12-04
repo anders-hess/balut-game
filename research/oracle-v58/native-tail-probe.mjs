@@ -11,8 +11,10 @@ const positive = (row) => row.filter((v) => v > 0).length;
 const epsilon = 1e-10; // only a comparison tolerance, not a proved rounding-error bound
 const qNumber = (n, denominator) => Number(n) / Number(denominator);
 
-export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 7 } = {}) {
+export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 7, withPlan = false } = {}) {
   assert([7, 10].includes(maxTurns));
+  assert(typeof withPlan === 'boolean');
+  if (withPlan) assert.equal(position.rollsRemaining, 2, 'whole-turn plan requires first roll');
   assert(Number.isInteger(stateCap) && stateCap >= 1 && stateCap <= 1_000_000);
   assert(Number.isInteger(timeoutMs) && timeoutMs > 0);
   // This also validates the scorecard and gives the independent legal action set.
@@ -26,7 +28,7 @@ export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 
     ...['straight', 'fullHouse', 'balut'].map((cat) => positive(scorecard[cat])),
     totalSmall, ...currentDice, rollsRemaining, stateCap,
   ].map(String);
-  const result = spawnSync(binary, args, { encoding: 'utf8', timeout: timeoutMs, maxBuffer: 128 * 1024 });
+  const result = spawnSync(binary, args, { encoding: 'utf8', timeout: timeoutMs, maxBuffer: (withPlan ? 512 : 128) * 1024 });
   if (result.error?.code === 'ETIMEDOUT') return { status: 'TIMEOUT' };
   if (result.error) throw result.error;
   if (result.status === 3 && result.stderr.trim() === 'EXACT_RESOURCE_LIMIT_NO_FALLBACK') {
@@ -54,8 +56,9 @@ export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 
         'integer value outside independent bounds: ' + id);
     }
     return { status: 'SOLVED_INTEGER', states: raw.states, solverMs: raw.seconds * 1000,
-      denominator, actions };
+      denominator, actions, ...(withPlan ? { laterRolls: raw.laterRolls } : {}) };
   }
+  assert(!withPlan, 'whole-turn plan requires integer solver');
   assert.equal(raw.status, 'EXACT_FLOAT64');
   const actions = Object.fromEntries(Object.entries(raw.actions).map(([id, q]) => [rename(id), q]));
   assert.deepEqual(Object.keys(actions).sort(), expectedIds);

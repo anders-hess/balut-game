@@ -113,6 +113,53 @@ Wide value(State const& s){
  memo.emplace(s,out);--active;return out;
 }
 
+#ifdef ORACLE_WHOLE_TURN_PLAN
+string histKey(Hist const& h){
+ string key;for(unsigned char n:h)key+=char('0'+n);return key;
+}
+
+// The root's stop table is already solved for all roll outcomes.
+// The accrued offset is constant within a stage and cannot affect ties.
+string wholeTurnPlan(State const& s,Values const& stop,Values const& one){
+ const auto solvedStates=memo.size();
+ array<Wide,210> holdQ;
+ for(size_t h=0;h<holds.size();++h)holdQ[h]=holdValue(holds[h],stop);
+ ostringstream json;
+ json<<"[";
+ for(int r=0;r<=1;++r){
+  if(r)json<<",";
+  json<<"{";
+  for(int i=0;i<252;++i){
+   if(i)json<<",";
+   json<<'"'<<histKey(dice[i])<<"\":[";
+   bool first=true;
+   auto emit=[&](string const& action){
+    if(!first)json<<",";
+    first=false;
+    json<<'"'<<action<<'"';
+   };
+   auto const& best=r?one[i]:stop[i];
+   for(int c=0;c<7;++c)if(s.k[c]){
+    int sc=tableScore[c][i];
+    auto value=scored(s,c,sc);
+    if(r)value=value.scaled(D);
+    if(!(value<best)&&!(best<value))emit("score:"+to_string(c)+":"+to_string(sc));
+   }
+   if(r)for(int h:holdIds[i]){
+    auto const& value=holdQ[h];
+    if(!(value<best)&&!(best<value))emit("hold:"+histKey(holds[h].h));
+   }
+   if(first)throw logic_error("no optimal plan action");
+   json<<"]";
+  }
+  json<<"}";
+ }
+ json<<"]";
+ if(memo.size()!=solvedStates)throw logic_error("whole-turn export expanded memo");
+ return json.str();
+}
+#endif
+
 int solve(Input const& input,Hist const& hist,int r,chrono::steady_clock::time_point started){
  for(auto k:input.k)if(k<0||k>4)throw runtime_error("invalid category capacity");
  for(int j=0;j<4;j++)if(input.p[j]<0||input.p[j]>4*M[j<3?j:5])throw runtime_error("invalid category subtotal");
@@ -134,9 +181,15 @@ int solve(Input const& input,Hist const& hist,int r,chrono::steady_clock::time_p
   const unsigned rootStopScale=r==0?1:r==1?D:D*D;
   q["score:"+to_string(c)+":"+to_string(sc)]=scored(s,c,sc).scaled(rootStopScale);
  }
+#ifdef ORACLE_WHOLE_TURN_PLAN
+ string plan;
+#endif
  if(r){
   auto stop=stops(s);
   auto previous=r==1?stop:reroll(stop,stop,D);
+#ifdef ORACLE_WHOLE_TURN_PLAN
+  if(r==2)plan=wholeTurnPlan(s,stop,previous);
+#endif
   for(int hi:holdIds[id]){
    string name="hold:";for(auto v:holds[hi].h)name+=to_string((int)v);
    q[name]=holdValue(holds[hi],previous);
@@ -155,7 +208,11 @@ int solve(Input const& input,Hist const& hist,int r,chrono::steady_clock::time_p
   cout<<"\""<<key<<"\":\""<<(v<shift?"-":"")
    <<(v<shift?shift.minus(v):v.minus(shift)).decimal()<<"\"";
  }
- cout<<"}}\n";
+ cout<<"}";
+#ifdef ORACLE_WHOLE_TURN_PLAN
+ if(!plan.empty())cout<<",\"laterRolls\":"<<plan;
+#endif
+ cout<<"}\n";
  return 0;
 }
 } // namespace integer_tail
