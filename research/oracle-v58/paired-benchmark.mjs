@@ -52,11 +52,12 @@ export function applyReroll(current, held, innovation) {
 const firstMaximum = (actions, value) =>
   actions.reduce((best, action) => best === null || value(action) > value(best) ? action : best, null);
 
-export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, schedulePolicy, preTailChoice) {
+export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, schedulePolicy, preTailChoice, { scratchToPositive = false } = {}) {
   assert(Number.isInteger(tailTurns) && tailTurns >= 1 && tailTurns <= (deepSolver ? 10 : 4));
   const schedulePhase = mode === 'mid-experiment' ? 'middle' : mode === 'early-experiment' ? 'early' : null;
   assert(mode === 'v1' || mode === 'exact-tail' || (schedulePhase && schedulePolicy));
   assert(!preTailChoice || mode === 'exact-tail');
+  assert(!scratchToPositive || (preTailChoice && tailTurns === 7));
   let aligned = true;
   let scorecard = empty();
   const phases = {};
@@ -158,12 +159,15 @@ export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, sched
         row.decisions++;
         if (best.lower > baseline.lower) { action = best; row.overrides++; }
       }
-      if (preTailChoice && label === 'middle' && turnsRemaining > tailTurns) {
+      const scratchWindow = turnsRemaining >= 8 && turnsRemaining <= 10 && rollsRemaining === 0;
+      if (preTailChoice && (scratchToPositive ? scratchWindow : label === 'middle') && turnsRemaining > tailTurns) {
         const picked = preTailChoice(position, v1);
         if (picked) {
           assert.equal(picked.type, 'SCORE_NOW');
           assert.equal(v1.type, 'SCORE_NOW');
-          assert((picked.smallPoints ?? picked.score) > 0 && (v1.smallPoints ?? v1.score) > 0);
+          assert((picked.smallPoints ?? picked.score) > 0);
+          if (scratchToPositive) assert.equal(v1.smallPoints ?? v1.score, 0);
+          else assert((v1.smallPoints ?? v1.score) > 0);
           assert.notEqual(actionId(picked),actionId(v1));
           action = picked;
           aligned = false;

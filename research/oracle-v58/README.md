@@ -1420,3 +1420,40 @@ whole-game seeds based on whether the gate triggered.
 `node research/oracle-v58/scratch-score-holdout-checks.mjs --frozen`
 validates the frozen rule, disjoint seeds and exact regret accounting.
 No app change.
+
+### Frozen scratch-to-positive gate, paired whole games
+
+`bash research/oracle-v58/run_scratch_score_paired.sh` compares the
+unchanged rule against the same seven-turn exact policy in 48 games
+(seeds 650000–650047), without selecting for scratches or gate
+activation. V1 is a secondary reference. All arms use the same
+deterministic dice innovations; the two exact-tail arms share cached
+successful solves on identical states. A research-only callback allows
+the frozen rule to change only no-rolls scratches with 8–10 turns
+remaining. The existing middle-game positive-to-positive callback
+retains its previous protections. The primary metric is the paired
+final Big Points difference over all 48 games. Triggered-only totals
+are descriptive, not the policy's average value.
+
+| Paired comparison | Mean final Big Points | Wins / ties / losses | Approximate 95% interval |
+| --- | ---: | ---: | --- |
+| Frozen gate vs exact final seven | 0.000 | 0 / 48 / 0 | All observed deltas zero |
+| Exact final seven vs V1 | −0.021 | 12 / 25 / 11 | −0.631 to +0.590 |
+| Frozen gate vs V1 | −0.021 | 12 / 25 / 11 | −0.631 to +0.590 |
+
+The gate considered 40 mixed states and changed a scratch to positive
+scoring in four games (one at eight turns, three at nine). Each changed
+game tied the exact-tail control, including every category award and the
+small-points bonus. No exact-tail decision hit a resource limit. This
+larger holdout does not reproduce the earlier 24-game +1.125 BP estimate
+for the exact tail; it does not invalidate exact action optimality under
+the final-score objective. It also supplies no whole-game justification
+for the scratch gate. Keep it research-only.
+
+Next: test a separate final-reroll decision family on unused roots,
+distinguishing which dice to reroll from whether rerolling at all is
+better than immediately scoring. Start with exact 8–10-turn labels
+before returning to earlier phase estimates. No app change.
+
+`node research/oracle-v58/scratch-score-paired-checks.mjs --frozen`
+validates the exercised branch, seed accounting and paired totals.
