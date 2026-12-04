@@ -1528,3 +1528,38 @@ values before spending on whole games. No app change.
 
 `node research/oracle-v58/last-hold-holdout-checks.mjs --frozen` checks
 the rule, seed separation, and exact regret identities.
+
+### Last-hold gain with V1's final scoring decision fixed
+
+`bash research/oracle-v58/run_last_hold_continuation.sh` replays the
+four changed roots from the frozen eight-turn holdout. The opt-in
+native build exports one exact seven-turn continuation value per
+legal category/score pair. It uses the already solved successor
+states, retains the accrued payoff (including the signed offset) and
+checks that the export adds no memo entries. Other builds and callers
+do not request the table. The JS audit enumerates *ordered* dice
+outcomes so probabilities and V1's actual input order are preserved.
+It computes two integer expected payoffs per hold: optimal scoring
+after the last reroll and V1 scoring under the identical exact
+seven-turn continuation. The optimal payoffs match the native
+root-action numerators exactly for both holds on all four roots.
+
+| Root seed | Gain with optimal scoring (BP) | Gain with V1 scoring (BP) |
+| --- | ---: | ---: |
+| 670001 | +0.0368 | +0.0507 |
+| 670003 | +0.0400 | +0.0554 |
+| 670007 | +0.0717 | +0.0604 |
+| 670014 | +0.0635 | +0.0179 |
+
+All four gains survived the actual handoff to V1 scoring. They are
+conditional expectations for the same four previously triggered roots,
+not new positions or whole-game gains. If the locked rule were measured
+over the original 20 roots, the local mean under this continuation
+would be +0.00922 BP (the other 16 roots did not change).
+Next: benchmark the unchanged eight-turn hold-only gate on 48 new
+whole games with identical dice and exact-seven control. Keep the final
+scoring policy fixed and report the unconditional difference separate
+from the subset with changed holds. No app change.
+
+`node research/oracle-v58/last-hold-continuation-checks.mjs --frozen`
+checks multiplicities, parity, and exact gain accounting.

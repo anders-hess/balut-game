@@ -11,9 +11,10 @@ const positive = (row) => row.filter((v) => v > 0).length;
 const epsilon = 1e-10; // only a comparison tolerance, not a proved rounding-error bound
 const qNumber = (n, denominator) => Number(n) / Number(denominator);
 
-export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 7, withPlan = false } = {}) {
+export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 7, withPlan = false, withStopValues = false } = {}) {
   assert([7, 10].includes(maxTurns));
-  assert(typeof withPlan === 'boolean');
+  assert(typeof withPlan === 'boolean' && typeof withStopValues === 'boolean');
+  if (withStopValues) assert.equal(position.rollsRemaining, 1, 'score-value export requires a single reroll');
   if (withPlan) assert.equal(position.rollsRemaining, 2, 'whole-turn plan requires first roll');
   assert(Number.isInteger(stateCap) && stateCap >= 1 && stateCap <= 1_000_000);
   assert(Number.isInteger(timeoutMs) && timeoutMs > 0);
@@ -55,10 +56,25 @@ export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 
       assert(q >= lower * denominator && q <= upper * denominator,
         'integer value outside independent bounds: ' + id);
     }
+    let stopValues;
+    if (withStopValues) {
+      assert(raw.finalScoreValues && typeof raw.finalScoreValues === 'object');
+      stopValues = Object.fromEntries(Object.entries(raw.finalScoreValues).map(([id,q]) => {
+        assert.match(id, /^score:[0-6]:[0-9]{1,2}$/);
+        assert.match(q, /^-?(0|[1-9]\d*)$/);
+        const [,cat] = id.split(':');
+        assert(scorecard[CATEGORIES[Number(cat)]].includes(null));
+        return [rename(id),BigInt(q)];
+      }));
+      for (const id of expectedIds.filter(id=>id.startsWith('score:'))) {
+        assert.equal(stopValues[id]*7776n,actions[id]);
+      }
+    }
     return { status: 'SOLVED_INTEGER', states: raw.states, solverMs: raw.seconds * 1000,
-      denominator, actions, ...(withPlan ? { laterRolls: raw.laterRolls } : {}) };
+      denominator, actions, ...(withPlan ? { laterRolls: raw.laterRolls } : {}),
+      ...(withStopValues ? { stopValues } : {}) };
   }
-  assert(!withPlan, 'whole-turn plan requires integer solver');
+  assert(!withPlan && !withStopValues, 'value and plan export require integer solver');
   assert.equal(raw.status, 'EXACT_FLOAT64');
   const actions = Object.fromEntries(Object.entries(raw.actions).map(([id, q]) => [rename(id), q]));
   assert.deepEqual(Object.keys(actions).sort(), expectedIds);

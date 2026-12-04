@@ -160,6 +160,34 @@ string wholeTurnPlan(State const& s,Values const& stop,Values const& one){
 }
 #endif
 
+#ifdef ORACLE_STOP_VALUES
+// All successor states already occur in stops(s). Export their exact
+// payoff numerators once per score/category, not once per dice histogram.
+string finalScoreValues(State const& s,int accruedShifted){
+ const auto solvedStates=memo.size();
+ auto const& den=denom[3*(remaining(s)-1)];
+ auto shift=den.scaled(2);
+ ostringstream json;
+ json<<"{";
+ bool first=true;
+ for(int c=0;c<7;++c)if(s.k[c]){
+  array<bool,51> seen{};
+  for(int sc:tableScore[c])if(!seen[sc]){
+   seen[sc]=true;
+   auto v=scored(s,c,sc);
+   v.addScaled(den,static_cast<unsigned>(accruedShifted));
+   if(!first)json<<",";
+   first=false;
+   json<<"\"score:"<<c<<":"<<sc<<"\":\""<<(v<shift?"-":"")
+       <<(v<shift?shift.minus(v):v.minus(shift)).decimal()<<"\"";
+  }
+ }
+ if(memo.size()!=solvedStates)throw logic_error("score-value export expanded memo");
+ json<<"}";
+ return json.str();
+}
+#endif
+
 int solve(Input const& input,Hist const& hist,int r,chrono::steady_clock::time_point started){
  for(auto k:input.k)if(k<0||k>4)throw runtime_error("invalid category capacity");
  for(int j=0;j<4;j++)if(input.p[j]<0||input.p[j]>4*M[j<3?j:5])throw runtime_error("invalid category subtotal");
@@ -195,6 +223,10 @@ int solve(Input const& input,Hist const& hist,int r,chrono::steady_clock::time_p
    q[name]=holdValue(holds[hi],previous);
   }
  }
+#ifdef ORACLE_STOP_VALUES
+ string scoreValues;
+ if(r==1)scoreValues=finalScoreValues(s,accruedShifted);
+#endif
  const Wide shift=rootDen.scaled(2);
  auto elapsed=chrono::duration<double>(chrono::steady_clock::now()-started).count();
  cout<<setprecision(17)<<"{\"status\":\"EXACT_INTEGER\",\"remaining\":"<<n
@@ -211,6 +243,9 @@ int solve(Input const& input,Hist const& hist,int r,chrono::steady_clock::time_p
  cout<<"}";
 #ifdef ORACLE_WHOLE_TURN_PLAN
  if(!plan.empty())cout<<",\"laterRolls\":"<<plan;
+#endif
+#ifdef ORACLE_STOP_VALUES
+ if(!scoreValues.empty())cout<<",\"finalScoreValues\":"<<scoreValues;
 #endif
  cout<<"}\n";
  return 0;
