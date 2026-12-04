@@ -941,3 +941,59 @@ policy with this table is not automatically globally optimal or
 empirically better. Next: use the table in a paired full-game arm and
 compare with both the first-roll-only and final-seven arms, measuring
 actual score and coverage separately. No app or default solver change.
+
+## Whole-turn continuation in paired full games
+
+`bash research/oracle-v58/run_whole_turn_paired.sh` uses twelve
+previously unused shared dice streams starting at seed 601000. Four
+policies play each stream: unchanged V1; exact final seven; compact
+first-roll-only extension with 8–10 turns left; and the same extension
+with an exact continuation table after a successful first-roll call.
+Both extended arms generate the same plan from the same first-roll
+state, but only the whole-turn arm uses it later in that turn.
+Compute limits are 100,000 states and a 12-second native timeout;
+if the first solve fails, that turn remains V1. Successful identical
+computations are reused across arms. All arms match V1 before their
+respective testing window.
+
+The whole-turn cache expires after scoring. It preserves V1 on
+exact ties and records later optimal-set decisions separately from
+native exact Q calls; the table supplies no Q gap for an unchosen
+action, so none is imputed. The first-roll match is asserted before any
+of the arms can diverge. `--checks` exercises both budget failure
+paths and the cached tie path through a real full-game scorecard with
+a synthetic routing fixture. The full-game outcome is a paired estimate,
+not proof of a policy's superiority or a comparison of the early and
+middle strategies.
+
+| Paired comparison | Mean final Big Points | Wins / ties / losses | Normal approx. 95% interval |
+| --- | ---: | ---: | ---: |
+| Whole turn vs first roll only | −0.08 | 0 / 11 / 1 | −0.25 to +0.08 |
+| Whole turn vs exact final seven | +0.25 | 2 / 9 / 1 | −0.30 to +0.80 |
+| Whole turn vs V1 | +1.92 | 7 / 4 / 1 | +0.63 to +3.20 |
+| First roll only vs exact final seven | +0.33 | 2 / 10 / 0 | −0.17 to +0.84 |
+| Exact final seven vs V1 | +1.67 | 7 / 4 / 1 | +0.50 to +2.83 |
+
+Most of the observed gain over V1 is shared by the final-seven arm.
+Within-turn continuation alone changed nine reached choices in five of
+the twelve games, and the only realized final-score difference against
+first-roll-only was a one-point Small Points bonus loss. Neither
+extension shows a reliable gain over final seven. No policy promotion.
+
+Both extension arms solved 22 of 36 first-roll calls: 12/12 with eight
+turns left, 8/12 with nine, and 2/12 with ten. The rest hit the state cap;
+none timed out. The whole-turn arm then used the cached optimum 40 times,
+without rerunning the solver. Its nine strict improvements over the
+reached V1 action under optimal continuation were four reroll choices,
+three scratch choices, and two scoring choices (stratified by V1
+action type). These exact local comparisons are not realized wins.
+`node research/oracle-v58/whole-turn-paired-result-checks.mjs` reconciles
+the budgets, scores, and plan-use counts in the frozen artifact.
+
+Next: keep the exact final-seven research policy as the baseline.
+Audit which earlier-phase challenger nominations survive contact with
+exact mixed reroll/score/scratch labels on the 8–10-turn boundary.
+Measure how often each nomination rule keeps the exact optimum among
+a small shortlist before doing more expensive paired rollouts in
+early and middle play. Do not equate shortlist recall on later labels
+with an improvement in earlier play.

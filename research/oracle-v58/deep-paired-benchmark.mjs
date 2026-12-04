@@ -7,21 +7,25 @@ export function makeDeepSolver(binary, stateCap, timeoutMs, { maxTurns = 7 } = {
   return (position) => {
     const run = nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns });
     if (run.status === 'STATE_LIMIT' || run.status === 'TIMEOUT') return { status: run.status };
-    assert.equal(run.status, 'SOLVED_INTEGER');
-    const actions = Object.entries(run.actions).map(([id, lower]) => {
-      const [, cat, n] = id.split(':');
-      if (id.startsWith('score:')) {
-        return { id, lower, type: 'SCORE_NOW', category: cat, score: Number(n) };
-      }
-      assert.match(id, /^hold:[0-5]{6}$/);
-      const held = Array.from(cat).flatMap((count, i) => Array(Number(count)).fill(i + 1));
-      return { id, lower, type: 'REROLL', held };
-    });
-    // Match the JS reference tie break when V1 is strictly below several
-    // equal maxima. Preserve V1 itself on exact ties.
-    actions.sort((a, b) => a.id.localeCompare(b.id));
-    return { status: 'EXACT', denominator: run.denominator, actions, states: run.states, solverMs: run.solverMs };
+    return exactActionsFromRun(run);
   };
+}
+
+export function exactActionsFromRun(run) {
+  assert.equal(run.status, 'SOLVED_INTEGER');
+  const actions = Object.entries(run.actions).map(([id, lower]) => {
+    const [, cat, n] = id.split(':');
+    if (id.startsWith('score:')) {
+      return { id, lower, type: 'SCORE_NOW', category: cat, score: Number(n) };
+    }
+    assert.match(id, /^hold:[0-5]{6}$/);
+    const held = Array.from(cat).flatMap((count, i) => Array(Number(count)).fill(i + 1));
+    return { id, lower, type: 'REROLL', held };
+  });
+  // Match the JS reference tie break when V1 is strictly below several
+  // equal maxima. Preserve V1 itself on exact ties.
+  actions.sort((a, b) => a.id.localeCompare(b.id));
+  return { status: 'EXACT', denominator: run.denominator, actions, states: run.states, solverMs: run.solverMs };
 }
 
 export function addTable(target, source) {

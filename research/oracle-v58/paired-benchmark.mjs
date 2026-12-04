@@ -60,6 +60,7 @@ export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, sched
   const phases = {};
   const exactComparisons = {};
   const deepRoutes = {};
+  const planComparisons = {};
   const scheduleComparisons = {};
   const trace = [];
   for (let t = 0; t < 28; t++) {
@@ -86,11 +87,14 @@ export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, sched
       if (mode === 'exact-tail' && turnsRemaining <= tailTurns) {
         const deep = turnsRemaining > 4 ? deepSolver(position) : null;
         if (deep) {
-          assert(['EXACT', 'STATE_LIMIT', 'TIMEOUT', 'SKIPPED'].includes(deep.status));
+          assert(['EXACT', 'STATE_LIMIT', 'TIMEOUT', 'SKIPPED', 'OPTIMAL_SET'].includes(deep.status));
           const row = deepRoutes[turnsRemaining + ':' + rollsRemaining] ??= {
             exact: 0, stateLimit: 0, timeout: 0, skipped: 0, maxSolverMs: 0, maxStates: 0,
           };
-          if (deep.status === 'EXACT') {
+          if (deep.status === 'OPTIMAL_SET') {
+            assert(turnsRemaining >= 8 && rollsRemaining < 2);
+            row.plan = (row.plan ?? 0) + 1;
+          } else if (deep.status === 'EXACT') {
             row.exact++;
             row.maxSolverMs = Math.max(row.maxSolverMs, deep.solverMs);
             row.maxStates = Math.max(row.maxStates, deep.states);
@@ -99,7 +103,22 @@ export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, sched
           else row.skipped++;
         }
         const out = deep ?? evaluate({ ...position, lookahead: Math.min(tailTurns, 4) });
-        if (out.status !== 'EXACT') {
+        if (out.status === 'OPTIMAL_SET') {
+          // A cached whole-turn plan contains exact optimal action IDs, not
+          // counterfactual Q values for non-optimal actions.
+          assert(out.moves.length);
+          const kind = v1.type === 'REROLL' ? 'reroll' : (v1.smallPoints ?? v1.score) === 0 ? 'scratch' : 'score';
+          const row = planComparisons[turnsRemaining + ':' + rollsRemaining + ':' + kind] ??= {
+            decisions: 0, overrides: 0,
+          };
+          row.decisions++;
+          metrics.exact++;
+          if (!out.moves.some((a) => actionId(a) === actionId(v1))) {
+            action = out.moves[0];
+            row.overrides++;
+            metrics.strictOverrides++;
+          }
+        } else if (out.status !== 'EXACT') {
           assert(deep, 'only a skipped or budget-limited deep solve may fall back');
           metrics.v1Fallback++;
         } else {
@@ -158,7 +177,7 @@ export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, sched
     }
   }
   assert(CATEGORIES.every((cat) => scorecard[cat].every((x) => x !== null)));
-  return { ...calcTotals(scorecard), phases, trace, exactComparisons, deepRoutes, scheduleComparisons };
+  return { ...calcTotals(scorecard), phases, trace, exactComparisons, deepRoutes, scheduleComparisons, planComparisons };
 }
 
 export function summarize(values) {
