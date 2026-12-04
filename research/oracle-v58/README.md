@@ -997,3 +997,60 @@ Measure how often each nomination rule keeps the exact optimum among
 a small shortlist before doing more expensive paired rollouts in
 early and middle play. Do not equate shortlist recall on later labels
 with an improvement in earlier play.
+
+## Shortlist audit against exact boundary-turn labels
+
+`bash research/oracle-v58/run_nomination_audit.sh` preselects one
+observed roll stage at each of 8, 9 and 10 turns left on eight new V1
+traces (seeds 604000–604007), for 24 positions. The capped compact
+integer solve supplies held-out labels, or an explicit failure, at
+100,000 states and a 12-second process cap. No labels are imputed for
+failures. The stage varies deterministically by seed and depth before
+looking at any exact outcomes. V1's reported top action is verified on
+every selected position.
+
+The candidate rules keep V1 plus at most one or three alternatives.
+They rank challengers by unrestricted production BPIV (before the
+UI's action truncation), by the two-turn adaptive feasible lower bound,
+or via a diversity heuristic. Diversity takes the leading BPIV and
+leading feasible alternative, adds a missing move family while space
+allows, then fills remaining capacity by BPIV. No exact action value
+enters candidate selection. Lower bounds are checked against exact
+numerators but a larger lower bound does not establish a better action.
+
+The audit checks two distinct outcomes: whether the shortlist retains
+an exact optimum (ties count) and whether it finds even one action
+strictly better than V1. Residual expected Big Points regret is measured
+against the exact optimum, conditional on being able to choose the
+best shortlisted action. That quantity measures what a shortlist leaves
+out; it does not claim that a rollout can attain it. The data are from
+the late-game boundary and can justify a research candidate screen,
+not a performance claim about early or middle turns.
+
+15 of the 24 attempted positions solved exactly: 8/8 at eight turns,
+6/8 at nine and 1/8 at ten. Nine hit the state cap, none timed out.
+The solved positions span stages 0/1/2 rolls left (4/6/5) and
+baseline reroll/score/scratch (9/5/1). There are 288 exact numerators
+in the frozen artifact; V1 was strictly suboptimal at six roots.
+
+| Rule (+ V1 baseline) | Optimal kept, one alternative | Optimal kept, three alternatives | V1 misses recovered, three alternatives |
+| --- | ---: | ---: | ---: |
+| BPIV | 13/15 | 14/15 | 5/6 |
+| Feasible lower bound | 14/15 | 15/15 | 6/6 |
+| Diversity | 13/15 | 15/15 | 6/6 |
+
+With three alternatives, the only miss from the full BPIV ranking was
+a scoring decision with 0.00380 expected Big Points regret. With one
+alternative, the feasible method left one decision about 0.04960 below
+the optimum. A larger slate covered it. Diversity provided no measured
+advantage over feasible ranking alone here, and a single solved
+baseline scratch is not evidence about scratches. Reporting misses
+and regret is more informative than including V1's nine existing
+optima in a hit rate alone.
+
+Next: compare one vs three feasible nominations under the same total
+simulation budget (shared random streams and a fixed withdrawal rule)
+on actual midgame roots, preserving V1 when no alternative clears the
+gate. Test candidate screening in a distinct experiment before any
+full-game change and independently check the error against exact
+boundary labels. No early/midgame uplift has been demonstrated.
