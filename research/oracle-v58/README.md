@@ -1765,3 +1765,37 @@ Do not promote this gate on screening alone. No app change.
 
 `node research/oracle-v58/earlier-hold-shortlist-checks.mjs --frozen`
 validates shared-value parity and frozen acceptance rules.
+
+### Is the three-hold shortlist missing early or middle improvements?
+
+`bash research/oracle-v58/run_earlier_hold_all.sh` uses six new
+eligible roots at 22 turns and six at 16 (seed ranges 710000 and
+711000). At each root the restricted slate is a strict subset of the
+full legal hold enumeration, independently checked against the game
+logic's low-level dice subset generator. V1's displayed recommendation
+list is truncated and is not the ground truth for legal moves.
+The immediate V1 score remains fixed, and the same 64 continuation
+streams and exact successor probabilities value both slates.
+Both arms use the prior screening and 256-stream independent
+confirmation thresholds. If they nominate the same candidate, it is
+confirmed only once. The wider arm spends more on distinct successor
+states; this is a coverage test, not an equal-compute comparison.
+
+Across the 12 tested positions the full slate screened 196 alternatives
+instead of 36. It produced a larger point estimate on three midgame
+roots, but no additional nomination. One newly covered hold reached
++0.102 BP in screening, with a lower endpoint of −0.194, so it did
+not qualify. Both arms nominated the same early and middle candidates:
++0.287 and +0.162 in the screen fell to −0.044 and +0.074 in the
+independent replays. Neither passed confirmation. Both arms kept V1
+in every position. A larger slate did not improve this policy.
+
+Next: set the early/middle last-reroll rule aside and return to score
+category selection without any rerolls left. Compare every legal
+positive score against the same V1 incumbent and shared suffix
+innovations on new early/middle roots; keep zero-score actions outside
+this test to isolate category choice. Require independent confirmation
+before allowing a change. No app change.
+
+`node research/oracle-v58/earlier-hold-all-checks.mjs --frozen` checks
+the full action set, exact nesting and separate confirmation pools.
