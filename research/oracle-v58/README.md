@@ -1299,3 +1299,48 @@ that compares V1's category choice with legal scratches, verifies
 ranking against exact late labels, and measures conditional estimates
 on independent earlier roots before considering another game policy.
 No app change.
+
+## Scratch-category diagnostic across phases
+
+`bash research/oracle-v58/run_scratch_audit.sh` isolates the question
+"which category should be scratched?" from whether a scratch is the
+best move at all. It selects eight early, eight middle, and four at each
+of 8–10 turns left from previously unused V1 traces starting at seed
+620000. Eligibility requires no rolls left, V1 already scoring zero,
+and at least two legal scratch categories. The first eligible state per
+game and stratum is used, before calculating scores for the candidates.
+
+The two-turn feasible schedule orders only the legal zero-score moves.
+For exact roots the audit separately records the best scratch, the best
+unrestricted action, V1's scratch regret, and the feasible winner's and
+alternate's gains over V1. For earlier roots it samples the leading
+non-V1 scratch even if the schedule would keep V1, at 512 paired
+V1-continuation simulations with independently seeded streams. An
+interval beyond ±0.10 under the three-standard-error rule is marked
+positive or negative; this is a descriptive heuristic, not a proved
+multiple-comparison guarantee for this new collection. These samples
+do not assert optimality or change any action.
+
+| Stratum | Exact coverage or independent replay | Main finding |
+| --- | --- | --- |
+| 8–10 turns left | 9/12 solved (4/4, 4/4, 1/4) | V1 chose the best scratch on all nine; the best unrestricted action scored positive on four |
+| Early | 8 × 512 paired simulations | Alternate scratch mean −0.647 across roots; five clearly negative, three unresolved |
+| Middle | 8 × 512 paired simulations | Alternate scratch mean −0.230 across roots; one clearly negative, seven unresolved |
+
+All nine rated boundary alternatives were strictly worse among
+scratches, with no alteration of the solved V1 choices by either
+exact values or the feasible ranking. The only strict feasible
+switch among the unsolved boundary roots remains unlabeled.
+The lower-bound ranking itself preferred switching on five early
+roots and one middle root, but every one of those six switches
+had a negative point estimate and two were clearly negative.
+Do not promote a scratch-category switch based on that ranking.
+These are conditional samples on V1 scratch situations, not a
+claim that V1 scratches optimally in general.
+
+`node research/oracle-v58/scratch-audit-checks.mjs --frozen` checks
+legality, the action-family distinction and saved sampling counts.
+Next: investigate **whether** to scratch, not just where. Build a
+separate scratch-versus-positive-score diagnostic with the four known
+exact misses and additional labeled roots, then consider earlier
+simulations before another whole-game intervention. No app change.
