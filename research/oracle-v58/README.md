@@ -1382,3 +1382,41 @@ not recycle these discovery positions to count a validation gain.
 `node research/oracle-v58/scratch-score-contrast-checks.mjs --frozen`
 validates the family comparisons, directed candidate gains and counts.
 No app change.
+
+### Frozen one-way scratch-to-positive gate, independent holdout
+
+`bash research/oracle-v58/run_scratch_score_holdout.sh` validates the
+locked gate on eight previously unused mixed V1-scratch positions per
+turn count (8, 9, 10; from seed 640000). The gate only considers no-rolls
+V1 scratches. It switches to the highest-ranked positive score exactly
+when its two-turn feasible value strictly exceeds the best feasible
+scratch. It leaves scoring, rerolls and out-of-window states alone.
+Screen decisions are frozen before labeling; no exact label or replay
+sets the margin threshold. Exact integer labels use the same
+100,000-state and 12-second budgets as the discovery run. The data are
+conditional on the sampling rule; they cannot give a whole-game lift
+or certify the gate on new positions.
+
+| Turns left | Solved | Exact scratch → score opportunities | Frozen gate |
+| --- | ---: | ---: | --- |
+| 8 | 8/8 | 0 | No switches |
+| 9 | 8/8 | 3 | One +0.355 BP switch; missed +0.142 and +0.149 |
+| 10 | 3/8 | 0 among the solved | No switches, including the five capped rows |
+
+The top feasible positive nominee was globally exact-optimal in all
+three opportunities. The gate captured 1 of 3 opportunities and made
+only one switch, with no observed loss. On all 19 solved roots,
+mean exact regret versus the unrestricted optimum declined from
+0.0429 to 0.0242 BP (a reduction of 0.0187); this is a conditional
+position-level result only. The five 10-turn roots that hit the cap
+kept V1 and remain unlabeled.
+
+The low trigger rate and the single validation switch do not justify
+promotion. Next: keep this gate locked and try the paired full-game
+benchmark against the identical exact-seven policy, counting switches
+and reporting the unconditional lift separately from any diagnostic on
+triggered games. Compare to V1 as a secondary reference. Do not select
+whole-game seeds based on whether the gate triggered.
+`node research/oracle-v58/scratch-score-holdout-checks.mjs --frozen`
+validates the frozen rule, disjoint seeds and exact regret accounting.
+No app change.
