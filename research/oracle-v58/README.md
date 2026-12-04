@@ -1208,3 +1208,52 @@ confirmation rejections with a positive signal, without reopening the
 withdrawn cases. Measure extra runtime and false positives on exact
 boundary fixtures as well as action coverage on new midgame states
 before another full-game benchmark.
+
+## Targeted extra confirmation, not a weaker initial gate
+
+`node research/oracle-v58/targeted-confirm-study.mjs` leaves the
+original withdrawal and 32-pair confirmation unchanged. An accepted
+move is unchanged; a withdrawal stays withdrawn. If the initial
+confirmation rejected the sole nominee but estimated at least +0.10
+Big Points, a disjoint 512-pair V1-continuation batch can accept it
+only if the lower endpoint at 2.58 standard errors is above +0.10.
+The extra rule makes no decision from the original pairs or the
+realized game dice. It is an approximate statistical check, not an
+exact Q claim or an optimality certificate.
+
+The experiment distinguishes fresh screening from replay of archived
+gate records. Fresh screening runs all 15 existing exact boundary
+fixtures on new dice, and 24 newly selected midgame roots
+(seeds 613000–613005), with the same positive-scoring eligibility
+rule in the latter. The archived replay keeps the previous gate
+decisions on 15 labeled roots and all 14 original midgame nominees,
+then uses a distinct simulation seed group only for triggered
+follow-ups. No gate was tuned after seeing a follow-up batch.
+
+Fresh screening triggered no extra batch or overrides: all 15 exact
+boundary roots were screened, but only 3 of 24 midgame states were
+eligible. Of the 21 ineligible midgame roots, 14 had no positive
+V1 score and seven had a top nominee that was not a positive score.
+This is no evidence about fresh false-positive rates, since no extra
+batch fired there.
+
+Replaying archived gates did exercise it. On the exact archive, three
+extra batches triggered; all three retained V1. Relative to exact
+optimal continuation this missed two small gains (+0.046 and +0.012)
+and avoided one worse move (−0.048). Under V1 continuation one of
+those mathematically preferable moves even had a negative rollout
+mean, illustrating the objective mismatch. On the midgame archive,
+three extra batches triggered. The rule recovered the previously
+rejected Choice-for-24 over Fives-for-10 decision at +0.457 estimated
+Big Points (wider interval +0.203 to +0.711). It left the old accepted
+move unchanged and rejected the other two extra batches. Those extra
+midgame batches took about 5.5–6.5 seconds apiece offline. Results are
+retrospective on these roots, not a held-out full-game gain.
+
+`node research/oracle-v58/targeted-confirm-checks.mjs --frozen` checks
+the independent stream windows, no reopened withdrawals, and maximum
+trajectory counts. Next: test choosing the highest-ranked positive
+scoring alternative when studying a scoring-only intervention,
+instead of skipping a scoring question whenever a reroll or scratch
+ranks first overall. Compare nomination quality and coverage on
+fresh states; do not broaden the acceptance gate or change the app.
