@@ -1107,3 +1107,53 @@ in a predeclared sparse midgame scoring arm on fresh paired games.
 Do not tune on the single switched position or promote before
 evaluating whole games; preserve the exact final-seven tail in the
 comparison. No app change.
+
+## Sparse midgame scoring in full paired games
+
+`bash research/oracle-v58/run_midgame_score_paired.sh` freezes 24 shared
+dice streams at seeds 610000–610023. The three arms are unchanged V1,
+exact final-seven, and the same exact tail plus a sparse scoring
+intervention. At 19, 17, 14 or 11 turns left, the added arm can screen
+only when both V1 and the leading feasible challenger would score
+positive points in distinct categories. At most the first eligible
+decision per game is screened, even if it is rejected. Scratch, reroll,
+and early choices are not directly changed. The 64-trajectory screen,
+independent 64-trajectory confirmation and gate are unchanged from the
+one-nominee experiment. Rollouts use fixed V1 continuation, so any
+estimated local gain must transfer to the common exact tail in the
+full-game comparison; that transfer is not assumed.
+
+Future game dice are never used in screening, and simulation seeds
+are separate from the paired streams and earlier studies. The exact
+tail is the same in both candidate arms (100,000 states and a 12-second
+limit for each native call). Identical successful tail solves are
+cached across arms. After a changed score, subsequent V1 choices are
+computed from the new scorecard rather than the old trace. If there is
+no scored override and no tail resource failure, the two full traces
+must match. Tests include a forced scoring change, explicit no-change
+parity and frozen score/phase reconciliation.
+
+| Paired comparison | Mean final Big Points | Wins / ties / losses | Normal approx. 95% interval |
+| --- | ---: | ---: | ---: |
+| Midgame scoring arm vs exact final seven | 0.00 | 0 / 24 / 0 | All observed deltas zero |
+| Midgame scoring arm vs V1 | +1.125 | 10 / 12 / 2 | +0.24 to +2.01 |
+| Exact final seven vs V1 | +1.125 | 10 / 12 / 2 | +0.24 to +2.01 |
+
+There were 55 eligible positive V1 scoring decisions examined before
+the per-game stop, 14 screens (ten games had no suitable nominee),
+six confirmations, and one accepted change. With 14 turns left the
+chosen move scored Choice for 24 instead of Fours for 8. The 32-pair
+confirmation under V1 continuation estimated +0.625 Big Points, but
+on the realized game both exact-tail arms finished at 14 Big Points
+with identical category awards. All 23 other games duplicated the
+exact-tail baseline's choices; no tail budget failures occurred.
+Consequently the flat scores do not establish equivalence, and all
+of the measured gain over V1 is shared by the final-seven baseline.
+Do not promote the sparse midgame policy.
+
+`node research/oracle-v58/midgame-score-paired-checks.mjs --frozen`
+validates the frozen result. Next: use an independent larger rollout
+sample on every screened move, accepted or rejected, to quantify
+whether the conservative gate misses appreciable midgame gains or
+mostly filters poor candidates. This is diagnostic only; keep the
+research baseline and app unchanged.

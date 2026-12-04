@@ -52,10 +52,12 @@ export function applyReroll(current, held, innovation) {
 const firstMaximum = (actions, value) =>
   actions.reduce((best, action) => best === null || value(action) > value(best) ? action : best, null);
 
-export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, schedulePolicy) {
+export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, schedulePolicy, preTailChoice) {
   assert(Number.isInteger(tailTurns) && tailTurns >= 1 && tailTurns <= (deepSolver ? 10 : 4));
   const schedulePhase = mode === 'mid-experiment' ? 'middle' : mode === 'early-experiment' ? 'early' : null;
   assert(mode === 'v1' || mode === 'exact-tail' || (schedulePhase && schedulePolicy));
+  assert(!preTailChoice || mode === 'exact-tail');
+  let aligned = true;
   let scorecard = empty();
   const phases = {};
   const exactComparisons = {};
@@ -73,7 +75,7 @@ export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, sched
       const rollsRemaining = 2 - step;
       const position = { scorecard, currentDice, rollsRemaining, turnsRemaining };
       let v1;
-      if ((mode === 'exact-tail' && turnsRemaining > tailTurns) ||
+      if ((mode === 'exact-tail' && turnsRemaining > tailTurns && aligned) ||
           (schedulePhase === 'middle' && label === 'early')) {
         const baseline = traceShared[t][step];
         assert.deepEqual(baseline.dice, currentDice);
@@ -155,6 +157,17 @@ export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, sched
         const row = scheduleComparisons[turnsRemaining + ':' + kind] ??= { decisions: 0, overrides: 0 };
         row.decisions++;
         if (best.lower > baseline.lower) { action = best; row.overrides++; }
+      }
+      if (preTailChoice && label === 'middle' && turnsRemaining > tailTurns) {
+        const picked = preTailChoice(position, v1);
+        if (picked) {
+          assert.equal(picked.type, 'SCORE_NOW');
+          assert.equal(v1.type, 'SCORE_NOW');
+          assert((picked.smallPoints ?? picked.score) > 0 && (v1.smallPoints ?? v1.score) > 0);
+          assert.notEqual(actionId(picked),actionId(v1));
+          action = picked;
+          aligned = false;
+        }
       }
       (trace[t] ??= []).push({ dice: currentDice.slice(), id: actionId(action), action });
       if (action.type === 'SCORE_NOW') {
