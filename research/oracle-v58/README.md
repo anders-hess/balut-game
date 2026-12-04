@@ -1054,3 +1054,56 @@ on actual midgame roots, preserving V1 when no alternative clears the
 gate. Test candidate screening in a distinct experiment before any
 full-game change and independently check the error against exact
 boundary labels. No early/midgame uplift has been demonstrated.
+
+## Equal-budget one-versus-three challenger screen
+
+`node research/oracle-v58/shortlist-rollout-study.mjs` compares the top
+feasible nominee with a slate of the top three feasible nominees. Both
+keep V1 as the baseline and run V1 after the candidate root action.
+The ranking is separate from the simulations. Screening gives each
+arm up to 64 trajectories: 32 pairs for one nominee, or 16 common
+streams shared by V1 and three nominees. Only the leading candidate
+continues, and only if its screening mean is positive. Confirmation
+uses 32 fresh paired streams per arm, and picks the challenger only
+if the mean is at least +0.10 Big Points and the normal-approximation
+lower endpoint exceeds zero. Budget is capped at 128 trajectories
+per arm; a withdrawal spends less. Identical trajectories are reused
+across arms, and confirmation seeds are disjoint from screening seeds.
+
+This is not an exact value estimate: it estimates a forced move's
+advantage under a fixed V1 continuation. Use the existing 15
+exact boundary roots to check errors, and 12 new midgame decisions
+(11, 14, 17 and 19 turns left, on seeds 607000–607002) for a separate
+diagnostic. Each unique candidate accepted in the midgame diagnostic
+then gets a 512-pair replication on another independent stream group.
+No gameplay policy is changed by the study.
+
+| Position set | One nominee: confirmed / changed | Three nominees: confirmed / changed |
+| --- | ---: | ---: |
+| 15 exact boundary decisions | 7 / 0 | 9 / 0 |
+| 12 new midgame decisions | 6 / 1 | 6 / 1 |
+
+The three-move slate changed the screening leader on four boundary
+roots and eight midgame roots, but did not change any final choice
+relative to one nominee. Both screens missed all six provable gains at
+the exact boundary, even though each nominated a strictly better
+screening leader on five of those six decisions. Neither accepted a
+known worse move. This is a conservative diagnostic, not validation of
+either gate for exact play. In the midgame each arm spent 1,152
+trajectories in total (excluding the shared replication).
+
+The sole accepted midgame move was the same in both arms: with 17
+turns left, score Choice for 24 instead of Sixes for 12. The 32-pair
+confirmation estimated +1.00 Big Points; the separate 512-pair test
+estimated +0.85 (approximate 95% interval +0.68 to +1.02; 230 wins,
+206 ties, 76 losses). This is one decision under the V1 continuation,
+not an exact optimum or a measured full-game policy uplift. Rerolls,
+scratches, and early play have not shown a gain in this experiment.
+
+`node research/oracle-v58/shortlist-rollout-checks.mjs --frozen` checks
+the paired budgets, independent confirmation, no override on failing
+screens, and artifact totals. Next: use the cheaper one-nominee gate
+in a predeclared sparse midgame scoring arm on fresh paired games.
+Do not tune on the single switched position or promote before
+evaluating whole games; preserve the exact final-seven tail in the
+comparison. No app change.
