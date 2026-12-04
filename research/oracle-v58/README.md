@@ -1729,3 +1729,39 @@ rather than the two debug cases to judge lift. No app change.
 `node research/oracle-v58/earlier-hold-decompose-checks.mjs --frozen`
 validates unchanged default values, score-table scaling, and the
 decomposition algebra.
+
+### Downstream-matched shortlist for early and middle last rerolls
+
+`bash research/oracle-v58/run_earlier_hold_shortlist.sh` selects six
+fresh V1 last-reroll roots per phase (22 and 16 turns remaining,
+distinct seed ranges starting 700000 and 701000). Each slate includes
+the three highest two-turn-feasible holds other than V1 when available.
+The model is only used to shortlist: it need not prefer the challenger
+to V1. V1's final scoring decision is fixed and its immediate dice
+distribution is integrated exactly. Identical successor cards are
+valued once per shared future innovation in the 64-stream screen.
+
+Only the best sampled candidate can continue, if it gains at least
+0.10 estimated BP and its normal 95% lower endpoint is positive.
+A separate 256-stream batch must have its three-standard-error lower
+endpoint above +0.10 to override V1. All pools are disjoint by
+position and stage. These are estimated V1-continuation values, not
+optimal-action certificates or whole-game gains.
+
+Across 12 held-out roots (36 alternatives), no candidate met the
+screening bar, so no confirmation was invoked and V1 was retained
+on every root. The best estimates were +0.030 BP early and +0.063
+BP in midgame; the other 34 alternatives had negative point estimates.
+Across the 12 roots, 15–25 distinct scored successors were simulated
+per shared dice stream. This result rules out promotion of this
+shortlist policy, not stronger holds outside the shortlist.
+
+Next: diagnose the candidate bottleneck by comparing the three-hold
+slate with **every legal hold** on new, paired early and middle roots.
+Reuse each scored successor within the simulation and use independent
+trials for any apparent gain; track whether wider coverage exposes
+positive actions or merely inflates the largest screening estimate.
+Do not promote this gate on screening alone. No app change.
+
+`node research/oracle-v58/earlier-hold-shortlist-checks.mjs --frozen`
+validates shared-value parity and frozen acceptance rules.

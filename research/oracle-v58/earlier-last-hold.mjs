@@ -41,9 +41,10 @@ export function signedSuccessors(base,alt){
   return out;
 }
 
-function roots(phase,seedStart,turnsRemaining){
+export function collectEarlierRoots(phase,seedStart,turnsRemaining,count=DESIGN.count){
+  assert(Number.isInteger(count) && count>0 && count<=50);
   const rows=[];
-  for(let seed=seedStart;seed<seedStart+500&&rows.length<DESIGN.count;seed++){
+  for(let seed=seedStart;seed<seedStart+500&&rows.length<count;seed++){
     const stream=fairRollStream(seed);
     const opening={turnsRemaining:28,rollsRemaining:2,currentDice:stream[0][0],
       scorecard:Object.fromEntries(CATEGORIES.map(c=>[c,Array(4).fill(null)]))};
@@ -52,7 +53,7 @@ function roots(phase,seedStart,turnsRemaining){
         rows.push({position,seed,phase,v1:actionId(act)});
     });
   }
-  assert.equal(rows.length,DESIGN.count);
+  assert.equal(rows.length,count);
   return rows;
 }
 
@@ -78,8 +79,8 @@ export function estimateEarlierContinuation(position,signed,seedBase,n=DESIGN.pa
 }
 
 function study(){
-  const sample=[...roots('early',DESIGN.earlySeed,DESIGN.earlyTurns),
-    ...roots('middle',DESIGN.middleSeed,DESIGN.middleTurns)];
+  const sample=[...collectEarlierRoots('early',DESIGN.earlySeed,DESIGN.earlyTurns),
+    ...collectEarlierRoots('middle',DESIGN.middleSeed,DESIGN.middleTurns)];
   return sample.map((row,i)=>{
     const {position,v1}=row;
     assert.equal(actionId(recommend(position).actions[0]),v1);
