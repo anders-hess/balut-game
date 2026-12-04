@@ -1836,3 +1836,38 @@ phase-wide performance. No app change.
 `node research/oracle-v58/earlier-positive-scores-checks.mjs --frozen`
 validates the full positive action sets, exact deterministic
 successors and independent confirmation.
+
+### Immediate category threshold versus leaving points unbanked
+
+`node research/oracle-v58/threshold-score-audit.mjs` takes the
+first eight eligible V1 bank roots and eight eligible V1 defer roots
+with 11–14 turns left and no rerolls (unused seeds from 730000).
+In each root both families have a legal positive score. Banking
+means an immediate gain in that category's Big Points; deferring
+means no immediate category gain. Small Points bonus is separate,
+and the fixed per-Balut award is not treated as crossing a threshold.
+A defer move need not literally preserve every later option.
+All opposite-family positive scores share the 64 future streams;
+the same independent 256-stream confirmation is available if any
+passes screening. The balanced design cannot estimate how frequently
+V1 banks in the game.
+
+| V1 family | Roots | Opposite-family options | Nominated / accepted |
+| --- | ---: | ---: | ---: |
+| Banks | 8 | 14 | 0 / 0 |
+| Defers | 8 | 8 | 0 / 0 |
+
+When V1 deferred, every immediate-bank candidate screened negative.
+When V1 banked, the best defer candidate estimated +0.344 BP in one
+root, but its normal lower endpoint did not clear zero. No candidate
+advanced. This neither confirms that banking is always right nor
+justifies an override on these roots. Keep both families unchanged.
+
+Next: pursue more exact labels instead of another nearby heuristic
+screen. Add opt-in eleven-turn native support, verify wide-integer
+and bridge invariants against the current 8–10-turn build, then
+measure capped coverage on unused 11-turn no-reroll roots. Report
+capped roots without an exact label. No app change.
+
+`node research/oracle-v58/threshold-score-audit-checks.mjs --frozen`
+validates family labels and decomposition/accounting.
