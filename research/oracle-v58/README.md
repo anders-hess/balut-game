@@ -1497,3 +1497,34 @@ losses before considering whole-game use. Keep 9–10-turn coverage
 separate; the current capped sample does not support a policy there.
 `node research/oracle-v58/last-reroll-audit-checks.mjs --frozen` checks
 family labels, regret identities and sampled strata. No app change.
+
+### Frozen last-hold gate, independent eight-turn holdout
+
+`bash research/oracle-v58/run_last_hold_holdout.sh` selects the first
+20 unused V1 reroll roots at eight turns remaining and one reroll
+available, starting from seed 670000. It preserves V1's family
+decision. The locked rule picks a different hold only if that hold
+has a strictly larger two-turn feasible value than V1's hold; on
+ties it stays with V1. Eligibility and candidates are frozen before
+exact labeling at 100,000 states and 12 seconds per root. There is
+no seed selection by gate activation or exact solve outcome.
+
+All 20 roots solved exactly. The gate changed four holds and all four
+were better than V1 under optimal continuation: +0.0368, +0.0400,
++0.0717 and +0.0635 expected BP. Two switches reached the global
+optimum. Seven roots had a better hold than V1, so the gate missed
+three hold improvements. On two roots the global optimum was immediate
+scoring, which is intentionally outside this rule. Mean exact regret
+across the 20 roots fell from 0.03675 to 0.02616 BP. This is a
+position-level gain of 0.01060 BP, not a game-level effect or a
+guarantee on other states.
+
+Next: test the actual continuation rather than assuming it is optimal
+from the chosen hold. Expose exact category/score continuation values
+for the last roll, enumerate its outcomes with multiplicities, and
+grade both holds while forcing V1's final scoring decision before the
+common exact seven-turn tail. Compare with the known optimal-scoring
+values before spending on whole games. No app change.
+
+`node research/oracle-v58/last-hold-holdout-checks.mjs --frozen` checks
+the rule, seed separation, and exact regret identities.
