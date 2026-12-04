@@ -1157,3 +1157,54 @@ sample on every screened move, accepted or rejected, to quantify
 whether the conservative gate misses appreciable midgame gains or
 mostly filters poor candidates. This is diagnostic only; keep the
 research baseline and app unchanged.
+
+## Independent replay audit of the midgame gate
+
+`node research/oracle-v58/midgame-gate-audit.mjs` replays every one of
+the 14 frozen nominees from the 24-pair midgame trial, including
+withdrawals and rejections. Each candidate and V1 are forced once
+on the same observed scorecard and dice, then both use the same
+deterministic V1 continuation with 512 newly seeded paired streams.
+These streams do not overlap the original screening, confirmation,
+full-game draws, or earlier studies. The move and the threshold
+are fixed; this is not candidate reselection or a new policy run.
+
+To keep the 14 comparisons from being interpreted as 14 separate
+opportunities for a positive claim, the audit classifies a result as
+positive only if a paired normal interval using a three-standard-error
+multiplier lies wholly above +0.10 Big Points; negative only if it lies
+wholly below −0.10. This is roughly a family-wise 95% normal criterion
+over 14 comparisons, not a finite-sample certificate. Zero sampled
+variance is unresolved. Both ordinary and wider intervals, the raw
+integer differences, and the first-128 prefix are retained. Even a
+clear result estimates a decision under V1 continuation, **not**
+the Bellman optimum or transfer to a policy with an exact final seven.
+
+| Prior gate decision | Replayed | Clearly positive | Clearly negative | Unresolved |
+| --- | ---: | ---: | ---: | ---: |
+| Accepted | 1 | 1 | 0 | 0 |
+| Rejected after confirmation | 5 | 1 | 0 | 4 |
+| Withdrew before confirmation | 8 | 0 | 6 | 2 |
+
+The accepted Choice-for-24 over Fours-for-8 decision replicated at
++0.518 expected Big Points, with a wider interval of +0.326 to +0.709.
+One rejected action also replicated: with 19 turns left, Choice for 24
+instead of Fives for 10 gave +0.480 (+0.180 to +0.781 wider interval).
+Its 32-pair confirmation had a positive mean of +0.531 but lacked the
+precision required by the gate. None of the early withdrawals met the
+positive rule; six were clearly negative. The first 128 pairs of the
+new, independent streams did not yet classify the rejected gain as
+positive under the wider criterion. This argues against weakening the
+early withdrawal rule globally, or assuming a small increase always
+resolves confirmation uncertainty.
+
+`node research/oracle-v58/midgame-gate-audit-checks.mjs --frozen` checks
+all 7,168 follow-up pairs against the frozen move identities and the
+reported means and intervals. These findings are conditional simulations,
+not a new full-game win. No change to the app or exact-tail baseline.
+
+Next: prototype a targeted larger independent confirmation for initial
+confirmation rejections with a positive signal, without reopening the
+withdrawn cases. Measure extra runtime and false positives on exact
+boundary fixtures as well as action coverage on new midgame states
+before another full-game benchmark.
