@@ -840,3 +840,60 @@ full games, with the same seven-turn comparison and no phase changes.
 Report exact coverage separately from realized score gain. Keep the
 newly solved positions as exact training or validation labels for
 future earlier-phase policies rather than declaring early/midgame gains.
+
+## Independent paired full-game retest of the compact extension
+
+`bash research/oracle-v58/run_extended_paired.sh --compact` runs the
+preselected sixteen games at seeds 597000–597015, disjoint from the
+eight-game pilot and fixed-root compression study. It only changes the
+8–10-turn native build to use the exact reward-state quotient. Each
+policy retains the same final-seven continuation, tie preference for
+V1, 100,000-state cap, 12-second timeout, and first-roll-only extension.
+The same innovations are fed to all three arms. This is a fixed-policy
+retest, not a budget search. Neither policy changes the deployed app.
+
+The runner now reconciles final Big Points to the sum of all seven
+category awards and the Small Points bonus for every arm in every game,
+then computes paired mean deltas for each component. These are realized
+contributions, not separate optimization objectives or evidence a
+category is intrinsically better. It also reports rerolls and scratches
+by phase and checks that the policies' decisions are identical before
+their tested windows. Exact local Q advantages and sampled game scores
+are reported separately.
+
+| Paired comparison | Mean final Big Points | Wins / ties / losses | Normal approx. 95% interval |
+| --- | ---: | ---: | ---: |
+| Compact sparse extension vs exact final seven | −0.31 | 1 / 13 / 2 | −1.13 to +0.50 |
+| Compact sparse extension vs V1 | +0.63 | 6 / 8 / 2 | −0.50 to +1.75 |
+| Exact final seven vs V1 | +0.94 | 7 / 8 / 1 | −0.05 to +1.93 |
+
+The +1.00 pilot improvement over exact final seven did **not** replicate:
+the compact extension scored lower on this holdout and its interval is
+inconclusive. The differences versus exact final seven arose in three
+games (−5, −3, +3). Across the 16 paired results they reconcile to
+−0.25 from Straight awards and −0.0625 from the Small Points bonus.
+Do not promote the sparse extension. Keep the compact engine for exact
+labels; its mathematical correctness is independent of this policy result.
+
+The compact engine solved 34 of 48 new first-roll positions: 16/16 with
+eight turns left, 12/16 with nine and 6/16 with ten. The remaining 14 hit
+the state cap; no timeouts. All 14 strict overrides were reroll
+decisions by the V1 move type, with up to +0.185 mathematically exact
+action advantage under optimal continuation. This is not a guarantee of
+advantage when the actual continuation immediately goes back to V1 on
+later rolls. Total late scratches were 54 (V1), 56 (exact final seven) and
+55 (compact sparse extension); those totals are not scratch-specific
+strategy comparisons. Earlier play is identical, not improved.
+
+`node research/oracle-v58/compact-paired-result-checks.mjs` verifies the
+frozen 16-game artifact, all 48 attempt outcomes, unchanged earlier
+phases and the realized score decomposition. No change to production.
+
+Next: test committing to an exact **whole turn** when the first-roll
+solve succeeds. The native solver already computes the histograms for
+both remaining roll stages. Export optimal action sets for each, check
+each stage against standalone roll decisions, and retain V1 on exact
+ties. That removes the first-roll/within-turn continuation mismatch
+without another native solve after each reroll. The later-turn
+continuation is still budgeted; only a new paired benchmark can show
+whether the strategy helps.

@@ -1,0 +1,1404 @@
+{
+  "solverBuild": "compact",
+  "stateCap": 100000,
+  "timeoutMs": 12000,
+  "games": 16,
+  "seedBase": 597000,
+  "comparisons": {
+    "sparse10_vs_tail7": {
+      "mean": -0.3125,
+      "min": -5,
+      "max": 3,
+      "approx95": [
+        -1.1269177367911385,
+        0.5019177367911385
+      ],
+      "realizedMeanDeltas": {
+        "fours": 0,
+        "fives": 0,
+        "sixes": 0,
+        "straight": -0.25,
+        "fullHouse": 0,
+        "choice": 0,
+        "balut": 0,
+        "bonus": -0.0625
+      },
+      "wins": 1,
+      "ties": 13,
+      "losses": 2
+    },
+    "sparse10_vs_v1": {
+      "mean": 0.625,
+      "min": -4,
+      "max": 6,
+      "approx95": [
+        -0.5048370088940557,
+        1.7548370088940557
+      ],
+      "realizedMeanDeltas": {
+        "fours": 0.125,
+        "fives": 0,
+        "sixes": 0,
+        "straight": 0,
+        "fullHouse": 0,
+        "choice": 0.75,
+        "balut": -0.25,
+        "bonus": 0
+      },
+      "wins": 6,
+      "ties": 8,
+      "losses": 2
+    },
+    "tail7_vs_v1": {
+      "mean": 0.9375,
+      "min": -4,
+      "max": 5,
+      "approx95": [
+        -0.05012657416657229,
+        1.9251265741665722
+      ],
+      "realizedMeanDeltas": {
+        "fours": 0.125,
+        "fives": 0,
+        "sixes": 0,
+        "straight": 0.25,
+        "fullHouse": 0,
+        "choice": 0.75,
+        "balut": -0.25,
+        "bonus": 0.0625
+      },
+      "wins": 7,
+      "ties": 8,
+      "losses": 1
+    }
+  },
+  "deepRoutes": {
+    "tail7": {
+      "7:2": {
+        "exact": 16,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 1569.29702,
+        "maxStates": 25256
+      },
+      "7:1": {
+        "exact": 15,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 1539.655379,
+        "maxStates": 25256
+      },
+      "7:0": {
+        "exact": 13,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 1355.568633,
+        "maxStates": 21103
+      },
+      "6:2": {
+        "exact": 16,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 752.208191,
+        "maxStates": 11126
+      },
+      "6:1": {
+        "exact": 16,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 704.205319,
+        "maxStates": 11126
+      },
+      "6:0": {
+        "exact": 14,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 474.70779699999997,
+        "maxStates": 7159
+      },
+      "5:2": {
+        "exact": 16,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 236.451619,
+        "maxStates": 3984
+      },
+      "5:1": {
+        "exact": 16,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 235.23042999999998,
+        "maxStates": 3984
+      },
+      "5:0": {
+        "exact": 14,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 111.321381,
+        "maxStates": 1861
+      }
+    },
+    "sparse10": {
+      "10:2": {
+        "exact": 6,
+        "stateLimit": 10,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 9023.492135999999,
+        "maxStates": 98585
+      },
+      "10:1": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 16,
+        "maxSolverMs": 0,
+        "maxStates": 0
+      },
+      "10:0": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 15,
+        "maxSolverMs": 0,
+        "maxStates": 0
+      },
+      "9:2": {
+        "exact": 12,
+        "stateLimit": 4,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 7909.358711000001,
+        "maxStates": 85867
+      },
+      "9:1": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 16,
+        "maxSolverMs": 0,
+        "maxStates": 0
+      },
+      "9:0": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 15,
+        "maxSolverMs": 0,
+        "maxStates": 0
+      },
+      "8:2": {
+        "exact": 16,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 4647.001578,
+        "maxStates": 51427
+      },
+      "8:1": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 16,
+        "maxSolverMs": 0,
+        "maxStates": 0
+      },
+      "8:0": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 15,
+        "maxSolverMs": 0,
+        "maxStates": 0
+      },
+      "7:2": {
+        "exact": 16,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 1569.29702,
+        "maxStates": 25256
+      },
+      "7:1": {
+        "exact": 15,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 1539.655379,
+        "maxStates": 25256
+      },
+      "7:0": {
+        "exact": 13,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 1355.568633,
+        "maxStates": 21103
+      },
+      "6:2": {
+        "exact": 16,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 775.837377,
+        "maxStates": 12593
+      },
+      "6:1": {
+        "exact": 16,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 807.530213,
+        "maxStates": 12593
+      },
+      "6:0": {
+        "exact": 14,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 474.70779699999997,
+        "maxStates": 7159
+      },
+      "5:2": {
+        "exact": 16,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 240.67471700000002,
+        "maxStates": 3988
+      },
+      "5:1": {
+        "exact": 16,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 243.162166,
+        "maxStates": 3988
+      },
+      "5:0": {
+        "exact": 14,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 112.31914,
+        "maxStates": 1879
+      }
+    }
+  },
+  "exactComparisons": {
+    "tail7": {
+      "7:reroll": {
+        "decisions": 29,
+        "overrides": 16,
+        "regretSum": 1.3510655453333629,
+        "maxRegret": 0.23897387367750517
+      },
+      "7:score": {
+        "decisions": 11,
+        "overrides": 1,
+        "regretSum": 0.460525163922743,
+        "maxRegret": 0.460525163922743
+      },
+      "6:reroll": {
+        "decisions": 30,
+        "overrides": 10,
+        "regretSum": 0.3114452075424396,
+        "maxRegret": 0.06527413098834411
+      },
+      "6:score": {
+        "decisions": 7,
+        "overrides": 2,
+        "regretSum": 0.3419763441033891,
+        "maxRegret": 0.28483339780505856
+      },
+      "5:reroll": {
+        "decisions": 29,
+        "overrides": 10,
+        "regretSum": 0.8339123404248795,
+        "maxRegret": 0.2860337502568693
+      },
+      "5:score": {
+        "decisions": 12,
+        "overrides": 2,
+        "regretSum": 0.6995092038349097,
+        "maxRegret": 0.6413969982993716
+      },
+      "4:reroll": {
+        "decisions": 29,
+        "overrides": 4,
+        "regretSum": 0.21466348048070033,
+        "maxRegret": 0.12236231798526823
+      },
+      "4:scratch": {
+        "decisions": 6,
+        "overrides": 2,
+        "regretSum": 0.4745787190708538,
+        "maxRegret": 0.25875102449628234
+      },
+      "3:reroll": {
+        "decisions": 31,
+        "overrides": 5,
+        "regretSum": 0.46363212119049557,
+        "maxRegret": 0.27003187493808306
+      },
+      "3:score": {
+        "decisions": 8,
+        "overrides": 1,
+        "regretSum": 0.0410093740852482,
+        "maxRegret": 0.0410093740852482
+      },
+      "2:reroll": {
+        "decisions": 30,
+        "overrides": 4,
+        "regretSum": 0.12407545961907117,
+        "maxRegret": 0.07294688775347441
+      },
+      "2:score": {
+        "decisions": 10,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "1:reroll": {
+        "decisions": 25,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "1:score": {
+        "decisions": 10,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "7:scratch": {
+        "decisions": 4,
+        "overrides": 2,
+        "regretSum": 0.20425571916687305,
+        "maxRegret": 0.11240819986836655
+      },
+      "6:scratch": {
+        "decisions": 9,
+        "overrides": 4,
+        "regretSum": 0.7297591023269809,
+        "maxRegret": 0.25302986686075213
+      },
+      "4:score": {
+        "decisions": 11,
+        "overrides": 1,
+        "regretSum": 0.05317712978755843,
+        "maxRegret": 0.05317712978755843
+      },
+      "3:scratch": {
+        "decisions": 7,
+        "overrides": 2,
+        "regretSum": 0.3941102803373835,
+        "maxRegret": 0.24796865513844416
+      },
+      "2:scratch": {
+        "decisions": 5,
+        "overrides": 4,
+        "regretSum": 0.43648608180261245,
+        "maxRegret": 0.1317247513717421
+      },
+      "1:scratch": {
+        "decisions": 6,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "5:scratch": {
+        "decisions": 5,
+        "overrides": 2,
+        "regretSum": 0.4336695420374868,
+        "maxRegret": 0.3649608717277453
+      }
+    },
+    "sparse10": {
+      "8:reroll": {
+        "decisions": 16,
+        "overrides": 6,
+        "regretSum": 0.2517856334886548,
+        "maxRegret": 0.10587455929027713
+      },
+      "7:reroll": {
+        "decisions": 29,
+        "overrides": 14,
+        "regretSum": 1.0291127915341738,
+        "maxRegret": 0.15617100093003694
+      },
+      "7:score": {
+        "decisions": 11,
+        "overrides": 1,
+        "regretSum": 0.460525163922743,
+        "maxRegret": 0.460525163922743
+      },
+      "6:reroll": {
+        "decisions": 29,
+        "overrides": 8,
+        "regretSum": 0.1710446590258964,
+        "maxRegret": 0.04278015016824742
+      },
+      "6:score": {
+        "decisions": 9,
+        "overrides": 3,
+        "regretSum": 0.4602137653616394,
+        "maxRegret": 0.28483339780505856
+      },
+      "5:reroll": {
+        "decisions": 29,
+        "overrides": 7,
+        "regretSum": 0.7304309951112242,
+        "maxRegret": 0.3260032171246186
+      },
+      "5:score": {
+        "decisions": 11,
+        "overrides": 2,
+        "regretSum": 0.6752102688402265,
+        "maxRegret": 0.6413969982993716
+      },
+      "4:reroll": {
+        "decisions": 29,
+        "overrides": 6,
+        "regretSum": 0.3616244024564075,
+        "maxRegret": 0.12236231798526823
+      },
+      "4:scratch": {
+        "decisions": 5,
+        "overrides": 2,
+        "regretSum": 0.4930462959577672,
+        "maxRegret": 0.3375407690175741
+      },
+      "3:reroll": {
+        "decisions": 31,
+        "overrides": 5,
+        "regretSum": 0.49810552901038074,
+        "maxRegret": 0.27003187493808306
+      },
+      "3:score": {
+        "decisions": 8,
+        "overrides": 1,
+        "regretSum": 0.0410093740852482,
+        "maxRegret": 0.0410093740852482
+      },
+      "2:reroll": {
+        "decisions": 29,
+        "overrides": 2,
+        "regretSum": 0.21613347290694895,
+        "maxRegret": 0.21238740804353562
+      },
+      "2:score": {
+        "decisions": 13,
+        "overrides": 1,
+        "regretSum": 0.3026075549611726,
+        "maxRegret": 0.3026075549611726
+      },
+      "1:reroll": {
+        "decisions": 27,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "1:score": {
+        "decisions": 10,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "10:reroll": {
+        "decisions": 6,
+        "overrides": 2,
+        "regretSum": 0.16134739519938734,
+        "maxRegret": 0.14995565419525395
+      },
+      "9:reroll": {
+        "decisions": 12,
+        "overrides": 6,
+        "regretSum": 0.5203079636356585,
+        "maxRegret": 0.1852515154550454
+      },
+      "7:scratch": {
+        "decisions": 4,
+        "overrides": 2,
+        "regretSum": 0.41456234791639845,
+        "maxRegret": 0.3021541480480319
+      },
+      "6:scratch": {
+        "decisions": 8,
+        "overrides": 3,
+        "regretSum": 0.5953214913482681,
+        "maxRegret": 0.2947059424796527
+      },
+      "4:score": {
+        "decisions": 12,
+        "overrides": 1,
+        "regretSum": 0.05317712978755843,
+        "maxRegret": 0.05317712978755843
+      },
+      "3:scratch": {
+        "decisions": 7,
+        "overrides": 3,
+        "regretSum": 0.26642846748038074,
+        "maxRegret": 0.1461416251989393
+      },
+      "1:scratch": {
+        "decisions": 6,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "5:scratch": {
+        "decisions": 6,
+        "overrides": 2,
+        "regretSum": 0.7923098170607531,
+        "maxRegret": 0.7236011467510116
+      },
+      "2:scratch": {
+        "decisions": 3,
+        "overrides": 1,
+        "regretSum": 0.058743152116835666,
+        "maxRegret": 0.058743152116835666
+      }
+    }
+  },
+  "phaseMetrics": {
+    "v1": {
+      "early": {
+        "decisions": 397,
+        "exact": 0,
+        "v1Fallback": 0,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 11,
+        "scored": 144,
+        "rerolls": 253
+      },
+      "middle": {
+        "decisions": 408,
+        "exact": 0,
+        "v1Fallback": 0,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 25,
+        "scored": 144,
+        "rerolls": 264
+      },
+      "late": {
+        "decisions": 455,
+        "exact": 0,
+        "v1Fallback": 0,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 54,
+        "scored": 160,
+        "rerolls": 295
+      }
+    },
+    "tail7": {
+      "early": {
+        "decisions": 397,
+        "exact": 0,
+        "v1Fallback": 397,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 11,
+        "scored": 144,
+        "rerolls": 253
+      },
+      "middle": {
+        "decisions": 408,
+        "exact": 0,
+        "v1Fallback": 408,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 25,
+        "scored": 144,
+        "rerolls": 264
+      },
+      "late": {
+        "decisions": 455,
+        "exact": 314,
+        "v1Fallback": 141,
+        "strictOverrides": 72,
+        "exactAdvantageSum": 7.567850815066987,
+        "scratches": 56,
+        "scored": 160,
+        "rerolls": 295
+      }
+    },
+    "sparse10": {
+      "early": {
+        "decisions": 397,
+        "exact": 0,
+        "v1Fallback": 397,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 11,
+        "scored": 144,
+        "rerolls": 253
+      },
+      "middle": {
+        "decisions": 408,
+        "exact": 0,
+        "v1Fallback": 408,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 25,
+        "scored": 144,
+        "rerolls": 264
+      },
+      "late": {
+        "decisions": 457,
+        "exact": 350,
+        "v1Fallback": 107,
+        "strictOverrides": 78,
+        "exactAdvantageSum": 8.553047671207723,
+        "scratches": 55,
+        "scored": 160,
+        "rerolls": 297
+      }
+    }
+  },
+  "pairs": [
+    {
+      "seed": 597000,
+      "v1": 7,
+      "tail7": 7,
+      "sparse10": 7,
+      "divergencesFromV1Trace": [],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "STATE_LIMIT",
+        "10": "STATE_LIMIT"
+      },
+      "realizedBigPoints": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": 0
+        },
+        "sparse10": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": 0
+        }
+      }
+    },
+    {
+      "seed": 597001,
+      "v1": 9,
+      "tail7": 9,
+      "sparse10": 9,
+      "divergencesFromV1Trace": [
+        8
+      ],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "EXACT",
+        "10": "EXACT"
+      },
+      "realizedBigPoints": {
+        "v1": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        },
+        "sparse10": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        }
+      }
+    },
+    {
+      "seed": 597002,
+      "v1": 2,
+      "tail7": 5,
+      "sparse10": 5,
+      "divergencesFromV1Trace": [],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "EXACT",
+        "10": "EXACT"
+      },
+      "realizedBigPoints": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": -1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "sparse10": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        }
+      }
+    },
+    {
+      "seed": 597003,
+      "v1": 10,
+      "tail7": 12,
+      "sparse10": 12,
+      "divergencesFromV1Trace": [],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "EXACT",
+        "10": "EXACT"
+      },
+      "realizedBigPoints": {
+        "v1": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 2,
+          "bonus": 1
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        },
+        "sparse10": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        }
+      }
+    },
+    {
+      "seed": 597004,
+      "v1": 5,
+      "tail7": 10,
+      "sparse10": 5,
+      "divergencesFromV1Trace": [
+        10,
+        9,
+        8
+      ],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "EXACT",
+        "10": "EXACT"
+      },
+      "realizedBigPoints": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 1
+        },
+        "sparse10": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        }
+      }
+    },
+    {
+      "seed": 597005,
+      "v1": 9,
+      "tail7": 11,
+      "sparse10": 11,
+      "divergencesFromV1Trace": [
+        8
+      ],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "EXACT",
+        "10": "STATE_LIMIT"
+      },
+      "realizedBigPoints": {
+        "v1": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 4,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 0
+        },
+        "sparse10": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 0
+        }
+      }
+    },
+    {
+      "seed": 597006,
+      "v1": 6,
+      "tail7": 8,
+      "sparse10": 8,
+      "divergencesFromV1Trace": [
+        8
+      ],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "STATE_LIMIT",
+        "10": "STATE_LIMIT"
+      },
+      "realizedBigPoints": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": -1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": -1
+        },
+        "sparse10": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": -1
+        }
+      }
+    },
+    {
+      "seed": 597007,
+      "v1": 9,
+      "tail7": 9,
+      "sparse10": 9,
+      "divergencesFromV1Trace": [
+        9
+      ],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "EXACT",
+        "10": "STATE_LIMIT"
+      },
+      "realizedBigPoints": {
+        "v1": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        },
+        "sparse10": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        }
+      }
+    },
+    {
+      "seed": 597008,
+      "v1": 17,
+      "tail7": 17,
+      "sparse10": 14,
+      "divergencesFromV1Trace": [
+        9
+      ],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "EXACT",
+        "10": "STATE_LIMIT"
+      },
+      "realizedBigPoints": {
+        "v1": {
+          "fours": 2,
+          "fives": 2,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 2
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 2,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 2
+        },
+        "sparse10": {
+          "fours": 2,
+          "fives": 2,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        }
+      }
+    },
+    {
+      "seed": 597009,
+      "v1": 4,
+      "tail7": 7,
+      "sparse10": 10,
+      "divergencesFromV1Trace": [
+        9,
+        8
+      ],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "EXACT",
+        "10": "STATE_LIMIT"
+      },
+      "realizedBigPoints": {
+        "v1": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": -1
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "sparse10": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        }
+      }
+    },
+    {
+      "seed": 597010,
+      "v1": 7,
+      "tail7": 9,
+      "sparse10": 9,
+      "divergencesFromV1Trace": [
+        9,
+        8
+      ],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "EXACT",
+        "10": "EXACT"
+      },
+      "realizedBigPoints": {
+        "v1": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "sparse10": {
+          "fours": 2,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        }
+      }
+    },
+    {
+      "seed": 597011,
+      "v1": 12,
+      "tail7": 12,
+      "sparse10": 12,
+      "divergencesFromV1Trace": [
+        9,
+        8
+      ],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "EXACT",
+        "10": "STATE_LIMIT"
+      },
+      "realizedBigPoints": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 6,
+          "bonus": 1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 6,
+          "bonus": 1
+        },
+        "sparse10": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 6,
+          "bonus": 1
+        }
+      }
+    },
+    {
+      "seed": 597012,
+      "v1": 8,
+      "tail7": 4,
+      "sparse10": 4,
+      "divergencesFromV1Trace": [
+        10,
+        9
+      ],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "EXACT",
+        "10": "EXACT"
+      },
+      "realizedBigPoints": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": -1
+        },
+        "sparse10": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": -1
+        }
+      }
+    },
+    {
+      "seed": 597013,
+      "v1": 5,
+      "tail7": 5,
+      "sparse10": 5,
+      "divergencesFromV1Trace": [],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "STATE_LIMIT",
+        "10": "STATE_LIMIT"
+      },
+      "realizedBigPoints": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 2,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 2,
+          "bonus": 0
+        },
+        "sparse10": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 2,
+          "bonus": 0
+        }
+      }
+    },
+    {
+      "seed": 597014,
+      "v1": 12,
+      "tail7": 12,
+      "sparse10": 12,
+      "divergencesFromV1Trace": [],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "EXACT",
+        "10": "STATE_LIMIT"
+      },
+      "realizedBigPoints": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        },
+        "sparse10": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 1
+        }
+      }
+    },
+    {
+      "seed": 597015,
+      "v1": 15,
+      "tail7": 15,
+      "sparse10": 15,
+      "divergencesFromV1Trace": [],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "STATE_LIMIT",
+        "10": "STATE_LIMIT"
+      },
+      "realizedBigPoints": {
+        "v1": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 4,
+          "bonus": 2
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 2
+        },
+        "sparse10": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 2
+        }
+      }
+    }
+  ],
+  "elapsedMs": 554041
+}
