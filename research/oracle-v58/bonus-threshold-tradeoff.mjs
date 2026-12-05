@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { CATEGORIES } from '../../src/logic/gameConstants.js';
 import { recommend } from '../../src/logic/oracle/index.js';
 import { calcTotals } from '../../src/logic/scoring.js';
@@ -44,7 +45,7 @@ function collect(phase) {
   return rows;
 }
 
-function totalFor(position, action, stream) {
+export function totalFor(position, action, stream) {
   let total;
   const reported = suffixScore(position, action, stream, fastV1Guide, (p, a) => {
     if (p.turnsRemaining === 1 && a.type === 'SCORE_NOW')
@@ -99,28 +100,30 @@ function checked(rows, phase) {
   }
 }
 
-const [mode, ...rest] = process.argv.slice(2);
-if (mode === '--merge' || mode === '--frozen') {
-  const report = mode === '--merge'
-    ? { design, rows: rest.flatMap(load) }
-    : load(new URL('./bonus-threshold-tradeoff-results.json', import.meta.url));
-  assert.deepEqual(report.design, design);
-  assert.equal(report.rows.length, Object.keys(design.phases).length * design.count);
-  for (const phase of Object.keys(design.phases)) checked(report.rows.filter(r => r.phase === phase), phase);
-  console.log(mode === '--merge' ? JSON.stringify(report, null, 2) :
-    'PASS: fresh tradeoff cohort, disjoint holdouts, and exact payoff-component accounting');
-} else {
-  assert(mode in design.phases);
-  const rows = collect(mode).map((root, i) => {
-    assert.equal(actionId(recommend(root.position).actions[0]), root.v1);
-    const start = design.phases[mode].paths + i * design.stride;
-    const screen = paired(root, root.challengers, start, design.screenN);
-    const nominee = nominated(screen);
-    const holdout = nominee ? paired(root, root.challengers.filter(o => o.id === nominee),
-      start + design.holdoutOffset, design.holdoutN)[0] : null;
-    if (process.env.ORACLE_PROGRESS) console.error(mode, root.seed, root.immediate,
-      screen.map(s => s.total.mean), holdout?.total.mean);
-    return { ...root, screen, nominee, holdout };
-  });
-  console.log(JSON.stringify(rows));
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const [mode, ...rest] = process.argv.slice(2);
+  if (mode === '--merge' || mode === '--frozen') {
+    const report = mode === '--merge'
+      ? { design, rows: rest.flatMap(load) }
+      : load(new URL('./bonus-threshold-tradeoff-results.json', import.meta.url));
+    assert.deepEqual(report.design, design);
+    assert.equal(report.rows.length, Object.keys(design.phases).length * design.count);
+    for (const phase of Object.keys(design.phases)) checked(report.rows.filter(r => r.phase === phase), phase);
+    console.log(mode === '--merge' ? JSON.stringify(report, null, 2) :
+      'PASS: fresh tradeoff cohort, disjoint holdouts, and exact payoff-component accounting');
+  } else {
+    assert(mode in design.phases);
+    const rows = collect(mode).map((root, i) => {
+      assert.equal(actionId(recommend(root.position).actions[0]), root.v1);
+      const start = design.phases[mode].paths + i * design.stride;
+      const screen = paired(root, root.challengers, start, design.screenN);
+      const nominee = nominated(screen);
+      const holdout = nominee ? paired(root, root.challengers.filter(o => o.id === nominee),
+        start + design.holdoutOffset, design.holdoutN)[0] : null;
+      if (process.env.ORACLE_PROGRESS) console.error(mode, root.seed, root.immediate,
+        screen.map(s => s.total.mean), holdout?.total.mean);
+      return { ...root, screen, nominee, holdout };
+    });
+    console.log(JSON.stringify(rows));
+  }
 }

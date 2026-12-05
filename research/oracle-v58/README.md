@@ -2159,3 +2159,31 @@ a matcher for comparable *recoverable final-slot threshold* choices
 and measure how often they occur and whether the effect repeats on
 previously unseen cards, before testing full-game play. The app
 and production recommendations are unchanged.
+
+### Frozen recoverable final-slot threshold test
+
+`bash research/oracle-v58/run_recoverable_threshold.sh` tests one
+rule on 600 unused games at 15–20 turns left. When V1 could take
+the threshold in the last slot of a sum category, the rule instead
+takes the available positive defer action with the highest Small
+Points if that score is higher and the threshold could be recovered
+with at least a two-thirds probability on a single category-focused
+turn. That probability is an exact dedicated-turn calculation,
+not the probability over the actual subsequent game.
+
+The rule matched 46/600 games (7.7%). The first 24 matching games
+were compared over 256 independent paired continuations per
+position. It estimated a loss of 0.189 final BP per matched
+position (approximate across-position 95% interval −0.415 to
++0.038, fixed V1 continuation). Nine position means were positive
+and 15 negative. The deferred threshold was recovered 99.87% of
+the time in these simulations, but the mean loss fell primarily
+in overall category points (−0.178 BP), with −0.011 in bonus BP.
+Recovering the one threshold is therefore not a sufficient filter:
+the rest of the board can still lose value.
+
+Do not deploy the rule. Keep the case-specific positive results as
+research only. Next attribute the category loss to other rows and
+check whether a scorecard-level opportunity-cost filter identifies
+a separable subset on new cards, without optimizing the same
+holdout. No app changes.
