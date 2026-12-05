@@ -2571,3 +2571,30 @@ The positive first sample did not replicate. Do not adopt this
 early rule. Next diagnose the 27 fixed candidate positions with
 fresh continuation dice and integrate out the exact tail, separating
 selection bias from whole-game variance. No live app changes.
+
+### Early scoring follow-up: fresh continuation dice on fixed decisions
+
+`bash research/oracle-v58/run_early_confirm_exact_transfer.sh`
+reconstructs the 27 accepted early decisions from the two fixed
+cohorts. Separately test 256 fresh V1 continuation pairs per decision,
+and 16 new paired prefixes per decision with the same midgame policy
+on both arms. At the final-seven boundary, integrate all tail dice
+under exact optimal play rather than playing one random ending.
+The early confirmation, validation, prefix, and downstream
+confirmation dice use disjoint seed ranges.
+
+| Comparison on the 27 fixed decisions | Mean BP gain per switch | Positive / zero / negative position means |
+| --- | ---: | ---: |
+| Original V1 confirmation (selected on this) | +0.531 | 27 / 0 / 0 |
+| Fresh V1 continuation pairs | +0.509 | 27 / 0 / 0 |
+| Sampled prefixes, shared midgame policy and exact tail | +0.426 | 24 / 0 / 3 |
+
+All 432 hybrid pairs were solved at the boundary on both arms.
+The midgame scoring rule changed 14 control and 13 candidate
+branches. The fixed-position result suggests the average signal
+survives fresh dice and exact endgame play; it does not resolve
+the individual negative estimates, prove early optimality, or
+show an independent game-level gain. The 1,200-game result remains
+inconclusive. Keep the early rule out and next evaluate the unchanged
+rule on a larger untouched cohort, separating game-level results
+from this fixed-position diagnostic. No change to the live app.

@@ -1,0 +1,5848 @@
+{
+  "design": {
+    "v1": 91000000,
+    "prefix": 94000000,
+    "middle": 97000000,
+    "stride": 2048,
+    "n": 16,
+    "selectN": 256,
+    "tail": 7,
+    "cap": 100000,
+    "timeoutMs": 12000
+  },
+  "rows": [
+    {
+      "seed": 910001,
+      "start": 94000000,
+      "confirmation": {
+        "mean": 0.28125,
+        "min": -7,
+        "max": 7,
+        "approx95": [
+          0.0034120698299520136,
+          0.559087930170048
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-3608349403681814314503662774826055325451337829411848544855639080460889470775502848"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "9548983261272890645029983051839924082725613778300762328728951899553584519129710592"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1595171689394209003569654737996516203480523691882869082992613686639442197242960896"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "7658576079217583826926437765590607272032399040935862385636316909095870692433920"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1958593705835613107981890180030191871875275182414583574982655572197092285606019072"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            true,
+            false
+          ],
+          "gain": "4808758878667667418653472493559415212577805507047701700573123841486181547395973120"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-12787155890954631884754576956365706973589030872823797569596898056563807593729789952"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "15270076209633011316372165322653166281369447487156968960389624465152429580875550940"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-2339681597054343151671082450637939774007126738787879883192866372205808250575427584"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "769524891438068131165581121672684211149430284088054751446783231290394545286823936"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1291531946995536146425922670398212291293562150774433265805579513568281405372669440"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1973188655330853829883299716701117981696315364054352845993397406722466599708655616"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "7959765255273301298686254761964414800481924732156592630504304432022007416279979008"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-5917272780233002794356471741880164265001142411897187763720039134935269364131270656"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-14158338567024402118103060948702045346391460244961330229605226631079705044731252736"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-1191997619224091285990173606947943668123028925353996939702268789790588749901960192"
+        }
+      ]
+    },
+    {
+      "seed": 910091,
+      "start": 94002048,
+      "confirmation": {
+        "mean": 0.52734375,
+        "min": -6,
+        "max": 7,
+        "approx95": [
+          0.27690264730035236,
+          0.7777848526996476
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1550489355961936904227971499038324928984974953934162936263112151991459617156300800"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-7186710362353734450974340993491895008764702780451059819061314021324354992477167928"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1981805363307638985131881538045608065058190905858802372773092505359062149711965756"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1570455375365738534931230360847211338303039273151770615731896924761125084044494336"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1279690405483806208865461424090990088820398883539569860977946606111857109367783424"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "12924483906515612671822355290819831636365498048018637146621476975356911598735531392"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "964938210149210027327369318377983655735916501398159383502274358648594503187824640"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "6199084041610213065357044733176499624830621843946548115522456137689897861215277056"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-4895530375466178384967521946610300770222989790886411922853665123293842501255351728"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-7991010683486156981224671407857057508832167986775497784185697897155270235388432000"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "14619640073094912249821479588754046378987291384268363828772486697969731026014299574"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-7777079949133103948024078342920715257736394409591365767817285037330488397157116416"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-2489263451459400287235466182536051709484026638693146647378192910116416857463007648"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "235771760429965875155591401994844431626437679853323699846375337781054864220595424"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "5869437457097525192520406203526938870331951471005495017797797951545773370951280288"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "14107875848672164345574120514756128151272820790251238790679631610745381021595363776"
+        }
+      ]
+    },
+    {
+      "seed": 910094,
+      "start": 94004096,
+      "confirmation": {
+        "mean": 0.1796875,
+        "min": -9,
+        "max": 9,
+        "approx95": [
+          -0.15590081259209082,
+          0.5152758125920909
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-975863155163140754022866364024940189472958856866920753290423360077236760015186432"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1892961554389453556310505580147647546138662610350509669663841083115412091352645632"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2998549081503617321307197662432848375242480656581927127330814038126257477941274456"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-1164967277653189716106069419576791505961804245055074910690047348292163478674857188"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-5615323935054714920020734901309734737593826313635033475169484044525567040603272704"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "12761277624084918652896346089837604458656119380070524428800703077168068630169898496"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "6540689133614200201504523969490858413514878986044198675711611666527572160211940608"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-4044139330331789879807085201669216148203153770421184906179801086290918741141340160"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-333593399484595511876957705232498358043084819334233044060273011754337038529522688"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-31459921130769839677858286687505220713290842339850428878059349640784654137278464"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-13020055437915616560518610345707211468286335427113687131741936851829327795612817408"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "102212265821453372333215838067018095445047492316424901070258658890838216714640448"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-1029969436699705969808446638168404570117479822659781285281146730456104742702503040"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-890923134687842888846132638128907577922634127990700480334842527366211241278418944"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-4282917715526442628585691005623854328817840453017412173652264930508126360208782976"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-6950098105111298033958201721465028209414065670072288375578365289415426751483363712"
+        }
+      ]
+    },
+    {
+      "seed": 910115,
+      "start": 94006144,
+      "confirmation": {
+        "mean": 0.390625,
+        "min": -7,
+        "max": 8,
+        "approx95": [
+          0.17901290242359424,
+          0.6022370975764058
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1854066510630738201717213404834281552589624877839088748949283185117799587075850240"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1430030599355412257439036959687965292446487517616531373126002656367935024283103232"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1319083854554392903662733438883538295437704689261120438835264672054301025729191936"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "4609334391710307578005480798120337719606835133966748915168509040355690983875280896"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1822643517388821731322841747808211553946963911566495402892852272067239011365513032"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-5594457730416996072905246149587900290853038987538786617628990717441722637294170112"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1247319482765644884306960914597616951009925002726189150304353460249596524169977856"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1118696801544276128817131598613044815063371980857532968171387194884183172832428032"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2726583605165862444986842268581343010754272096865337710950191731443601545840664704"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1104315707065524735526629980418889804575803059677397106063012150421132825431212032"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1164289357786266684945604855972057900421139398080320115251921871554484525836350976"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-3825527784501597545801859383741618297546522966111290926022369321444383167789692416"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2062649872787155898255268920913544249936222841924565996751812656558384675494420608"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1303156984766533737169031236560359139175389724280381820343727662121057358784757760"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1198204791722157914759710155146515910057169296030795200874411063713693565152778496"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2215374319097309722970967369798310111589683526561044976363343074129219654805983232"
+        }
+      ]
+    },
+    {
+      "seed": 910141,
+      "start": 94008192,
+      "confirmation": {
+        "mean": 0.64453125,
+        "min": -7,
+        "max": 9,
+        "approx95": [
+          0.36787109722954003,
+          0.92119140277046
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-9154315385951409514455735087090803312266798466358166351527320818157376389663681280"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-7435080198060147617411252886356699928548336079323296562027212620122447835168603360"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1757840091905204337803920192289663900263396113942488942130143588451869623156821384"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "790509554861196743896510643779547806829359086220533155575734547959695576046618624"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2293795528151166079765015129435696664661299992943116817293550637729139620228682752"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2737332227398777253817290737280773765962787552646693906630722168273524407472239616"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "6737267718024506600918909784052632720659158788569913436524535366042210794459095808"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-9357500538046463648963906783726806036308271256076876303776227087830489957855860736"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2298869963683041076613988170657092108098177753186890630906541798935874368569382400"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1306916936125029680101975077975858458689227938912846169384436707394069697542232064"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "11553115363650682354666748515827176415807166829598761457801867736610570382671113488"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "451963098905578125572059449011278779938047252395258871536967415656131595045971264"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "6373036150333797657162062820572283139516719997262890711413826708716543255226619520"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2850111647807627808852533702678351964228272873484496524051122610300269039339038464"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "958892187399770411191287680666589481834416295970180764827928010553657289082690304"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1304422854217558450573570676972948524495831721402797793666104376854150983304333512"
+        }
+      ]
+    },
+    {
+      "seed": 910232,
+      "start": 94010240,
+      "confirmation": {
+        "mean": 0.8125,
+        "min": -8,
+        "max": 9,
+        "approx95": [
+          0.5103852720843796,
+          1.1146147279156204
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-1527510885609411260316976753798156325050797270407489867635792473013315821818851725"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "16029934885181800365204777243079739630105484677017225304373127014150214630350826368"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "4828248098636443541527877061917290571911545372301410329520183198174970277445385044"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1080200090246409470753766668370075509905477249514161181169502489244225450616238392"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "13001302751410682317683608462343155772400229820264155339711451805957353711422283264"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1038901299488611392251877640784254383283655299198668539632016597186116378520601976"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2550367950623903027041035527179484113110759326796954059007855842477703944812142220"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1945896826907415630145152127446037329134400125680286767929628113749360199972134736"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            true,
+            false
+          ],
+          "gain": "7797779528962359179873324105716363503164780983349815549763021682824495730067882368"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "8335832813903254020053049109411379635123360997372980867739567524526403910409184144"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1064552805682419283946794869221919142533326670731262123239523182939308179786025728"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            true,
+            true
+          ],
+          "gain": "1030895641938007317256528115358638889526145518935060595939131976270687010712549888"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "4123613551627903729375501273988336265280607390390320349838583492335797034237788160"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-4040692283382661261484354586655305382536351519186274132544524540569519088541523972"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-2949683368350404909322788644579062543606861616155408279349515620670308462044460544"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "9976974922428807597965367860918748516195366759689791044905036176305236106379886227"
+        }
+      ]
+    },
+    {
+      "seed": 910266,
+      "start": 94012288,
+      "confirmation": {
+        "mean": 0.65234375,
+        "min": -8,
+        "max": 7,
+        "approx95": [
+          0.3732053398002097,
+          0.9314821601997902
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1543155013340742587521439320446889436032466561561077352064860330248206438826724352"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1556593512921687666253349535885018791290654301923092497974139881827110932248133632"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "7827149809111163913603244021436308454510795219076374015523891828652484198027919360"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2889124795495790155804137726581847375351669749246903661213105677159308090574635008"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "5317225612701231671013209565949639001752868864167152228531971723587144960565575680"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "7473320900454010209341419816484876437900457841523565658888128397390904124954198016"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "16956103498219157794289627652959593930004810435101432963057967475469675124857282560"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-15649246749848238898680895036139183359534330475027623350828188105216062209433534464"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3249637955471653482259147551726487515567478994292619025118091001474365038187656192"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1985439887360656968926949214005309378885226234246898497004516399226649724524039680"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-5417232513868808635245126975716845310468119245550925103592259197864207085395378176"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-20286670838051557955874862664973858671665924848119578103098492632668869810541740032"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "12708512075261031867712162961417132937081484822401914188355745750957184578732278784"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2563246967671110938885980462935374462763890411333200390056680946269535150738112512"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-5576544775188147839855938283566859410898691136796334519846106099076521444012720128"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "352432158581160925884507335930091631106583394769162862965617085796339105152237424"
+        }
+      ]
+    },
+    {
+      "seed": 910287,
+      "start": 94014336,
+      "confirmation": {
+        "mean": 0.1953125,
+        "min": -7,
+        "max": 6,
+        "approx95": [
+          -0.02519208703017503,
+          0.41581708703017506
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-356539638217929387404468949418531207464220277248535952954230262134805934564442112"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "17876423278754452055297593552369526158058907402688523360943235118333476850375589888"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-1142418758636769660902417103726822172246383576362365108060830749051330448956851200"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1677687985819572723912585731294836141084027215485638733136317020687844500258971648"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-214402915633435776891762278277327817397592302635766796499955154831058906566770688"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "583407034070684148841790368032434778256128344662422791102673458666393930606615552"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "0"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "452017397658880351927610357580136609110808956191781020193141800104856583094294272"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "116456829023012074404190831265026131907982728522265776210573556521316014538787072"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "9448279774197129853459695086409383715512957353497946412193287211074760309478662144"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3745815747705542847743408832524249838257594772974487732515138009074733372657369088"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-1442020452288350621658098340250577822163145048484461655675254603124930147258548224"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "4667337740187784872349104340623550256303952111901153308765331726510510520527355904"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            true,
+            false
+          ],
+          "gain": "-7868732166962470958614906505921634867194108862716685197313018057302244861338388480"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2449607015244175421389338017030879271228892066897902598585222412458137943466049408"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-1612782215255581783220901888065828078382628915843658085177621114206597909609447424"
+        }
+      ]
+    },
+    {
+      "seed": 910295,
+      "start": 94016384,
+      "confirmation": {
+        "mean": 0.5859375,
+        "min": -7,
+        "max": 7,
+        "approx95": [
+          0.29889448683603187,
+          0.8729805131639681
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3883922066578156946053114263343229948481704094154027589443695634533401193682697832"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-2985929737958976115266932629661197851468972033520928519879507070680632147114907280"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            true,
+            false
+          ],
+          "gain": "2173709756225828278745535066580961621289496973079300125075129216104543949137536000"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3993464957025846752034830951929206924034583172740596928827238470219547233081252632"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "5091036878355590087656565709572657153256500965550020417309736615806871208506595360"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "11861191258048721426896114269945338072748570538599035263040933073347892921978028032"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1674928578180449036479850623354223460522467297041746228851487162571055190217171716"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "827774929061895984332349774043677017168743397191155510836463954636339994655786496"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "6465725474073876467438265676113966229233379913175367690369250744504698690438666944"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "715417718245801659129754605389616388638074233906997427098348584356451381049058816"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "788384619829534079571453533185216025213111454691838773988191608253562304473867616"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1337490379952763579938390816744350164178772740900671949970747081695613716706717696"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2466352606161994715681514565425514962267710660280741818733768497027415889523503296"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1959104535280316266449893308048751231115643895978013416735616276910044890880496800"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "4876117429169266888245371732723817955099609757196067581947955527127029454446788056"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-5190934549746123078541389912333467031607436154617967741866286463733745820994469078"
+        }
+      ]
+    },
+    {
+      "seed": 910373,
+      "start": 94018432,
+      "confirmation": {
+        "mean": 0.3828125,
+        "min": -10,
+        "max": 9,
+        "approx95": [
+          0.03527159450888617,
+          0.7303534054911138
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-8366770591436286315715510171604530264140187577384687204854652924186327650249076892"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "8378310594597715645547061987095320581304890256971808017359158784238500981451798228"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "6451674904509747442837580500142057392747072472301820247719370318170795296290290752"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "7444211584133631124669091725149874491620697156601946971572171775496355284481056988"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "7541792949736607222596286832233005722793153621427079889201608577003840268415148032"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1840902043528809114152974122366247869191840288562329016506411230027987224782594304"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "7774520566932540533246629635744450805301150813378536589948459270905014596226342240"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "11998547920450758991225014433567634981352981008632410834058880188649842532739781884"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "7892629479095240783355977251388060388785575955101095784231697327785039457737616769"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-6118638490857838779553052489385867315781229779714571816254712272805198787698324280"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "14454601209383854893001604828081027186887408014041931440071553002748443104185440992"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "15160531624486021498370357289060101350339926552749270949726050755886045655470913840"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "19912105009371530060732030958192242491383335991628227722360796512527588411407235544"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2598167255737699205562920398810884434083041231693920369360376923969846005720380336"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3593902277437776916388017466243578117803142784709066174985715910201815578557054024"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "7770238782081251772997479747413808823113694104626775331669735782721211276436929280"
+        }
+      ]
+    },
+    {
+      "seed": 910433,
+      "start": 94020480,
+      "confirmation": {
+        "mean": 0.76953125,
+        "min": -7,
+        "max": 8,
+        "approx95": [
+          0.5016517305426519,
+          1.037410769457348
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-3053844433945943690194036388288390899355042555854395060340354825631459092947025920"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "784203410842405413610819544817807782792491897354433176376703649790339767886191920"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            true
+          ],
+          "gain": "-2944811231471191809492941412436315180191656283758434500757727708514867249508792320"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1178381273666992422014320584054939869528466362078979976467933814169236127545475328"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "14297748220160485266300287045490560080869071497057355922920384877733108014824718336"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3996253839856376807312209707509356382463425648373503363586034806928393382767856232"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-4451534679469217265198333866313562797534125346445055213956360782661563871184240640"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "8253271770091722992613956543027216270121912102386813436606643682294862067897451136"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "10200912946104364402874419845747085623594659736494653513973931592490937908679278592"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2790326153811646561933652569013448930602929693871939791144719456503248898217738240"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2057181069077233208421768767986406686200068891963574838167792076006642855348764672"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "9050856896071020624892362711637325789456956726322122922148269253657448217689554816"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3440043044527391681614455987817052873191597448874656315625631850350234944330493440"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "474790568007669835790324639474730373615052492049289059746938632738079369079459664"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-3706029707675236716976211388294139805010939024534655349168161434494693248635257088"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "7174440341030294435003516780415467177523067790601902671244411252679198177217124352"
+        }
+      ]
+    },
+    {
+      "seed": 910438,
+      "start": 94022528,
+      "confirmation": {
+        "mean": 0.45703125,
+        "min": -7,
+        "max": 11,
+        "approx95": [
+          0.21160798854475976,
+          0.7024545114552403
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "243362487655550566977181092115488981801248866575015369233984729538764681626779648"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2907122716289922313385723279228618297928474925496623663580995069381075684913115264"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3768446272337632925139302634528144743904847303340845629228484219898986929461174706"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-459965031221507747144769121944107967188706427400491163930267917669212814459293312"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-14405260393927030573192060257156742204829844468429948729528247150099134884109902448"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "0"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "0"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            true
+          ],
+          "gain": "7845810293834989161274503991317478256869927253594148118269629680071926650185179136"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-118814455681353272751168996853722649084196489020730487760705853582753874457999488"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "4290822010237555594885499850738919093783405854117129106699778621783000309154447360"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3959811468189186134504214793553693499914852883694365512142687132490862007098422272"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1429024933708790184258704863213116964526259672256687968879396901678474355416645632"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2812855299097809789800546886842726043032703145920751596717591360318898125290515248"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2130030330182082481542483988941811029310228420308427096740017520844375330091011620"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "865097244428453794951185035632268973370468697489449468338447642254886894585053184"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3233805468639554208041238282496028325355223627226108808562997378992401129164423384"
+        }
+      ]
+    },
+    {
+      "seed": 910445,
+      "start": 94024576,
+      "confirmation": {
+        "mean": 0.23046875,
+        "min": -7,
+        "max": 8,
+        "approx95": [
+          -0.048178411956242395,
+          0.5091159119562424
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2717317753171176042622694478026400599690116002504803071530657625447215045333614592"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            true
+          ],
+          "gain": "6637151084779272629987919167453310500061970494668831933316230275007096824763645952"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1637939119055532333022473857280038680865677091519302041397385630836441963173679104"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-897263649922227796874545476291797300316140181329247450161038781564110547890814976"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2027490621095976865133707400505912652387682974307261472136563567759643860928569408"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3787096845703043374458222710263218578491463888921332939232943895699546273493483520"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-12215282127825224129531774094298448330585653749039855135840901385042340009502625364"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3070564941430075090184869132288876636647053441509606513852394193181661659137638400"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3109427864645049769844648602718081328405840646326365556800709919940587561141226688"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-2704365618408427566041721666930079169932245004507078238197547447618677175348224704"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2308797212037759954095868192203196731741277317699287703925725486770667206374658176"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "330835568271840812010080106355801257140868324590265183412567964644148364948799488"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-21114971167478488663073560941361941554449256833694670815131409006716462894411061760"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "243424406721232630682064376095735351696101767732320029923432827773117959643704896"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "11939562999989564418888358174963490245025688313493792569434954456973888103892047424"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2907645592724802595052803629528354045258540568098232875746124654544194387885613968"
+        }
+      ]
+    },
+    {
+      "seed": 910536,
+      "start": 94026624,
+      "confirmation": {
+        "mean": 0.51953125,
+        "min": -8,
+        "max": 8,
+        "approx95": [
+          0.23067008485485024,
+          0.8083924151451498
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1249959089022969588638566694306864451261783735421715975884103458862805724741356880"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "4284032770201554954222044834706806657420615538809651756541060085547303272614637230"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-2695624346461321096603897147052071869984092155331788308947776208063133606953490456"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1306473647823586153707238621165781817405649004348820208438480211758624881079249218"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "4218338280717717694405014777388234643898304583609139864697948339907977382160155352"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-2276338204668951844072628446449447967436424269330510876776693686332936771452101792"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2321233270233340241616483771788904635508319533703611232243277928835731716024875776"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "4703298561623020012991032889119342214917732985988287087070466665043063314872144304"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1243917704920523679149989922148176870191851059080690140152480805592233882228328656"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1251022588362695178094432930597507114755814315913741524041767999211705271060660224"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "5018754158872255586396720013885006709314476041446986051701396558801040402573272464"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3450588524436337633222378452744702775639410594460435440455120645978720079531958872"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "634031881432724390983729020963573288610339186957291624415631959257704217564938240"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2604495523724857064940167973619719192883449496339962294034569598566851177864684704"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1639648553001226908187614473726440252789577424172660105395724100775905482263920640"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1450953695859244841413230277417625300710094988072534454170409976341837578455912448"
+        }
+      ]
+    },
+    {
+      "seed": 910569,
+      "start": 94028672,
+      "confirmation": {
+        "mean": 0.234375,
+        "min": -11,
+        "max": 8,
+        "approx95": [
+          -0.1115920992482593,
+          0.5803420992482593
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "774930899222376755241117460842132538293128445628653545325451519507560883872220000"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-62425745137197582910962339244732402905882569027942878160410254210151207403635536"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-183662247832849756023160553957583820327778537752542490412722150567126059995627520"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "8615123849954795619617790640618219338023341183172388148951740183276798208621768704"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-8208250752276949138588023817948386682313613670471624416026841379059127763862472704"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-3771322715906535153877024024308806497550658382696095259443551067743921243445657600"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "785216491517002465642355286630682968628159696632865463305364254396576556355096576"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "809919522202435847250040401721004284638176324802302416951578468283278276123918336"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-13287063566163410097045507193477332741020357886266319710477855454885749127069954048"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-9396284841314307778313283125887895619923160104483225724801570512800855271271576984"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-243873699125950368566462428234886877151696138593274592454306772175924370680295936"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-3268330911841799607624582252387160850714920496153085880570581550932335317914131712"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-5866655414804466102068457808302633345103647750945283916201251828578769205807552532"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            true,
+            true
+          ],
+          "gain": "31030959735112539271979791558859751668928485763868579659990822815013472517486932560"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-6582121339310509899032872560202401503404114844235012413612961176474234327701649280"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-21320281860057212210754274656170445610148889046797381899765583808738105118464954368"
+        }
+      ]
+    },
+    {
+      "seed": 920043,
+      "start": 94030720,
+      "confirmation": {
+        "mean": 0.609375,
+        "min": -9,
+        "max": 10,
+        "approx95": [
+          0.31178027387543167,
+          0.9069697261245684
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            true
+          ],
+          "gain": "3065882611416580367976932464485563475675347775825015498579128318016161427965509632"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "9169603208154197163046659623418431749714952946248965097411419479947422635012096000"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "9549702788476401652567571875050132457885376239774210628116663619072844191099360844"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "9737468724481798454447868698434399256425191361625247873032338577650969356429164544"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-1369544378069572648308886848742660882786089955774318168733175983072652869361598464"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "9782967502399486226705750588738321709632603464712437989067600337347880254695266304"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-1497659952946328156854592347131366277175438376806523061973742326691104740627550208"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-1538212872365027761658896149207074633085129597219002468386517009621782242105753600"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-11579383822273723557019150700960359951733504375050162430903292022634808665198100480"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-8511413393578174298717795062564263339393125634401338119626618628284059942064870016"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "6024608546535034880157145037307813643891599038562233002838348758812954764635299060"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2694866396530780605758102992070765696252206969425922278832215341598327303043474032"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1476647431565834546049816154519719654499518808432515766265358782657271057780572160"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2155407904173263043519687173454891681463149957781457759800730810303614623061033392"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-457375495428929441310493905855388596367848026359519974662016925937582618870513664"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-518152673900225324476479502315521912740121493429834160053565001574175490974810112"
+        }
+      ]
+    },
+    {
+      "seed": 920071,
+      "start": 94032768,
+      "confirmation": {
+        "mean": 0.58984375,
+        "min": -7,
+        "max": 10,
+        "approx95": [
+          0.34872561532843727,
+          0.8309618846715627
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-609105356835495701144056887343308227734145508658342610670245141410666937787875328"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1572757802556325915889257397645547069003282483675288979275878521135400725008285696"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2533487669329817188963912887721882266815044696440995649969694175456501470337109600"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1837978869283443285302824834452124602534855224352955746865739447429307966661568256"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2578700393978798679673172197656112525831946971429439009582419528124721162769511424"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1943994785279065083917702761173392255313768234281061868417857287991389930115514368"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "9415791698187035698964526621783659492363128363967784330245280020280315989104659936"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1338275211013619345058097328744371435488723699650826865041694357352405143429644288"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            true
+          ],
+          "gain": "-3982809635825098712570305161381751931667199128902150815553305117579263207760764288"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "4615020491497255023359422449296816469154987356901129231918176949682853288039661056"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1992422869208927807807252534801889441157319822186615268221512666778743260352544484"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "15162783355520067112692335304072465611698532206860163258310210685881056290093479424"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2117098935555180790842575585169421817254959092486482667318809017255232810741109760"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2654784383937810480532113177349803123693873015652031335413917495432076751575271104"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "5357080484252526842508514022308263005675134709011325549817601854836327523396747264"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2356895976249030024883535098899416626505769657980372902176623981001256222129882236"
+        }
+      ]
+    },
+    {
+      "seed": 920072,
+      "start": 94034816,
+      "confirmation": {
+        "mean": 0.52734375,
+        "min": -9,
+        "max": 12,
+        "approx95": [
+          0.1861837322867262,
+          0.8685037677132739
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2187250337745219805550296186926747747121450993078318160119424777804925890847681024"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3679015018584852946783765080348770310635202648229621332387917733590070595241785920"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1197949647876675401295018198323149370139644285314795219745236308080722775916480384"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "4928431623062372456340915091294791328953087160465589311534430232396831642785611776"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-12518119153758799529172550376273019439640190596401985668177853639402795123536101696"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "8909507999999445916259238547432641137449919580874504454356743866967511982517141504"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "5363129983308656350713332834417024825564724280748517280587661493471323373841530880"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1880191532332800349511788386103361393632036602932734525141378419117782733252233880"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-7426841718446818178141049222215036031986905546242487776502818666067124252229183744"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-4062501366469131450671138131852874793178788231983847528878245835012260982641680384"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "971529045480772131229682969556832544915713266533730804806557321214483631033286656"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-6424461700913786397891925343596469166492948949296604266627420707615271475940762292"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1148462534272026400179933933470859897210344074543883531102452138077663041248911360"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            true,
+            false
+          ],
+          "gain": "-6353616897714221176603843558720735862398031594588161649564624335376598384497113824"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-4236018861422075964881881568911145897475802945948968685794922359552663712503128352"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-248775378516511229306218553080134779716458144452383599752254436411197098347725344"
+        }
+      ]
+    },
+    {
+      "seed": 920086,
+      "start": 94036864,
+      "confirmation": {
+        "mean": 0.3671875,
+        "min": -7,
+        "max": 7,
+        "approx95": [
+          0.13584063452295508,
+          0.598534365477045
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1327565110465025290834539611344404888395584105591165572859809972864717512381137920"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2334476364962519633793829486018918954872167986092622486257090709649738796147985128"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-13785510308081141413351680207664201288814198630016505732796787940689471453963509760"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3557811495453574950168470498025362050955103538635784243360713217624824540849597408"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "11969525158449131588738629251807137206224675347284142201974707133821878607829031184"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "5176808088387327769013311885188033792725954606392430617300226481189608340431039328"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "11882072707229071737752809528773992654009623231361930147440113846732102097630593024"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "556902751605335732540766054917796204207231881970964408361652137902206263636361432"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            true,
+            true
+          ],
+          "gain": "-6496147690069201193511622370579855333930011127855502712188114602278002754674634236"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-3962938637594261949593263000052593106077650165702621274201065330368624092063940352"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3083069635865250675269040049865396432500892007277854076736969452316257186437004800"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1666169829928988952042008718981923840790073601744142130211616702304337606362791936"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-1645454105050957504866415631905629053336807722567576107156602403100497841700126718"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1006421086054791558774301670566920305375954510443978265873317341641972725954387968"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "13149903003608217320535214220496222529616633001253005789259220866408934048360562688"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2029042462672328914698020859903156308516245410784323078329658110640877659726771360"
+        }
+      ]
+    },
+    {
+      "seed": 920262,
+      "start": 94038912,
+      "confirmation": {
+        "mean": 0.63671875,
+        "min": -7,
+        "max": 9,
+        "approx95": [
+          0.3708444597208072,
+          0.9025930402791928
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-114607317268534462350755352699069931337174313187123310134012766700749659923947520"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "5176266232799278402413938788391519091142392640342122004080860847185947154811660288"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1359784874461511416308296516505684287393390843814779062264837263233620295585071104"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2279487198546276374942472739692443547198924906675517799267887564100229481246752768"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            true,
+            false
+          ],
+          "gain": "10777956179506391887078358233095398879473587830260491513708207328834844471265853440"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            true,
+            true
+          ],
+          "gain": "2322370908663175152403456422844290583379285803459368980345116205117255777474737152"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1659855397874156503296763207936181368071619771248218084419652439906627871774212096"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "9127648327988990060886455837180982348580170854106353354490453833218463785814286336"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1793735175711451505101097534154149924711785673920151107545007581810739793331403776"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2432867892700481084235501405835199996005447578260606569176893731292797755120058368"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "9539015764106762759680411863174501761717437568097361002798087932065695318515662848"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-291566941730145960615984965943096034119000522368010738867407871157810405379629056"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1732318030768490211384150307050023483911996091802454445143692115811674135779397632"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            true,
+            false
+          ],
+          "gain": "3360678071847196707648384848813219255542195485337636475159692115292126082592931840"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2292172063427911358659758927838724068150566326362503862784987100083332993862418432"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1181977672321729232625169087243179980397954075010250140122479999797129661361684480"
+        }
+      ]
+    },
+    {
+      "seed": 920266,
+      "start": 94040960,
+      "confirmation": {
+        "mean": 0.28125,
+        "min": -9,
+        "max": 8,
+        "approx95": [
+          0.014653452080217066,
+          0.5478465479197829
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "4494646695333370083589593583724085595245447951710069619380214062694700223072305152"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3258769143209222875409106427936833065216965293815124813927457869481944556089901056"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "4552229923397635037747363922555828269523056368042393349358425888977218633675443232"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1765213004601016338469252815919147358544880170946415177188265083919581702227284880"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "938839009026551785758480545822605250967111532837123485242616748414640876790303504"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3960986381844040806497231283599743367491782220088666848059340672918561888518364020"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-1441352962547581779807629396119849369758025310878222091795341327481720812498284756"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1351635345776977274198226996654955751282098485484193718034879837616765577555357696"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3434001738912611380314603204525395470605072758473620941854871449753310212105952070"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1285680148540111443108373996220636129054621366021154792941392507803473916601270272"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1945364381588995551400248798297160099970782677579172858029524757400313260516601856"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "901191840016825022239227129280339274778644139810009528680972041452632665070510208"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-201321162537759030677352247944937669781740623156617813462061696263433945680510976"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "5763292187903897775302415184678591120621146833503150659498785735003686341207610368"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "12842977022662845775926473034762094484260086624750630434828539696942147071783839232"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3519393800317070871480843501274142619038886348272143663023212607965579579616641556"
+        }
+      ]
+    },
+    {
+      "seed": 920270,
+      "start": 94043008,
+      "confirmation": {
+        "mean": 0.1796875,
+        "min": -8,
+        "max": 7,
+        "approx95": [
+          -0.08491320891108739,
+          0.4442882089110874
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-1259338156938387737670997647010882602693455282672816915822224312572830219350924032"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "999590521249834884774868701714830912256305275343812705974427185331270958866268160"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "14417920547201080588930773338681905123014970804179348864050367619793925379236345216"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-3073141550079555918831614186665850442565016532936117863295843701737850346525155328"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3754591300114253411592933537780693014804625400284924904211178727622232409030919040"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "19010448014790756361977976823156727203517930957102562565950277252038916113692076896"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "6675915704183692991286995445658469907386853471683128125436429799159265109028241408"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-2119919040075353505984249719935562701406187551932560545068932342554128771139995648"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2750825088720475859797087556186133892110893286601131335966950518141368433721052800"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "6292634955603689936810050152618450407345909504990483462331554165011445142981982368"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2168714078139302011850385126657042620165869460183962947694170828063137582488015872"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-925689988252860476204776310819348595080398344213013432146038810479041636601052544"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "923434413998235280145121169188902118260770690134958476182471116595401298509671936"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-61513792497301677349150149538345979487860685560467204564624953218760078056235264"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            true
+          ],
+          "gain": "-10475243602296469085712209973300166330249025871031563005526139659447120534661053696"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2796878845475631313639150256379348015219128090707419635143111383639228290438762340"
+        }
+      ]
+    },
+    {
+      "seed": 920364,
+      "start": 94045056,
+      "confirmation": {
+        "mean": 0.296875,
+        "min": -8,
+        "max": 10,
+        "approx95": [
+          0.005828484046743132,
+          0.5879215159532569
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "8552657699567767182525893001543091991510019662300489525227684898447700407056103916"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-16474837926341774891778447717032212952185472854278245976185915715705474920356137252"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3203078425184842584180960242638738786117844133310994489374364724081506862066401076"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "10507555828762695265869170198613802277571558411493413397379177088869990915883614208"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3917247822645738836412922543251661448612280518972379171954593192840267626752675762"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-2249332340305469197025681058617928524093495423896609914707939711104811678447096832"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "12325119649459608414948356538924482807530528413436283148341640746683471802429303808"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "12006635617325077220046820486152416540853133302087807653680065527410735181360967336"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-248327127825595703144661402911172592662686663086672586436148829371515244016517120"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "0"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-14362672109643164164657327709485041486312812125810437022154483820372807032251983438"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-797352527202495729596803348981180268977433711266060237649481325405798135278355388"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-5562333043563312589770876626721294541063983053175357879423059786764070091779997696"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-775142438357157742733754765145412596792076265801701741902454789887656792461163840"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "16814274773126707397374107583614846876980904118859037095170707142262715654864943632"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            true,
+            true
+          ],
+          "gain": "5135780601974563093771634958292116724513233696807409207635409326350567513913646980"
+        }
+      ]
+    },
+    {
+      "seed": 920408,
+      "start": 94047104,
+      "confirmation": {
+        "mean": 1.05859375,
+        "min": -6,
+        "max": 9,
+        "approx95": [
+          0.7703220769166084,
+          1.3468654230833916
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "21426049450327565400896381296398164549042440506535742089404318595373230076201905152"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "5435637314866004062853767522687121928641656326448855427632847593424124566746684208"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "14365334738865594915652587898821516314387956015847108957482060957696442049298758016"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "12532181794999761740598589048483294652943939487082706759314649687043439262640604218"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "13843366069349170069223976245601072874646619862181924653418693722983854155314533568"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "5815535119909577898779362175909741644412309759925697629449882436821904236836368384"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            true,
+            false
+          ],
+          "gain": "506326462933643415205830407026222208269056598503330283547748171090184610145161976"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1530354053374959681847931067303538176963416649068913315308514404869385189144407296"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "499843095275903434261986663926290085628313180030966322243887522918614862133937792"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1442108128509568705082168013794385522672909702528431524588372302380056861346897400"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2101579192065718742830723847158280854967353343684657425359231096008571611928068096"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-1343452022591936236973623325722038423609342130007455266615056630140917073406719488"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "757860525557217172744670242294250073570192533314815480809305920557629058980331520"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-15097844173526936572444245501209276207159253031241104236653079324472307240795658528"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "5790116399550313401789817534901546045251887130716955152461555733061983402215539956"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3951853839394161476713182226937377252333224351121640661764481582632722816495966208"
+        }
+      ]
+    },
+    {
+      "seed": 920412,
+      "start": 94049152,
+      "confirmation": {
+        "mean": 0.51953125,
+        "min": -6,
+        "max": 8,
+        "approx95": [
+          0.2522565360276276,
+          0.7868059639723723
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1981034383990863444455089500353392314393003588551868628329453615198482242511066316"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            true
+          ],
+          "gain": "1397830263764822608883088242455925776170540177901841314617968138801777375280833280"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "8125613998115441020996017136322544582319249996805030010400816876105950630480539568"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-225138126083873557079914550380737277413245162185479283786937955791399400420311040"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "462568804514282367000924181272401902529455085749017929712027284134442602317480000"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "3922043802970532181572469707720556295385950090465227287171675419168953650278488704"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-2003981815685867100628038344720191115328578630609115033109897870353508727591646720"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1391653281325619909114872141612971325388374024368753532148149379634706187636703232"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "6796893691826937278269967322659748690932421234272528217799854026440009517158406496"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "41663004052141805614997375009375056532708780412645379871468274311517355134701400"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-15525554950378338844063706678739651821006802162906520813498861750273517355897145920"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "24115159512610282364707608278178144052222482442390845842803049677753688064741285888"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "11204604375506563283327279252868729256093102778442171318919772217176241266276968920"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-4484325416898103249081855274827732080457608832692194740672258426755246505637102544"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "20511738233681809529284322247869937003656683856488757168636280183725574397821144192"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "18455735614163241464781903644509103981248215082702143425850854896076347377613063404"
+        }
+      ]
+    },
+    {
+      "seed": 920439,
+      "start": 94051200,
+      "confirmation": {
+        "mean": 1.0390625,
+        "min": -6,
+        "max": 11,
+        "approx95": [
+          0.6994757373789778,
+          1.378649262621022
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2288643017572665346376372956980377998232403751993283726478441926773448068133203968"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-4273793869406849632948515492195500245933412302996461001607123380302792633810432000"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "4423226156940574479957919871588192628987824121461932882794799636604815202394828288"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "23140368544563029073610030637565064025308185509487862844149554810024193909842852096"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "667684787302210896309603144798004105580928276347271233103950915588428786601361408"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-7131203153447255111635632485295410745998200196864107912106750569147402883539034880"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "21013622149558332280978904743800936002430631844335448100723141940904507143955021952"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1787760945408573113067861043194732921523370827607167526539164630159293881251594240"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "15470368387919013445313135884055493330676824484302028881459523720493145534883430400"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "12086083139141763714795256645649045465795895573725820102040795153194719894390443008"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "13491520180975371994046802634714134676602833361151397760723992149582183281755735040"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "2604458024585339389777661387754611435025546776521097153281794097500183272232290304"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "4420646241297243075162451594466093890739933372532382420930334258554214188027379712"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1573100450895983401647334570006935002068369708078572381609365373835852453567440384"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1005319840028368629999462783718005539015513331700650162087753711879021647600148480"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "612088206657331833914317396009056686586111762603607756424124462172137785775018048"
+        }
+      ]
+    },
+    {
+      "seed": 920575,
+      "start": 94053248,
+      "confirmation": {
+        "mean": 0.77734375,
+        "min": -6,
+        "max": 11,
+        "approx95": [
+          0.49254424477515346,
+          1.0621432552248464
+        ]
+      },
+      "pairs": [
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "11039255218980440056090686685848045117914506433399372173262744273188778967206417616"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            true,
+            false
+          ],
+          "gain": "11163032419304626284030102108476112780016837854091220684693353957381870425530956188"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "7064132047140620765891891736322825644389679950846825529474943313653926103607451348"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "7754409021565494646525320746942137279344923968947789845092355229382260479356305408"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "12656548985172186623811588619617785429731379374761253049494177926447002405078527104"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "7859509121220630833225212524074380736139591688518290352758130617789345951762792448"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-11268841738716123587115893139781371355676505551240651998607036732337340100260049076"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            true
+          ],
+          "gain": "-641847900384534528529005566690989759484773380308257386176569309869914426054760192"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-14510372768196859372088164377965889577262176201605235110631275557864621810480090784"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-802900284754262903066668038194526098055952981799529621845931026908362198243073752"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-1202684488286248069593177813785233370689868249850270804485683309445019809493226218"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-583571769320961614744776042514140572511375826242570294536104384360076150446185728"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "-742315829227536398065023824868452140495606338691515732993141317499016562381340672"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1119079243135734515122382531590202557729441635377496526935125276889579478215413760"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "655436870877954854026433853399180858177263658838194322910314846442442111981023232"
+        },
+        {
+          "statuses": [
+            "SOLVED_INTEGER",
+            "SOLVED_INTEGER"
+          ],
+          "middle": [
+            false,
+            false
+          ],
+          "gain": "1020041011135149485054633365918425745906410316117236321612160788085914075781333440"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "roots": 27,
+    "complete": 27,
+    "solvedPairs": 432,
+    "pairs": 432,
+    "denominator": "5080205616336551365807863517421057612496829492637697081118927610489209772128075776",
+    "middleChanges": [
+      14,
+      13
+    ],
+    "selectedV1": {
+      "positive": 27,
+      "zero": 0,
+      "negative": 0,
+      "stats": {
+        "mean": 0.5308159722222222,
+        "min": 0.29296875,
+        "max": 1.02734375,
+        "approx95": [
+          0.4621204965358423,
+          0.5995114479086021
+        ]
+      }
+    },
+    "freshV1": {
+      "positive": 27,
+      "zero": 0,
+      "negative": 0,
+      "stats": {
+        "mean": 0.5091145833333334,
+        "min": 0.1796875,
+        "max": 1.05859375,
+        "approx95": [
+          0.4166173028145055,
+          0.6016118638521613
+        ]
+      }
+    },
+    "hybrid": {
+      "positive": 24,
+      "zero": 0,
+      "negative": 3,
+      "stats": {
+        "mean": 0.4256153767192666,
+        "min": -0.37122171909157464,
+        "max": 1.3327059879579473,
+        "approx95": [
+          0.2787946083568613,
+          0.5724361450816718
+        ]
+      }
+    },
+    "labels": [
+      {
+        "seed": 910001,
+        "prior": 0.33203125,
+        "freshV1": {
+          "mean": 0.28125,
+          "min": -7,
+          "max": 7,
+          "approx95": [
+            0.0034120698299520136,
+            0.559087930170048
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.06373336045554374,
+          "min": -2.7869617169618213,
+          "max": 3.005798852024537,
+          "approx95": [
+            -0.65830949781652,
+            0.7857762187276076
+          ]
+        }
+      },
+      {
+        "seed": 910091,
+        "prior": 0.62109375,
+        "freshV1": {
+          "mean": 0.52734375,
+          "min": -6,
+          "max": 7,
+          "approx95": [
+            0.27690264730035236,
+            0.7777848526996476
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.3809402526471831,
+          "min": -1.5729699321203168,
+          "max": 2.877765424706856,
+          "approx95": [
+            -0.3279874235088429,
+            1.0898679288032092
+          ]
+        }
+      },
+      {
+        "seed": 910094,
+        "prior": 0.40625,
+        "freshV1": {
+          "mean": 0.1796875,
+          "min": -9,
+          "max": 9,
+          "approx95": [
+            -0.15590081259209082,
+            0.5152758125920909
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": -0.17277377937451266,
+          "min": -2.5628993039271246,
+          "max": 2.511960851160855,
+          "approx95": [
+            -0.7264171245614285,
+            0.38086956581240317
+          ]
+        }
+      },
+      {
+        "seed": 910115,
+        "prior": 0.3984375,
+        "freshV1": {
+          "mean": 0.390625,
+          "min": -7,
+          "max": 8,
+          "approx95": [
+            0.17901290242359424,
+            0.6022370975764058
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.19383767940853103,
+          "min": -1.1012266339037047,
+          "max": 0.9073125656347352,
+          "approx95": [
+            -0.03887932062822522,
+            0.42655467944528724
+          ]
+        }
+      },
+      {
+        "seed": 910141,
+        "prior": 0.390625,
+        "freshV1": {
+          "mean": 0.64453125,
+          "min": -7,
+          "max": 9,
+          "approx95": [
+            0.36787109722954003,
+            0.92119140277046
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.19028729308056583,
+          "min": -1.841953110707823,
+          "max": 2.274143260363129,
+          "approx95": [
+            -0.34707628605163054,
+            0.7276508722127621
+          ]
+        }
+      },
+      {
+        "seed": 910232,
+        "prior": 0.4765625,
+        "freshV1": {
+          "mean": 0.8125,
+          "min": -8,
+          "max": 9,
+          "approx95": [
+            0.5103852720843796,
+            1.1146147279156204
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.7908958254436516,
+          "min": -0.7953796732929275,
+          "max": 3.155371277421118,
+          "approx95": [
+            0.2453125600775844,
+            1.3364790908097186
+          ]
+        }
+      },
+      {
+        "seed": 910266,
+        "prior": 0.390625,
+        "freshV1": {
+          "mean": 0.65234375,
+          "min": -8,
+          "max": 7,
+          "approx95": [
+            0.3732053398002097,
+            0.9314821601997902
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.2152010251979561,
+          "min": -3.9932775108186913,
+          "max": 3.337680554443105,
+          "approx95": [
+            -0.6918381350664264,
+            1.1222401854623385
+          ]
+        }
+      },
+      {
+        "seed": 910287,
+        "prior": 0.328125,
+        "freshV1": {
+          "mean": 0.1953125,
+          "min": -7,
+          "max": 6,
+          "approx95": [
+            -0.02519208703017503,
+            0.41581708703017506
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.34915093500846617,
+          "min": -1.548900332234345,
+          "max": 3.5188385330839296,
+          "approx95": [
+            -0.19176565559585956,
+            0.8900675256127919
+          ]
+        }
+      },
+      {
+        "seed": 910295,
+        "prior": 0.58984375,
+        "freshV1": {
+          "mean": 0.5859375,
+          "min": -7,
+          "max": 7,
+          "approx95": [
+            0.29889448683603187,
+            0.8729805131639681
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.4913403107402784,
+          "min": -1.0217961519221777,
+          "max": 2.3347856669238696,
+          "approx95": [
+            0.12157443598466788,
+            0.8611061854958889
+          ]
+        }
+      },
+      {
+        "seed": 910373,
+        "prior": 1.02734375,
+        "freshV1": {
+          "mean": 0.3828125,
+          "min": -10,
+          "max": 9,
+          "approx95": [
+            0.03527159450888617,
+            0.7303534054911138
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 1.3327059879579473,
+          "min": -1.6469354241354013,
+          "max": 3.9195470642644166,
+          "approx95": [
+            0.6355978683792075,
+            2.029814107536687
+          ]
+        }
+      },
+      {
+        "seed": 910433,
+        "prior": 0.61328125,
+        "freshV1": {
+          "mean": 0.76953125,
+          "min": -7,
+          "max": 8,
+          "approx95": [
+            0.5016517305426519,
+            1.037410769457348
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.6095002990795773,
+          "min": -0.8762508873960336,
+          "max": 2.8144034513451266,
+          "approx95": [
+            0.08109563999027924,
+            1.1379049581688752
+          ]
+        }
+      },
+      {
+        "seed": 910438,
+        "prior": 0.62890625,
+        "freshV1": {
+          "mean": 0.45703125,
+          "min": -7,
+          "max": 11,
+          "approx95": [
+            0.21160798854475976,
+            0.7024545114552403
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.22762548951111583,
+          "min": -2.835566408494108,
+          "max": 1.5443883351108878,
+          "approx95": [
+            -0.22505131984385185,
+            0.6803022988660835
+          ]
+        }
+      },
+      {
+        "seed": 910445,
+        "prior": 0.57421875,
+        "freshV1": {
+          "mean": 0.23046875,
+          "min": -7,
+          "max": 8,
+          "approx95": [
+            -0.048178411956242395,
+            0.5091159119562424
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.046570106259801784,
+          "min": -4.156322157429715,
+          "max": 2.350212550766685,
+          "approx95": [
+            -0.6796936566990103,
+            0.7728338692186137
+          ]
+        }
+      },
+      {
+        "seed": 910536,
+        "prior": 0.36328125,
+        "freshV1": {
+          "mean": 0.51953125,
+          "min": -8,
+          "max": 8,
+          "approx95": [
+            0.23067008485485024,
+            0.8083924151451498
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.3740594869001009,
+          "min": -0.5306132369510657,
+          "max": 0.9879037460084914,
+          "approx95": [
+            0.16014352827619388,
+            0.5879754455240078
+          ]
+        }
+      },
+      {
+        "seed": 910569,
+        "prior": 0.46484375,
+        "freshV1": {
+          "mean": 0.234375,
+          "min": -11,
+          "max": 8,
+          "approx95": [
+            -0.1115920992482593,
+            0.5803420992482593
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": -0.37122171909157464,
+          "min": -4.196736012317497,
+          "max": 6.1082094069825565,
+          "approx95": [
+            -1.4486239742082385,
+            0.7061805360250891
+          ]
+        }
+      },
+      {
+        "seed": 920043,
+        "prior": 0.57421875,
+        "freshV1": {
+          "mean": 0.609375,
+          "min": -9,
+          "max": 10,
+          "approx95": [
+            0.31178027387543167,
+            0.9069697261245684
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.34675531186344627,
+          "min": -2.279314007495601,
+          "max": 1.925703060313177,
+          "approx95": [
+            -0.25786593942955366,
+            0.9513765631564461
+          ]
+        }
+      },
+      {
+        "seed": 920071,
+        "prior": 0.32421875,
+        "freshV1": {
+          "mean": 0.58984375,
+          "min": -7,
+          "max": 10,
+          "approx95": [
+            0.34872561532843727,
+            0.8309618846715627
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.6260223721254948,
+          "min": -0.7839859125027288,
+          "max": 2.9846790662883222,
+          "approx95": [
+            0.2179376136884203,
+            1.0341071305625693
+          ]
+        }
+      },
+      {
+        "seed": 920072,
+        "prior": 0.83984375,
+        "freshV1": {
+          "mean": 0.52734375,
+          "min": -9,
+          "max": 12,
+          "approx95": [
+            0.1861837322867262,
+            0.8685037677132739
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": -0.13538904950015557,
+          "min": -2.4640969478684,
+          "max": 1.75376917252107,
+          "approx95": [
+            -0.6801142894129946,
+            0.4093361904126834
+          ]
+        }
+      },
+      {
+        "seed": 920086,
+        "prior": 0.43359375,
+        "freshV1": {
+          "mean": 0.3671875,
+          "min": -7,
+          "max": 7,
+          "approx95": [
+            0.13584063452295508,
+            0.598534365477045
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.39183597278358706,
+          "min": -2.7135732978505263,
+          "max": 2.5884588138168514,
+          "approx95": [
+            -0.27129199117133695,
+            1.054963936738511
+          ]
+        }
+      },
+      {
+        "seed": 920262,
+        "prior": 0.43359375,
+        "freshV1": {
+          "mean": 0.63671875,
+          "min": -7,
+          "max": 9,
+          "approx95": [
+            0.3708444597208072,
+            0.9025930402791928
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.67209336168464,
+          "min": -0.05739274426069418,
+          "max": 2.1215590457298488,
+          "approx95": [
+            0.34159921093646534,
+            1.0025875124328145
+          ]
+        }
+      },
+      {
+        "seed": 920266,
+        "prior": 0.51953125,
+        "freshV1": {
+          "mean": 0.28125,
+          "min": -9,
+          "max": 8,
+          "approx95": [
+            0.014653452080217066,
+            0.5478465479197829
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.595098286259519,
+          "min": -0.28371941440964216,
+          "max": 2.5280427590102548,
+          "approx95": [
+            0.28253198482612185,
+            0.9076645876929161
+          ]
+        }
+      },
+      {
+        "seed": 920270,
+        "prior": 0.29296875,
+        "freshV1": {
+          "mean": 0.1796875,
+          "min": -8,
+          "max": 7,
+          "approx95": [
+            -0.08491320891108739,
+            0.4442882089110874
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.5151871609865912,
+          "min": -2.061972367537832,
+          "max": 3.7420627136937834,
+          "approx95": [
+            -0.14652654450814961,
+            1.176900866481332
+          ]
+        }
+      },
+      {
+        "seed": 920364,
+        "prior": 0.4140625,
+        "freshV1": {
+          "mean": 0.296875,
+          "min": -8,
+          "max": 10,
+          "approx95": [
+            0.005828484046743132,
+            0.5879215159532569
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.39359077320031816,
+          "min": -3.242947071544349,
+          "max": 3.3097626440663346,
+          "approx95": [
+            -0.49229181077805734,
+            1.2794733571786936
+          ]
+        }
+      },
+      {
+        "seed": 920408,
+        "prior": 0.80859375,
+        "freshV1": {
+          "mean": 1.05859375,
+          "min": -6,
+          "max": 9,
+          "approx95": [
+            0.7703220769166084,
+            1.3468654230833916
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.904944301766074,
+          "min": -2.9718962801380324,
+          "max": 4.2175555614180755,
+          "approx95": [
+            0.10640394680473342,
+            1.7034846567274147
+          ]
+        }
+      },
+      {
+        "seed": 920412,
+        "prior": 0.71484375,
+        "freshV1": {
+          "mean": 0.51953125,
+          "min": -6,
+          "max": 8,
+          "approx95": [
+            0.2522565360276276,
+            0.7868059639723723
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.9370626950184653,
+          "min": -3.0560879072398963,
+          "max": 4.746886510865333,
+          "approx95": [
+            -0.02961420379920332,
+            1.903739593836134
+          ]
+        }
+      },
+      {
+        "seed": 920439,
+        "prior": 0.75390625,
+        "freshV1": {
+          "mean": 1.0390625,
+          "min": -6,
+          "max": 11,
+          "approx95": [
+            0.6994757373789778,
+            1.378649262621022
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 1.1463597648285961,
+          "min": -1.403723331692571,
+          "max": 4.555006291507166,
+          "approx95": [
+            0.30935946280810056,
+            1.9833600668490918
+          ]
+        }
+      },
+      {
+        "seed": 920575,
+        "prior": 0.6171875,
+        "freshV1": {
+          "mean": 0.77734375,
+          "min": -6,
+          "max": 11,
+          "approx95": [
+            0.49254424477515346,
+            1.0621432552248464
+          ]
+        },
+        "solved": 16,
+        "hybrid": {
+          "mean": 0.37620166717899295,
+          "min": -2.8562569832873437,
+          "max": 2.4913458117663954,
+          "approx95": [
+            -0.35568978873984536,
+            1.1080931230978313
+          ]
+        }
+      }
+    ]
+  }
+}
