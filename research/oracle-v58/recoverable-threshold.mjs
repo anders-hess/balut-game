@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { BIG_POINT_RULES, CATEGORIES } from '../../src/logic/gameConstants.js';
 import { recommend } from '../../src/logic/oracle/index.js';
 import { FOCUS_TURN_DENOMINATOR as D, dedicatedScoreMass } from './action-bellman.mjs';
@@ -32,9 +33,9 @@ function rule(position, baselineId) {
   return b ? { a, b, need, thresholdCategory: c, focusChance: Number(mass) / Number(D) } : null;
 }
 
-function roots() {
+export function recoverableRoots(start = design.seed, games = design.games) {
   const results = [];
-  for (let seed = design.seed; seed < design.seed + design.games; seed++) {
+  for (let seed = start; seed < start + games; seed++) {
     const stream = fairRollStream(seed);
     const opening = { turnsRemaining: 28, rollsRemaining: 2, currentDice: stream[0][0],
       scorecard: Object.fromEntries(CATEGORIES.map(c => [c, Array(4).fill(null)])) };
@@ -66,39 +67,41 @@ function sample(root, index) {
   return { ...root, start, n: design.pairs, total: summarize(total), bonus: summarize(bonus),
     category: summarize(category), recoveryRate: summarize(recovered).mean };
 }
-const [mode, ...files] = process.argv.slice(2);
-const hits = roots();
-assert(hits.length > 0);
-const selected = hits.slice(0, design.maxLabels);
-const meta = { matchedGames: hits.length, games: design.games, labeled: selected.length,
-  ids: hits.map(r => [r.seed, r.position.turnsRemaining, r.a.id, r.b.id]) };
-function check(rows) {
-  assert.equal(rows.length, selected.length);
-  for (const [i, row] of rows.entries()) {
-    const { start, n, total, bonus, category, recoveryRate, ...root } = row;
-    assert.deepEqual(root, selected[i]);
-    assert.equal(start, design.paths + i * design.stride);
-    assert.equal(n, design.pairs);
-    assert.equal(total.mean, bonus.mean + category.mean);
-    assert(recoveryRate >= 0 && recoveryRate <= 1);
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const [mode, ...files] = process.argv.slice(2);
+  const hits = recoverableRoots();
+  assert(hits.length > 0);
+  const selected = hits.slice(0, design.maxLabels);
+  const meta = { matchedGames: hits.length, games: design.games, labeled: selected.length,
+    ids: hits.map(r => [r.seed, r.position.turnsRemaining, r.a.id, r.b.id]) };
+  function check(rows) {
+    assert.equal(rows.length, selected.length);
+    for (const [i, row] of rows.entries()) {
+      const { start, n, total, bonus, category, recoveryRate, ...root } = row;
+      assert.deepEqual(root, selected[i]);
+      assert.equal(start, design.paths + i * design.stride);
+      assert.equal(n, design.pairs);
+      assert.equal(total.mean, bonus.mean + category.mean);
+      assert(recoveryRate >= 0 && recoveryRate <= 1);
+    }
+    return { byRoot: summarize(rows.map(r => r.total.mean)),
+      positive: rows.filter(r => r.total.mean > 0).length,
+      negative: rows.filter(r => r.total.mean < 0).length,
+      positiveIntervals: rows.filter(r => r.total.approx95?.[0] > 0).length,
+      negativeIntervals: rows.filter(r => r.total.approx95?.[1] < 0).length };
   }
-  return { byRoot: summarize(rows.map(r => r.total.mean)),
-    positive: rows.filter(r => r.total.mean > 0).length,
-    negative: rows.filter(r => r.total.mean < 0).length,
-    positiveIntervals: rows.filter(r => r.total.approx95?.[0] > 0).length,
-    negativeIntervals: rows.filter(r => r.total.approx95?.[1] < 0).length };
-}
-if (mode === '--frozen') {
-  const frozen = load(new URL('./recoverable-threshold-results.json', import.meta.url));
-  assert.deepEqual(frozen.design, design); assert.deepEqual(frozen.meta, meta);
-  assert.deepEqual(frozen.summary, check(frozen.rows));
-  console.log('PASS: match incidence, immutable paired streams, and payoff accounting');
-} else if (mode === '--merge') {
-  const rows = files.flatMap(load).sort((a, b) => a.seed - b.seed);
-  console.log(JSON.stringify({ design, meta, rows, summary: check(rows) }, null, 2));
-} else {
-  assert(['even', 'odd'].includes(mode));
-  const rows = selected.map((root, index) => ({ root, index })).filter(x => x.index % 2 === (mode === 'odd' ? 1 : 0))
-    .map(x => sample(x.root, x.index));
-  console.log(JSON.stringify(rows));
+  if (mode === '--frozen') {
+    const frozen = load(new URL('./recoverable-threshold-results.json', import.meta.url));
+    assert.deepEqual(frozen.design, design); assert.deepEqual(frozen.meta, meta);
+    assert.deepEqual(frozen.summary, check(frozen.rows));
+    console.log('PASS: match incidence, immutable paired streams, and payoff accounting');
+  } else if (mode === '--merge') {
+    const rows = files.flatMap(load).sort((a, b) => a.seed - b.seed);
+    console.log(JSON.stringify({ design, meta, rows, summary: check(rows) }, null, 2));
+  } else {
+    assert(['even', 'odd'].includes(mode));
+    const rows = selected.map((root, index) => ({ root, index })).filter(x => x.index % 2 === (mode === 'odd' ? 1 : 0))
+      .map(x => sample(x.root, x.index));
+    console.log(JSON.stringify(rows));
+  }
 }

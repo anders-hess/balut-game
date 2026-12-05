@@ -2187,3 +2187,31 @@ research only. Next attribute the category loss to other rows and
 check whether a scorecard-level opportunity-cost filter identifies
 a separable subset on new cards, without optimizing the same
 holdout. No app changes.
+
+### Whole-scorecard opportunity cost of deferring a threshold
+
+`bash research/oracle-v58/run_threshold_opportunity_cost.sh`
+replays the archived 24 positions on their original paired dice
+and reconciles final Big Points by row. Choice accounts for
+−0.369 BP on average, more than the total loss (−0.189);
+gains in other categories partly offset it. This is attribution
+within simulated V1 continuations, not a causal model for all games.
+
+A separate pool starts at seed 800000. Thirty-three of 600 games
+matched the recoverable-threshold pattern. On the first 24, 128
+paired continuations per card estimate −0.214 final BP for the
+unfiltered change (approximate across-position 95% interval
+−0.384 to −0.044). Choice again accounts for the main loss
+(−0.336 BP). The alternative used Choice for all 24.
+
+A fixed whole-scorecard filter compares the two-actions' values
+under the same two-adaptive-turn feasible schedule and only
+nominates defer if its scheduled value is at least +0.05 BP
+better. A difference of feasible policy values is not an optimal
+action certificate. It selected one of the 24 fresh positions:
+Choice:28 over Sixes:24 estimated +0.523 final BP on its paired
+continuations (+0.453 from Choice), with no measured loss in Sixes.
+One positive selection is not evidence that the filter generalizes.
+Keep V1 unchanged. Next run the same frozen filter on a larger
+unused sample, label selected cards first, and estimate incidence
+without retuning the threshold or claiming gains in whole-game play.
