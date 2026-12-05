@@ -80,6 +80,54 @@ if (mode === '--frozen') {
   check(report.rows, true);
   assert.deepEqual(report.summary, summarize(report.rows));
   console.log('PASS: independently rebuilt slates, legal exact labels, and capture accounting');
+} else if (mode === '--retry' || mode === '--retry-merge' || mode === '--retry-frozen') {
+  const prior = load(new URL('./eleven-turn-shortlist-results.json', import.meta.url));
+  assert.deepEqual(prior.design, design);
+  check(prior.rows);
+  const retryBudget = { cap: 1000000, timeoutMs: 120000 };
+  const pending = prior.rows.filter(r => !r.assessment);
+  const combined = adds => {
+    assert.deepEqual(adds.map(r => r.seed), pending.map(r => r.seed));
+    const updated = prior.rows.map(root => {
+      const add = adds.find(r => r.seed === root.seed);
+      if (!add) return root;
+      assert(!root.assessment);
+      const { exact, assessment } = add;
+      if (exact.status === 'SOLVED_INTEGER') {
+        assert(exact.states > design.cap && exact.states <= retryBudget.cap);
+        assert.equal(BigInt(exact.denominator), 7776n ** 31n);
+        assert.deepEqual(Object.keys(exact.actions).sort(), root.slates.one.slice().sort());
+        assert.deepEqual(assessment, assess({ ...root, exact }));
+      } else {
+        assert(['STATE_LIMIT', 'TIMEOUT'].includes(exact.status));
+        assert(!exact.actions && !assessment);
+      }
+      return { ...root, exact, assessment };
+    });
+    return summarize(updated);
+  };
+  if (mode === '--retry-merge') {
+    const rows = rest.flatMap(load);
+    console.log(JSON.stringify({ retryBudget, rows, summary: combined(rows) }, null, 2));
+  } else if (mode === '--retry-frozen') {
+    const report = load(new URL('./eleven-turn-shortlist-retry-results.json', import.meta.url));
+    assert.deepEqual(report.retryBudget, retryBudget);
+    assert.deepEqual(report.summary, combined(report.rows));
+    console.log('PASS: capped cohort only, frozen shortlist ranking, exact labels and combined summary');
+  } else {
+    const [binary, ...indices] = rest;
+    const rows = indices.map(Number).map(i => {
+      const root = pending[i];
+      const { actions, denominator, ...meta } = nativeProbe(binary, root.position,
+        retryBudget.cap, retryBudget.timeoutMs, { maxTurns: design.turnsRemaining });
+      const exact = actions ? { ...meta, denominator: String(denominator),
+        actions: Object.fromEntries(Object.entries(actions).map(([k, v]) => [k, String(v)])) } : meta;
+      const assessment = actions ? assess({ ...root, exact }) : undefined;
+      if (process.env.ORACLE_PROGRESS) console.error(root.seed, exact.status, assessment?.v1RegretBP);
+      return { seed: root.seed, exact, assessment };
+    });
+    console.log(JSON.stringify(rows));
+  }
 } else if (mode === '--controls') {
   const prior = load(new URL('./eleven-turn-reroll-frontier-results.json', import.meta.url));
   const retries = load(new URL('./eleven-turn-reroll-budget-results.json', import.meta.url));

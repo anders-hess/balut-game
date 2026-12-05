@@ -2104,3 +2104,27 @@ research tool; reject the highest-four rule as a standalone
 recommendation. Next label the five capped cases without changing
 the frozen slate rankings, then decide if a selective challenger
 screen merits new-seed confirmation. No app changes.
+
+### Higher-budget completion of the frozen last-reroll audit
+
+`bash research/oracle-v58/run_eleven_turn_shortlist_retry.sh`
+retries only the five capped seed positions from the prior audit
+at 1,000,000 states and 120 seconds. It uses the slate order stored
+before labels were known; it neither reranks nor resamples.
+
+Four more positions solve, using 542,583–724,958 states. V1 was
+already optimal in all four, as were the two feasible-schedule top
+choices. Across both budgets that is 11/12 solved, with zero
+observed exact V1 misses. Seed 760004 still hits the state cap and
+has no exact label. Keeping the highest four dice blindly lost on
+eight of the 11 solved roots (1.53648 expected final BP summed).
+This rejects that shortcut on the fresh sample; it does not rule
+out all better rerolls or transfer the original two wins to a
+whole-game estimate.
+
+No app change. Do not spend another pass simply increasing the
+budget on one unlabeled position. Next prioritize early/midgame
+scoring, in particular close choices between increasing the
+small-point bonus and securing a category threshold. Separate
+gains under a fixed continuation from whole-game gains and use
+unused seed ranges for any confirmation.
