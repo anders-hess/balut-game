@@ -2044,3 +2044,32 @@ Next: raise the state cap in a separate diagnostic on the five
 unresolved roots, and measure achievable exact coverage and the
 memory cost before prioritizing state-count reductions. No app
 changes.
+
+### Higher-budget exact labels for the five unresolved reroll roots
+
+`bash research/oracle-v58/run_eleven_turn_reroll_budget.sh` uses
+500,000 states and a 60-second timeout to retry the five unresolved
+roots, plus a nonconstant solved control. This is a fixed diagnostic
+cohort from the previous paired run, not a new random sample. It
+adds Linux peak RSS measurement without changing the solver.
+
+All five retries solved exactly (all eight now have labels when
+combined with the previous run). They used 268,785–485,987 states,
+12.77–24.42 seconds per lattice process, and 29.5–52.0 MiB peak
+RSS per process. The control matched every previous exact numerator.
+The new labels found two strict last-reroll gains:
+
+| Seed | Dice | V1 holds | Exact optimum holds | Gain in expected final BP |
+| --- | --- | --- | --- | ---: |
+| 751000 | 2, 4, 5, 6, 6 | 2, 4, 5, 6 | 4, 5, 6, 6 | 0.15893 |
+| 751002 | 1, 4, 5, 6, 6 | 5, 6, 6 | 4, 5, 6, 6 | 0.03081 |
+
+The other newly solved positions agree with the V1 choice. The
+original implementation (without the lattice) matched all 56 action
+numerators and state counts on both strict gains at the higher
+budget; reproduce via `run_eleven_turn_reroll_budget.sh --reference`.
+These gains compare the immediate actions with the same optimal
+continuation, not V1 vs V2 whole-game scores. The measured runtime
+is too high to assume an interactive deployment. Next sample new
+11-turn last-reroll roots and use exact labels to test a lower-cost
+screen, with no change to the live app.
