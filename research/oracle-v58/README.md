@@ -1917,3 +1917,50 @@ timed-out roots become reachable at the same budget.
 
 `node research/oracle-v58/eleven-turn-frontier-checks.mjs --frozen`
 validates the artifact; the shell runner tests the native fixture.
+
+### Exact constant-stop-table shortcut
+
+`bash research/oracle-v58/run_constant_stop_frontier.sh` builds an
+eleven-turn integer reference and an opt-in variant. If the best
+stop value is exactly equal across all 252 dice histograms in a
+memoized state, any hold has that same value in expectation.
+The two optional rerolls and initial roll each scale the integer
+numerator by 7776. The optimized solver scales directly rather
+than performing the two reroll passes and the first-roll sum.
+It still computes all successor stop values and memoizes the
+same state. No root action is removed from the output.
+
+On eight archived eleven-turn roots, both builds use 250,000
+states and a 20-second wall budget. Run order alternates and
+two workers are used; wall-clock figures are descriptive only.
+Every jointly solved root must match every action numerator and
+state count. The independent all-dead scorecard tests the
+shortcut at zero, one and two rerolls available, including the
+signed accrued value of −2. The optional constant-state count
+is separate from action values.
+
+Both builds solved the same five roots, with identical state
+counts and all 20 exact action numerators. Both timed out on
+the other three. Only 53–56 states per solved root took the
+shortcut, out of 38,194–206,887. Aggregate matched solver time
+was 65.35 seconds reference versus 64.74 optimized; two roots
+were slower and three faster. This does not establish a useful
+speed gain or increased coverage. Keep the shortcut opt-in.
+
+Both builds now also solve seed 740001 (previously at its wall
+limit), where a Balut scratch beats V1's Straight scratch by
++0.000910 expected BP. This is a new exact label from the retest,
+not coverage contributed by the optimization.
+
+Next: replace the overlapping hold-to-outcome sums in each
+reroll pass with a shared bottom-up dice histogram lattice.
+The exact ordered-roll sum for a held histogram is the sum of
+the six successor sums obtained by adding each possible face;
+the five-dice leaves are the previous table. Multiply each
+hold sum by the same denominator scale as the reference.
+This targets the hot path in all states, rather than only
+rare constant ones. Verify bit-for-bit root parity before
+claiming a speedup. No app change.
+
+`node research/oracle-v58/constant-stop-frontier-checks.mjs --frozen`
+validates counts, archived parity and exact numerator agreement.

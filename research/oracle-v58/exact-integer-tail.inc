@@ -61,6 +61,9 @@ using Values=array<Wide,252>;
 array<Wide,3*MAX_TURNS+1> denom;
 unordered_map<State,Wide,Hash> memo;
 size_t active=0;
+#ifdef ORACLE_CONSTANT_STOPS
+size_t constantStates=0;
+#endif
 Wide value(State const& s);
 
 Wide scored(State const& s,int cat,int points){
@@ -109,6 +112,16 @@ Wide value(State const& s){
   throw runtime_error("EXACT_RESOURCE_LIMIT_NO_FALLBACK");
  ++active;
  auto stop=stops(s);
+#ifdef ORACLE_CONSTANT_STOPS
+ // A constant exact stop table remains constant after any hold:
+ // total multiplicity, including the denominator scale, is D per roll.
+ // The two rerolls and the first roll therefore multiply it by D^3.
+ if(all_of(next(stop.begin()),stop.end(),[&](Wide const& q){return q==stop[0];})){
+  auto out=stop[0].scaled(D*D).scaled(D);
+  ++constantStates;
+  memo.emplace(s,out);--active;return out;
+ }
+#endif
  auto one=reroll(stop,stop,D);
  auto two=reroll(one,stop,D*D);
  Wide out;
@@ -234,6 +247,9 @@ int solve(Input const& input,Hist const& hist,int r,chrono::steady_clock::time_p
  auto elapsed=chrono::duration<double>(chrono::steady_clock::now()-started).count();
  cout<<setprecision(17)<<"{\"status\":\"EXACT_INTEGER\",\"remaining\":"<<n
   <<",\"states\":"<<memo.size()<<",\"seconds\":"<<elapsed
+#ifdef ORACLE_CONSTANT_STOPS
+  <<",\"constantStates\":"<<constantStates
+#endif
   <<",\"denominator\":\""<<rootDen.decimal()<<"\",\"numerators\":{";
  bool first=true;
  for(auto& [key,v]:q){

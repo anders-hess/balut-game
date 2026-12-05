@@ -70,7 +70,10 @@ export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 
         assert.equal(stopValues[id]*7776n,actions[id]);
       }
     }
+    if (raw.constantStates !== undefined) assert(Number.isInteger(raw.constantStates) &&
+      raw.constantStates >= 0 && raw.constantStates <= raw.states);
     return { status: 'SOLVED_INTEGER', states: raw.states, solverMs: raw.seconds * 1000,
+      ...(raw.constantStates === undefined ? {} : { constantStates: raw.constantStates }),
       denominator, actions, ...(withPlan ? { laterRolls: raw.laterRolls } : {}),
       ...(withStopValues ? { stopValues } : {}) };
   }
