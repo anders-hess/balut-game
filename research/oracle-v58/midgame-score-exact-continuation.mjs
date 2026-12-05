@@ -50,8 +50,13 @@ function sanity(binary) {
     denominator: String(x.turnStart.denominator) };
 }
 
-export function study(binary, indices, { first = design.first, offset = 0, n = design.n } = {}) {
+export function study(binary, indices, opts) {
   const roots = collect('middle', 0, prior.design.games, prior.design.seed);
+  return studySelected(binary, selected, roots, indices, opts);
+}
+
+export function studySelected(binary, candidates, roots, indices,
+  { first = design.first, offset = 0, n = design.n } = {}) {
   const memo = new Map();
   function arm(root, action, stream) {
     let tail;
@@ -67,7 +72,7 @@ export function study(binary, indices, { first = design.first, offset = 0, n = d
     return { v1, status: x.status, numerator: x.turnStart?.numerator };
   }
   return indices.map(i => {
-    const picked = selected[i], root = roots.find(r => r.seed === picked.seed);
+    const picked = candidates[i], root = roots.find(r => r.seed === picked.seed);
     assert.deepEqual(screen(root), picked.gate);
     const b = root.options.find(o => o.id === picked.gate.id);
     const start = first + i * design.stride + offset;

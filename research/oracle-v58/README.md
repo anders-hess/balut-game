@@ -2392,3 +2392,27 @@ The research rule merits a check under equal exact final-seven
 continuation on both arms before a broader playable-policy test.
 Keep the scoring rule and any required computation out of the
 live app for now.
+
+### Transfer of the confirmed midgame decisions to exact endgame play
+
+`bash research/oracle-v58/run_midgame_confirm_exact_transfer.sh`
+replays all 19 decisions accepted by the frozen two-stage
+midgame filter, with 24 new paired dice prefixes per position.
+Both sides use V1 after the tested choice and the same exact
+integer expectation once seven turns remain. These paths are
+separate from both the original selection and evaluation paths.
+
+All 456 pairs had exact tails for both arms. All 19 position
+means were positive (only eight individual approximate intervals
+are entirely above zero); the mean across switches was +0.346
+final Big Points (approximate across-position 95% +0.246 to
++0.445). Counting unchanged prefixes in the same 600-game cohort
+gives +0.0109 BP per prefix (+0.0052 to +0.0167). The new dice
+check transfer of these fixed decisions; this is not a new game
+cohort, an exact midgame solution, or an observed whole-game gain.
+
+Next evaluate the frozen rule in new matched full games against
+the same exact final-seven control. Unchanged games cancel, so
+run both complete continuations only where the rule changes an
+action. Report aggregate realized differences and any exact-tail
+resource failures. Do not change the live app.
