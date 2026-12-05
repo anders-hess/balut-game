@@ -94,9 +94,59 @@ Wide holdValue(Hold const& h,Values const& previous){
  return total.scaled(POW6[5-h.n]);
 }
 
+#ifdef ORACLE_HOLD_LATTICE
+struct HoldLattice {
+ array<array<int,6>,210> children{};
+ array<int,210> order{};
+ HoldLattice(){
+  map<Hist,int> index;
+  for(int h=0;h<(int)holds.size();++h){index.emplace(holds[h].h,h);order[h]=h;}
+  sort(order.begin(),order.end(),[](int a,int b){return holds[a].n<holds[b].n;});
+  for(int h:order)for(int f=0;f<6;++f){
+   auto next=holds[h].h;++next[f];
+   children[h][f]=holds[h].n==1?diceID.at(next):index.at(next);
+  }
+ }
+};
+array<Wide,210> latticeHoldValues(Values const& previous){
+ static const HoldLattice lattice;
+ array<Wide,210> subtotal,values;
+ for(int h:lattice.order){
+  auto const& kids=lattice.children[h];
+  auto& value=subtotal[h];
+  if(holds[h].n==1){
+   for(int child:kids)value.addScaled(previous[child],1u);
+  }else{
+   for(int child:kids)value.addScaled(subtotal[child],1u);
+  }
+  values[h]=value.scaled(POW6[5-holds[h].n]);
+ }
+ return values;
+}
+#ifdef ORACLE_CHECK_HOLD_LATTICE
+void checkHoldLattice(){
+ for(int pattern=0;pattern<4;++pattern){
+  Values previous;
+  for(int i=0;i<252;++i){
+   const uint64_t value=pattern==0?0:pattern==1?37:pattern==2?(i==113?1:0):((i+73)*997)%349;
+   previous[i]=Wide(value);
+   if(pattern==3) previous[i].w[LIMBS-2]=value*123456789ULL;
+  }
+  auto lattice=latticeHoldValues(previous);
+  for(int h=0;h<(int)holds.size();++h)
+   if(lattice[h]!=holdValue(holds[h],previous))throw logic_error("hold lattice coefficient mismatch");
+ }
+}
+#endif
+#endif
+
 Values reroll(Values const& previous,Values const& stop,unsigned stopScale){
+#ifdef ORACLE_HOLD_LATTICE
+ auto holdQ=latticeHoldValues(previous);
+#else
  array<Wide,210> holdQ;
  for(int hi=0;hi<(int)holds.size();hi++)holdQ[hi]=holdValue(holds[hi],previous);
+#endif
  Values out;
  for(int i=0;i<252;i++){
   out[i]=stop[i].scaled(stopScale);
@@ -213,6 +263,9 @@ int solve(Input const& input,Hist const& hist,int r,chrono::steady_clock::time_p
  State s=shape(input);int n=remaining(s);
  if(n<1||n>MAX_TURNS)throw runtime_error("integer-tail solver supports 1 to "+to_string(MAX_TURNS)+" turns");
  int id=diceID.at(hist);
+#if defined(ORACLE_HOLD_LATTICE) && defined(ORACLE_CHECK_HOLD_LATTICE)
+ checkHoldLattice();
+#endif
  denom[0]=Wide(1);
  for(size_t i=1;i<denom.size();i++)denom[i]=denom[i-1].scaled(D);
  Wide const& rootDen=denom[3*(n-1)+r];

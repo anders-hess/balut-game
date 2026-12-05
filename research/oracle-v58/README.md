@@ -1964,3 +1964,53 @@ claiming a speedup. No app change.
 
 `node research/oracle-v58/constant-stop-frontier-checks.mjs --frozen`
 validates counts, archived parity and exact numerator agreement.
+
+### Shared exact hold sums on the dice histogram lattice
+
+`bash research/oracle-v58/run_hold_lattice_frontier.sh` builds an
+eleven-turn integer reference and an opt-in lattice variant. Let
+the previous-stage value at each five-die histogram be a leaf.
+For a smaller held histogram, its unscaled continuation sum is
+the sum of the six values obtained by adding one face. By induction
+each leaf is counted once for every ordered completion, exactly
+matching the original multinomial weights. The code then applies
+the original factor of 6 to the power of the held-dice count,
+so the denominator remains 7776 per reroll. The set of legal
+holds, stop actions, state quotient and tie rules are unchanged.
+
+Each pass now reuses the 210 partial sums via 1,260 child references
+rather than traversing 4,116 distinct hold-to-outcome entries.
+The native check compares all 210 hold sums over four tables
+(zero, constant, point mass and mixed high-limb integers). The
+independent negative-payoff fixture checks all roll counts.
+The paired eleven-turn frontier run uses the same archived
+roots and capped budgets, alternates build order, and checks
+bit-for-bit numerators and state counts on every overlap.
+
+| Build | Exact under the cap | Timeouts | State cap |
+| --- | ---: | ---: | ---: |
+| Reference | 5/8 | 3 | 0 |
+| Lattice | 6/8 | 0 | 2 |
+
+On the five jointly solved roots all 20 exact numerators and
+state counts matched. Matched aggregate solver time fell from
+68.12 to 35.18 seconds (1.94×); individual ratios ranged
+1.86×–2.03×. This is measured in the paired research environment,
+not app latency. The newly solved seed 740007 used 241,354 states
+and favors Choice:22 over V1 Fives:10 by +0.01943 expected final BP.
+The remaining two roots hit the state cap, rather than producing
+partial values. No fallback is called exact.
+
+Next: validate unchanged lattice behavior and coverage on unused
+11-turn scorecards at the first roll and the last-reroll decision,
+where there are more live actions than in the no-reroll cohort.
+Continue to compare with the original build wherever it finishes,
+and benchmark elapsed time and resource failures separately.
+No app change.
+
+`bash research/oracle-v58/run_hold_lattice_parity.sh` separately
+agrees on all five root numerators for seed 740007 once the
+reference receives 45 seconds. Two nonconstant eight-turn
+fixtures with one and two rerolls also matched all 42 root
+numerators and state counts. The paired benchmark and targeted
+parity checks are separate artifacts.
