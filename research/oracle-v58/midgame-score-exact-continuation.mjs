@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { CATEGORIES } from '../../src/logic/gameConstants.js';
 import { evaluate } from './action-bellman.mjs';
 import { fastV1Guide } from './fast-v1-guide.mjs';
@@ -49,7 +50,7 @@ function sanity(binary) {
     denominator: String(x.turnStart.denominator) };
 }
 
-function study(binary, indices) {
+export function study(binary, indices, { first = design.first, offset = 0, n = design.n } = {}) {
   const roots = collect('middle', 0, prior.design.games, prior.design.seed);
   const memo = new Map();
   function arm(root, action, stream) {
@@ -69,8 +70,8 @@ function study(binary, indices) {
     const picked = selected[i], root = roots.find(r => r.seed === picked.seed);
     assert.deepEqual(screen(root), picked.gate);
     const b = root.options.find(o => o.id === picked.gate.id);
-    const start = design.first + i * design.stride;
-    const pairs = Array.from({ length: design.n }, (_, j) => {
+    const start = first + i * design.stride + offset;
+    const pairs = Array.from({ length: n }, (_, j) => {
       const stream = fairRollStream(start + j);
       const x = arm(root, root.a.action, stream), y = arm(root, b.action, stream);
       return { v1: y.v1 - x.v1, statuses: [x.status, y.status],
@@ -100,15 +101,17 @@ function verify(rows) {
     pairs: rows.length * design.n, denominator: String(D), labels,
     combined: complete.length === labels.length ? summarize(complete.map(r => r.exactTail.mean)) : null };
 }
-const [mode, ...rest] = process.argv.slice(2);
-if (mode === '--sanity') console.log(JSON.stringify(sanity(rest[0])));
-else if (mode === '--merge') {
-  const rows = rest.slice(1).flatMap(load);
-  console.log(JSON.stringify({ design, sanity: load(rest[0]), rows, summary: verify(rows) }, null, 2));
-} else if (mode === '--frozen') {
-  const data = load(new URL('./midgame-score-exact-continuation-results.json', import.meta.url));
-  assert.deepEqual(data.design, design); assert.deepEqual(data.summary, verify(data.rows));
-  const check = sanity(rest[0]);
-  assert.deepEqual(data.sanity, check);
-  console.log('PASS: independent histogram integration, live-reroll invariance, and exact-tail pairing');
-} else console.log(JSON.stringify(study(mode, rest.map(Number))));
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const [mode, ...rest] = process.argv.slice(2);
+  if (mode === '--sanity') console.log(JSON.stringify(sanity(rest[0])));
+  else if (mode === '--merge') {
+    const rows = rest.slice(1).flatMap(load);
+    console.log(JSON.stringify({ design, sanity: load(rest[0]), rows, summary: verify(rows) }, null, 2));
+  } else if (mode === '--frozen') {
+    const data = load(new URL('./midgame-score-exact-continuation-results.json', import.meta.url));
+    assert.deepEqual(data.design, design); assert.deepEqual(data.summary, verify(data.rows));
+    const check = sanity(rest[0]);
+    assert.deepEqual(data.sanity, check);
+    console.log('PASS: independent histogram integration, live-reroll invariance, and exact-tail pairing');
+  } else console.log(JSON.stringify(study(mode, rest.map(Number))));
+}

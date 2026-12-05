@@ -2333,3 +2333,31 @@ Keep the gate out of the app. Next increase the prefix sample
 on a fixed set of disputed and promising roots, or test a
 second-stage midgame confirmation gate on entirely new seeds.
 Label observed separation as estimated, not game-wide proof.
+
+### Higher-precision exact-tail diagnostic on four positions
+
+`bash research/oracle-v58/run_midgame_score_exact_refine.sh`
+replays four frozen midgame positions on 64 new paired prefixes
+each, distinct from the original 16. Two were selected from
+positive estimates and two from negative estimates, so this is
+a targeted diagnostic, not a population test. All 256 pairs
+receive exact seven-turn continuation for both arms.
+
+| Seed | Estimated final BP difference | Approximate 95% interval |
+| --- | ---: | ---: |
+| 840091 | +0.719 | +0.486 to +0.953 |
+| 840146 | −0.080 | −0.401 to +0.241 |
+| 840197 | +0.182 | −0.074 to +0.439 |
+| 840313 | −0.553 | −0.934 to −0.171 |
+
+The adverse move at 840313 (Choice:26 over Fives:20) still loses
+when both arms get the same optimal endgame; a positive feasible
+schedule margin cannot protect against that loss. The gain at
+840091 (Choice:24 over Sixes:12) survives, so dropping all such
+moves would sacrifice good candidates. These are simulated
+prefix estimates, not mathematical action certificates.
+
+Keep the one-stage gate out of the app. Next freeze a second-stage
+paired-continuation check before accepting a midgame nomination.
+Test on new game seeds and keep screening and evaluation dice
+disjoint; report how many switches remain and any losses.
