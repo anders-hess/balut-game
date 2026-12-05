@@ -2416,3 +2416,30 @@ the same exact final-seven control. Unchanged games cancel, so
 run both complete continuations only where the rule changes an
 action. Report aggregate realized differences and any exact-tail
 resource failures. Do not change the live app.
+
+### Frozen midgame rule versus the same exact tail in whole games
+
+`bash research/oracle-v58/run_midgame_confirm_exact_games.sh`
+uses 1,200 untouched game seeds (860000–861199). It tests the
+first eligible scoring opportunity per game, uses the frozen
+schedule nomination and 256 paired confirmation paths, then
+plays both continuations on the original matched game stream.
+Both use V1 elsewhere before the same exact seven-turn policy.
+Confirmation uses disjoint dice and never sees the evaluation
+stream. If the policy cannot change an action, both arms are
+identical by construction and the game contributes zero.
+
+The schedule nominated 77 games; the confirmation accepted 40.
+Across all 1,200 finished game pairs, the gain was **+0.0225
+realized final BP** (17 wins, 1,180 ties, 3 losses; approximate
+95% interval +0.0077 to +0.0373). Across the 40 changed games,
+the mean gain was +0.675 (17 wins, 20 ties, 3 losses). All 681
+budgeted deep-tail decisions solved exactly. The four final
+turns use the existing independent JS exact path.
+
+This is positive full-game evidence for a small, specific
+midgame improvement over an otherwise identical exact-tail
+control. It is not proof of optimal midgame play, a claim of
+improvement in every facet, nor a runtime result. Next replicate
+the frozen comparison on another untouched seed range before
+tuning the rule. Keep production unchanged.

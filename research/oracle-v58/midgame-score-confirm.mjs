@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { CATEGORIES } from '../../src/logic/gameConstants.js';
 import { recommend } from '../../src/logic/oracle/index.js';
 import { compare } from './threshold-opportunity-cost.mjs';
@@ -10,7 +11,7 @@ import { summarize } from './paired-benchmark.mjs';
 const load = path => JSON.parse(readFileSync(path));
 const design = { seed: 850000, games: 600, block: 100, base: 51000000, stride: 2048,
   selectN: 256, evalN: 512, evalOffset: 1024, minimum: 0.05 };
-const accept = ({ total }) => total.mean >= design.minimum && total.approx95 !== null && total.approx95[0] > 0;
+export const accept = ({ total }) => total.mean >= design.minimum && total.approx95 !== null && total.approx95[0] > 0;
 const signs = xs => [1, 0, -1].map(s => xs.filter(x => Math.sign(x) === s).length);
 
 function secondStage(start) {
@@ -61,16 +62,18 @@ function estimate(rows) {
     rejected: arm(r => !r.chosen) };
 }
 
-const [mode, ...files] = process.argv.slice(2);
-if (mode === '--merge') {
-  assert.equal(files.length, design.games / design.block);
-  const rows = files.flatMap(load);
-  console.log(JSON.stringify({ design, rows, summary: estimate(rows) }, null, 2));
-} else if (mode === '--frozen') {
-  const r = load(new URL('./midgame-score-confirm-results.json', import.meta.url));
-  assert.deepEqual(r.design, design); assert.deepEqual(estimate(r.rows), r.summary);
-  assert.deepEqual(secondStage(0), r.rows.filter(row => row.seed < design.seed + design.block));
-  console.log('PASS: frozen policy, disjoint dice and matched full-game accounting');
-} else {
-  console.log(JSON.stringify(secondStage(Number(mode))));
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const [mode, ...files] = process.argv.slice(2);
+  if (mode === '--merge') {
+    assert.equal(files.length, design.games / design.block);
+    const rows = files.flatMap(load);
+    console.log(JSON.stringify({ design, rows, summary: estimate(rows) }, null, 2));
+  } else if (mode === '--frozen') {
+    const r = load(new URL('./midgame-score-confirm-results.json', import.meta.url));
+    assert.deepEqual(r.design, design); assert.deepEqual(estimate(r.rows), r.summary);
+    assert.deepEqual(secondStage(0), r.rows.filter(row => row.seed < design.seed + design.block));
+    console.log('PASS: frozen policy, disjoint dice and matched full-game accounting');
+  } else {
+    console.log(JSON.stringify(secondStage(Number(mode))));
+  }
 }
