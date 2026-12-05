@@ -8,8 +8,10 @@ import { fairRollStream, play, summarize } from './paired-benchmark.mjs';
 import { actionId } from './rollout-screen.mjs';
 
 const load = path => JSON.parse(readFileSync(path));
-const design = { seed: 860000, games: 1200, block: 150, paths: 59000000,
-  stride: 2048, selectN: 256, tail: 7, cap: 100000, timeoutMs: 12000 };
+const replicate = process.env.ORACLE_REPLICATION === '1';
+const design = { seed: replicate ? 870000 : 860000, games: 1200, block: 150,
+  paths: replicate ? 63000000 : 59000000, stride: 2048, selectN: 256,
+  tail: 7, cap: 100000, timeoutMs: 12000 };
 const signs = xs => [1, 0, -1].map(s => xs.filter(x => Math.sign(x) === s).length);
 const routeCounts = play => Object.values(play.deepRoutes).reduce((a, r) =>
   ({ exact: a.exact + r.exact, failed: a.failed + r.stateLimit + r.timeout + r.skipped }),
@@ -102,7 +104,8 @@ if (mode === '--merge') {
   const rows = rest.flatMap(load);
   console.log(JSON.stringify({ design, rows, summary: estimate(rows) }, null, 2));
 } else if (mode === '--frozen') {
-  const frozen = load(new URL('./midgame-confirm-exact-games-results.json', import.meta.url));
+  const frozen = load(new URL(replicate ? './midgame-confirm-exact-games-replication.json' :
+    './midgame-confirm-exact-games-results.json', import.meta.url));
   assert.deepEqual(frozen.design, design); assert.deepEqual(frozen.summary, estimate(frozen.rows));
   const roots = collect('middle', 0, 20, design.seed).map(root => [root, screen(root)]).filter(x => x[1].selected);
   assert.deepEqual(frozen.rows.filter(r => r.seed < design.seed + 20).map(r => [r.seed, r.baseline, r.gate]),

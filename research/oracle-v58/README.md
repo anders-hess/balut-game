@@ -2443,3 +2443,30 @@ control. It is not proof of optimal midgame play, a claim of
 improvement in every facet, nor a runtime result. Next replicate
 the frozen comparison on another untouched seed range before
 tuning the rule. Keep production unchanged.
+
+### Independent full-game replication of the frozen midgame rule
+
+`ORACLE_REPLICATION=1 bash research/oracle-v58/run_midgame_confirm_exact_games.sh`
+changes only the game seed range (870000–871199) and screening
+dice range. The same candidate policy and exact final-seven control
+are used without tuning. The prior cohort is retained separately.
+
+| Batch | Games | Changes | Wins / ties / losses | Mean realized final BP |
+| --- | ---: | ---: | ---: | ---: |
+| Original | 1,200 | 40 | 17 / 1,180 / 3 | +0.0225 |
+| Independent replication | 1,200 | 37 | 19 / 1,178 / 3 | +0.0358 |
+| Combined | 2,400 | 77 | 36 / 2,358 / 6 | +0.0292 |
+
+Replication interval: +0.0117 to +0.0599. Combined interval:
++0.0150 to +0.0433 (approximate paired 95% intervals).
+All 1,311 budgeted deep-tail decisions solved exactly. Reproduce
+the pooled accounting via `node research/oracle-v58/midgame-confirm-exact-replication-summary.mjs`,
+which checks rule equality and disjoint seeds and replays the
+recorded game deltas rather than averaging rounded statistics.
+
+This replicates a small positive game-level improvement over the
+same exact-tail baseline for one midgame scoring rule. It still
+loses on some dice streams and does not address the opening.
+Next profile the two-stage rule by component on fixed cases and
+test faster execution only if it preserves its decisions. No
+change to the app or deployment.
