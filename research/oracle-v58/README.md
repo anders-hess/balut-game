@@ -2014,3 +2014,33 @@ reference receives 45 seconds. Two nonconstant eight-turn
 fixtures with one and two rerolls also matched all 42 root
 numerators and state counts. The paired benchmark and targeted
 parity checks are separate artifacts.
+
+### Eleven-turn frontier with live rerolls
+
+`bash research/oracle-v58/run_eleven_turn_reroll_frontier.sh` replays
+unused V1 dice streams and takes the first four eligible scorecards
+at each live roll count, before inspecting any exact result.
+Separate seed ranges start at 751000 for one reroll and 750000 for
+two. The real V1 recommendation verifies every collected action.
+The two builds alternate order within each stratum under the same
+250,000-state and 20-second caps. The native bridge independently
+checks the legal action set and bounds every exact numerator.
+
+| Rerolls remaining | Exact, both builds | Reference timeout / lattice state cap | Matched root actions |
+| --- | ---: | ---: | ---: |
+| 1 | 1/4 | 3 / 3 | 28 |
+| 2 | 2/4 | 2 / 2 | 47 |
+
+All 75 root numerators, denominators, and state counts matched.
+Summed solver time on the three matched roots was 28.88 seconds
+for reference and 14.49 seconds for lattice (1.99×). V1 chose
+an exact optimum on all three solved roots. The remaining five
+have no exact label in this run. The lattice now reaches the state
+cap on those cases; it gains no coverage at this budget for these
+live-reroll roots. These are sample results, not app latency or
+whole-game performance.
+
+Next: raise the state cap in a separate diagnostic on the five
+unresolved roots, and measure achievable exact coverage and the
+memory cost before prioritizing state-count reductions. No app
+changes.
