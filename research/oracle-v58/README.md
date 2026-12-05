@@ -1871,3 +1871,49 @@ capped roots without an exact label. No app change.
 
 `node research/oracle-v58/threshold-score-audit-checks.mjs --frozen`
 validates family labels and decomposition/accounting.
+
+### Eleven-turn integer frontier (opt-in)
+
+`bash research/oracle-v58/run_eleven_turn_frontier.sh` builds an
+experimental eleven-turn solver with the same exact recurrence and
+seven 64-bit limbs. The conservative bound remains valid:
+435 of 448 bits (13 × 3 × 11 + 6) for the shifted payoff at the
+largest supported internal denominator. The existing seven- and
+ten-turn builds are unchanged. The JavaScript bridge permits the
+new horizon explicitly and still checks the exact denominator,
+legal action set, and independent action bounds.
+
+Five previously solved 8–10-turn fixtures compare every integer
+numerator and state count against the existing ten-turn binary. A
+separate eleven-turn constant-payoff check uses a scorecard whose
+category awards are impossible and whose maximum remaining Small
+Points is 280; its value must be exactly −2 for every legal move.
+Eight unused live V1 no-reroll roots use a 100,000-state first
+attempt and a 250,000-state retry, each capped at 20 seconds.
+Resource-limited rows carry no exact action value or rank.
+
+One of eight eleven-turn roots solved at 100,000 states. All
+other first attempts hit the state cap. Three more solved in the
+larger run, while four timed out at its 20-second wall budget.
+The solved roots visited 38,194–178,245 states. In seed 740006,
+the exact optimum is Choice:24 instead of V1's Straight:0
+(+0.16652 expected final BP). V1 was already exact-optimal at
+the other three solved roots. No statement about optimality
+extends to the four unresolved roots. Wall-budget outcomes can
+vary under worker contention; exact numerators on solved roots
+are deterministic.
+
+The overlap check matched all 20 exact action numerators and each
+state count. The independent −2 fixture and its tiny-cap failure
+path both passed. The wider research build is not an eleven-turn
+guarantee and does not change the app.
+
+Next: profile and test a constant-stop-table fast path. If every
+final dice histogram has the same exact stop value, the two
+reroll passes cannot improve it and the same value scales by
+7776³ before the first roll. Verify identical integer numerators
+and state counts before measuring latency and whether the four
+timed-out roots become reachable at the same budget.
+
+`node research/oracle-v58/eleven-turn-frontier-checks.mjs --frozen`
+validates the artifact; the shell runner tests the native fixture.
