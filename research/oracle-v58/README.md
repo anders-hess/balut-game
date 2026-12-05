@@ -2470,3 +2470,31 @@ loses on some dice streams and does not address the opening.
 Next profile the two-stage rule by component on fixed cases and
 test faster execution only if it preserves its decisions. No
 change to the app or deployment.
+
+### Midgame scoring runtime split
+
+Run `node research/oracle-v58/midgame-confirm-runtime.mjs` to
+rebuild 15 fixed midgame inputs (five nominees accepted, five
+rejected, five eligible inputs not nominated), time both stages
+after startup, and verify the lean scoring-only comparator.
+Reconstruction, output and assertions are outside the timed blocks.
+The two confirmation implementations alternate timing order within
+the seven repeated sweeps. First observations are reported separately
+but are not fresh-process measurements. Node 24, Linux x64; not a
+mobile, browser, or end-to-end app benchmark.
+
+| Component | Warm median | Warm p90 |
+| --- | ---: | ---: |
+| Nomination screen (all eligible fixtures) | 60 ms | 74 ms |
+| Original 256-pair confirmation (nominees) | 1,877 ms | 2,212 ms |
+| Confirmation without score attribution (nominees) | 1,881 ms | 2,203 ms |
+| Original stages combined (nominees) | 1,933 ms | 2,295 ms |
+
+The lean variant reproduces the archived aggregate and acceptance
+decision on all 77 nominations (19,712 paired paths, 40 acceptances),
+but does not improve the median. Keep the original unchanged. On the
+profiled inputs the continuation simulations, not score attribution,
+dominate the nominated path. Next test sharing V1 evaluation work across
+rolls or across paths on the same board. Preserve dice-order tie breaking,
+floating-point reduction order, and all frozen selection results before
+checking performance. No changes to the live app.
