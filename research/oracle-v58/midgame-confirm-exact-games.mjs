@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { cachedV1Guide } from './fast-v1-guide.mjs';
 import { compare } from './threshold-opportunity-cost.mjs';
 import { collect, screen } from './whole-board-score-gate.mjs';
 import { accept } from './midgame-score-confirm.mjs';
@@ -9,6 +10,7 @@ import { actionId } from './rollout-screen.mjs';
 
 const load = path => JSON.parse(readFileSync(path));
 const replicate = process.env.ORACLE_REPLICATION === '1';
+const useConfirmationCache = process.env.ORACLE_CONFIRM_CACHE === '1';
 const design = { seed: replicate ? 870000 : 860000, games: 1200, block: 150,
   paths: replicate ? 63000000 : 59000000, stride: 2048, selectN: 256,
   tail: 7, cap: 100000, timeoutMs: 12000 };
@@ -56,7 +58,9 @@ function block(binary, start) {
     if (!gate.selected) return [];
     const b = root.options.find(o => o.id === gate.id);
     const first = design.paths + (root.seed - design.seed) * design.stride;
-    const selection = compare({ ...root, b }, first, design.selectN);
+    // The opt-in only changes how V1 continuation is evaluated; archive schema is identical.
+    const guide = useConfirmationCache ? cachedV1Guide(256).guide : undefined;
+    const selection = compare({ ...root, b }, first, design.selectN, guide);
     const chosen = accept(selection);
     const result = chosen ? playPair(root, b, solver) : null;
     if (result && process.env.ORACLE_PROGRESS) console.error(root.seed, result.candidate - result.control,

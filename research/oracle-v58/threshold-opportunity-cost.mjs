@@ -14,13 +14,13 @@ const prior = load(new URL('./recoverable-threshold-results.json', import.meta.u
 const design = { seed: 800000, games: 600, labels: 24, paths: 33000000, stride: 2048,
   pairs: 128, adaptiveTurns: 2, minFeasibleDelta: [1, 20] };
 
-export function compare(root, start, n) {
+export function compare(root, start, n, guide) {
   const sums = Object.fromEntries([...CATEGORIES, 'bonus', 'small'].map(c => [c, 0]));
   const total = [];
   for (let i = 0; i < n; i++) {
     const stream = fairRollStream(start + i);
-    const a = totalFor(root.position, root.a.action, stream);
-    const b = totalFor(root.position, root.b.action, stream);
+    const a = totalFor(root.position, root.a.action, stream, guide);
+    const b = totalFor(root.position, root.b.action, stream, guide);
     let category = 0;
     for (const c of CATEGORIES) {
       const gain = b.categoryBigPoints[c] - a.categoryBigPoints[c];

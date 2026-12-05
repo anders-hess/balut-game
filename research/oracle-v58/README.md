@@ -2520,3 +2520,24 @@ full-game cohort. The fixed board limit held on every replay.
 Neither the frozen rule nor the live app was switched. Next wire
 the cache as an opt-in to the whole-game runner, validate the
 independent cohort, and measure complete pipeline timing.
+
+### Opt-in cache: independent replay and complete runner timing
+
+Run `bash research/oracle-v58/check_midgame_confirm_cache.sh`.
+This replays the second 1,200-game cohort with and without
+`ORACLE_CONFIRM_CACHE=1` and compares both entire JSON outputs
+byte-for-byte with the frozen archive. Both matched: all 61
+nomination summaries (including score attribution), 37 changes,
+the same paired game outcomes, and all 630 budgeted exact-tail
+solves. The switch is off by default and changes only the V1
+continuation computations used for confirmation.
+
+One sequential eight-worker pair on the Node/Linux test box,
+including build, screens, confirmations, exact tail and merge,
+took 176.128 s with the cache and 176.431 s without. This does
+not demonstrate an overall batch speedup; the isolated confirmation
+gain is a separate measurement. Keep the optional research path,
+not a new gameplay rule. Next test an unmodified two-stage scoring
+rule earlier in the game on disjoint seeds, with the current
+midgame and exact endgame identical in both arms. No change to
+the live app.

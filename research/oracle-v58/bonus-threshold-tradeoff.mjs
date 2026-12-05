@@ -45,9 +45,9 @@ function collect(phase) {
   return rows;
 }
 
-export function totalFor(position, action, stream) {
+export function totalFor(position, action, stream, guide = fastV1Guide) {
   let total;
-  const reported = suffixScore(position, action, stream, fastV1Guide, (p, a) => {
+  const reported = suffixScore(position, action, stream, guide, (p, a) => {
     if (p.turnsRemaining === 1 && a.type === 'SCORE_NOW')
       total = calcTotals(applyScore(p.scorecard, p.currentDice, a));
   });
