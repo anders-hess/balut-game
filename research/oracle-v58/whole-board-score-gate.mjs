@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { CATEGORIES } from '../../src/logic/gameConstants.js';
 import { recommend } from '../../src/logic/oracle/index.js';
 import { evaluateFeasibleSchedule } from './action-bellman.mjs';
@@ -14,8 +15,8 @@ const design = { phases: { early: { seed: 820000, min: 18, max: 22, paths: 41000
   games: 120, pairs: 128, stride: 2048, adaptiveTurns: 2, minMargin: [1, 20] };
 const load = path => JSON.parse(readFileSync(path));
 
-function collect(phase, start, count) {
-  const { seed: base, min, max } = design.phases[phase];
+export function collect(phase, start, count, base = design.phases[phase].seed) {
+  const { min, max } = design.phases[phase];
   const roots = [];
   for (let i = start; i < start + count; i++) {
     const seed = base + i;
@@ -35,7 +36,7 @@ function collect(phase, start, count) {
   return roots;
 }
 
-function screen(root) {
+export function screen(root) {
   const { actions, denominator } = evaluateFeasibleSchedule({
     ...root.position, adaptiveTurns: design.adaptiveTurns,
   });
@@ -86,23 +87,25 @@ function summary(rows) {
   }));
 }
 
-const [mode, ...rest] = process.argv.slice(2);
-if (mode === '--merge') {
-  const rows = rest.flatMap(load);
-  console.log(JSON.stringify({ design, rows, summary: summary(rows) }, null, 2));
-} else if (mode === '--frozen') {
-  const data = load(new URL('./whole-board-score-gate-results.json', import.meta.url));
-  assert.deepEqual(design, data.design);
-  assert.deepEqual(summary(data.rows), data.summary);
-  for (const [phase, { seed }] of Object.entries(design.phases)) {
-    const roots = collect(phase, 0, 15);
-    const check = data.rows.filter(r => r.phase === phase && r.seed < seed + 15);
-    assert.deepEqual(check.map(r => [r.seed, r.baseline, r.gate]),
-      roots.map(r => [r.seed, r.a.id, screen(r)]));
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const [mode, ...rest] = process.argv.slice(2);
+  if (mode === '--merge') {
+    const rows = rest.flatMap(load);
+    console.log(JSON.stringify({ design, rows, summary: summary(rows) }, null, 2));
+  } else if (mode === '--frozen') {
+    const data = load(new URL('./whole-board-score-gate-results.json', import.meta.url));
+    assert.deepEqual(design, data.design);
+    assert.deepEqual(summary(data.rows), data.summary);
+    for (const [phase, { seed }] of Object.entries(design.phases)) {
+      const roots = collect(phase, 0, 15);
+      const check = data.rows.filter(r => r.phase === phase && r.seed < seed + 15);
+      assert.deepEqual(check.map(r => [r.seed, r.baseline, r.gate]),
+        roots.map(r => [r.seed, r.a.id, screen(r)]));
+    }
+    console.log('PASS: independent phase cohorts, exact schedule margins, and prefix attribution');
+  } else {
+    assert(mode in design.phases);
+    const [start, count] = rest.map(Number);
+    console.log(JSON.stringify(study(mode, start, count)));
   }
-  console.log('PASS: independent phase cohorts, exact schedule margins, and prefix attribution');
-} else {
-  assert(mode in design.phases);
-  const [start, count] = rest.map(Number);
-  console.log(JSON.stringify(study(mode, start, count)));
 }

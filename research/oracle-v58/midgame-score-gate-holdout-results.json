@@ -1,0 +1,4228 @@
+{
+  "design": {
+    "seed": 840000,
+    "games": 360,
+    "blockSize": 90,
+    "archiveBase": 45000000,
+    "freshBase": 46000000,
+    "stride": 2048,
+    "replayN": 1024,
+    "freshN": 256
+  },
+  "archive": [
+    {
+      "seed": 830015,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:fullHouse:23",
+        "margin": 1.4370187521966802,
+        "selected": true
+      },
+      "previous": 0.0078125,
+      "label": {
+        "first": 45000000,
+        "total": {
+          "mean": -0.01171875,
+          "min": -7,
+          "max": 10,
+          "approx95": [
+            -0.11733672646061874,
+            0.09389922646061874
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": -344,
+          "sixes": 0,
+          "straight": 8,
+          "fullHouse": 39,
+          "choice": 160,
+          "balut": 16,
+          "bonus": 109,
+          "small": 6857
+        },
+        "n": 1024,
+        "realized": null
+      }
+    },
+    {
+      "seed": 830016,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": 0.06227347799949221,
+        "selected": true
+      },
+      "previous": 0.2890625,
+      "label": {
+        "first": 45002048,
+        "total": {
+          "mean": 0.2431640625,
+          "min": -5,
+          "max": 8,
+          "approx95": [
+            0.1606978418131515,
+            0.3256302831868485
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": 44,
+          "sixes": 0,
+          "straight": 24,
+          "fullHouse": 0,
+          "choice": 230,
+          "balut": 38,
+          "bonus": -87,
+          "small": -4921
+        },
+        "n": 1024,
+        "realized": null
+      }
+    },
+    {
+      "seed": 830041,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.07776070498966406,
+        "selected": true
+      },
+      "previous": 0.4921875,
+      "label": {
+        "first": 45004096,
+        "total": {
+          "mean": 0.625,
+          "min": -8,
+          "max": 11,
+          "approx95": [
+            0.4824130146643924,
+            0.7675869853356077
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": 204,
+          "sixes": 0,
+          "straight": -16,
+          "fullHouse": -3,
+          "choice": 220,
+          "balut": 86,
+          "bonus": 149,
+          "small": 7347
+        },
+        "n": 1024,
+        "realized": null
+      }
+    },
+    {
+      "seed": 830049,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.08916908519117465,
+        "selected": true
+      },
+      "previous": 0.3984375,
+      "label": {
+        "first": 45006144,
+        "total": {
+          "mean": 0.2822265625,
+          "min": -6,
+          "max": 7,
+          "approx95": [
+            0.17411079179412195,
+            0.3903423332058781
+          ]
+        },
+        "sums": {
+          "fours": -6,
+          "fives": 268,
+          "sixes": 0,
+          "straight": -44,
+          "fullHouse": 0,
+          "choice": 66,
+          "balut": 60,
+          "bonus": -55,
+          "small": -2121
+        },
+        "n": 1024,
+        "realized": null
+      }
+    },
+    {
+      "seed": 830090,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.0760842176657875,
+        "selected": true
+      },
+      "previous": 0.7734375,
+      "label": {
+        "first": 45008192,
+        "total": {
+          "mean": 0.6083984375,
+          "min": -10,
+          "max": 10,
+          "approx95": [
+            0.4579770036986336,
+            0.7588198713013664
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": 222,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 6,
+          "choice": 192,
+          "balut": 82,
+          "bonus": 121,
+          "small": 5449
+        },
+        "n": 1024,
+        "realized": null
+      }
+    },
+    {
+      "seed": 830093,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.4670509288765045,
+        "selected": true
+      },
+      "previous": 0.0390625,
+      "label": {
+        "first": 45010240,
+        "total": {
+          "mean": 0.2392578125,
+          "min": -8,
+          "max": 9,
+          "approx95": [
+            0.13524007839098717,
+            0.3432755466090128
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": 64,
+          "sixes": 8,
+          "straight": 16,
+          "fullHouse": 9,
+          "choice": 132,
+          "balut": 4,
+          "bonus": 12,
+          "small": 697
+        },
+        "n": 1024,
+        "realized": null
+      }
+    },
+    {
+      "seed": 830108,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.06466227831152872,
+        "selected": true
+      },
+      "previous": 0.234375,
+      "label": {
+        "first": 45012288,
+        "total": {
+          "mean": 0.462890625,
+          "min": -6,
+          "max": 8,
+          "approx95": [
+            0.35485708367366625,
+            0.5709241663263337
+          ]
+        },
+        "sums": {
+          "fours": 46,
+          "fives": 38,
+          "sixes": 12,
+          "straight": 12,
+          "fullHouse": 48,
+          "choice": 278,
+          "balut": 36,
+          "bonus": 4,
+          "small": 379
+        },
+        "n": 1024,
+        "realized": null
+      }
+    }
+  ],
+  "fresh": [
+    {
+      "seed": 840000,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.12527244423827427,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840001,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:16",
+        "margin": -0.4317085930840497,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840002,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:choice:16",
+        "margin": -0.5913165680498919,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840003,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": -0.30353127072674035,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840004,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:choice:17",
+        "margin": -1.7761804897013331,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840005,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": -0.5533077974647912,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840006,
+      "baseline": "score:fullHouse:27",
+      "gate": {
+        "id": "score:fives:15",
+        "margin": -0.13773985384575443,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840007,
+      "baseline": "score:fours:16",
+      "gate": {
+        "id": "score:choice:17",
+        "margin": -0.8218940757232095,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840008,
+      "baseline": "score:fullHouse:20",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -0.9673001404011692,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840009,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.017870763430299468,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840010,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -0.7364766143496253,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840011,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.32523233577164706,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840012,
+      "baseline": "score:choice:25",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.28136441112492805,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840013,
+      "baseline": "score:sixes:6",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.20916115949529832,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840014,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.1148287128215202,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840015,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:21",
+        "margin": -0.3847700339227176,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840016,
+      "baseline": "score:choice:25",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -0.20332021119699314,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840017,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -1.9183876306798429,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840018,
+      "baseline": "score:fours:16",
+      "gate": {
+        "id": "score:choice:21",
+        "margin": -0.6535096233663258,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840019,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:choice:15",
+        "margin": -0.44947927313207714,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840020,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.02252361680718472,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840021,
+      "baseline": "score:choice:26",
+      "gate": {
+        "id": "score:sixes:18",
+        "margin": -0.32929304064041887,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840022,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.3126539222675022,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840023,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -0.6142743982975444,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840024,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -1.279970133856251,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840025,
+      "baseline": "score:fullHouse:21",
+      "gate": {
+        "id": "score:fives:15",
+        "margin": -1.5740093322769955,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840026,
+      "baseline": "score:fours:16",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -1.1669585017884616,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840027,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:8",
+        "margin": -0.24920648995045477,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840028,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": -1.8070338276330502,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840029,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:fullHouse:18",
+        "margin": 1.382016382188467,
+        "selected": true
+      },
+      "label": {
+        "first": 46059392,
+        "total": {
+          "mean": 0.0625,
+          "min": -6,
+          "max": 7,
+          "approx95": [
+            -0.2285022825191798,
+            0.3535022825191798
+          ]
+        },
+        "sums": {
+          "fours": -82,
+          "fives": 0,
+          "sixes": 12,
+          "straight": 60,
+          "fullHouse": 21,
+          "choice": 20,
+          "balut": -16,
+          "bonus": 1,
+          "small": 336
+        },
+        "n": 256,
+        "realized": -7
+      }
+    },
+    {
+      "seed": 840030,
+      "baseline": "score:fullHouse:18",
+      "gate": {
+        "id": "score:sixes:12",
+        "margin": -1.6484870823771534,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840031,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:choice:15",
+        "margin": -0.5464467138710921,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840032,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.04626798999308496,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840033,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.08278443373343645,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840034,
+      "baseline": "score:choice:25",
+      "gate": {
+        "id": "score:sixes:12",
+        "margin": -0.3332096491608851,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840035,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.01772338622637122,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840036,
+      "baseline": "score:fullHouse:18",
+      "gate": {
+        "id": "score:fours:12",
+        "margin": -1.567877507961334,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840037,
+      "baseline": "score:fullHouse:28",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": -0.9102838301188114,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840038,
+      "baseline": "score:fullHouse:21",
+      "gate": {
+        "id": "score:fives:15",
+        "margin": -1.5814034593906743,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840039,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.19176670617904232,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840040,
+      "baseline": "score:choice:27",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.6999426951214179,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840041,
+      "baseline": "score:fullHouse:19",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -1.4159287369296294,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840042,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -0.04010764300505421,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840043,
+      "baseline": "score:fours:16",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -1.098890552762778,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840044,
+      "baseline": "score:fullHouse:26",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": -1.4234851517132827,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840045,
+      "baseline": "score:fives:5",
+      "gate": {
+        "id": "score:choice:13",
+        "margin": -0.3763893127310927,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840046,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.04129440913623976,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840047,
+      "baseline": "score:choice:29",
+      "gate": {
+        "id": "score:sixes:24",
+        "margin": -0.5249050275357909,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840048,
+      "baseline": "score:straight:20",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.4418278797181216,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840049,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -0.07649682605390039,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840050,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -0.48668764256892494,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840051,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": -1.8485860010761013,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840052,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -0.15429746452087023,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840053,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.06363236085771155,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840054,
+      "baseline": "score:fours:16",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -1.6227259588181715,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840055,
+      "baseline": "score:fullHouse:26",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": -1.1936029160700519,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840056,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.08338945543379195,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840057,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:8",
+        "margin": -0.19427142026426164,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840058,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:17",
+        "margin": -0.7905197805853518,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840059,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.1628803328970253,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840060,
+      "baseline": "score:choice:25",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.2946385854983572,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840061,
+      "baseline": "score:fullHouse:19",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -0.5309699066014074,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840062,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": -0.08533039501535111,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840063,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": -0.06335608422882709,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840064,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.06174434830323712,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840065,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": -0.02818401865285857,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840066,
+      "baseline": "score:fullHouse:26",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": -1.0307563851365056,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840067,
+      "baseline": "score:fullHouse:27",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": -1.3276157620286975,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840068,
+      "baseline": "score:fours:16",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -0.7091822267027914,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840069,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:choice:15",
+        "margin": -0.5489390382852888,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840070,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": -1.066043556699842,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840071,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.06316424774796218,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840072,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.1251372515936904,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840073,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:17",
+        "margin": -0.40652485916353,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840074,
+      "baseline": "score:choice:25",
+      "gate": {
+        "id": "score:sixes:12",
+        "margin": -0.15158342354075618,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840075,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:21",
+        "margin": -0.8169570812054064,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840076,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.04184224252390801,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840077,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -0.18203536222310587,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840078,
+      "baseline": "score:fullHouse:24",
+      "gate": {
+        "id": "score:sixes:18",
+        "margin": -1.5596025998679286,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840079,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:choice:17",
+        "margin": -0.6225556561539475,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840080,
+      "baseline": "score:choice:29",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -1.1440303729824335,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840081,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:choice:13",
+        "margin": -1.2711542412583283,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840082,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.04655349438297817,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840083,
+      "baseline": "score:choice:29",
+      "gate": {
+        "id": "score:sixes:24",
+        "margin": -0.5907468211485113,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840084,
+      "baseline": "score:choice:26",
+      "gate": {
+        "id": "score:sixes:12",
+        "margin": -0.5178859084862619,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840085,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.04748564976557113,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840086,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": 0.04353141550683875,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840087,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": -1.937435168135805,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840088,
+      "baseline": "score:choice:25",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.28449707556204834,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840089,
+      "baseline": "score:fullHouse:27",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": -0.3056676987435357,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840090,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.07861598053495257,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840091,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.14003450643215398,
+        "selected": true
+      },
+      "label": {
+        "first": 46186368,
+        "total": {
+          "mean": 0.71484375,
+          "min": -4,
+          "max": 6,
+          "approx95": [
+            0.5118550025700497,
+            0.9178324974299503
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": -4,
+          "sixes": 166,
+          "straight": 0,
+          "fullHouse": -6,
+          "choice": -6,
+          "balut": -4,
+          "bonus": 37,
+          "small": 1173
+        },
+        "n": 256,
+        "realized": 0
+      }
+    },
+    {
+      "seed": 840092,
+      "baseline": "score:fullHouse:23",
+      "gate": {
+        "id": "score:fives:15",
+        "margin": -1.3083438046284934,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840093,
+      "baseline": "score:fullHouse:23",
+      "gate": {
+        "id": "score:fours:8",
+        "margin": -1.4085613497411773,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840094,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.11551205273426839,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840095,
+      "baseline": "score:fours:16",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -0.8223252727201809,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840096,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:15",
+        "margin": -0.36193510286355773,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840097,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -1.284480212789307,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840098,
+      "baseline": "score:balut:45",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": -2.3818220611003786,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840099,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:choice:12",
+        "margin": -0.45377199556894976,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840100,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -0.09451999297925077,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840101,
+      "baseline": "score:balut:45",
+      "gate": {
+        "id": "score:fives:25",
+        "margin": -0.7888321919875061,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840102,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.23971836014671424,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840103,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.014316645588384788,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840104,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": -0.14680734395559233,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840105,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -0.6382554366819765,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840106,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -0.8114105183143905,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840107,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.19074633981228373,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840108,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.0329941723595791,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840109,
+      "baseline": "score:fullHouse:22",
+      "gate": {
+        "id": "score:fours:12",
+        "margin": -0.47360384715883413,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840110,
+      "baseline": "score:fullHouse:13",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -1.4822632817818335,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840111,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": 0.011851627324820169,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840112,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:17",
+        "margin": -0.3112278695891912,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840113,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.2780238901232998,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840114,
+      "baseline": "score:fullHouse:21",
+      "gate": {
+        "id": "score:fives:15",
+        "margin": -0.31117229094966725,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840115,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -0.47787098883641876,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840116,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:choice:16",
+        "margin": -0.35883413472750364,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840117,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": 0.21620307023055346,
+        "selected": true
+      },
+      "label": {
+        "first": 46239616,
+        "total": {
+          "mean": 0.40234375,
+          "min": -7,
+          "max": 7,
+          "approx95": [
+            0.15860096812629387,
+            0.6460865318737061
+          ]
+        },
+        "sums": {
+          "fours": 48,
+          "fives": 0,
+          "sixes": -102,
+          "straight": 8,
+          "fullHouse": 9,
+          "choice": 132,
+          "balut": 0,
+          "bonus": 8,
+          "small": 1184
+        },
+        "n": 256,
+        "realized": 0
+      }
+    },
+    {
+      "seed": 840118,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.055594609545868916,
+        "selected": true
+      },
+      "label": {
+        "first": 46241664,
+        "total": {
+          "mean": 0.50390625,
+          "min": -5,
+          "max": 7,
+          "approx95": [
+            0.2818377313225614,
+            0.7259747686774386
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": 26,
+          "sixes": -24,
+          "straight": -12,
+          "fullHouse": 0,
+          "choice": 96,
+          "balut": 26,
+          "bonus": 17,
+          "small": 946
+        },
+        "n": 256,
+        "realized": 0
+      }
+    },
+    {
+      "seed": 840119,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:17",
+        "margin": -0.41947838347388344,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840120,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:choice:13",
+        "margin": -0.7206952095149085,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840121,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:21",
+        "margin": -0.20963015990229475,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840122,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.09661345431767158,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840123,
+      "baseline": "score:sixes:6",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -0.2655426528097381,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840124,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.06373906678881565,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840125,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.098851570569333,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840126,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -2.2184885721087153,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840127,
+      "baseline": "score:fullHouse:24",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": -1.0302288382705855,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840128,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.13128081231713112,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840129,
+      "baseline": "score:choice:25",
+      "gate": {
+        "id": "score:sixes:12",
+        "margin": -0.1472569892807884,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840130,
+      "baseline": "score:fours:16",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -0.7359476486345992,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840131,
+      "baseline": "score:choice:25",
+      "gate": {
+        "id": "score:sixes:12",
+        "margin": -0.16447379127756695,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840132,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:choice:16",
+        "margin": -0.453277571919665,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840133,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -0.31540879926421167,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840134,
+      "baseline": "score:choice:26",
+      "gate": {
+        "id": "score:sixes:12",
+        "margin": -0.32031647913077427,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840135,
+      "baseline": "score:fullHouse:28",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": -1.010272997979955,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840136,
+      "baseline": "score:fullHouse:9",
+      "gate": {
+        "id": "score:choice:9",
+        "margin": -2.0083368883805686,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840137,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -1.389443880682031,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840138,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.39848923107809087,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840139,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.05063588489439329,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840140,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.2512257127369334,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840141,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:choice:16",
+        "margin": -0.6273518868939221,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840142,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": -0.47552029190828454,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840143,
+      "baseline": "score:balut:40",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -3.021332970257647,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840144,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -1.378503360222526,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840145,
+      "baseline": "score:fullHouse:19",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -2.431491455634552,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840146,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": 0.12088189882998941,
+        "selected": true
+      },
+      "label": {
+        "first": 46299008,
+        "total": {
+          "mean": -0.0078125,
+          "min": -5,
+          "max": 5,
+          "approx95": [
+            -0.24175214386135044,
+            0.22612714386135044
+          ]
+        },
+        "sums": {
+          "fours": 4,
+          "fives": 26,
+          "sixes": -158,
+          "straight": 0,
+          "fullHouse": 0,
+          "choice": 114,
+          "balut": 32,
+          "bonus": -20,
+          "small": -964
+        },
+        "n": 256,
+        "realized": 2
+      }
+    },
+    {
+      "seed": 840147,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:21",
+        "margin": -0.6535582006611392,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840148,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": -0.0681591996666092,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840149,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -0.4422019963505311,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840150,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.2558490515922359,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840151,
+      "baseline": "score:fullHouse:28",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": -0.13628594162160867,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840152,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -0.17041156130335658,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840153,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -0.7332723695306208,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840154,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.03746649978265576,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840155,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fours:8",
+        "margin": 0.058759045044037124,
+        "selected": true
+      },
+      "label": {
+        "first": 46317440,
+        "total": {
+          "mean": -0.140625,
+          "min": -6,
+          "max": 5,
+          "approx95": [
+            -0.3219875537952023,
+            0.0407375537952023
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": -12,
+          "sixes": 0,
+          "straight": -8,
+          "fullHouse": 6,
+          "choice": -18,
+          "balut": -14,
+          "bonus": 10,
+          "small": 31
+        },
+        "n": 256,
+        "realized": -2
+      }
+    },
+    {
+      "seed": 840156,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": -1.1394591661067979,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840157,
+      "baseline": "score:fullHouse:23",
+      "gate": {
+        "id": "score:fours:8",
+        "margin": -1.4501959606970074,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840158,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.10173247397003583,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840159,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.36924342388298326,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840160,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.2592049414594797,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840161,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": 0.14298122161429472,
+        "selected": true
+      },
+      "label": {
+        "first": 46329728,
+        "total": {
+          "mean": 0.26953125,
+          "min": -5,
+          "max": 8,
+          "approx95": [
+            0.05034257068289158,
+            0.4887199293171084
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": -56,
+          "straight": 4,
+          "fullHouse": 0,
+          "choice": 70,
+          "balut": 34,
+          "bonus": 17,
+          "small": 722
+        },
+        "n": 256,
+        "realized": 0
+      }
+    },
+    {
+      "seed": 840162,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": -0.07555792234315555,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840163,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:21",
+        "margin": -0.2516374485845943,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840164,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.32076816491555216,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840165,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -1.5046346470108098,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840166,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:16",
+        "margin": -0.4652274448273164,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840167,
+      "baseline": "score:fullHouse:26",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": -1.4452061969830123,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840168,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.22303083432510268,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840169,
+      "baseline": "score:fullHouse:28",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": -0.8920591509539628,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840170,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.07164716521150517,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840171,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -0.3151356690415287,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840172,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -0.3198951725468588,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840173,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -0.7524803372578239,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840174,
+      "baseline": "score:fives:5",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.032427421893891334,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840175,
+      "baseline": "score:fullHouse:24",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": -1.2594713082290372,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840176,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.21094940829336536,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840177,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": -0.14062956978966,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840178,
+      "baseline": "score:straight:20",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.4937605499237843,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840179,
+      "baseline": "score:fullHouse:19",
+      "gate": {
+        "id": "score:fives:15",
+        "margin": -1.488395611008891,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840180,
+      "baseline": "score:straight:20",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -2.8078231197000134,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840181,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:15",
+        "margin": -0.4911076162162163,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840182,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.22409055130456978,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840183,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": -1.299264947717572,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840184,
+      "baseline": "score:fours:16",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -0.5316004288428541,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840185,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": -1.0898003083959975,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840186,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.038187439751354926,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840187,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -0.471291411810794,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840188,
+      "baseline": "score:balut:45",
+      "gate": {
+        "id": "score:fives:25",
+        "margin": -1.606158933957861,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840189,
+      "baseline": "score:straight:20",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -1.4806629636383677,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840190,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.09059410672813575,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840191,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.11749638963846212,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840192,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -1.51726489099631,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840193,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.2361772457954938,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840194,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": 0.0003080522777940669,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840195,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.07330363968908107,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840196,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.08877475193518909,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840197,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.14884178710936613,
+        "selected": true
+      },
+      "label": {
+        "first": 46403456,
+        "total": {
+          "mean": 0.453125,
+          "min": -5,
+          "max": 7,
+          "approx95": [
+            0.2502444306274709,
+            0.6560055693725291
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": 64,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 6,
+          "choice": 38,
+          "balut": 10,
+          "bonus": -2,
+          "small": 253
+        },
+        "n": 256,
+        "realized": 0
+      }
+    },
+    {
+      "seed": 840198,
+      "baseline": "score:fours:16",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -2.0406716081480116,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840199,
+      "baseline": "score:balut:40",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -2.9771316911921812,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840200,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.3916679718385809,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840201,
+      "baseline": "score:balut:45",
+      "gate": {
+        "id": "score:fives:25",
+        "margin": -0.7405791208945139,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840202,
+      "baseline": "score:straight:20",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.46067629428060275,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840203,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -0.19528214208019248,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840204,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -0.7662924180041552,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840205,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -1.4194486032286402,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840206,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": -1.0867493534592783,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840207,
+      "baseline": "score:fullHouse:20",
+      "gate": {
+        "id": "score:sixes:18",
+        "margin": -0.5295337013432558,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840208,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.020248036096251146,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840209,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": -1.475258814624105,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840210,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": -0.1628018441001068,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840211,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.1451105685867886,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840212,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.03623628139674435,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840213,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:17",
+        "margin": -0.8461850673818904,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840214,
+      "baseline": "score:balut:40",
+      "gate": {
+        "id": "score:fours:20",
+        "margin": -2.382442204411163,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840215,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.5844971541902904,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840216,
+      "baseline": "score:fullHouse:27",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": -1.0486015381388523,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840217,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.07182909941491783,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840218,
+      "baseline": "score:straight:15",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.41645400471463795,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840219,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.060736652456478774,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840220,
+      "baseline": "score:fours:16",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.47813843864015587,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840221,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": 0.012105798211783477,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840222,
+      "baseline": "score:fives:5",
+      "gate": {
+        "id": "score:fours:8",
+        "margin": -0.18684256127611482,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840223,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -0.25004460561058944,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840224,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.17440248827452387,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840225,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -0.3775017815751171,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840226,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -0.8226861327943235,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840227,
+      "baseline": "score:choice:25",
+      "gate": {
+        "id": "score:sixes:12",
+        "margin": -0.17866491460537096,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840228,
+      "baseline": "score:balut:45",
+      "gate": {
+        "id": "score:fives:25",
+        "margin": -1.5202928453673379,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840229,
+      "baseline": "score:fullHouse:24",
+      "gate": {
+        "id": "score:sixes:18",
+        "margin": -1.8892899280522246,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840230,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -0.8347231185108954,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840231,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": -1.2630533384427036,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840232,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.24155267634836208,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840233,
+      "baseline": "score:straight:20",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -3.1605869841860663,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840234,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.08200508571175892,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840235,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": 0.002276340563597119,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840236,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.27735080104722176,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840237,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -0.32990748469628484,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840238,
+      "baseline": "score:fours:16",
+      "gate": {
+        "id": "score:choice:17",
+        "margin": -1.2895965787542323,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840239,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.016007459795755387,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840240,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:21",
+        "margin": -0.24995978064593508,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840241,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.06362362762598754,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840242,
+      "baseline": "score:fours:16",
+      "gate": {
+        "id": "score:choice:17",
+        "margin": -2.2887199613544875,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840243,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.033142696996483846,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840244,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:21",
+        "margin": -0.3437912389411199,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840245,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:21",
+        "margin": -0.5720610128327133,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840246,
+      "baseline": "score:fours:16",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -0.5568579578186656,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840247,
+      "baseline": "score:sixes:6",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.02397371361945858,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840248,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:choice:13",
+        "margin": -0.3409711869091998,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840249,
+      "baseline": "score:choice:25",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.23971208832836022,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840250,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.1546858383412945,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840251,
+      "baseline": "score:choice:29",
+      "gate": {
+        "id": "score:sixes:24",
+        "margin": -0.5563416849933689,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840252,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:fullHouse:23",
+        "margin": -0.6911443124512056,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840253,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.2110551627879455,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840254,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.24463962934787406,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840255,
+      "baseline": "score:choice:26",
+      "gate": {
+        "id": "score:sixes:18",
+        "margin": -0.3276264826392371,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840256,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -0.5099338265793555,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840257,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -0.5118350311074694,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840258,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -0.03302808620909237,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840259,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -0.4497565958552469,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840260,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.04035976397785989,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840261,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": 0.17837231832535252,
+        "selected": true
+      },
+      "label": {
+        "first": 46534528,
+        "total": {
+          "mean": 0.21484375,
+          "min": -6,
+          "max": 9,
+          "approx95": [
+            -0.02740054658970087,
+            0.45708804658970087
+          ]
+        },
+        "sums": {
+          "fours": 98,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 12,
+          "fullHouse": -12,
+          "choice": -36,
+          "balut": 6,
+          "bonus": -13,
+          "small": -502
+        },
+        "n": 256,
+        "realized": 0
+      }
+    },
+    {
+      "seed": 840262,
+      "baseline": "score:choice:27",
+      "gate": {
+        "id": "score:sixes:18",
+        "margin": -0.3557244899109371,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840263,
+      "baseline": "score:fullHouse:12",
+      "gate": {
+        "id": "score:choice:12",
+        "margin": -0.794629284226188,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840264,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.03894351382524315,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840265,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:21",
+        "margin": -2.2209311889415333,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840266,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.08434862408942279,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840267,
+      "baseline": "score:fullHouse:23",
+      "gate": {
+        "id": "score:fives:15",
+        "margin": -1.8013691601772668,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840268,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:choice:14",
+        "margin": -0.3230269553728106,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840269,
+      "baseline": "score:fives:5",
+      "gate": {
+        "id": "score:choice:11",
+        "margin": -0.4655292707675994,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840270,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -2.1330169044806593,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840271,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.04641081671486358,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840272,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -0.0867408581997264,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840273,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -1.0913162599627495,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840274,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -0.27108538325211856,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840275,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.30125720133554007,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840276,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": 0.0025447769975202035,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840277,
+      "baseline": "score:fullHouse:12",
+      "gate": {
+        "id": "score:choice:12",
+        "margin": -1.03837768131968,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840278,
+      "baseline": "score:fullHouse:13",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -1.7401541156371796,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840279,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -0.4399851161349545,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840280,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.1641535373593307,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840281,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.46353348884875967,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840282,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -2.049725361097033,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840283,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.247178192520471,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840284,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.07132030994634142,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840285,
+      "baseline": "score:straight:20",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -2.8589795634207302,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840286,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -1.0892782036820208,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840287,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -0.04387702049869091,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840288,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -0.2230237258317006,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840289,
+      "baseline": "score:fullHouse:18",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -1.140416345107425,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840290,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:17",
+        "margin": -0.5083812270825978,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840291,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.12892287987071233,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840292,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": 0.07993504970277715,
+        "selected": true
+      },
+      "label": {
+        "first": 46598016,
+        "total": {
+          "mean": 0.34375,
+          "min": -5,
+          "max": 8,
+          "approx95": [
+            0.12438048509734209,
+            0.5631195149026579
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 16,
+          "fullHouse": 3,
+          "choice": 70,
+          "balut": 10,
+          "bonus": -11,
+          "small": -887
+        },
+        "n": 256,
+        "realized": -2
+      }
+    },
+    {
+      "seed": 840293,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.031982446640671756,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840294,
+      "baseline": "score:straight:15",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.5704765917917167,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840295,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": -0.13762577582470364,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840296,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": -0.07185670363654248,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840297,
+      "baseline": "score:fours:16",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -1.7892601820357834,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840298,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": 0.10359019632406818,
+        "selected": true
+      },
+      "label": {
+        "first": 46610304,
+        "total": {
+          "mean": 0.37109375,
+          "min": -9,
+          "max": 6,
+          "approx95": [
+            0.10738284679729954,
+            0.6348046532027005
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": 6,
+          "sixes": 0,
+          "straight": -28,
+          "fullHouse": 15,
+          "choice": 120,
+          "balut": 14,
+          "bonus": -32,
+          "small": -1601
+        },
+        "n": 256,
+        "realized": 3
+      }
+    },
+    {
+      "seed": 840299,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": -1.0574583899386434,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840300,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": -0.0765067945070517,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840301,
+      "baseline": "score:choice:25",
+      "gate": {
+        "id": "score:sixes:12",
+        "margin": -0.18115799255115783,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840302,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:15",
+        "margin": -0.8521178738168084,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840303,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:16",
+        "margin": -0.39256788489791883,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840304,
+      "baseline": "score:balut:45",
+      "gate": {
+        "id": "score:fives:25",
+        "margin": -1.0198286247790722,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840305,
+      "baseline": "score:fullHouse:13",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -1.20325621645048,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840306,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -0.7345133873531361,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840307,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -0.6037811037277225,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840308,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.09566435108812726,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840309,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fours:8",
+        "margin": -0.007990960944952689,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840310,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.09182272232036791,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840311,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:choice:16",
+        "margin": -0.28015108966476615,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840312,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.4319675923531248,
+        "selected": true
+      },
+      "label": {
+        "first": 46638976,
+        "total": {
+          "mean": -0.0703125,
+          "min": -7,
+          "max": 8,
+          "approx95": [
+            -0.32758358777946733,
+            0.18695858777946733
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": -60,
+          "sixes": 0,
+          "straight": -4,
+          "fullHouse": 0,
+          "choice": 22,
+          "balut": 26,
+          "bonus": -2,
+          "small": -197
+        },
+        "n": 256,
+        "realized": 10
+      }
+    },
+    {
+      "seed": 840313,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": 0.1700515239042022,
+        "selected": true
+      },
+      "label": {
+        "first": 46641024,
+        "total": {
+          "mean": -0.37109375,
+          "min": -8,
+          "max": 8,
+          "approx95": [
+            -0.6247959632678461,
+            -0.11739153673215386
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": -152,
+          "sixes": 0,
+          "straight": 36,
+          "fullHouse": 0,
+          "choice": 32,
+          "balut": -2,
+          "bonus": -9,
+          "small": -540
+        },
+        "n": 256,
+        "realized": 3
+      }
+    },
+    {
+      "seed": 840314,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.2912495119220756,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840315,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.01622177830271646,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840316,
+      "baseline": "score:fullHouse:21",
+      "gate": {
+        "id": "score:fives:15",
+        "margin": -1.3255093014574748,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840317,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.5779697949504509,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840318,
+      "baseline": "score:fives:5",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": 0.00020277518194134747,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840319,
+      "baseline": "score:sixes:6",
+      "gate": {
+        "id": "score:choice:16",
+        "margin": -0.337477892490504,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840320,
+      "baseline": "score:straight:20",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -1.6909554218894662,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840321,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:choice:13",
+        "margin": -0.4421158392028512,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840322,
+      "baseline": "score:fullHouse:19",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -1.9630559164583243,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840323,
+      "baseline": "score:straight:15",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.5336439751414286,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840324,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.05959633572312631,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840325,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.3903006711293161,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840326,
+      "baseline": "score:choice:26",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -0.44333585130358616,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840327,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -0.7293064601456505,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840328,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.07932003421495844,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840329,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:17",
+        "margin": -0.42849350807288666,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840330,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.02469914036310391,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840331,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:choice:21",
+        "margin": -0.3746677710730011,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840332,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -0.44376503200564127,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840333,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": -0.8872767862456584,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840334,
+      "baseline": "score:fullHouse:23",
+      "gate": {
+        "id": "score:fives:15",
+        "margin": -0.3968158130527107,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840335,
+      "baseline": "score:fives:5",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.05344328323623138,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840336,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -0.3377912330128511,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840337,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -0.7808234168551629,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840338,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": 0.04259349269551865,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840339,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -0.4224315120413572,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840340,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.1339548655502873,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840341,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -0.41329483104225584,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840342,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -0.34553077061971516,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840343,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.0304631251792915,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840344,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:choice:15",
+        "margin": -0.6015736346706538,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840345,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:21",
+        "margin": -0.391591186587121,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840346,
+      "baseline": "score:fullHouse:19",
+      "gate": {
+        "id": "score:fives:15",
+        "margin": -0.7750900344474815,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840347,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.12518636477641337,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840348,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.04006514214844061,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840349,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -0.9624113622210846,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840350,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:21",
+        "margin": -0.3323197113713496,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840351,
+      "baseline": "score:fullHouse:19",
+      "gate": {
+        "id": "score:fives:15",
+        "margin": -1.5584179628335282,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840352,
+      "baseline": "score:fullHouse:18",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -2.0312043612583532,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840353,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -0.1593790422321422,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840354,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": -0.44473304877997755,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840355,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -0.4548603356732115,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840356,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.025774370991810965,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840357,
+      "baseline": "score:choice:25",
+      "gate": {
+        "id": "score:sixes:12",
+        "margin": -0.39193965314943546,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840358,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": 0.020538143183853205,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 840359,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.038255168787294944,
+        "selected": false
+      },
+      "label": null
+    }
+  ],
+  "summary": {
+    "replay": {
+      "count": 7,
+      "positive": 6,
+      "mean": 0.34988839285714285,
+      "min": -0.01171875,
+      "max": 0.625,
+      "approx95": [
+        0.1803494985402401,
+        0.5194272871740456
+      ]
+    },
+    "fresh": {
+      "games": 360,
+      "eligible": 360,
+      "selected": 13,
+      "signs": [
+        9,
+        0,
+        4
+      ],
+      "conditional": {
+        "mean": 0.21123798076923078,
+        "min": -0.37109375,
+        "max": 0.71484375,
+        "approx95": [
+          0.04716830072006625,
+          0.3753076608183953
+        ]
+      },
+      "allPrefixes": {
+        "mean": 0.007628038194444444,
+        "min": -0.37109375,
+        "max": 0.71484375,
+        "approx95": [
+          0.0006200048228053095,
+          0.01463607156608358
+        ]
+      },
+      "realized": {
+        "mean": 0.019444444444444445,
+        "min": -7,
+        "max": 10,
+        "approx95": [
+          -0.05347089991579307,
+          0.09235978880468196
+        ]
+      },
+      "realizedSigns": [
+        4,
+        353,
+        3
+      ]
+    }
+  }
+}

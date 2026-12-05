@@ -2273,3 +2273,31 @@ Next replay all seven middle changes on more disjoint dice,
 including the borderline cases, and measure the same frozen
 rule on a fresh game cohort. The early gate is not adopted, and
 the current app remains unchanged.
+
+### Independent midgame score-gate replay and holdout
+
+`bash research/oracle-v58/run_midgame_score_gate_holdout.sh`
+rechecks the same frozen +0.05 BP gate on the former seven
+midgame selections (1,024 unseen paired paths each) and on 360
+fresh V1 game seeds (256 disjoint paired paths for each selected
+position). It also plays the actual sampled game stream from the
+shared prefix, changing only this one choice and then using V1
+for both arms. Unchanged games contribute zero.
+
+* Archived choices: six of seven estimated positive in replay,
+  mean +0.350 final BP across affected positions.
+* Fresh games: 13/360 changes, nine positive and four negative
+  position estimates. Mean +0.211 BP conditional on changing;
+  incidence-weighted estimate +0.00763 BP per sampled prefix.
+* Actual matched streams: +0.0194 mean BP across all 360 games
+  (4 wins, 353 ties, 3 losses; approximate interval −0.053 to
+  +0.092). No established policy uplift on that measure.
+
+Seed 840313 is a concrete adverse case: Choice:26 over Fives:20
+had +0.170 feasible schedule value but −0.371 estimated final BP
+under V1 continuation (approximate 95% −0.625 to −0.117).
+Thus the gate alone should not be adopted. Next compare the
+fresh selected actions under a common exact-endgame continuation,
+with a bounded test set and explicit accounting of any resource
+limits, before choosing whether to build a second-stage filter.
+No app changes.
