@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { CATEGORIES } from '../../src/logic/gameConstants.js';
 import { recommend } from '../../src/logic/oracle/index.js';
 import { evaluateFeasibleSchedule } from './action-bellman.mjs';
@@ -13,7 +14,7 @@ const prior = load(new URL('./recoverable-threshold-results.json', import.meta.u
 const design = { seed: 800000, games: 600, labels: 24, paths: 33000000, stride: 2048,
   pairs: 128, adaptiveTurns: 2, minFeasibleDelta: [1, 20] };
 
-function compare(root, start, n) {
+export function compare(root, start, n) {
   const sums = Object.fromEntries([...CATEGORIES, 'bonus', 'small'].map(c => [c, 0]));
   const total = [];
   for (let i = 0; i < n; i++) {
@@ -35,7 +36,7 @@ function compare(root, start, n) {
   return { total: summarize(total), sums, n };
 }
 
-function gate(root) {
+export function gate(root) {
   const { actions, denominator } = evaluateFeasibleSchedule({
     ...root.position, adaptiveTurns: design.adaptiveTurns,
   });
@@ -86,30 +87,32 @@ function check({ archive, sample }) {
     declined: declined.length ? aggregate(declined) : null };
 }
 
-const [mode, ...files] = process.argv.slice(2);
-if (mode === '--archive') {
-  console.log(JSON.stringify(prior.rows.map(r => ({
-    seed: r.seed, ...compare(r, r.start, r.n),
-  }))));
-} else if (mode === '--fresh') {
-  const { hits, selected } = fresh();
-  const rows = selected.map((r, i) => {
-    assert.equal(actionId(recommend(r.position).actions[0]), r.v1);
-    const filter = gate(r), result = compare(r, design.paths + i * design.stride, design.pairs);
-    if (process.env.ORACLE_PROGRESS) console.error(r.seed, filter.pass, filter.delta, result.total.mean);
-    return { seed: r.seed, bank: r.a.id, defer: r.b.id, gate: filter, ...result };
-  });
-  console.log(JSON.stringify({ hits, rows }));
-} else if (mode === '--merge') {
-  const report = { design, archive: load(files[0]), sample: load(files[1]) };
-  console.log(JSON.stringify({ ...report, summary: check(report) }, null, 2));
-} else if (mode === '--frozen') {
-  const data = load(new URL('./threshold-opportunity-cost-results.json', import.meta.url));
-  assert.deepEqual(data.design, design);
-  assert.deepEqual(check(data), data.summary);
-  const { hits, selected } = fresh();
-  assert.equal(data.sample.hits, hits);
-  assert.deepEqual(data.sample.rows.map(r => [r.seed, r.bank, r.defer, r.gate]),
-    selected.map(r => [r.seed, r.a.id, r.b.id, gate(r)]));
-  console.log('PASS: replay attribution, frozen gate, eligible cohort and payoff accounting');
-} else assert.fail('unknown mode');
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const [mode, ...files] = process.argv.slice(2);
+  if (mode === '--archive') {
+    console.log(JSON.stringify(prior.rows.map(r => ({
+      seed: r.seed, ...compare(r, r.start, r.n),
+    }))));
+  } else if (mode === '--fresh') {
+    const { hits, selected } = fresh();
+    const rows = selected.map((r, i) => {
+      assert.equal(actionId(recommend(r.position).actions[0]), r.v1);
+      const filter = gate(r), result = compare(r, design.paths + i * design.stride, design.pairs);
+      if (process.env.ORACLE_PROGRESS) console.error(r.seed, filter.pass, filter.delta, result.total.mean);
+      return { seed: r.seed, bank: r.a.id, defer: r.b.id, gate: filter, ...result };
+    });
+    console.log(JSON.stringify({ hits, rows }));
+  } else if (mode === '--merge') {
+    const report = { design, archive: load(files[0]), sample: load(files[1]) };
+    console.log(JSON.stringify({ ...report, summary: check(report) }, null, 2));
+  } else if (mode === '--frozen') {
+    const data = load(new URL('./threshold-opportunity-cost-results.json', import.meta.url));
+    assert.deepEqual(data.design, design);
+    assert.deepEqual(check(data), data.summary);
+    const { hits, selected } = fresh();
+    assert.equal(data.sample.hits, hits);
+    assert.deepEqual(data.sample.rows.map(r => [r.seed, r.bank, r.defer, r.gate]),
+      selected.map(r => [r.seed, r.a.id, r.b.id, gate(r)]));
+    console.log('PASS: replay attribution, frozen gate, eligible cohort and payoff accounting');
+  } else assert.fail('unknown mode');
+}

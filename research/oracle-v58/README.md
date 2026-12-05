@@ -2215,3 +2215,30 @@ One positive selection is not evidence that the filter generalizes.
 Keep V1 unchanged. Next run the same frozen filter on a larger
 unused sample, label selected cards first, and estimate incidence
 without retuning the threshold or claiming gains in whole-game play.
+
+### Incidence of the frozen early threshold filter
+
+`bash research/oracle-v58/run_threshold_gate_incidence.sh` uses
+2,400 untouched V1 seeds in six blocks. It retains the same
+two-thirds focused recoverability and the same +0.05 BP
+two-adaptive-turn feasible value margin, with no tuning on the
+new outcomes. Every matching game contributes at most its first
+eligible position; every accepted position receives 512 paired
+simulations on its own unused dice seeds.
+
+There were 144 pattern matches and only two recommendations
+changed (2/2,400, or 0.083% of sampled games). Both held up under
+V1 continuation: Choice:26 over Fives:10 at 16 turns estimated
++0.303 expected final BP (approximate 95% +0.146 to +0.459);
+Choice:29 over Sixes:24 at 18 turns estimated +0.213 (+0.044 to
++0.382). Neither is an exact optimality result. Assigning zero to
+unchanged prefixes yields +0.000215 expected BP per sampled game
+prefix, with an approximate across-prefix interval spanning zero.
+That is an incidence-weighted conditional estimate, not a paired
+whole-game policy comparison.
+
+The filter is too rare to justify a standalone policy iteration.
+Keep the verified examples for regression. Next test whole-board
+feasible nominations across a broader set of positive scoring
+choices on unused seeds, without expanding this specific rule or
+changing the live app.
