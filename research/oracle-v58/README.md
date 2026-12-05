@@ -2242,3 +2242,34 @@ Keep the verified examples for regression. Next test whole-board
 feasible nominations across a broader set of positive scoring
 choices on unused seeds, without expanding this specific rule or
 changing the live app.
+
+### Whole-board scoring gate across all positive categories
+
+`bash research/oracle-v58/run_whole_board_score_gate.sh` takes
+the first V1 positive scoring decision with zero rerolls left
+and another positive option in each sampled phase: 120 fresh V1
+games at 18–22 turns and 120 separate fresh games at 12–16 turns.
+Unlike the preceding filter, this does not require banking a
+threshold or deferring to a higher Small Point score. It compares
+all positive actions under the same two-adaptive-turn feasible
+schedule and nominates the highest alternative only if at least
++0.05 BP ahead of V1. Each nominated change receives 128 paired
+paths with the same fast V1 continuation.
+
+| Phase | Changes | Positive/negative position estimates | Mean on changed positions | Mean across sampled prefixes |
+| --- | ---: | ---: | ---: | ---: |
+| 18–22 turns | 10/120 | 6 / 4 | +0.149 | +0.0124 |
+| 12–16 turns | 7/120 | 7 / 0 | +0.319 | +0.0186 |
+
+The early across-prefix interval spans zero. The middle estimate
+has a descriptive across-prefix interval about +0.0014 to
++0.0358, but is driven by only seven changes and does not
+establish a whole-game gain. Four of seven middle changes have
+positive approximate within-position intervals; three include
+zero. These are forced-action estimates under fixed V1; the
+schedule difference does not certify the optimal action.
+
+Next replay all seven middle changes on more disjoint dice,
+including the borderline cases, and measure the same frozen
+rule on a fresh game cohort. The early gate is not adopted, and
+the current app remains unchanged.
