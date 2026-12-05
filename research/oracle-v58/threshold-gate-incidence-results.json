@@ -1,0 +1,1667 @@
+{
+  "design": {
+    "seed": 810000,
+    "blocks": 6,
+    "blockSize": 400,
+    "paths": 35000000,
+    "stride": 2048,
+    "pairs": 512
+  },
+  "rows": [
+    {
+      "seed": 810045,
+      "turns": 18,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:19",
+      "gate": {
+        "delta": -0.8512540712126815,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810064,
+      "turns": 15,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:15",
+      "gate": {
+        "delta": -0.7985579242726957,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810067,
+      "turns": 15,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:18",
+      "gate": {
+        "delta": -0.8504969657067698,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810078,
+      "turns": 17,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:23",
+      "gate": {
+        "delta": -0.44635616824734875,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810080,
+      "turns": 17,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:16",
+      "gate": {
+        "delta": -0.9114910441254581,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810103,
+      "turns": 17,
+      "baseline": "score:sixes:18",
+      "challenger": "score:choice:26",
+      "gate": {
+        "delta": -0.2960996489578953,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810185,
+      "turns": 20,
+      "baseline": "score:fives:20",
+      "challenger": "score:choice:24",
+      "gate": {
+        "delta": -0.6763224883440044,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810223,
+      "turns": 20,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:23",
+      "gate": {
+        "delta": -0.2197171003804856,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810245,
+      "turns": 19,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:22",
+      "gate": {
+        "delta": -0.6159361319792032,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810251,
+      "turns": 15,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:21",
+      "gate": {
+        "delta": -0.7264581428924078,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810258,
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:26",
+      "gate": {
+        "delta": 0.24341740297676334,
+        "pass": true
+      },
+      "label": {
+        "start": 35528384,
+        "total": {
+          "mean": 0.302734375,
+          "min": -7,
+          "max": 8,
+          "approx95": [
+            0.1463266974422127,
+            0.4591420525577873
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 8,
+          "straight": -8,
+          "fullHouse": 3,
+          "choice": 102,
+          "balut": -2,
+          "bonus": 52,
+          "small": 2836
+        },
+        "n": 512
+      }
+    },
+    {
+      "seed": 810292,
+      "turns": 19,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:21",
+      "gate": {
+        "delta": -0.49504619337271716,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810302,
+      "turns": 18,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:22",
+      "gate": {
+        "delta": -0.6676763290567022,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810327,
+      "turns": 16,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:21",
+      "gate": {
+        "delta": -0.7189635178549678,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810328,
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:20",
+      "gate": {
+        "delta": -0.9664466414006527,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810358,
+      "turns": 18,
+      "baseline": "score:sixes:18",
+      "challenger": "score:choice:24",
+      "gate": {
+        "delta": -0.5249585578628848,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810366,
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:14",
+      "gate": {
+        "delta": -1.5772598817672525,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810370,
+      "turns": 18,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:18",
+      "gate": {
+        "delta": -0.8189789204552602,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810426,
+      "turns": 20,
+      "baseline": "score:sixes:18",
+      "challenger": "score:choice:24",
+      "gate": {
+        "delta": -0.4742439734143098,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810437,
+      "turns": 15,
+      "baseline": "score:fours:12",
+      "challenger": "score:choice:20",
+      "gate": {
+        "delta": -0.8313334816828181,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810443,
+      "turns": 20,
+      "baseline": "score:fours:4",
+      "challenger": "score:choice:8",
+      "gate": {
+        "delta": -0.6241290458889475,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810449,
+      "turns": 18,
+      "baseline": "score:fours:16",
+      "challenger": "score:choice:18",
+      "gate": {
+        "delta": -0.8329815739442601,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810452,
+      "turns": 17,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:16",
+      "gate": {
+        "delta": -0.9149615053661345,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810479,
+      "turns": 17,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:24",
+      "gate": {
+        "delta": -0.42525431005700387,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810482,
+      "turns": 17,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:25",
+      "gate": {
+        "delta": -0.29055864839946677,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810498,
+      "turns": 19,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:18",
+      "gate": {
+        "delta": -0.8546312056416041,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810522,
+      "turns": 17,
+      "baseline": "score:fours:12",
+      "challenger": "score:choice:18",
+      "gate": {
+        "delta": -0.9316237676951217,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810533,
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:23",
+      "gate": {
+        "delta": -0.4488769537953794,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810538,
+      "turns": 15,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:17",
+      "gate": {
+        "delta": -0.7201390620515422,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810558,
+      "turns": 19,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:21",
+      "gate": {
+        "delta": -0.7291288899204353,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810566,
+      "turns": 17,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:23",
+      "gate": {
+        "delta": -0.5455358378926518,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810581,
+      "turns": 17,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:15",
+      "gate": {
+        "delta": -0.9061446448398223,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810582,
+      "turns": 17,
+      "baseline": "score:fives:20",
+      "challenger": "score:choice:21",
+      "gate": {
+        "delta": -0.7776057705488371,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810611,
+      "turns": 16,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:17",
+      "gate": {
+        "delta": -0.8831782592039354,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810621,
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:19",
+      "gate": {
+        "delta": -0.8625042841725199,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810641,
+      "turns": 15,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:26",
+      "gate": {
+        "delta": -0.1733789976584158,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810643,
+      "turns": 20,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:25",
+      "gate": {
+        "delta": -0.2788329378943428,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810673,
+      "turns": 15,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:19",
+      "gate": {
+        "delta": -0.8193604536582558,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810684,
+      "turns": 20,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:21",
+      "gate": {
+        "delta": -0.6276617748225933,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810693,
+      "turns": 18,
+      "baseline": "score:sixes:24",
+      "challenger": "score:choice:29",
+      "gate": {
+        "delta": 0.20329291398539837,
+        "pass": true
+      },
+      "label": {
+        "start": 36419264,
+        "total": {
+          "mean": 0.212890625,
+          "min": -8,
+          "max": 10,
+          "approx95": [
+            0.04386242228373746,
+            0.3819188277162625
+          ]
+        },
+        "sums": {
+          "fours": 14,
+          "fives": 0,
+          "sixes": 0,
+          "straight": -16,
+          "fullHouse": 0,
+          "choice": 128,
+          "balut": 10,
+          "bonus": -27,
+          "small": -1315
+        },
+        "n": 512
+      }
+    },
+    {
+      "seed": 810717,
+      "turns": 17,
+      "baseline": "score:sixes:18",
+      "challenger": "score:choice:23",
+      "gate": {
+        "delta": -0.6369621566010973,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810720,
+      "turns": 19,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:20",
+      "gate": {
+        "delta": -0.7424646216442045,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810728,
+      "turns": 15,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:22",
+      "gate": {
+        "delta": -0.7173359164202646,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810756,
+      "turns": 18,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:19",
+      "gate": {
+        "delta": -0.7920046349651492,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810805,
+      "turns": 19,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:22",
+      "gate": {
+        "delta": -0.645372430491455,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810811,
+      "turns": 17,
+      "baseline": "score:fives:15",
+      "challenger": "score:choice:25",
+      "gate": {
+        "delta": -0.4026325974424089,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810815,
+      "turns": 19,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:23",
+      "gate": {
+        "delta": -0.17825979594115127,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810835,
+      "turns": 17,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:21",
+      "gate": {
+        "delta": -0.69128364620596,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810855,
+      "turns": 19,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:21",
+      "gate": {
+        "delta": -0.706962211673044,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810859,
+      "turns": 17,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:19",
+      "gate": {
+        "delta": -0.5636924289664041,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810901,
+      "turns": 18,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:20",
+      "gate": {
+        "delta": -0.7444690528393354,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810915,
+      "turns": 16,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:17",
+      "gate": {
+        "delta": -0.9930142525694104,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810929,
+      "turns": 17,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:19",
+      "gate": {
+        "delta": -0.9046833415760899,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810947,
+      "turns": 19,
+      "baseline": "score:sixes:18",
+      "challenger": "score:choice:25",
+      "gate": {
+        "delta": -0.3989678329298001,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810963,
+      "turns": 15,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:23",
+      "gate": {
+        "delta": -0.5404849372904247,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810966,
+      "turns": 18,
+      "baseline": "score:fours:12",
+      "challenger": "score:choice:19",
+      "gate": {
+        "delta": -0.8738431032654125,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 810970,
+      "turns": 15,
+      "baseline": "score:fives:15",
+      "challenger": "score:choice:21",
+      "gate": {
+        "delta": -0.4539060069160163,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811022,
+      "turns": 17,
+      "baseline": "score:fives:15",
+      "challenger": "score:choice:25",
+      "gate": {
+        "delta": -0.30822711620698784,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811070,
+      "turns": 19,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:21",
+      "gate": {
+        "delta": -0.7173448822385171,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811102,
+      "turns": 17,
+      "baseline": "score:sixes:18",
+      "challenger": "score:choice:21",
+      "gate": {
+        "delta": -0.8774901883514364,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811117,
+      "turns": 20,
+      "baseline": "score:fives:15",
+      "challenger": "score:choice:23",
+      "gate": {
+        "delta": -0.27674469132971835,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811122,
+      "turns": 19,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:23",
+      "gate": {
+        "delta": -0.53114346631965,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811138,
+      "turns": 18,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:24",
+      "gate": {
+        "delta": -0.4013787823006614,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811144,
+      "turns": 15,
+      "baseline": "score:fives:15",
+      "challenger": "score:choice:23",
+      "gate": {
+        "delta": -0.6854950077454095,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811145,
+      "turns": 17,
+      "baseline": "score:sixes:24",
+      "challenger": "score:choice:26",
+      "gate": {
+        "delta": -0.37438599189124805,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811175,
+      "turns": 20,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:20",
+      "gate": {
+        "delta": -0.6129473694649317,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811195,
+      "turns": 15,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:25",
+      "gate": {
+        "delta": -0.25421088232462985,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811209,
+      "turns": 15,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:25",
+      "gate": {
+        "delta": -0.29741871734480313,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811219,
+      "turns": 16,
+      "baseline": "score:fives:15",
+      "challenger": "score:choice:22",
+      "gate": {
+        "delta": -0.7393435625732984,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811232,
+      "turns": 16,
+      "baseline": "score:fives:20",
+      "challenger": "score:choice:21",
+      "gate": {
+        "delta": -1.101835618538189,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811246,
+      "turns": 17,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:20",
+      "gate": {
+        "delta": -0.6242470416583358,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811250,
+      "turns": 20,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:23",
+      "gate": {
+        "delta": -0.47854865900537524,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811260,
+      "turns": 18,
+      "baseline": "score:fives:15",
+      "challenger": "score:choice:19",
+      "gate": {
+        "delta": -0.8844078234327797,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811284,
+      "turns": 15,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:19",
+      "gate": {
+        "delta": -1.0334656242616258,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811290,
+      "turns": 16,
+      "baseline": "score:fours:12",
+      "challenger": "score:choice:20",
+      "gate": {
+        "delta": -0.7619526210503001,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811300,
+      "turns": 19,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:19",
+      "gate": {
+        "delta": -0.7275282766960156,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811320,
+      "turns": 19,
+      "baseline": "score:fours:16",
+      "challenger": "score:choice:21",
+      "gate": {
+        "delta": -1.0008438526113583,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811341,
+      "turns": 20,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:24",
+      "gate": {
+        "delta": -0.407826001732235,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811346,
+      "turns": 19,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:20",
+      "gate": {
+        "delta": -0.6895701822668829,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811350,
+      "turns": 15,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:21",
+      "gate": {
+        "delta": -0.5690755355469428,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811353,
+      "turns": 16,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:19",
+      "gate": {
+        "delta": -0.8240600926707375,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811409,
+      "turns": 18,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:15",
+      "gate": {
+        "delta": -0.8508033309185232,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811411,
+      "turns": 19,
+      "baseline": "score:sixes:18",
+      "challenger": "score:choice:25",
+      "gate": {
+        "delta": -0.3559748651307124,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811418,
+      "turns": 15,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:21",
+      "gate": {
+        "delta": -0.8187883723648429,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811421,
+      "turns": 18,
+      "baseline": "score:fives:20",
+      "challenger": "score:choice:24",
+      "gate": {
+        "delta": -0.6350145664929262,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811479,
+      "turns": 16,
+      "baseline": "score:sixes:18",
+      "challenger": "score:choice:25",
+      "gate": {
+        "delta": -0.4084096757296727,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811496,
+      "turns": 19,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:24",
+      "gate": {
+        "delta": -0.356233261239185,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811512,
+      "turns": 16,
+      "baseline": "score:fours:12",
+      "challenger": "score:choice:24",
+      "gate": {
+        "delta": -0.3472234202467252,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811530,
+      "turns": 16,
+      "baseline": "score:fours:16",
+      "challenger": "score:choice:21",
+      "gate": {
+        "delta": -0.7875932466687792,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811538,
+      "turns": 18,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:18",
+      "gate": {
+        "delta": -0.7728510812594671,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811539,
+      "turns": 19,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:19",
+      "gate": {
+        "delta": -0.7324812514423387,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811542,
+      "turns": 17,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:19",
+      "gate": {
+        "delta": -0.9311613068369048,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811547,
+      "turns": 16,
+      "baseline": "score:sixes:18",
+      "challenger": "score:choice:20",
+      "gate": {
+        "delta": -1.1458655293161206,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811558,
+      "turns": 19,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:22",
+      "gate": {
+        "delta": -0.29601831285955094,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811562,
+      "turns": 20,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:25",
+      "gate": {
+        "delta": -0.27971556243016626,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811593,
+      "turns": 18,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:21",
+      "gate": {
+        "delta": -0.681502803755901,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811601,
+      "turns": 17,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:22",
+      "gate": {
+        "delta": -0.6365136676276965,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811627,
+      "turns": 17,
+      "baseline": "score:sixes:18",
+      "challenger": "score:choice:22",
+      "gate": {
+        "delta": -0.7711149542857824,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811646,
+      "turns": 20,
+      "baseline": "score:sixes:24",
+      "challenger": "score:choice:28",
+      "gate": {
+        "delta": -0.029506474737397242,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811695,
+      "turns": 17,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:18",
+      "gate": {
+        "delta": -0.7924372664179437,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811703,
+      "turns": 18,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:18",
+      "gate": {
+        "delta": -0.8530171687496862,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811711,
+      "turns": 18,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:16",
+      "gate": {
+        "delta": -0.9173492348418579,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811735,
+      "turns": 20,
+      "baseline": "score:sixes:18",
+      "challenger": "score:choice:24",
+      "gate": {
+        "delta": -0.464626204529101,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811737,
+      "turns": 15,
+      "baseline": "score:fours:16",
+      "challenger": "score:choice:17",
+      "gate": {
+        "delta": -1.0042095847345596,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811746,
+      "turns": 19,
+      "baseline": "score:sixes:18",
+      "challenger": "score:choice:24",
+      "gate": {
+        "delta": -0.5642016885600025,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811748,
+      "turns": 18,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:16",
+      "gate": {
+        "delta": -0.9054735379213157,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811774,
+      "turns": 20,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:23",
+      "gate": {
+        "delta": -0.5177433170997612,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811777,
+      "turns": 16,
+      "baseline": "score:sixes:18",
+      "challenger": "score:choice:24",
+      "gate": {
+        "delta": -0.5139813624732258,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811789,
+      "turns": 20,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:20",
+      "gate": {
+        "delta": -0.6878597827971403,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811792,
+      "turns": 17,
+      "baseline": "score:fives:20",
+      "challenger": "score:choice:26",
+      "gate": {
+        "delta": -0.27934985163675413,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811798,
+      "turns": 20,
+      "baseline": "score:fours:16",
+      "challenger": "score:choice:22",
+      "gate": {
+        "delta": -0.4374669627338322,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811860,
+      "turns": 17,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:22",
+      "gate": {
+        "delta": -0.6789285914388753,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811880,
+      "turns": 20,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:25",
+      "gate": {
+        "delta": -0.19201786641358226,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811908,
+      "turns": 17,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:25",
+      "gate": {
+        "delta": -0.2363374833210727,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811933,
+      "turns": 20,
+      "baseline": "score:fives:15",
+      "challenger": "score:choice:22",
+      "gate": {
+        "delta": -0.6419002698304626,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811964,
+      "turns": 19,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:21",
+      "gate": {
+        "delta": -0.7193074825674847,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811977,
+      "turns": 17,
+      "baseline": "score:sixes:18",
+      "challenger": "score:choice:22",
+      "gate": {
+        "delta": -0.7167895271568159,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 811993,
+      "turns": 15,
+      "baseline": "score:fives:15",
+      "challenger": "score:choice:22",
+      "gate": {
+        "delta": -0.7331054880400849,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812034,
+      "turns": 15,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:17",
+      "gate": {
+        "delta": -0.8958139329871867,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812036,
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:20",
+      "gate": {
+        "delta": -0.7794238497852611,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812041,
+      "turns": 20,
+      "baseline": "score:fours:16",
+      "challenger": "score:choice:19",
+      "gate": {
+        "delta": -1.1153677768084411,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812072,
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:23",
+      "gate": {
+        "delta": -0.5458588325610838,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812081,
+      "turns": 20,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:16",
+      "gate": {
+        "delta": -0.5436012969529234,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812099,
+      "turns": 17,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:23",
+      "gate": {
+        "delta": -0.49495402826452006,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812104,
+      "turns": 15,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:18",
+      "gate": {
+        "delta": -0.8449851158781898,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812110,
+      "turns": 19,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:23",
+      "gate": {
+        "delta": -0.1802314724160257,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812111,
+      "turns": 17,
+      "baseline": "score:sixes:12",
+      "challenger": "score:choice:20",
+      "gate": {
+        "delta": -0.6267390816320979,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812113,
+      "turns": 20,
+      "baseline": "score:fives:15",
+      "challenger": "score:choice:23",
+      "gate": {
+        "delta": -0.680112586392152,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812114,
+      "turns": 16,
+      "baseline": "score:sixes:24",
+      "challenger": "score:choice:28",
+      "gate": {
+        "delta": -0.13525379909147484,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812129,
+      "turns": 19,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:25",
+      "gate": {
+        "delta": -0.26622981130124224,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812182,
+      "turns": 17,
+      "baseline": "score:fives:15",
+      "challenger": "score:choice:18",
+      "gate": {
+        "delta": -0.9574665704273665,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812203,
+      "turns": 16,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:22",
+      "gate": {
+        "delta": -0.5877302237486082,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812216,
+      "turns": 17,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:20",
+      "gate": {
+        "delta": -0.6846561373986931,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812242,
+      "turns": 16,
+      "baseline": "score:fours:16",
+      "challenger": "score:choice:19",
+      "gate": {
+        "delta": -0.9171204068083348,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812246,
+      "turns": 20,
+      "baseline": "score:sixes:18",
+      "challenger": "score:choice:21",
+      "gate": {
+        "delta": -0.48135612115959836,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812249,
+      "turns": 18,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:15",
+      "gate": {
+        "delta": -1.1604781246040947,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812263,
+      "turns": 16,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:17",
+      "gate": {
+        "delta": -0.7510205177538835,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812267,
+      "turns": 19,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:13",
+      "gate": {
+        "delta": -0.8669476705006082,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812269,
+      "turns": 16,
+      "baseline": "score:fours:16",
+      "challenger": "score:choice:22",
+      "gate": {
+        "delta": -0.7759285818171348,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812305,
+      "turns": 17,
+      "baseline": "score:fours:12",
+      "challenger": "score:choice:16",
+      "gate": {
+        "delta": -0.9850298539867376,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812316,
+      "turns": 15,
+      "baseline": "score:fives:10",
+      "challenger": "score:choice:20",
+      "gate": {
+        "delta": -0.8734114613388055,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812366,
+      "turns": 15,
+      "baseline": "score:fives:15",
+      "challenger": "score:choice:21",
+      "gate": {
+        "delta": -1.1659221383718972,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812375,
+      "turns": 15,
+      "baseline": "score:fours:8",
+      "challenger": "score:choice:18",
+      "gate": {
+        "delta": -0.888176782295488,
+        "pass": false
+      },
+      "label": null
+    },
+    {
+      "seed": 812388,
+      "turns": 20,
+      "baseline": "score:fours:4",
+      "challenger": "score:choice:17",
+      "gate": {
+        "delta": -0.4390999015612069,
+        "pass": false
+      },
+      "label": null
+    }
+  ],
+  "summary": {
+    "games": 2400,
+    "pattern": 144,
+    "accepted": 2,
+    "positive": 2,
+    "negative": 0,
+    "conditional": {
+      "mean": 0.2578125,
+      "min": 0.212890625,
+      "max": 0.302734375,
+      "approx95": [
+        0.169765625,
+        0.34585937499999997
+      ]
+    },
+    "allPrefixes": {
+      "mean": 0.00021484375,
+      "min": 0,
+      "max": 0.302734375,
+      "approx95": [
+        -0.00008734144546334636,
+        0.0005170289454633464
+      ]
+    }
+  }
+}

@@ -1,0 +1,361 @@
+{
+  "games": 16,
+  "seedBase": 587000,
+  "adaptiveTurns": 2,
+  "comparisons": {
+    "early": {
+      "mean": -0.5,
+      "min": -6,
+      "max": 5,
+      "approx95": [
+        -1.9969747270189078,
+        0.9969747270189078
+      ],
+      "wins": 4,
+      "ties": 2,
+      "losses": 10
+    },
+    "middle": {
+      "mean": -0.1875,
+      "min": -6,
+      "max": 7,
+      "approx95": [
+        -1.5643767495071348,
+        1.1893767495071348
+      ],
+      "wins": 5,
+      "ties": 3,
+      "losses": 8
+    }
+  },
+  "actionComparisons": {
+    "early": {
+      "28:reroll": {
+        "decisions": 29,
+        "overrides": 13
+      },
+      "28:score": {
+        "decisions": 13,
+        "overrides": 0
+      },
+      "27:reroll": {
+        "decisions": 31,
+        "overrides": 9
+      },
+      "27:scratch": {
+        "decisions": 2,
+        "overrides": 2
+      },
+      "26:reroll": {
+        "decisions": 30,
+        "overrides": 15
+      },
+      "26:score": {
+        "decisions": 16,
+        "overrides": 3
+      },
+      "25:reroll": {
+        "decisions": 27,
+        "overrides": 9
+      },
+      "25:score": {
+        "decisions": 15,
+        "overrides": 5
+      },
+      "24:reroll": {
+        "decisions": 26,
+        "overrides": 10
+      },
+      "24:score": {
+        "decisions": 15,
+        "overrides": 0
+      },
+      "23:reroll": {
+        "decisions": 30,
+        "overrides": 15
+      },
+      "23:score": {
+        "decisions": 15,
+        "overrides": 3
+      },
+      "22:reroll": {
+        "decisions": 26,
+        "overrides": 10
+      },
+      "22:scratch": {
+        "decisions": 1,
+        "overrides": 0
+      },
+      "21:reroll": {
+        "decisions": 32,
+        "overrides": 12
+      },
+      "21:score": {
+        "decisions": 13,
+        "overrides": 5
+      },
+      "20:reroll": {
+        "decisions": 30,
+        "overrides": 14
+      },
+      "27:score": {
+        "decisions": 14,
+        "overrides": 1
+      },
+      "22:score": {
+        "decisions": 15,
+        "overrides": 2
+      },
+      "20:score": {
+        "decisions": 14,
+        "overrides": 2
+      },
+      "25:scratch": {
+        "decisions": 1,
+        "overrides": 1
+      },
+      "21:scratch": {
+        "decisions": 3,
+        "overrides": 2
+      },
+      "28:scratch": {
+        "decisions": 3,
+        "overrides": 3
+      },
+      "26:scratch": {
+        "decisions": 1,
+        "overrides": 1
+      },
+      "23:scratch": {
+        "decisions": 2,
+        "overrides": 2
+      },
+      "20:scratch": {
+        "decisions": 1,
+        "overrides": 0
+      }
+    },
+    "middle": {
+      "19:reroll": {
+        "decisions": 32,
+        "overrides": 10
+      },
+      "19:scratch": {
+        "decisions": 2,
+        "overrides": 1
+      },
+      "18:reroll": {
+        "decisions": 28,
+        "overrides": 9
+      },
+      "18:score": {
+        "decisions": 16,
+        "overrides": 6
+      },
+      "17:reroll": {
+        "decisions": 31,
+        "overrides": 13
+      },
+      "17:score": {
+        "decisions": 12,
+        "overrides": 5
+      },
+      "16:reroll": {
+        "decisions": 32,
+        "overrides": 9
+      },
+      "16:score": {
+        "decisions": 11,
+        "overrides": 2
+      },
+      "15:reroll": {
+        "decisions": 32,
+        "overrides": 9
+      },
+      "15:score": {
+        "decisions": 7,
+        "overrides": 1
+      },
+      "14:reroll": {
+        "decisions": 30,
+        "overrides": 7
+      },
+      "14:score": {
+        "decisions": 14,
+        "overrides": 3
+      },
+      "13:reroll": {
+        "decisions": 28,
+        "overrides": 4
+      },
+      "13:score": {
+        "decisions": 13,
+        "overrides": 2
+      },
+      "12:reroll": {
+        "decisions": 29,
+        "overrides": 8
+      },
+      "12:score": {
+        "decisions": 14,
+        "overrides": 3
+      },
+      "11:reroll": {
+        "decisions": 29,
+        "overrides": 9
+      },
+      "11:score": {
+        "decisions": 10,
+        "overrides": 0
+      },
+      "19:score": {
+        "decisions": 13,
+        "overrides": 0
+      },
+      "11:scratch": {
+        "decisions": 5,
+        "overrides": 0
+      },
+      "17:scratch": {
+        "decisions": 4,
+        "overrides": 3
+      },
+      "16:scratch": {
+        "decisions": 5,
+        "overrides": 0
+      },
+      "15:scratch": {
+        "decisions": 8,
+        "overrides": 1
+      },
+      "13:scratch": {
+        "decisions": 4,
+        "overrides": 1
+      },
+      "12:scratch": {
+        "decisions": 2,
+        "overrides": 0
+      },
+      "18:scratch": {
+        "decisions": 2,
+        "overrides": 1
+      },
+      "14:scratch": {
+        "decisions": 2,
+        "overrides": 0
+      }
+    }
+  },
+  "computeTiming": {
+    "early": {
+      "calls": 405,
+      "p50Ms": 315,
+      "p95Ms": 506,
+      "maxMs": 648
+    },
+    "middle": {
+      "calls": 415,
+      "p50Ms": 93,
+      "p95Ms": 211,
+      "maxMs": 258
+    }
+  },
+  "pairs": [
+    {
+      "seed": 587000,
+      "v1": 7,
+      "early": 6,
+      "middle": 7
+    },
+    {
+      "seed": 587001,
+      "v1": 9,
+      "early": 9,
+      "middle": 8
+    },
+    {
+      "seed": 587002,
+      "v1": 7,
+      "early": 12,
+      "middle": 7
+    },
+    {
+      "seed": 587003,
+      "v1": 7,
+      "early": 7,
+      "middle": 6
+    },
+    {
+      "seed": 587004,
+      "v1": 9,
+      "early": 7,
+      "middle": 10
+    },
+    {
+      "seed": 587005,
+      "v1": 11,
+      "early": 9,
+      "middle": 8
+    },
+    {
+      "seed": 587006,
+      "v1": 8,
+      "early": 7,
+      "middle": 15
+    },
+    {
+      "seed": 587007,
+      "v1": 10,
+      "early": 9,
+      "middle": 9
+    },
+    {
+      "seed": 587008,
+      "v1": 9,
+      "early": 7,
+      "middle": 3
+    },
+    {
+      "seed": 587009,
+      "v1": 6,
+      "early": 9,
+      "middle": 6
+    },
+    {
+      "seed": 587010,
+      "v1": 9,
+      "early": 7,
+      "middle": 7
+    },
+    {
+      "seed": 587011,
+      "v1": 7,
+      "early": 12,
+      "middle": 9
+    },
+    {
+      "seed": 587012,
+      "v1": 10,
+      "early": 12,
+      "middle": 9
+    },
+    {
+      "seed": 587013,
+      "v1": 10,
+      "early": 5,
+      "middle": 12
+    },
+    {
+      "seed": 587014,
+      "v1": 13,
+      "early": 7,
+      "middle": 11
+    },
+    {
+      "seed": 587015,
+      "v1": 10,
+      "early": 9,
+      "middle": 12
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "games": 16,
+  "seedBase": 584000,
+  "stateCap": 100000,
+  "timeoutMs": 12000,
+  "comparisons": {
+    "tail4_vs_v1": {
+      "mean": 0.375,
+      "min": -3,
+      "max": 4,
+      "approx95": [
+        -0.40233626357366514,
+        1.1523362635736651
+      ],
+      "wins": 4,
+      "ties": 10,
+      "losses": 2
+    },
+    "tail7_vs_v1": {
+      "mean": 0.6875,
+      "min": -3,
+      "max": 6,
+      "approx95": [
+        -0.48193130765912584,
+        1.8569313076591258
+      ],
+      "wins": 6,
+      "ties": 7,
+      "losses": 3
+    },
+    "tail7_vs_tail4": {
+      "mean": 0.3125,
+      "min": -3,
+      "max": 4,
+      "approx95": [
+        -0.5403205653399,
+        1.1653205653399001
+      ],
+      "wins": 5,
+      "ties": 9,
+      "losses": 2
+    }
+  },
+  "metrics": {
+    "v1": {
+      "early": {
+        "decisions": 417,
+        "exact": 0,
+        "v1Fallback": 0,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 11,
+        "scored": 144,
+        "rerolls": 273
+      },
+      "middle": {
+        "decisions": 412,
+        "exact": 0,
+        "v1Fallback": 0,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 23,
+        "scored": 144,
+        "rerolls": 268
+      },
+      "late": {
+        "decisions": 458,
+        "exact": 0,
+        "v1Fallback": 0,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 58,
+        "scored": 160,
+        "rerolls": 298
+      }
+    },
+    "tail4": {
+      "early": {
+        "decisions": 417,
+        "exact": 0,
+        "v1Fallback": 417,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 11,
+        "scored": 144,
+        "rerolls": 273
+      },
+      "middle": {
+        "decisions": 412,
+        "exact": 0,
+        "v1Fallback": 412,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 23,
+        "scored": 144,
+        "rerolls": 268
+      },
+      "late": {
+        "decisions": 454,
+        "exact": 178,
+        "v1Fallback": 276,
+        "strictOverrides": 39,
+        "exactAdvantageSum": 5.214205123728275,
+        "scratches": 58,
+        "scored": 160,
+        "rerolls": 294
+      }
+    },
+    "tail7": {
+      "early": {
+        "decisions": 417,
+        "exact": 0,
+        "v1Fallback": 417,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 11,
+        "scored": 144,
+        "rerolls": 273
+      },
+      "middle": {
+        "decisions": 412,
+        "exact": 0,
+        "v1Fallback": 412,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 23,
+        "scored": 144,
+        "rerolls": 268
+      },
+      "late": {
+        "decisions": 448,
+        "exact": 312,
+        "v1Fallback": 136,
+        "strictOverrides": 67,
+        "exactAdvantageSum": 7.220322678446855,
+        "scratches": 59,
+        "scored": 160,
+        "rerolls": 288
+      }
+    }
+  },
+  "exactComparisons": {
+    "tail4": {
+      "4:reroll": {
+        "decisions": 31,
+        "overrides": 8,
+        "regretSum": 0.42279064584166587,
+        "maxRegret": 0.11789502675910997
+      },
+      "4:score": {
+        "decisions": 7,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "3:reroll": {
+        "decisions": 30,
+        "overrides": 8,
+        "regretSum": 0.4034965083861326,
+        "maxRegret": 0.2396195052619751
+      },
+      "3:scratch": {
+        "decisions": 9,
+        "overrides": 5,
+        "regretSum": 1.2635353330860177,
+        "maxRegret": 0.7590682080103395
+      },
+      "2:reroll": {
+        "decisions": 31,
+        "overrides": 10,
+        "regretSum": 0.5283419143979873,
+        "maxRegret": 0.1290583879764949
+      },
+      "2:scratch": {
+        "decisions": 9,
+        "overrides": 3,
+        "regretSum": 0.24049539339068865,
+        "maxRegret": 0.12300908915701733
+      },
+      "1:score": {
+        "decisions": 10,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "3:score": {
+        "decisions": 7,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "2:score": {
+        "decisions": 7,
+        "overrides": 1,
+        "regretSum": 0.17519293299908717,
+        "maxRegret": 0.17519293299908717
+      },
+      "1:reroll": {
+        "decisions": 22,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "1:scratch": {
+        "decisions": 6,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "4:scratch": {
+        "decisions": 9,
+        "overrides": 4,
+        "regretSum": 2.180352395626696,
+        "maxRegret": 1.5739914688812853
+      }
+    },
+    "tail7": {
+      "7:reroll": {
+        "decisions": 30,
+        "overrides": 9,
+        "regretSum": 0.9770666833913267,
+        "maxRegret": 0.2292696989884413
+      },
+      "7:scratch": {
+        "decisions": 9,
+        "overrides": 4,
+        "regretSum": 0.7513762257131871,
+        "maxRegret": 0.36349405977230875
+      },
+      "6:reroll": {
+        "decisions": 27,
+        "overrides": 10,
+        "regretSum": 0.8618624447371683,
+        "maxRegret": 0.32043687759519424
+      },
+      "6:score": {
+        "decisions": 12,
+        "overrides": 1,
+        "regretSum": 0.11910736141431123,
+        "maxRegret": 0.11910736141431123
+      },
+      "5:reroll": {
+        "decisions": 31,
+        "overrides": 11,
+        "regretSum": 0.8344623788052545,
+        "maxRegret": 0.3193433430115223
+      },
+      "5:scratch": {
+        "decisions": 9,
+        "overrides": 4,
+        "regretSum": 0.33712167108038693,
+        "maxRegret": 0.16955180400680786
+      },
+      "4:reroll": {
+        "decisions": 31,
+        "overrides": 5,
+        "regretSum": 0.1882192719460442,
+        "maxRegret": 0.0914332799603852
+      },
+      "4:score": {
+        "decisions": 9,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "3:reroll": {
+        "decisions": 29,
+        "overrides": 7,
+        "regretSum": 0.23776682076367958,
+        "maxRegret": 0.07386821720609016
+      },
+      "3:scratch": {
+        "decisions": 9,
+        "overrides": 2,
+        "regretSum": 0.2772694611026993,
+        "maxRegret": 0.23703883366073966
+      },
+      "2:reroll": {
+        "decisions": 31,
+        "overrides": 6,
+        "regretSum": 0.3292325248957993,
+        "maxRegret": 0.16055970074007642
+      },
+      "2:scratch": {
+        "decisions": 9,
+        "overrides": 4,
+        "regretSum": 0.4788464166099028,
+        "maxRegret": 0.12300908915701733
+      },
+      "1:score": {
+        "decisions": 7,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "7:score": {
+        "decisions": 6,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "4:scratch": {
+        "decisions": 7,
+        "overrides": 1,
+        "regretSum": 0.18888090755498618,
+        "maxRegret": 0.18888090755498618
+      },
+      "3:score": {
+        "decisions": 6,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "2:score": {
+        "decisions": 6,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "6:scratch": {
+        "decisions": 4,
+        "overrides": 2,
+        "regretSum": 0.8533279957233264,
+        "maxRegret": 0.7102268389850278
+      },
+      "1:reroll": {
+        "decisions": 24,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "1:scratch": {
+        "decisions": 9,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "5:score": {
+        "decisions": 7,
+        "overrides": 1,
+        "regretSum": 0.7857825147087814,
+        "maxRegret": 0.7857825147087814
+      }
+    }
+  },
+  "deepRoutes": {
+    "7:2": {
+      "exact": 16,
+      "stateLimit": 0,
+      "timeout": 0,
+      "maxSolverMs": 1792.646964,
+      "maxStates": 24533
+    },
+    "7:1": {
+      "exact": 16,
+      "stateLimit": 0,
+      "timeout": 0,
+      "maxSolverMs": 1769.51327,
+      "maxStates": 24533
+    },
+    "7:0": {
+      "exact": 13,
+      "stateLimit": 0,
+      "timeout": 0,
+      "maxSolverMs": 1213.118173,
+      "maxStates": 18153
+    },
+    "6:2": {
+      "exact": 16,
+      "stateLimit": 0,
+      "timeout": 0,
+      "maxSolverMs": 622.459646,
+      "maxStates": 9797
+    },
+    "6:1": {
+      "exact": 16,
+      "stateLimit": 0,
+      "timeout": 0,
+      "maxSolverMs": 642.521918,
+      "maxStates": 9797
+    },
+    "6:0": {
+      "exact": 11,
+      "stateLimit": 0,
+      "timeout": 0,
+      "maxSolverMs": 495.24927,
+      "maxStates": 6856
+    },
+    "5:2": {
+      "exact": 16,
+      "stateLimit": 0,
+      "timeout": 0,
+      "maxSolverMs": 255.461108,
+      "maxStates": 3453
+    },
+    "5:1": {
+      "exact": 16,
+      "stateLimit": 0,
+      "timeout": 0,
+      "maxSolverMs": 322.792521,
+      "maxStates": 3453
+    },
+    "5:0": {
+      "exact": 15,
+      "stateLimit": 0,
+      "timeout": 0,
+      "maxSolverMs": 140.439393,
+      "maxStates": 2187
+    }
+  },
+  "pairs": [
+    {
+      "seed": 584000,
+      "v1": 8,
+      "tail4": 7,
+      "tail7": 7
+    },
+    {
+      "seed": 584001,
+      "v1": 7,
+      "tail4": 7,
+      "tail7": 7
+    },
+    {
+      "seed": 584002,
+      "v1": 14,
+      "tail4": 17,
+      "tail7": 14
+    },
+    {
+      "seed": 584003,
+      "v1": 12,
+      "tail4": 12,
+      "tail7": 14
+    },
+    {
+      "seed": 584004,
+      "v1": 9,
+      "tail4": 9,
+      "tail7": 10
+    },
+    {
+      "seed": 584005,
+      "v1": -1,
+      "tail4": -1,
+      "tail7": -1
+    },
+    {
+      "seed": 584006,
+      "v1": 7,
+      "tail4": 7,
+      "tail7": 7
+    },
+    {
+      "seed": 584007,
+      "v1": 3,
+      "tail4": 7,
+      "tail7": 9
+    },
+    {
+      "seed": 584008,
+      "v1": 17,
+      "tail4": 17,
+      "tail7": 17
+    },
+    {
+      "seed": 584009,
+      "v1": 10,
+      "tail4": 11,
+      "tail7": 15
+    },
+    {
+      "seed": 584010,
+      "v1": 5,
+      "tail4": 7,
+      "tail7": 7
+    },
+    {
+      "seed": 584011,
+      "v1": 9,
+      "tail4": 9,
+      "tail7": 11
+    },
+    {
+      "seed": 584012,
+      "v1": 7,
+      "tail4": 7,
+      "tail7": 7
+    },
+    {
+      "seed": 584013,
+      "v1": 12,
+      "tail4": 12,
+      "tail7": 9
+    },
+    {
+      "seed": 584014,
+      "v1": 6,
+      "tail4": 6,
+      "tail7": 6
+    },
+    {
+      "seed": 584015,
+      "v1": 9,
+      "tail4": 6,
+      "tail7": 6
+    }
+  ]
+}

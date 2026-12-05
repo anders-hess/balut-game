@@ -1,0 +1,93 @@
+{
+  "rows": [
+    {
+      "seed": 670001,
+      "baseline": "hold:000012",
+      "nominee": "hold:000112",
+      "stopValueCount": 45,
+      "exact": {
+        "optimalGainBP": 0.036824292075730264,
+        "v1ScoringGainBP": 0.05067451455504918,
+        "gainNumerator": "2001829750009230962827476155965501186205480784779686930715725742392489074079810977792",
+        "denominator": "39503678872633023420521946711466143994775346134750732502780781099164095188067917234176"
+      },
+      "baselineOutcomes": {
+        "outcomes": 36,
+        "suboptimalScores": 13,
+        "scoringCostBP": 0.06736040750888463
+      },
+      "nomineeOutcomes": {
+        "outcomes": 6,
+        "suboptimalScores": 2,
+        "scoringCostBP": 0.053510185029565706
+      }
+    },
+    {
+      "seed": 670003,
+      "baseline": "hold:000012",
+      "nominee": "hold:000112",
+      "stopValueCount": 48,
+      "exact": {
+        "optimalGainBP": 0.03996940260269892,
+        "v1ScoringGainBP": 0.05537552666113385,
+        "gainNumerator": "2187537022624360113193475463855525506373555996438448253004586650408754280491325682720",
+        "denominator": "39503678872633023420521946711466143994775346134750732502780781099164095188067917234176"
+      },
+      "baselineOutcomes": {
+        "outcomes": 36,
+        "suboptimalScores": 13,
+        "scoringCostBP": 0.07154413394167551
+      },
+      "nomineeOutcomes": {
+        "outcomes": 6,
+        "suboptimalScores": 2,
+        "scoringCostBP": 0.05613800988324058
+      }
+    },
+    {
+      "seed": 670007,
+      "baseline": "hold:000111",
+      "nominee": "hold:000021",
+      "stopValueCount": 42,
+      "exact": {
+        "optimalGainBP": 0.07166741429634245,
+        "v1ScoringGainBP": 0.06044149638662684,
+        "gainNumerator": "2387661463838716070757512380277630136232483748968611085707029803307542230677393033472",
+        "denominator": "39503678872633023420521946711466143994775346134750732502780781099164095188067917234176"
+      },
+      "baselineOutcomes": {
+        "outcomes": 36,
+        "suboptimalScores": 22,
+        "scoringCostBP": 0.037252905229386735
+      },
+      "nomineeOutcomes": {
+        "outcomes": 36,
+        "suboptimalScores": 15,
+        "scoringCostBP": 0.04847882313910234
+      }
+    },
+    {
+      "seed": 670014,
+      "baseline": "hold:000200",
+      "nominee": "hold:000211",
+      "stopValueCount": 42,
+      "exact": {
+        "optimalGainBP": 0.06345499356180206,
+        "v1ScoringGainBP": 0.01791598675152402,
+        "gainNumerator": "707747387318552541262816442509411887208085679226467641605308800406010291578391397856",
+        "denominator": "39503678872633023420521946711466143994775346134750732502780781099164095188067917234176"
+      },
+      "baselineOutcomes": {
+        "outcomes": 216,
+        "suboptimalScores": 16,
+        "scoringCostBP": 0.010975929280447475
+      },
+      "nomineeOutcomes": {
+        "outcomes": 6,
+        "suboptimalScores": 2,
+        "scoringCostBP": 0.05651493609072551
+      }
+    }
+  ],
+  "elapsedMs": 12610
+}

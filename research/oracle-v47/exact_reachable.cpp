@@ -38,8 +38,20 @@ void canonicalize(State& s){
  }
  for(int j=0;j<4;j++){
   int c=j<3?j:5;
+#ifdef ORACLE_COMPACT_REWARD_STATE
+  // Threshold already paid and threshold unreachable both have exactly
+  // zero future category increments. The accrued root payment is read
+  // separately from Input and the crossing edge is paid before shaping.
+  if(s.p[j]>=T[j] || s.p[j]+s.k[c]*M[c]<T[j])s.p[j]=DEAD;
+#else
   if(s.p[j]<T[j] && s.p[j]+s.k[c]*M[c]<T[j])s.p[j]=DEAD;
+#endif
  }
+#ifdef ORACLE_COMPACT_REWARD_STATE
+ // A closed category cannot have another scoring edge.
+ if(!s.k[3])s.alive&=~1;
+ if(!s.k[4])s.alive&=~2;
+#endif
 }
 State shape(Input const& x){
  State s;for(int c=0;c<7;c++)s.k[c]=x.k[c];for(int j=0;j<4;j++)s.p[j]=min(T[j],x.p[j]);
@@ -116,13 +128,27 @@ void stopValues(State const& s,vector<double>& stop){
  }
 }
 vector<double> rerollPass(vector<double> const& previous,vector<double> const& stop){
+#ifdef ORACLE_REUSE_HOLDS
+ // Q(hold) depends only on the held multiset, not on the unheld dice.
+ // Preserve the exact Float64 summation order; only share identical work.
+ array<double,210> holdQ;
+ for(int hi=0;hi<(int)holds.size();hi++){
+  auto const& h=holds[hi];double sum=0;
+  for(auto [di,m]:h.out)sum+=m*previous[di];
+  holdQ[hi]=sum*h.inv;
+ }
+#endif
  vector<double> next(252);
  for(int i=0;i<252;i++){
   double best=stop[i];
   for(int hi:holdIds[i]){
+#ifdef ORACLE_REUSE_HOLDS
+   best=max(best,holdQ[hi]);
+#else
    auto const& h=holds[hi];double sum=0;
    for(auto [di,m]:h.out)sum+=m*previous[di];
    best=max(best,sum*h.inv);
+#endif
   }
   next[i]=best;
  }
@@ -138,6 +164,9 @@ double exactValue(State const& s){
  cache.emplace(s,v);computations--;return v;
 }
 Hist histFromArgs(char** argv,int off){Hist d{};for(int i=0;i<5;i++){int f=atoi(argv[off+i]);if(f<1||f>6)throw runtime_error("invalid die");d[f-1]++;}return d;}
+#ifdef ORACLE_EXACT_INTEGER
+#include "../oracle-v58/exact-integer-tail.inc"
+#endif
 int main(int argc,char** argv){
  try{
   if(argc!=23){cerr<<"Usage: shaped k0..k6 p0..p3 st fh ba total die1..die5 rerolls statecap\n";return 2;}
@@ -145,6 +174,9 @@ int main(int argc,char** argv){
   Hist hist=histFromArgs(argv,off);off+=5;int r=atoi(argv[off++]);limitStates=atoi(argv[off++]);
   if(r<0||r>2)throw runtime_error("rerolls 0..2 only");
   init();auto started=chrono::steady_clock::now();
+#ifdef ORACLE_EXACT_INTEGER
+  return integer_tail::solve(input,hist,r,started);
+#endif
   State s=shape(input);int id=diceID.at(hist);double accrued=secured(input);
   map<string,double> actionQ;
   for(int c=0;c<7;c++)if(s.k[c]){

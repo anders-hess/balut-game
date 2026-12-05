@@ -1,0 +1,3052 @@
+{
+  "design": {
+    "seed": 790000,
+    "games": 600,
+    "minTurns": 15,
+    "maxTurns": 20,
+    "minFocusFraction": [
+      2,
+      3
+    ],
+    "maxLabels": 24,
+    "paths": 32000000,
+    "stride": 2048,
+    "pairs": 256
+  },
+  "meta": {
+    "matchedGames": 46,
+    "games": 600,
+    "labeled": 24,
+    "ids": [
+      [
+        790003,
+        15,
+        "score:fours:12",
+        "score:choice:21"
+      ],
+      [
+        790015,
+        20,
+        "score:sixes:18",
+        "score:choice:22"
+      ],
+      [
+        790043,
+        17,
+        "score:fives:10",
+        "score:choice:24"
+      ],
+      [
+        790055,
+        20,
+        "score:fours:8",
+        "score:choice:16"
+      ],
+      [
+        790069,
+        17,
+        "score:fours:8",
+        "score:choice:25"
+      ],
+      [
+        790070,
+        17,
+        "score:fives:10",
+        "score:choice:25"
+      ],
+      [
+        790085,
+        20,
+        "score:fours:8",
+        "score:choice:22"
+      ],
+      [
+        790086,
+        15,
+        "score:fives:10",
+        "score:choice:21"
+      ],
+      [
+        790096,
+        18,
+        "score:fours:8",
+        "score:choice:18"
+      ],
+      [
+        790127,
+        18,
+        "score:fives:10",
+        "score:choice:21"
+      ],
+      [
+        790128,
+        20,
+        "score:fours:12",
+        "score:choice:18"
+      ],
+      [
+        790129,
+        20,
+        "score:sixes:12",
+        "score:choice:19"
+      ],
+      [
+        790155,
+        20,
+        "score:fives:10",
+        "score:choice:25"
+      ],
+      [
+        790156,
+        18,
+        "score:fours:12",
+        "score:choice:15"
+      ],
+      [
+        790163,
+        17,
+        "score:fives:15",
+        "score:choice:19"
+      ],
+      [
+        790165,
+        15,
+        "score:sixes:12",
+        "score:choice:22"
+      ],
+      [
+        790167,
+        18,
+        "score:fours:12",
+        "score:choice:20"
+      ],
+      [
+        790174,
+        19,
+        "score:fives:20",
+        "score:choice:22"
+      ],
+      [
+        790181,
+        15,
+        "score:fives:10",
+        "score:choice:18"
+      ],
+      [
+        790183,
+        15,
+        "score:fives:10",
+        "score:choice:20"
+      ],
+      [
+        790188,
+        20,
+        "score:fives:10",
+        "score:choice:22"
+      ],
+      [
+        790204,
+        18,
+        "score:fours:16",
+        "score:choice:19"
+      ],
+      [
+        790242,
+        15,
+        "score:fives:10",
+        "score:choice:19"
+      ],
+      [
+        790249,
+        16,
+        "score:fours:8",
+        "score:choice:19"
+      ],
+      [
+        790257,
+        15,
+        "score:fives:15",
+        "score:choice:25"
+      ],
+      [
+        790283,
+        16,
+        "score:fours:8",
+        "score:choice:16"
+      ],
+      [
+        790284,
+        16,
+        "score:fives:20",
+        "score:choice:26"
+      ],
+      [
+        790308,
+        20,
+        "score:fives:10",
+        "score:choice:23"
+      ],
+      [
+        790334,
+        18,
+        "score:fours:16",
+        "score:choice:22"
+      ],
+      [
+        790349,
+        16,
+        "score:fives:10",
+        "score:choice:24"
+      ],
+      [
+        790362,
+        17,
+        "score:fives:10",
+        "score:choice:25"
+      ],
+      [
+        790369,
+        16,
+        "score:sixes:12",
+        "score:choice:23"
+      ],
+      [
+        790380,
+        18,
+        "score:fours:16",
+        "score:choice:21"
+      ],
+      [
+        790383,
+        18,
+        "score:fours:8",
+        "score:choice:15"
+      ],
+      [
+        790418,
+        18,
+        "score:fives:10",
+        "score:choice:17"
+      ],
+      [
+        790424,
+        17,
+        "score:fours:16",
+        "score:choice:19"
+      ],
+      [
+        790439,
+        19,
+        "score:fives:20",
+        "score:choice:23"
+      ],
+      [
+        790472,
+        19,
+        "score:sixes:18",
+        "score:choice:26"
+      ],
+      [
+        790482,
+        17,
+        "score:fives:15",
+        "score:choice:20"
+      ],
+      [
+        790490,
+        20,
+        "score:fours:8",
+        "score:choice:16"
+      ],
+      [
+        790525,
+        16,
+        "score:fours:8",
+        "score:choice:22"
+      ],
+      [
+        790548,
+        17,
+        "score:fours:8",
+        "score:choice:22"
+      ],
+      [
+        790552,
+        19,
+        "score:fives:10",
+        "score:choice:21"
+      ],
+      [
+        790570,
+        18,
+        "score:sixes:18",
+        "score:choice:23"
+      ],
+      [
+        790572,
+        20,
+        "score:fives:10",
+        "score:choice:20"
+      ],
+      [
+        790591,
+        20,
+        "score:fours:16",
+        "score:choice:17"
+      ]
+    ]
+  },
+  "rows": [
+    {
+      "seed": 790003,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            null,
+            16,
+            16
+          ],
+          "fives": [
+            10,
+            15,
+            null,
+            20
+          ],
+          "sixes": [
+            12,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            21,
+            24,
+            26,
+            21
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          4,
+          6,
+          4,
+          4,
+          3
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 15
+      },
+      "v1": "score:fours:12",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "fours",
+          "score": 12
+        },
+        "id": "score:fours:12",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 21
+        },
+        "id": "score:choice:21",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 8,
+      "thresholdCategory": "fours",
+      "focusChance": 0.6988386121524225,
+      "start": 32000000,
+      "n": 256,
+      "total": {
+        "mean": -0.0234375,
+        "min": -6,
+        "max": 6,
+        "approx95": [
+          -0.24942825762893708,
+          0.20255325762893708
+        ]
+      },
+      "bonus": {
+        "mean": -0.0546875,
+        "min": -1,
+        "max": 2,
+        "approx95": [
+          -0.12633644919645287,
+          0.016961449196452857
+        ]
+      },
+      "category": {
+        "mean": 0.03125,
+        "min": -6,
+        "max": 4,
+        "approx95": [
+          -0.15786609088952036,
+          0.22036609088952036
+        ]
+      },
+      "recoveryRate": 0.99609375
+    },
+    {
+      "seed": 790015,
+      "position": {
+        "scorecard": {
+          "fours": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            10,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            18,
+            null,
+            24,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            28,
+            28,
+            20,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            40,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          6,
+          3,
+          6,
+          1
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 20
+      },
+      "v1": "score:sixes:18",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "sixes",
+          "score": 18
+        },
+        "id": "score:sixes:18",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 22
+        },
+        "id": "score:choice:22",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 12,
+      "thresholdCategory": "sixes",
+      "focusChance": 0.6988386121524225,
+      "start": 32002048,
+      "n": 256,
+      "total": {
+        "mean": -0.17578125,
+        "min": -10,
+        "max": 8,
+        "approx95": [
+          -0.4773198175444496,
+          0.12575731754444958
+        ]
+      },
+      "bonus": {
+        "mean": -0.1640625,
+        "min": -2,
+        "max": 2,
+        "approx95": [
+          -0.24986717007249665,
+          -0.07825782992750337
+        ]
+      },
+      "category": {
+        "mean": -0.01171875,
+        "min": -8,
+        "max": 6,
+        "approx95": [
+          -0.254179308235957,
+          0.23074180823595702
+        ]
+      },
+      "recoveryRate": 1
+    },
+    {
+      "seed": 790043,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            null,
+            20,
+            20
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            20,
+            20
+          ],
+          "fullHouse": [
+            24,
+            24,
+            14,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          4,
+          5,
+          4,
+          6
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 17
+      },
+      "v1": "score:fives:10",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "fives",
+          "score": 10
+        },
+        "id": "score:fives:10",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 24
+        },
+        "id": "score:choice:24",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 10,
+      "thresholdCategory": "fives",
+      "focusChance": 0.6988386121524225,
+      "start": 32004096,
+      "n": 256,
+      "total": {
+        "mean": 0.421875,
+        "min": -5,
+        "max": 7,
+        "approx95": [
+          0.20894605360417695,
+          0.634803946395823
+        ]
+      },
+      "bonus": {
+        "mean": 0.07421875,
+        "min": -2,
+        "max": 1,
+        "approx95": [
+          0.0075230673113311775,
+          0.14091443268866882
+        ]
+      },
+      "category": {
+        "mean": 0.34765625,
+        "min": -4,
+        "max": 6,
+        "approx95": [
+          0.1644983113780583,
+          0.5308141886219417
+        ]
+      },
+      "recoveryRate": 1
+    },
+    {
+      "seed": 790055,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            null,
+            16,
+            16
+          ],
+          "fives": [
+            null,
+            20,
+            20,
+            20
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            22,
+            14,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          4,
+          4,
+          1,
+          2,
+          5
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 20
+      },
+      "v1": "score:fours:8",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "fours",
+          "score": 8
+        },
+        "id": "score:fours:8",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 16
+        },
+        "id": "score:choice:16",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 8,
+      "thresholdCategory": "fours",
+      "focusChance": 0.6988386121524225,
+      "start": 32006144,
+      "n": 256,
+      "total": {
+        "mean": -0.828125,
+        "min": -8,
+        "max": 7,
+        "approx95": [
+          -1.1427806021715505,
+          -0.5134693978284494
+        ]
+      },
+      "bonus": {
+        "mean": -0.02734375,
+        "min": -2,
+        "max": 2,
+        "approx95": [
+          -0.1221724698980028,
+          0.0674849698980028
+        ]
+      },
+      "category": {
+        "mean": -0.80078125,
+        "min": -6,
+        "max": 6,
+        "approx95": [
+          -1.0504022600294667,
+          -0.5511602399705333
+        ]
+      },
+      "recoveryRate": 1
+    },
+    {
+      "seed": 790069,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            null,
+            16,
+            16
+          ],
+          "fives": [
+            10,
+            null,
+            null,
+            20
+          ],
+          "sixes": [
+            18,
+            12,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            23,
+            28,
+            null,
+            null
+          ],
+          "choice": [
+            26,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          4,
+          6,
+          5,
+          4
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 17
+      },
+      "v1": "score:fours:8",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "fours",
+          "score": 8
+        },
+        "id": "score:fours:8",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 25
+        },
+        "id": "score:choice:25",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 8,
+      "thresholdCategory": "fours",
+      "focusChance": 0.6988386121524225,
+      "start": 32008192,
+      "n": 256,
+      "total": {
+        "mean": 0.84375,
+        "min": -7,
+        "max": 12,
+        "approx95": [
+          0.5239638524778492,
+          1.1635361475221508
+        ]
+      },
+      "bonus": {
+        "mean": 0.1484375,
+        "min": -2,
+        "max": 2,
+        "approx95": [
+          0.07158730523341685,
+          0.22528769476658317
+        ]
+      },
+      "category": {
+        "mean": 0.6953125,
+        "min": -6,
+        "max": 11,
+        "approx95": [
+          0.4212616095646524,
+          0.9693633904353476
+        ]
+      },
+      "recoveryRate": 0.99609375
+    },
+    {
+      "seed": 790070,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            null,
+            20,
+            20
+          ],
+          "sixes": [
+            18,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            13,
+            28,
+            28,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          5,
+          3,
+          6,
+          5
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 17
+      },
+      "v1": "score:fives:10",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "fives",
+          "score": 10
+        },
+        "id": "score:fives:10",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 25
+        },
+        "id": "score:choice:25",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 10,
+      "thresholdCategory": "fives",
+      "focusChance": 0.6988386121524225,
+      "start": 32010240,
+      "n": 256,
+      "total": {
+        "mean": 0.6015625,
+        "min": -5,
+        "max": 8,
+        "approx95": [
+          0.3697233136703057,
+          0.8334016863296942
+        ]
+      },
+      "bonus": {
+        "mean": 0.1953125,
+        "min": -1,
+        "max": 2,
+        "approx95": [
+          0.13288043213879208,
+          0.2577445678612079
+        ]
+      },
+      "category": {
+        "mean": 0.40625,
+        "min": -4,
+        "max": 6,
+        "approx95": [
+          0.20653956317099656,
+          0.6059604368290035
+        ]
+      },
+      "recoveryRate": 0.99609375
+    },
+    {
+      "seed": 790085,
+      "position": {
+        "scorecard": {
+          "fours": [
+            null,
+            16,
+            16,
+            16
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            18,
+            null,
+            null,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            27,
+            23,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          4,
+          4,
+          3,
+          6
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 20
+      },
+      "v1": "score:fours:8",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "fours",
+          "score": 8
+        },
+        "id": "score:fours:8",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 22
+        },
+        "id": "score:choice:22",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 4,
+      "thresholdCategory": "fours",
+      "focusChance": 0.9350945284811255,
+      "start": 32012288,
+      "n": 256,
+      "total": {
+        "mean": 0.0078125,
+        "min": -6,
+        "max": 7,
+        "approx95": [
+          -0.22763161957100078,
+          0.24325661957100078
+        ]
+      },
+      "bonus": {
+        "mean": -0.046875,
+        "min": -2,
+        "max": 2,
+        "approx95": [
+          -0.11778218828504057,
+          0.02403218828504057
+        ]
+      },
+      "category": {
+        "mean": 0.0546875,
+        "min": -4,
+        "max": 6,
+        "approx95": [
+          -0.13896165050054657,
+          0.24833665050054657
+        ]
+      },
+      "recoveryRate": 1
+    },
+    {
+      "seed": 790086,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            12,
+            4
+          ],
+          "fives": [
+            15,
+            null,
+            20,
+            20
+          ],
+          "sixes": [
+            12,
+            12,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            24,
+            26,
+            19,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          5,
+          6,
+          5,
+          2
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 15
+      },
+      "v1": "score:fives:10",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "fives",
+          "score": 10
+        },
+        "id": "score:fives:10",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 21
+        },
+        "id": "score:choice:21",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 10,
+      "thresholdCategory": "fives",
+      "focusChance": 0.6988386121524225,
+      "start": 32014336,
+      "n": 256,
+      "total": {
+        "mean": -0.12109375,
+        "min": -8,
+        "max": 8,
+        "approx95": [
+          -0.44321729038769914,
+          0.20102979038769914
+        ]
+      },
+      "bonus": {
+        "mean": -0.01171875,
+        "min": -2,
+        "max": 2,
+        "approx95": [
+          -0.09468351186825716,
+          0.07124601186825716
+        ]
+      },
+      "category": {
+        "mean": -0.109375,
+        "min": -7,
+        "max": 6,
+        "approx95": [
+          -0.380479265879276,
+          0.161729265879276
+        ]
+      },
+      "recoveryRate": 0.99609375
+    },
+    {
+      "seed": 790096,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            null,
+            16,
+            16
+          ],
+          "fives": [
+            10,
+            null,
+            null,
+            20
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            21,
+            24,
+            28,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            35,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          5,
+          4,
+          3,
+          4
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 18
+      },
+      "v1": "score:fours:8",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "fours",
+          "score": 8
+        },
+        "id": "score:fours:8",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 18
+        },
+        "id": "score:choice:18",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 8,
+      "thresholdCategory": "fours",
+      "focusChance": 0.6988386121524225,
+      "start": 32016384,
+      "n": 256,
+      "total": {
+        "mean": -0.08984375,
+        "min": -8,
+        "max": 8,
+        "approx95": [
+          -0.4451255202050626,
+          0.2654380202050626
+        ]
+      },
+      "bonus": {
+        "mean": 0.06640625,
+        "min": -2,
+        "max": 3,
+        "approx95": [
+          -0.021016053893137404,
+          0.1538285538931374
+        ]
+      },
+      "category": {
+        "mean": -0.15625,
+        "min": -6,
+        "max": 6,
+        "approx95": [
+          -0.4539250494230573,
+          0.14142504942305728
+        ]
+      },
+      "recoveryRate": 1
+    },
+    {
+      "seed": 790127,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            null,
+            16
+          ],
+          "fives": [
+            15,
+            null,
+            20,
+            20
+          ],
+          "sixes": [
+            12,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          4,
+          3,
+          5,
+          4
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 18
+      },
+      "v1": "score:fives:10",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "fives",
+          "score": 10
+        },
+        "id": "score:fives:10",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 21
+        },
+        "id": "score:choice:21",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 10,
+      "thresholdCategory": "fives",
+      "focusChance": 0.6988386121524225,
+      "start": 32018432,
+      "n": 256,
+      "total": {
+        "mean": -0.12890625,
+        "min": -11,
+        "max": 6,
+        "approx95": [
+          -0.46980203402500564,
+          0.21198953402500564
+        ]
+      },
+      "bonus": {
+        "mean": -0.046875,
+        "min": -4,
+        "max": 2,
+        "approx95": [
+          -0.1431292891201198,
+          0.04937928912011978
+        ]
+      },
+      "category": {
+        "mean": -0.08203125,
+        "min": -7,
+        "max": 6,
+        "approx95": [
+          -0.36589615945897264,
+          0.20183365945897264
+        ]
+      },
+      "recoveryRate": 0.99609375
+    },
+    {
+      "seed": 790128,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            null,
+            16,
+            16
+          ],
+          "fives": [
+            10,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            16,
+            23,
+            24,
+            22
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          4,
+          4,
+          4,
+          1
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 20
+      },
+      "v1": "score:fours:12",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "fours",
+          "score": 12
+        },
+        "id": "score:fours:12",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 18
+        },
+        "id": "score:choice:18",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 8,
+      "thresholdCategory": "fours",
+      "focusChance": 0.6988386121524225,
+      "start": 32020480,
+      "n": 256,
+      "total": {
+        "mean": -1.234375,
+        "min": -8,
+        "max": 8,
+        "approx95": [
+          -1.5495444975622283,
+          -0.9192055024377717
+        ]
+      },
+      "bonus": {
+        "mean": -0.140625,
+        "min": -2,
+        "max": 2,
+        "approx95": [
+          -0.22637071067703507,
+          -0.054879289322964944
+        ]
+      },
+      "category": {
+        "mean": -1.09375,
+        "min": -6,
+        "max": 6,
+        "approx95": [
+          -1.3565672102991198,
+          -0.8309327897008802
+        ]
+      },
+      "recoveryRate": 1
+    },
+    {
+      "seed": 790129,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            null,
+            null
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            18,
+            null,
+            24,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            18,
+            26,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          4,
+          1,
+          6,
+          6
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 20
+      },
+      "v1": "score:sixes:12",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "sixes",
+          "score": 12
+        },
+        "id": "score:sixes:12",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 19
+        },
+        "id": "score:choice:19",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 12,
+      "thresholdCategory": "sixes",
+      "focusChance": 0.6988386121524225,
+      "start": 32022528,
+      "n": 256,
+      "total": {
+        "mean": -0.765625,
+        "min": -9,
+        "max": 8,
+        "approx95": [
+          -1.0863471453946838,
+          -0.4449028546053163
+        ]
+      },
+      "bonus": {
+        "mean": 0.02734375,
+        "min": -2,
+        "max": 2,
+        "approx95": [
+          -0.06686235404354116,
+          0.12154985404354116
+        ]
+      },
+      "category": {
+        "mean": -0.79296875,
+        "min": -8,
+        "max": 7,
+        "approx95": [
+          -1.0537942519345418,
+          -0.5321432480654582
+        ]
+      },
+      "recoveryRate": 1
+    },
+    {
+      "seed": 790155,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            null,
+            null,
+            16
+          ],
+          "fives": [
+            15,
+            null,
+            20,
+            20
+          ],
+          "sixes": [
+            12,
+            12,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            9,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          5,
+          6,
+          5,
+          3
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 20
+      },
+      "v1": "score:fives:10",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "fives",
+          "score": 10
+        },
+        "id": "score:fives:10",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 25
+        },
+        "id": "score:choice:25",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 10,
+      "thresholdCategory": "fives",
+      "focusChance": 0.6988386121524225,
+      "start": 32024576,
+      "n": 256,
+      "total": {
+        "mean": 0.4765625,
+        "min": -8,
+        "max": 6,
+        "approx95": [
+          0.23667688799413902,
+          0.716448112005861
+        ]
+      },
+      "bonus": {
+        "mean": 0.12890625,
+        "min": -2,
+        "max": 2,
+        "approx95": [
+          0.05502847416652139,
+          0.2027840258334786
+        ]
+      },
+      "category": {
+        "mean": 0.34765625,
+        "min": -7,
+        "max": 5,
+        "approx95": [
+          0.1479003521758479,
+          0.547412147824152
+        ]
+      },
+      "recoveryRate": 1
+    },
+    {
+      "seed": 790156,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            null,
+            16,
+            16
+          ],
+          "fives": [
+            15,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            12,
+            null,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            24,
+            22,
+            17,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          4,
+          1,
+          4,
+          2,
+          4
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 18
+      },
+      "v1": "score:fours:12",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "fours",
+          "score": 12
+        },
+        "id": "score:fours:12",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 15
+        },
+        "id": "score:choice:15",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 8,
+      "thresholdCategory": "fours",
+      "focusChance": 0.6988386121524225,
+      "start": 32026624,
+      "n": 256,
+      "total": {
+        "mean": -1.171875,
+        "min": -8,
+        "max": 10,
+        "approx95": [
+          -1.4407451139472731,
+          -0.9030048860527269
+        ]
+      },
+      "bonus": {
+        "mean": -0.18359375,
+        "min": -2,
+        "max": 2,
+        "approx95": [
+          -0.2663476664545842,
+          -0.10083983354541579
+        ]
+      },
+      "category": {
+        "mean": -0.98828125,
+        "min": -6,
+        "max": 8,
+        "approx95": [
+          -1.2078136513472006,
+          -0.7687488486527994
+        ]
+      },
+      "recoveryRate": 1
+    },
+    {
+      "seed": 790163,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            null,
+            20,
+            20
+          ],
+          "sixes": [
+            12,
+            12,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            12,
+            26,
+            13,
+            19
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          5,
+          2,
+          2,
+          5
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 17
+      },
+      "v1": "score:fives:15",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "fives",
+          "score": 15
+        },
+        "id": "score:fives:15",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 19
+        },
+        "id": "score:choice:19",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 10,
+      "thresholdCategory": "fives",
+      "focusChance": 0.6988386121524225,
+      "start": 32028672,
+      "n": 256,
+      "total": {
+        "mean": -0.8671875,
+        "min": -7,
+        "max": 7,
+        "approx95": [
+          -1.1330916173374987,
+          -0.6012833826625013
+        ]
+      },
+      "bonus": {
+        "mean": -0.125,
+        "min": -2,
+        "max": 2,
+        "approx95": [
+          -0.20690651055067744,
+          -0.043093489449322564
+        ]
+      },
+      "category": {
+        "mean": -0.7421875,
+        "min": -6,
+        "max": 6,
+        "approx95": [
+          -0.9643869270950041,
+          -0.5199880729049959
+        ]
+      },
+      "recoveryRate": 1
+    },
+    {
+      "seed": 790165,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            16,
+            16
+          ],
+          "fives": [
+            15,
+            15,
+            10,
+            null
+          ],
+          "sixes": [
+            18,
+            null,
+            24,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            18,
+            16,
+            15,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          4,
+          6,
+          2,
+          4,
+          6
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 15
+      },
+      "v1": "score:sixes:12",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "sixes",
+          "score": 12
+        },
+        "id": "score:sixes:12",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 22
+        },
+        "id": "score:choice:22",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 12,
+      "thresholdCategory": "sixes",
+      "focusChance": 0.6988386121524225,
+      "start": 32030720,
+      "n": 256,
+      "total": {
+        "mean": -0.1484375,
+        "min": -9,
+        "max": 6,
+        "approx95": [
+          -0.34346822026587626,
+          0.046593220265876256
+        ]
+      },
+      "bonus": {
+        "mean": -0.03515625,
+        "min": -2,
+        "max": 2,
+        "approx95": [
+          -0.11136212900513223,
+          0.04104962900513223
+        ]
+      },
+      "category": {
+        "mean": -0.11328125,
+        "min": -7,
+        "max": 4,
+        "approx95": [
+          -0.25755676766037905,
+          0.03099426766037902
+        ]
+      },
+      "recoveryRate": 1
+    },
+    {
+      "seed": 790167,
+      "position": {
+        "scorecard": {
+          "fours": [
+            null,
+            16,
+            16,
+            16
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            null,
+            null,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            9,
+            24,
+            19,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          4,
+          4,
+          3,
+          4
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 18
+      },
+      "v1": "score:fours:12",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "fours",
+          "score": 12
+        },
+        "id": "score:fours:12",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 20
+        },
+        "id": "score:choice:20",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 4,
+      "thresholdCategory": "fours",
+      "focusChance": 0.9350945284811255,
+      "start": 32032768,
+      "n": 256,
+      "total": {
+        "mean": -0.3828125,
+        "min": -8,
+        "max": 7,
+        "approx95": [
+          -0.6278706655831837,
+          -0.13775433441681625
+        ]
+      },
+      "bonus": {
+        "mean": -0.09765625,
+        "min": -2,
+        "max": 1,
+        "approx95": [
+          -0.1656490378949611,
+          -0.02966346210503891
+        ]
+      },
+      "category": {
+        "mean": -0.28515625,
+        "min": -7,
+        "max": 6,
+        "approx95": [
+          -0.4963850781880339,
+          -0.0739274218119661
+        ]
+      },
+      "recoveryRate": 1
+    },
+    {
+      "seed": 790174,
+      "position": {
+        "scorecard": {
+          "fours": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            null,
+            20,
+            20
+          ],
+          "sixes": [
+            12,
+            12,
+            12,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            26,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            28,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          5,
+          5,
+          2,
+          5
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 19
+      },
+      "v1": "score:fives:20",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "fives",
+          "score": 20
+        },
+        "id": "score:fives:20",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 22
+        },
+        "id": "score:choice:22",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 10,
+      "thresholdCategory": "fives",
+      "focusChance": 0.6988386121524225,
+      "start": 32034816,
+      "n": 256,
+      "total": {
+        "mean": 0.1875,
+        "min": -8,
+        "max": 7,
+        "approx95": [
+          -0.04656735037122098,
+          0.42156735037122095
+        ]
+      },
+      "bonus": {
+        "mean": -0.125,
+        "min": -2,
+        "max": 2,
+        "approx95": [
+          -0.19937550461189835,
+          -0.05062449538810167
+        ]
+      },
+      "category": {
+        "mean": 0.3125,
+        "min": -6,
+        "max": 6,
+        "approx95": [
+          0.12071881085517297,
+          0.504281189144827
+        ]
+      },
+      "recoveryRate": 1
+    },
+    {
+      "seed": 790181,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            null,
+            20,
+            20
+          ],
+          "sixes": [
+            18,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            15,
+            18,
+            19,
+            null
+          ],
+          "choice": [
+            26,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          4,
+          5,
+          2,
+          5,
+          2
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 15
+      },
+      "v1": "score:fives:10",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "fives",
+          "score": 10
+        },
+        "id": "score:fives:10",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 18
+        },
+        "id": "score:choice:18",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 10,
+      "thresholdCategory": "fives",
+      "focusChance": 0.6988386121524225,
+      "start": 32036864,
+      "n": 256,
+      "total": {
+        "mean": -1.16015625,
+        "min": -11,
+        "max": 7,
+        "approx95": [
+          -1.380687419076302,
+          -0.9396250809236979
+        ]
+      },
+      "bonus": {
+        "mean": 0.0234375,
+        "min": -3,
+        "max": 2,
+        "approx95": [
+          -0.05623252403526316,
+          0.10310752403526316
+        ]
+      },
+      "category": {
+        "mean": -1.18359375,
+        "min": -8,
+        "max": 6,
+        "approx95": [
+          -1.3612574411672178,
+          -1.0059300588327822
+        ]
+      },
+      "recoveryRate": 1
+    },
+    {
+      "seed": 790183,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            null,
+            20,
+            20
+          ],
+          "sixes": [
+            12,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            15,
+            15,
+            null,
+            20
+          ],
+          "fullHouse": [
+            13,
+            16,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            40,
+            40,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          5,
+          3,
+          4,
+          3
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 15
+      },
+      "v1": "score:fives:10",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "fives",
+          "score": 10
+        },
+        "id": "score:fives:10",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 20
+        },
+        "id": "score:choice:20",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 10,
+      "thresholdCategory": "fives",
+      "focusChance": 0.6988386121524225,
+      "start": 32038912,
+      "n": 256,
+      "total": {
+        "mean": 0.04296875,
+        "min": -9,
+        "max": 10,
+        "approx95": [
+          -0.1930424324548137,
+          0.2789799324548137
+        ]
+      },
+      "bonus": {
+        "mean": 0.1015625,
+        "min": -2,
+        "max": 3,
+        "approx95": [
+          0.025869644868127054,
+          0.17725535513187296
+        ]
+      },
+      "category": {
+        "mean": -0.05859375,
+        "min": -7,
+        "max": 7,
+        "approx95": [
+          -0.25268102734652775,
+          0.13549352734652775
+        ]
+      },
+      "recoveryRate": 0.99609375
+    },
+    {
+      "seed": 790188,
+      "position": {
+        "scorecard": {
+          "fours": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            null,
+            20,
+            20
+          ],
+          "sixes": [
+            18,
+            null,
+            24,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            18,
+            28,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          5,
+          5,
+          4,
+          6
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 20
+      },
+      "v1": "score:fives:10",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "fives",
+          "score": 10
+        },
+        "id": "score:fives:10",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 22
+        },
+        "id": "score:choice:22",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 10,
+      "thresholdCategory": "fives",
+      "focusChance": 0.6988386121524225,
+      "start": 32040960,
+      "n": 256,
+      "total": {
+        "mean": 0.16015625,
+        "min": -6,
+        "max": 9,
+        "approx95": [
+          -0.1098055782109959,
+          0.4301180782109959
+        ]
+      },
+      "bonus": {
+        "mean": -0.0234375,
+        "min": -2,
+        "max": 2,
+        "approx95": [
+          -0.10085987722057684,
+          0.053984877220576835
+        ]
+      },
+      "category": {
+        "mean": 0.18359375,
+        "min": -4,
+        "max": 7,
+        "approx95": [
+          -0.03612705078230061,
+          0.4033145507823006
+        ]
+      },
+      "recoveryRate": 1
+    },
+    {
+      "seed": 790204,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            null,
+            16,
+            16
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            18,
+            12,
+            null,
+            null
+          ],
+          "straight": [
+            15,
+            20,
+            20,
+            20
+          ],
+          "fullHouse": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            50,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          4,
+          4,
+          3,
+          4,
+          4
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 18
+      },
+      "v1": "score:fours:16",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "fours",
+          "score": 16
+        },
+        "id": "score:fours:16",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 19
+        },
+        "id": "score:choice:19",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 8,
+      "thresholdCategory": "fours",
+      "focusChance": 0.6988386121524225,
+      "start": 32043008,
+      "n": 256,
+      "total": {
+        "mean": -0.27734375,
+        "min": -6,
+        "max": 7,
+        "approx95": [
+          -0.5743814090963096,
+          0.019693909096309636
+        ]
+      },
+      "bonus": {
+        "mean": -0.02734375,
+        "min": -2,
+        "max": 2,
+        "approx95": [
+          -0.11837291920913669,
+          0.06368541920913669
+        ]
+      },
+      "category": {
+        "mean": -0.25,
+        "min": -5,
+        "max": 5,
+        "approx95": [
+          -0.4901480344108037,
+          -0.009851965589196321
+        ]
+      },
+      "recoveryRate": 0.99609375
+    },
+    {
+      "seed": 790242,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            12,
+            8,
+            null
+          ],
+          "fives": [
+            15,
+            null,
+            20,
+            20
+          ],
+          "sixes": [
+            12,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            15,
+            15,
+            15,
+            null
+          ],
+          "fullHouse": [
+            27,
+            24,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            50,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          4,
+          5,
+          3,
+          5
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 15
+      },
+      "v1": "score:fives:10",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "fives",
+          "score": 10
+        },
+        "id": "score:fives:10",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 19
+        },
+        "id": "score:choice:19",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 10,
+      "thresholdCategory": "fives",
+      "focusChance": 0.6988386121524225,
+      "start": 32045056,
+      "n": 256,
+      "total": {
+        "mean": -0.16796875,
+        "min": -5,
+        "max": 8,
+        "approx95": [
+          -0.40808950201373356,
+          0.07215200201373356
+        ]
+      },
+      "bonus": {
+        "mean": 0.07421875,
+        "min": -1,
+        "max": 2,
+        "approx95": [
+          0.005781141580576521,
+          0.14265635841942348
+        ]
+      },
+      "category": {
+        "mean": -0.2421875,
+        "min": -4,
+        "max": 7,
+        "approx95": [
+          -0.4441299959632268,
+          -0.04024500403677325
+        ]
+      },
+      "recoveryRate": 0.99609375
+    },
+    {
+      "seed": 790249,
+      "position": {
+        "scorecard": {
+          "fours": [
+            null,
+            16,
+            16,
+            16
+          ],
+          "fives": [
+            15,
+            10,
+            null,
+            20
+          ],
+          "sixes": [
+            18,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            20,
+            20
+          ],
+          "fullHouse": [
+            24,
+            24,
+            28,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          2,
+          4,
+          4,
+          6
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 16
+      },
+      "v1": "score:fours:8",
+      "a": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "fours",
+          "score": 8
+        },
+        "id": "score:fours:8",
+        "family": "bank",
+        "categoryBP": 2,
+        "bonusBP": 0
+      },
+      "b": {
+        "action": {
+          "type": "SCORE_NOW",
+          "category": "choice",
+          "score": 19
+        },
+        "id": "score:choice:19",
+        "family": "defer",
+        "categoryBP": 0,
+        "bonusBP": 0
+      },
+      "need": 4,
+      "thresholdCategory": "fours",
+      "focusChance": 0.9350945284811255,
+      "start": 32047104,
+      "n": 256,
+      "total": {
+        "mean": 0.2734375,
+        "min": -9,
+        "max": 9,
+        "approx95": [
+          -0.02631686673522915,
+          0.5731918667352291
+        ]
+      },
+      "bonus": {
+        "mean": 0.015625,
+        "min": -2,
+        "max": 1,
+        "approx95": [
+          -0.056312121491823755,
+          0.08756212149182376
+        ]
+      },
+      "category": {
+        "mean": 0.2578125,
+        "min": -8,
+        "max": 8,
+        "approx95": [
+          -0.0026694949921174937,
+          0.5182944949921175
+        ]
+      },
+      "recoveryRate": 1
+    }
+  ],
+  "summary": {
+    "byRoot": {
+      "mean": -0.18863932291666666,
+      "min": -1.234375,
+      "max": 0.84375,
+      "approx95": [
+        -0.41517214313170453,
+        0.037893497298371215
+      ]
+    },
+    "positive": 9,
+    "negative": 15,
+    "positiveIntervals": 4,
+    "negativeIntervals": 7
+  }
+}

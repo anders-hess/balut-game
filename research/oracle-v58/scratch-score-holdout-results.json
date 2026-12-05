@@ -1,0 +1,1986 @@
+{
+  "design": {
+    "seedStart": 640000,
+    "seedStop": 640500,
+    "quotaPerTurn": 8,
+    "turns": [
+      8,
+      9,
+      10
+    ],
+    "stateCap": 100000,
+    "timeoutMs": 12000
+  },
+  "rows": [
+    {
+      "seed": 640000,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            12,
+            null,
+            null
+          ],
+          "fives": [
+            10,
+            15,
+            10,
+            15
+          ],
+          "sixes": [
+            12,
+            18,
+            24,
+            24
+          ],
+          "straight": [
+            15,
+            15,
+            15,
+            20
+          ],
+          "fullHouse": [
+            19,
+            24,
+            14,
+            null
+          ],
+          "choice": [
+            26,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            50,
+            0,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          2,
+          5,
+          1,
+          1
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 8
+      },
+      "baseline": "score:balut:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:balut:0",
+          "positive": "score:choice:11"
+        },
+        "wouldSwitch": false
+      },
+      "status": "SOLVED_INTEGER",
+      "states": 50437,
+      "exact": {
+        "bestFamily": "scratch",
+        "baseFamily": "scratch",
+        "challenger": "score:choice:11",
+        "scratchTop": [
+          "score:balut:0"
+        ],
+        "positiveTop": [
+          "score:choice:11"
+        ],
+        "familyMarginBP": -1.0440168973305874,
+        "v1RegretBP": 0,
+        "challengerDeltaBP": -1.0440168973305874,
+        "challengerRegretBP": 1.0440168973305874,
+        "gateGainBP": 0,
+        "gateRegretBP": 0,
+        "gateGainSign": 0
+      }
+    },
+    {
+      "seed": 640002,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            8,
+            4
+          ],
+          "fives": [
+            10,
+            15,
+            null,
+            20
+          ],
+          "sixes": [
+            12,
+            12,
+            12,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            14,
+            23,
+            17,
+            null
+          ],
+          "choice": [
+            27,
+            29,
+            26,
+            19
+          ],
+          "balut": [
+            0,
+            0,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          3,
+          2,
+          5,
+          5
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 8
+      },
+      "baseline": "score:straight:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:balut:0",
+          "positive": "score:fives:10"
+        },
+        "wouldSwitch": false
+      },
+      "status": "SOLVED_INTEGER",
+      "states": 9366,
+      "exact": {
+        "bestFamily": "scratch",
+        "baseFamily": "scratch",
+        "challenger": "score:fives:10",
+        "scratchTop": [
+          "score:balut:0"
+        ],
+        "positiveTop": [
+          "score:fives:10"
+        ],
+        "familyMarginBP": -0.3763700087485608,
+        "v1RegretBP": 0.0859160542408755,
+        "challengerDeltaBP": -0.2904539545076853,
+        "challengerRegretBP": 0.3763700087485608,
+        "gateGainBP": 0,
+        "gateRegretBP": 0.0859160542408755,
+        "gateGainSign": 0
+      }
+    },
+    {
+      "seed": 640006,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            4,
+            4
+          ],
+          "fives": [
+            15,
+            15,
+            10,
+            10
+          ],
+          "sixes": [
+            12,
+            12,
+            18,
+            12
+          ],
+          "straight": [
+            0,
+            0,
+            0,
+            null
+          ],
+          "fullHouse": [
+            18,
+            9,
+            20,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          5,
+          5,
+          4,
+          4
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 8
+      },
+      "baseline": "score:straight:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:straight:0",
+          "positive": "score:choice:21"
+        },
+        "wouldSwitch": false
+      },
+      "status": "SOLVED_INTEGER",
+      "states": 29934,
+      "exact": {
+        "bestFamily": "scratch",
+        "baseFamily": "scratch",
+        "challenger": "score:choice:21",
+        "scratchTop": [
+          "score:balut:0"
+        ],
+        "positiveTop": [
+          "score:choice:21"
+        ],
+        "familyMarginBP": -0.14516961243285179,
+        "v1RegretBP": 0.04488903280448073,
+        "challengerDeltaBP": -0.10028057962837106,
+        "challengerRegretBP": 0.14516961243285179,
+        "gateGainBP": 0,
+        "gateRegretBP": 0.04488903280448073,
+        "gateGainSign": 0
+      }
+    },
+    {
+      "seed": 640008,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            12,
+            8,
+            4
+          ],
+          "fives": [
+            10,
+            15,
+            null,
+            20
+          ],
+          "sixes": [
+            18,
+            12,
+            24,
+            24
+          ],
+          "straight": [
+            0,
+            0,
+            null,
+            null
+          ],
+          "fullHouse": [
+            28,
+            22,
+            26,
+            15
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            45,
+            0,
+            50,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          5,
+          2,
+          4,
+          5
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 8
+      },
+      "baseline": "score:straight:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:straight:0",
+          "positive": "score:choice:22"
+        },
+        "wouldSwitch": false
+      },
+      "status": "SOLVED_INTEGER",
+      "states": 10895,
+      "exact": {
+        "bestFamily": "scratch",
+        "baseFamily": "scratch",
+        "challenger": "score:choice:22",
+        "scratchTop": [
+          "score:straight:0"
+        ],
+        "positiveTop": [
+          "score:choice:22"
+        ],
+        "familyMarginBP": -0.10294065919681157,
+        "v1RegretBP": 0,
+        "challengerDeltaBP": -0.10294065919681157,
+        "challengerRegretBP": 0.10294065919681157,
+        "gateGainBP": 0,
+        "gateRegretBP": 0,
+        "gateGainSign": 0
+      }
+    },
+    {
+      "seed": 640009,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            4,
+            16
+          ],
+          "fives": [
+            10,
+            10,
+            10,
+            20
+          ],
+          "sixes": [
+            18,
+            18,
+            18,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            14,
+            18,
+            16,
+            16
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          4,
+          6,
+          5,
+          1
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 8
+      },
+      "baseline": "score:straight:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:balut:0",
+          "positive": "score:choice:18"
+        },
+        "wouldSwitch": false
+      },
+      "status": "SOLVED_INTEGER",
+      "states": 7138,
+      "exact": {
+        "bestFamily": "scratch",
+        "baseFamily": "scratch",
+        "challenger": "score:choice:18",
+        "scratchTop": [
+          "score:straight:0"
+        ],
+        "positiveTop": [
+          "score:choice:18"
+        ],
+        "familyMarginBP": -0.25029667004350103,
+        "v1RegretBP": 0,
+        "challengerDeltaBP": -0.25029667004350103,
+        "challengerRegretBP": 0.25029667004350103,
+        "gateGainBP": 0,
+        "gateRegretBP": 0,
+        "gateGainSign": 0
+      }
+    },
+    {
+      "seed": 640011,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            12,
+            12,
+            16
+          ],
+          "fives": [
+            10,
+            15,
+            null,
+            20
+          ],
+          "sixes": [
+            18,
+            12,
+            null,
+            24
+          ],
+          "straight": [
+            0,
+            0,
+            null,
+            null
+          ],
+          "fullHouse": [
+            24,
+            14,
+            28,
+            28
+          ],
+          "choice": [
+            27,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            40,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          3,
+          4,
+          6,
+          1
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 8
+      },
+      "baseline": "score:straight:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:straight:0",
+          "positive": "score:fives:5"
+        },
+        "wouldSwitch": false
+      },
+      "status": "SOLVED_INTEGER",
+      "states": 31609,
+      "exact": {
+        "bestFamily": "scratch",
+        "baseFamily": "scratch",
+        "challenger": "score:fives:5",
+        "scratchTop": [
+          "score:straight:0"
+        ],
+        "positiveTop": [
+          "score:sixes:6"
+        ],
+        "familyMarginBP": -0.42619989719514717,
+        "v1RegretBP": 0,
+        "challengerDeltaBP": -0.5137603432273871,
+        "challengerRegretBP": 0.5137603432273871,
+        "gateGainBP": 0,
+        "gateRegretBP": 0,
+        "gateGainSign": 0
+      }
+    },
+    {
+      "seed": 640012,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            12,
+            16,
+            16
+          ],
+          "fives": [
+            15,
+            10,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            18,
+            12,
+            12
+          ],
+          "straight": [
+            0,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            22,
+            26,
+            27,
+            22
+          ],
+          "choice": [
+            29,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            45,
+            50,
+            45
+          ]
+        },
+        "currentDice": [
+          2,
+          1,
+          2,
+          5,
+          6
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 8
+      },
+      "baseline": "score:straight:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:straight:0",
+          "positive": "score:fives:5"
+        },
+        "wouldSwitch": false
+      },
+      "status": "SOLVED_INTEGER",
+      "states": 8501,
+      "exact": {
+        "bestFamily": "scratch",
+        "baseFamily": "scratch",
+        "challenger": "score:fives:5",
+        "scratchTop": [
+          "score:straight:0"
+        ],
+        "positiveTop": [
+          "score:fives:5"
+        ],
+        "familyMarginBP": -0.19431090701304723,
+        "v1RegretBP": 0,
+        "challengerDeltaBP": -0.19431090701304723,
+        "challengerRegretBP": 0.19431090701304723,
+        "gateGainBP": 0,
+        "gateRegretBP": 0,
+        "gateGainSign": 0
+      }
+    },
+    {
+      "seed": 640013,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            4,
+            8
+          ],
+          "fives": [
+            10,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            18,
+            12,
+            12,
+            12
+          ],
+          "straight": [
+            15,
+            20,
+            20,
+            20
+          ],
+          "fullHouse": [
+            11,
+            21,
+            17,
+            21
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            45,
+            40,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          1,
+          3,
+          3,
+          6,
+          3
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 8
+      },
+      "baseline": "score:fives:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:balut:0",
+          "positive": "score:choice:16"
+        },
+        "wouldSwitch": false
+      },
+      "status": "SOLVED_INTEGER",
+      "states": 12602,
+      "exact": {
+        "bestFamily": "scratch",
+        "baseFamily": "scratch",
+        "challenger": "score:choice:16",
+        "scratchTop": [
+          "score:fives:0"
+        ],
+        "positiveTop": [
+          "score:choice:16"
+        ],
+        "familyMarginBP": -0.6879713421988024,
+        "v1RegretBP": 0,
+        "challengerDeltaBP": -0.6879713421988024,
+        "challengerRegretBP": 0.6879713421988024,
+        "gateGainBP": 0,
+        "gateRegretBP": 0,
+        "gateGainSign": 0
+      }
+    },
+    {
+      "seed": 640001,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            12,
+            null,
+            16
+          ],
+          "fives": [
+            15,
+            10,
+            20,
+            20
+          ],
+          "sixes": [
+            12,
+            12,
+            0,
+            0
+          ],
+          "straight": [
+            null,
+            null,
+            20,
+            20
+          ],
+          "fullHouse": [
+            17,
+            14,
+            16,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          5,
+          2,
+          2,
+          6
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 9
+      },
+      "baseline": "score:balut:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:balut:0",
+          "positive": "score:choice:20"
+        },
+        "wouldSwitch": false
+      },
+      "status": "SOLVED_INTEGER",
+      "states": 83408,
+      "exact": {
+        "bestFamily": "positive",
+        "baseFamily": "scratch",
+        "challenger": "score:choice:20",
+        "scratchTop": [
+          "score:balut:0"
+        ],
+        "positiveTop": [
+          "score:choice:20"
+        ],
+        "familyMarginBP": 0.14198146379724594,
+        "v1RegretBP": 0.14198146379724594,
+        "challengerDeltaBP": 0.14198146379724594,
+        "challengerRegretBP": 0,
+        "gateGainBP": 0,
+        "gateRegretBP": 0.14198146379724594,
+        "gateGainSign": 0
+      }
+    },
+    {
+      "seed": 640004,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "fives": [
+            10,
+            5,
+            0,
+            20
+          ],
+          "sixes": [
+            18,
+            12,
+            24,
+            24
+          ],
+          "straight": [
+            15,
+            15,
+            null,
+            null
+          ],
+          "fullHouse": [
+            22,
+            24,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            45,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          3,
+          3,
+          5,
+          4
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 9
+      },
+      "baseline": "score:balut:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:balut:0",
+          "positive": "score:choice:20"
+        },
+        "wouldSwitch": false
+      },
+      "status": "SOLVED_INTEGER",
+      "states": 74269,
+      "exact": {
+        "bestFamily": "positive",
+        "baseFamily": "scratch",
+        "challenger": "score:choice:20",
+        "scratchTop": [
+          "score:balut:0"
+        ],
+        "positiveTop": [
+          "score:choice:20"
+        ],
+        "familyMarginBP": 0.14888180065797488,
+        "v1RegretBP": 0.14888180065797488,
+        "challengerDeltaBP": 0.14888180065797488,
+        "challengerRegretBP": 0,
+        "gateGainBP": 0,
+        "gateRegretBP": 0.14888180065797488,
+        "gateGainSign": 0
+      }
+    },
+    {
+      "seed": 640006,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            4,
+            4
+          ],
+          "fives": [
+            15,
+            15,
+            10,
+            10
+          ],
+          "sixes": [
+            12,
+            12,
+            18,
+            12
+          ],
+          "straight": [
+            0,
+            0,
+            null,
+            null
+          ],
+          "fullHouse": [
+            18,
+            9,
+            20,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          4,
+          2,
+          4,
+          2,
+          6
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 9
+      },
+      "baseline": "score:straight:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:straight:0",
+          "positive": "score:choice:18"
+        },
+        "wouldSwitch": false
+      },
+      "status": "SOLVED_INTEGER",
+      "states": 52976,
+      "exact": {
+        "bestFamily": "scratch",
+        "baseFamily": "scratch",
+        "challenger": "score:choice:18",
+        "scratchTop": [
+          "score:straight:0"
+        ],
+        "positiveTop": [
+          "score:choice:18"
+        ],
+        "familyMarginBP": -0.5767846721435167,
+        "v1RegretBP": 0,
+        "challengerDeltaBP": -0.5767846721435167,
+        "challengerRegretBP": 0.5767846721435167,
+        "gateGainBP": 0,
+        "gateRegretBP": 0,
+        "gateGainSign": 0
+      }
+    },
+    {
+      "seed": 640008,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            12,
+            8,
+            4
+          ],
+          "fives": [
+            10,
+            15,
+            null,
+            20
+          ],
+          "sixes": [
+            18,
+            12,
+            24,
+            24
+          ],
+          "straight": [
+            0,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            28,
+            22,
+            26,
+            15
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            45,
+            0,
+            50,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          3,
+          2,
+          3,
+          1
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 9
+      },
+      "baseline": "score:straight:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:straight:0",
+          "positive": "score:choice:12"
+        },
+        "wouldSwitch": false
+      },
+      "status": "SOLVED_INTEGER",
+      "states": 15525,
+      "exact": {
+        "bestFamily": "scratch",
+        "baseFamily": "scratch",
+        "challenger": "score:choice:12",
+        "scratchTop": [
+          "score:straight:0"
+        ],
+        "positiveTop": [
+          "score:choice:12"
+        ],
+        "familyMarginBP": -1.0791186710155267,
+        "v1RegretBP": 0,
+        "challengerDeltaBP": -1.0791186710155267,
+        "challengerRegretBP": 1.0791186710155267,
+        "gateGainBP": 0,
+        "gateRegretBP": 0,
+        "gateGainSign": 0
+      }
+    },
+    {
+      "seed": 640009,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            4,
+            16
+          ],
+          "fives": [
+            10,
+            10,
+            10,
+            20
+          ],
+          "sixes": [
+            18,
+            18,
+            18,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            14,
+            18,
+            16,
+            16
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          1,
+          6,
+          6,
+          5
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 9
+      },
+      "baseline": "score:balut:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:balut:0",
+          "positive": "score:choice:24"
+        },
+        "wouldSwitch": true
+      },
+      "status": "SOLVED_INTEGER",
+      "states": 18010,
+      "exact": {
+        "bestFamily": "positive",
+        "baseFamily": "scratch",
+        "challenger": "score:choice:24",
+        "scratchTop": [
+          "score:balut:0"
+        ],
+        "positiveTop": [
+          "score:choice:24"
+        ],
+        "familyMarginBP": 0.35460949064894576,
+        "v1RegretBP": 0.35460949064894576,
+        "challengerDeltaBP": 0.35460949064894576,
+        "challengerRegretBP": 0,
+        "gateGainBP": 0.35460949064894576,
+        "gateRegretBP": 0,
+        "gateGainSign": 1
+      }
+    },
+    {
+      "seed": 640014,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            8,
+            8
+          ],
+          "fives": [
+            10,
+            10,
+            15,
+            10
+          ],
+          "sixes": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "straight": [
+            0,
+            0,
+            null,
+            null
+          ],
+          "fullHouse": [
+            28,
+            19,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          4,
+          1,
+          4,
+          5,
+          1
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 9
+      },
+      "baseline": "score:straight:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:straight:0",
+          "positive": "score:choice:15"
+        },
+        "wouldSwitch": false
+      },
+      "status": "SOLVED_INTEGER",
+      "states": 57630,
+      "exact": {
+        "bestFamily": "scratch",
+        "baseFamily": "scratch",
+        "challenger": "score:choice:15",
+        "scratchTop": [
+          "score:straight:0"
+        ],
+        "positiveTop": [
+          "score:choice:15"
+        ],
+        "familyMarginBP": -0.3702303902050293,
+        "v1RegretBP": 0,
+        "challengerDeltaBP": -0.3702303902050293,
+        "challengerRegretBP": 0.3702303902050293,
+        "gateGainBP": 0,
+        "gateRegretBP": 0,
+        "gateGainSign": 0
+      }
+    },
+    {
+      "seed": 640017,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            4,
+            4
+          ],
+          "fives": [
+            10,
+            10,
+            10,
+            null
+          ],
+          "sixes": [
+            12,
+            18,
+            null,
+            null
+          ],
+          "straight": [
+            15,
+            15,
+            15,
+            null
+          ],
+          "fullHouse": [
+            22,
+            19,
+            12,
+            17
+          ],
+          "choice": [
+            28,
+            26,
+            null,
+            null
+          ],
+          "balut": [
+            30,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          3,
+          2,
+          4,
+          4
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 9
+      },
+      "baseline": "score:balut:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:balut:0",
+          "positive": "score:choice:15"
+        },
+        "wouldSwitch": false
+      },
+      "status": "SOLVED_INTEGER",
+      "states": 74959,
+      "exact": {
+        "bestFamily": "scratch",
+        "baseFamily": "scratch",
+        "challenger": "score:choice:15",
+        "scratchTop": [
+          "score:balut:0"
+        ],
+        "positiveTop": [
+          "score:choice:15"
+        ],
+        "familyMarginBP": -1.8645042011765907,
+        "v1RegretBP": 0,
+        "challengerDeltaBP": -1.8645042011765907,
+        "challengerRegretBP": 1.8645042011765907,
+        "gateGainBP": 0,
+        "gateRegretBP": 0,
+        "gateGainSign": 0
+      }
+    },
+    {
+      "seed": 640018,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            8,
+            16
+          ],
+          "fives": [
+            10,
+            15,
+            null,
+            20
+          ],
+          "sixes": [
+            12,
+            18,
+            24,
+            24
+          ],
+          "straight": [
+            0,
+            0,
+            null,
+            null
+          ],
+          "fullHouse": [
+            21,
+            16,
+            23,
+            21
+          ],
+          "choice": [
+            26,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          4,
+          4,
+          6,
+          4,
+          4
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 9
+      },
+      "baseline": "score:straight:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:straight:0",
+          "positive": "score:choice:22"
+        },
+        "wouldSwitch": false
+      },
+      "status": "SOLVED_INTEGER",
+      "states": 23694,
+      "exact": {
+        "bestFamily": "scratch",
+        "baseFamily": "scratch",
+        "challenger": "score:choice:22",
+        "scratchTop": [
+          "score:balut:0"
+        ],
+        "positiveTop": [
+          "score:choice:22"
+        ],
+        "familyMarginBP": -0.26586429062054384,
+        "v1RegretBP": 0.003351221806810882,
+        "challengerDeltaBP": -0.262513068813733,
+        "challengerRegretBP": 0.26586429062054384,
+        "gateGainBP": 0,
+        "gateRegretBP": 0.003351221806810882,
+        "gateGainSign": 0
+      }
+    },
+    {
+      "seed": 640001,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            12,
+            null,
+            16
+          ],
+          "fives": [
+            15,
+            10,
+            20,
+            20
+          ],
+          "sixes": [
+            12,
+            12,
+            0,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            20,
+            20
+          ],
+          "fullHouse": [
+            17,
+            14,
+            16,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          4,
+          3,
+          5,
+          5
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 10
+      },
+      "baseline": "score:sixes:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:balut:0",
+          "positive": "score:fours:4"
+        },
+        "wouldSwitch": false
+      },
+      "status": "STATE_LIMIT"
+    },
+    {
+      "seed": 640003,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            4,
+            null
+          ],
+          "fives": [
+            15,
+            15,
+            10,
+            20
+          ],
+          "sixes": [
+            18,
+            18,
+            12,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            8,
+            22,
+            28,
+            12
+          ],
+          "choice": [
+            25,
+            26,
+            null,
+            null
+          ],
+          "balut": [
+            50,
+            0,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          6,
+          5,
+          1,
+          5
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 10
+      },
+      "baseline": "score:straight:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:straight:0",
+          "positive": "score:sixes:6"
+        },
+        "wouldSwitch": false
+      },
+      "status": "SOLVED_INTEGER",
+      "states": 87106,
+      "exact": {
+        "bestFamily": "scratch",
+        "baseFamily": "scratch",
+        "challenger": "score:sixes:6",
+        "scratchTop": [
+          "score:balut:0"
+        ],
+        "positiveTop": [
+          "score:sixes:6"
+        ],
+        "familyMarginBP": -0.04746850776632728,
+        "v1RegretBP": 0.03507892372652946,
+        "challengerDeltaBP": -0.012389584039797823,
+        "challengerRegretBP": 0.04746850776632728,
+        "gateGainBP": 0,
+        "gateRegretBP": 0.03507892372652946,
+        "gateGainSign": 0
+      }
+    },
+    {
+      "seed": 640004,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "fives": [
+            10,
+            5,
+            null,
+            20
+          ],
+          "sixes": [
+            18,
+            12,
+            24,
+            24
+          ],
+          "straight": [
+            15,
+            15,
+            null,
+            null
+          ],
+          "fullHouse": [
+            22,
+            24,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            45,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          4,
+          3,
+          1,
+          6
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 10
+      },
+      "baseline": "score:fives:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:balut:0",
+          "positive": "score:choice:16"
+        },
+        "wouldSwitch": false
+      },
+      "status": "STATE_LIMIT"
+    },
+    {
+      "seed": 640005,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            16,
+            16
+          ],
+          "fives": [
+            10,
+            10,
+            null,
+            20
+          ],
+          "sixes": [
+            18,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            15,
+            null,
+            20,
+            20
+          ],
+          "fullHouse": [
+            16,
+            28,
+            26,
+            19
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          4,
+          2,
+          1,
+          3,
+          4
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 10
+      },
+      "baseline": "score:fives:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:balut:0",
+          "positive": "score:choice:14"
+        },
+        "wouldSwitch": false
+      },
+      "status": "STATE_LIMIT"
+    },
+    {
+      "seed": 640006,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            4,
+            4,
+            4
+          ],
+          "fives": [
+            15,
+            15,
+            10,
+            10
+          ],
+          "sixes": [
+            12,
+            12,
+            18,
+            12
+          ],
+          "straight": [
+            0,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            18,
+            9,
+            20,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          4,
+          1,
+          1,
+          3,
+          3
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 10
+      },
+      "baseline": "score:straight:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:straight:0",
+          "positive": "score:choice:12"
+        },
+        "wouldSwitch": false
+      },
+      "status": "SOLVED_INTEGER",
+      "states": 78207,
+      "exact": {
+        "bestFamily": "scratch",
+        "baseFamily": "scratch",
+        "challenger": "score:choice:12",
+        "scratchTop": [
+          "score:straight:0"
+        ],
+        "positiveTop": [
+          "score:choice:12"
+        ],
+        "familyMarginBP": -0.9554355580530907,
+        "v1RegretBP": 0,
+        "challengerDeltaBP": -0.9554355580530907,
+        "challengerRegretBP": 0.9554355580530907,
+        "gateGainBP": 0,
+        "gateRegretBP": 0,
+        "gateGainSign": 0
+      }
+    },
+    {
+      "seed": 640009,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            4,
+            16
+          ],
+          "fives": [
+            10,
+            10,
+            10,
+            20
+          ],
+          "sixes": [
+            18,
+            18,
+            18,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            14,
+            18,
+            16,
+            16
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          4,
+          1,
+          4,
+          4
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 10
+      },
+      "baseline": "score:balut:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:balut:0",
+          "positive": "score:choice:15"
+        },
+        "wouldSwitch": false
+      },
+      "status": "SOLVED_INTEGER",
+      "states": 31509,
+      "exact": {
+        "bestFamily": "scratch",
+        "baseFamily": "scratch",
+        "challenger": "score:choice:15",
+        "scratchTop": [
+          "score:balut:0"
+        ],
+        "positiveTop": [
+          "score:choice:15"
+        ],
+        "familyMarginBP": -0.4917927220805208,
+        "v1RegretBP": 0,
+        "challengerDeltaBP": -0.4917927220805208,
+        "challengerRegretBP": 0.4917927220805208,
+        "gateGainBP": 0,
+        "gateRegretBP": 0,
+        "gateGainSign": 0
+      }
+    },
+    {
+      "seed": 640015,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            12,
+            12,
+            null
+          ],
+          "fives": [
+            10,
+            10,
+            15,
+            10
+          ],
+          "sixes": [
+            12,
+            12,
+            null,
+            24
+          ],
+          "straight": [
+            0,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            14,
+            20,
+            12,
+            17
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          4,
+          5,
+          6,
+          4,
+          4
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 10
+      },
+      "baseline": "score:straight:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:straight:0",
+          "positive": "score:choice:23"
+        },
+        "wouldSwitch": false
+      },
+      "status": "STATE_LIMIT"
+    },
+    {
+      "seed": 640016,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            15,
+            15,
+            null
+          ],
+          "sixes": [
+            18,
+            12,
+            null,
+            24
+          ],
+          "straight": [
+            15,
+            15,
+            null,
+            20
+          ],
+          "fullHouse": [
+            11,
+            23,
+            27,
+            21
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          3,
+          2,
+          2,
+          2
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 10
+      },
+      "baseline": "score:fours:0",
+      "gate": {
+        "nominations": {
+          "scratch": "score:balut:0",
+          "positive": "score:choice:11"
+        },
+        "wouldSwitch": false
+      },
+      "status": "STATE_LIMIT"
+    }
+  ],
+  "elapsedMs": 118212
+}

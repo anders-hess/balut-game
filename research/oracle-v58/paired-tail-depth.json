@@ -1,0 +1,670 @@
+{
+  "tail2": {
+    "experiment": "Exact 1\u20132 turn tail only; v1 fallback elsewhere",
+    "games": 32,
+    "seedBase": 581000,
+    "tailTurns": 2,
+    "deltaBigPoints": {
+      "mean": 0.03125,
+      "min": 0,
+      "max": 1,
+      "approx95": [
+        -0.03,
+        0.0925
+      ]
+    },
+    "wins": 1,
+    "ties": 31,
+    "losses": 0,
+    "metrics": {
+      "v1": {
+        "early": {
+          "decisions": 807,
+          "exact": 0,
+          "v1Fallback": 0,
+          "strictOverrides": 0,
+          "exactAdvantageSum": 0,
+          "scratches": 21,
+          "scored": 288,
+          "rerolls": 519
+        },
+        "middle": {
+          "decisions": 810,
+          "exact": 0,
+          "v1Fallback": 0,
+          "strictOverrides": 0,
+          "exactAdvantageSum": 0,
+          "scratches": 57,
+          "scored": 288,
+          "rerolls": 522
+        },
+        "late": {
+          "decisions": 895,
+          "exact": 0,
+          "v1Fallback": 0,
+          "strictOverrides": 0,
+          "exactAdvantageSum": 0,
+          "scratches": 101,
+          "scored": 320,
+          "rerolls": 575
+        }
+      },
+      "exactTailHybrid": {
+        "early": {
+          "decisions": 807,
+          "exact": 0,
+          "v1Fallback": 807,
+          "strictOverrides": 0,
+          "exactAdvantageSum": 0,
+          "scratches": 21,
+          "scored": 288,
+          "rerolls": 519
+        },
+        "middle": {
+          "decisions": 810,
+          "exact": 0,
+          "v1Fallback": 810,
+          "strictOverrides": 0,
+          "exactAdvantageSum": 0,
+          "scratches": 57,
+          "scored": 288,
+          "rerolls": 522
+        },
+        "late": {
+          "decisions": 894,
+          "exact": 168,
+          "v1Fallback": 726,
+          "strictOverrides": 13,
+          "exactAdvantageSum": 0.6702369903448575,
+          "scratches": 103,
+          "scored": 320,
+          "rerolls": 574
+        }
+      }
+    },
+    "exactComparisons": {
+      "2:reroll": {
+        "decisions": 61,
+        "overrides": 10,
+        "regretSum": 0.2622158190499022,
+        "maxRegret": 0.047281677676181445
+      },
+      "2:scratch": {
+        "decisions": 6,
+        "overrides": 2,
+        "regretSum": 0.23282823829586813,
+        "maxRegret": 0.12300908915701733
+      },
+      "1:reroll": {
+        "decisions": 45,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "1:scratch": {
+        "decisions": 9,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "2:score": {
+        "decisions": 24,
+        "overrides": 1,
+        "regretSum": 0.17519293299908717,
+        "maxRegret": 0.17519293299908717
+      },
+      "1:score": {
+        "decisions": 23,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      }
+    },
+    "pairs": [
+      {
+        "seed": 581000,
+        "v1": 10,
+        "hybrid": 10,
+        "delta": 0
+      },
+      {
+        "seed": 581001,
+        "v1": 7,
+        "hybrid": 7,
+        "delta": 0
+      },
+      {
+        "seed": 581002,
+        "v1": 9,
+        "hybrid": 9,
+        "delta": 0
+      },
+      {
+        "seed": 581003,
+        "v1": 7,
+        "hybrid": 7,
+        "delta": 0
+      },
+      {
+        "seed": 581004,
+        "v1": 2,
+        "hybrid": 2,
+        "delta": 0
+      },
+      {
+        "seed": 581005,
+        "v1": 5,
+        "hybrid": 5,
+        "delta": 0
+      },
+      {
+        "seed": 581006,
+        "v1": 3,
+        "hybrid": 3,
+        "delta": 0
+      },
+      {
+        "seed": 581007,
+        "v1": 6,
+        "hybrid": 6,
+        "delta": 0
+      },
+      {
+        "seed": 581008,
+        "v1": 10,
+        "hybrid": 10,
+        "delta": 0
+      },
+      {
+        "seed": 581009,
+        "v1": 10,
+        "hybrid": 10,
+        "delta": 0
+      },
+      {
+        "seed": 581010,
+        "v1": 9,
+        "hybrid": 9,
+        "delta": 0
+      },
+      {
+        "seed": 581011,
+        "v1": 3,
+        "hybrid": 3,
+        "delta": 0
+      },
+      {
+        "seed": 581012,
+        "v1": 15,
+        "hybrid": 15,
+        "delta": 0
+      },
+      {
+        "seed": 581013,
+        "v1": 4,
+        "hybrid": 4,
+        "delta": 0
+      },
+      {
+        "seed": 581014,
+        "v1": 14,
+        "hybrid": 14,
+        "delta": 0
+      },
+      {
+        "seed": 581015,
+        "v1": 6,
+        "hybrid": 6,
+        "delta": 0
+      },
+      {
+        "seed": 581016,
+        "v1": 10,
+        "hybrid": 10,
+        "delta": 0
+      },
+      {
+        "seed": 581017,
+        "v1": 4,
+        "hybrid": 4,
+        "delta": 0
+      },
+      {
+        "seed": 581018,
+        "v1": 8,
+        "hybrid": 8,
+        "delta": 0
+      },
+      {
+        "seed": 581019,
+        "v1": 9,
+        "hybrid": 9,
+        "delta": 0
+      },
+      {
+        "seed": 581020,
+        "v1": 4,
+        "hybrid": 4,
+        "delta": 0
+      },
+      {
+        "seed": 581021,
+        "v1": 7,
+        "hybrid": 7,
+        "delta": 0
+      },
+      {
+        "seed": 581022,
+        "v1": 10,
+        "hybrid": 10,
+        "delta": 0
+      },
+      {
+        "seed": 581023,
+        "v1": 8,
+        "hybrid": 8,
+        "delta": 0
+      },
+      {
+        "seed": 581024,
+        "v1": 9,
+        "hybrid": 9,
+        "delta": 0
+      },
+      {
+        "seed": 581025,
+        "v1": 10,
+        "hybrid": 10,
+        "delta": 0
+      },
+      {
+        "seed": 581026,
+        "v1": 5,
+        "hybrid": 5,
+        "delta": 0
+      },
+      {
+        "seed": 581027,
+        "v1": 10,
+        "hybrid": 10,
+        "delta": 0
+      },
+      {
+        "seed": 581028,
+        "v1": 7,
+        "hybrid": 7,
+        "delta": 0
+      },
+      {
+        "seed": 581029,
+        "v1": 9,
+        "hybrid": 9,
+        "delta": 0
+      },
+      {
+        "seed": 581030,
+        "v1": 12,
+        "hybrid": 12,
+        "delta": 0
+      },
+      {
+        "seed": 581031,
+        "v1": 7,
+        "hybrid": 8,
+        "delta": 1
+      }
+    ]
+  },
+  "tail4": {
+    "experiment": "Exact 1\u20134 turn tail only; v1 fallback elsewhere",
+    "games": 32,
+    "seedBase": 581000,
+    "tailTurns": 4,
+    "deltaBigPoints": {
+      "mean": 0.1875,
+      "min": -3,
+      "max": 5,
+      "approx95": [
+        -0.20050331516708098,
+        0.575503315167081
+      ]
+    },
+    "wins": 4,
+    "ties": 27,
+    "losses": 1,
+    "metrics": {
+      "v1": {
+        "early": {
+          "decisions": 807,
+          "exact": 0,
+          "v1Fallback": 0,
+          "strictOverrides": 0,
+          "exactAdvantageSum": 0,
+          "scratches": 21,
+          "scored": 288,
+          "rerolls": 519
+        },
+        "middle": {
+          "decisions": 810,
+          "exact": 0,
+          "v1Fallback": 0,
+          "strictOverrides": 0,
+          "exactAdvantageSum": 0,
+          "scratches": 57,
+          "scored": 288,
+          "rerolls": 522
+        },
+        "late": {
+          "decisions": 895,
+          "exact": 0,
+          "v1Fallback": 0,
+          "strictOverrides": 0,
+          "exactAdvantageSum": 0,
+          "scratches": 101,
+          "scored": 320,
+          "rerolls": 575
+        }
+      },
+      "exactTailHybrid": {
+        "early": {
+          "decisions": 807,
+          "exact": 0,
+          "v1Fallback": 807,
+          "strictOverrides": 0,
+          "exactAdvantageSum": 0,
+          "scratches": 21,
+          "scored": 288,
+          "rerolls": 519
+        },
+        "middle": {
+          "decisions": 810,
+          "exact": 0,
+          "v1Fallback": 810,
+          "strictOverrides": 0,
+          "exactAdvantageSum": 0,
+          "scratches": 57,
+          "scored": 288,
+          "rerolls": 522
+        },
+        "late": {
+          "decisions": 898,
+          "exact": 350,
+          "v1Fallback": 548,
+          "strictOverrides": 43,
+          "exactAdvantageSum": 7.964032600875553,
+          "scratches": 103,
+          "scored": 320,
+          "rerolls": 578
+        }
+      }
+    },
+    "exactComparisons": {
+      "4:score": {
+        "decisions": 26,
+        "overrides": 2,
+        "regretSum": 0.43135390225471115,
+        "maxRegret": 0.22511281288816745
+      },
+      "3:reroll": {
+        "decisions": 60,
+        "overrides": 12,
+        "regretSum": 0.94780059200367,
+        "maxRegret": 0.3020190770552905
+      },
+      "3:scratch": {
+        "decisions": 10,
+        "overrides": 4,
+        "regretSum": 1.6376318743356013,
+        "maxRegret": 0.9557442509564746
+      },
+      "2:reroll": {
+        "decisions": 59,
+        "overrides": 9,
+        "regretSum": 0.42855328697860795,
+        "maxRegret": 0.18548709172124356
+      },
+      "2:scratch": {
+        "decisions": 10,
+        "overrides": 4,
+        "regretSum": 0.4766434528956658,
+        "maxRegret": 0.18906892841796133
+      },
+      "1:reroll": {
+        "decisions": 49,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "1:scratch": {
+        "decisions": 13,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "4:reroll": {
+        "decisions": 55,
+        "overrides": 4,
+        "regretSum": 0.1258495756604886,
+        "maxRegret": 0.05448525643781979
+      },
+      "3:score": {
+        "decisions": 23,
+        "overrides": 2,
+        "regretSum": 1.2236003511501607,
+        "maxRegret": 0.7169378578007104
+      },
+      "2:score": {
+        "decisions": 20,
+        "overrides": 1,
+        "regretSum": 0.17519293299908717,
+        "maxRegret": 0.17519293299908717
+      },
+      "1:score": {
+        "decisions": 19,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "4:scratch": {
+        "decisions": 6,
+        "overrides": 5,
+        "regretSum": 2.5174066325975613,
+        "maxRegret": 1.4927779914296508
+      }
+    },
+    "pairs": [
+      {
+        "seed": 581000,
+        "v1": 10,
+        "hybrid": 10,
+        "delta": 0
+      },
+      {
+        "seed": 581001,
+        "v1": 7,
+        "hybrid": 7,
+        "delta": 0
+      },
+      {
+        "seed": 581002,
+        "v1": 9,
+        "hybrid": 9,
+        "delta": 0
+      },
+      {
+        "seed": 581003,
+        "v1": 7,
+        "hybrid": 7,
+        "delta": 0
+      },
+      {
+        "seed": 581004,
+        "v1": 2,
+        "hybrid": 2,
+        "delta": 0
+      },
+      {
+        "seed": 581005,
+        "v1": 5,
+        "hybrid": 5,
+        "delta": 0
+      },
+      {
+        "seed": 581006,
+        "v1": 3,
+        "hybrid": 3,
+        "delta": 0
+      },
+      {
+        "seed": 581007,
+        "v1": 6,
+        "hybrid": 6,
+        "delta": 0
+      },
+      {
+        "seed": 581008,
+        "v1": 10,
+        "hybrid": 10,
+        "delta": 0
+      },
+      {
+        "seed": 581009,
+        "v1": 10,
+        "hybrid": 10,
+        "delta": 0
+      },
+      {
+        "seed": 581010,
+        "v1": 9,
+        "hybrid": 6,
+        "delta": -3
+      },
+      {
+        "seed": 581011,
+        "v1": 3,
+        "hybrid": 3,
+        "delta": 0
+      },
+      {
+        "seed": 581012,
+        "v1": 15,
+        "hybrid": 15,
+        "delta": 0
+      },
+      {
+        "seed": 581013,
+        "v1": 4,
+        "hybrid": 4,
+        "delta": 0
+      },
+      {
+        "seed": 581014,
+        "v1": 14,
+        "hybrid": 14,
+        "delta": 0
+      },
+      {
+        "seed": 581015,
+        "v1": 6,
+        "hybrid": 6,
+        "delta": 0
+      },
+      {
+        "seed": 581016,
+        "v1": 10,
+        "hybrid": 10,
+        "delta": 0
+      },
+      {
+        "seed": 581017,
+        "v1": 4,
+        "hybrid": 9,
+        "delta": 5
+      },
+      {
+        "seed": 581018,
+        "v1": 8,
+        "hybrid": 8,
+        "delta": 0
+      },
+      {
+        "seed": 581019,
+        "v1": 9,
+        "hybrid": 9,
+        "delta": 0
+      },
+      {
+        "seed": 581020,
+        "v1": 4,
+        "hybrid": 4,
+        "delta": 0
+      },
+      {
+        "seed": 581021,
+        "v1": 7,
+        "hybrid": 7,
+        "delta": 0
+      },
+      {
+        "seed": 581022,
+        "v1": 10,
+        "hybrid": 10,
+        "delta": 0
+      },
+      {
+        "seed": 581023,
+        "v1": 8,
+        "hybrid": 8,
+        "delta": 0
+      },
+      {
+        "seed": 581024,
+        "v1": 9,
+        "hybrid": 9,
+        "delta": 0
+      },
+      {
+        "seed": 581025,
+        "v1": 10,
+        "hybrid": 12,
+        "delta": 2
+      },
+      {
+        "seed": 581026,
+        "v1": 5,
+        "hybrid": 5,
+        "delta": 0
+      },
+      {
+        "seed": 581027,
+        "v1": 10,
+        "hybrid": 10,
+        "delta": 0
+      },
+      {
+        "seed": 581028,
+        "v1": 7,
+        "hybrid": 7,
+        "delta": 0
+      },
+      {
+        "seed": 581029,
+        "v1": 9,
+        "hybrid": 10,
+        "delta": 1
+      },
+      {
+        "seed": 581030,
+        "v1": 12,
+        "hybrid": 12,
+        "delta": 0
+      },
+      {
+        "seed": 581031,
+        "v1": 7,
+        "hybrid": 8,
+        "delta": 1
+      }
+    ]
+  }
+}

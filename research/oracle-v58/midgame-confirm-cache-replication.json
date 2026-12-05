@@ -1,0 +1,64 @@
+{
+  "environment": {
+    "node": "v24.22.3",
+    "os": "linux",
+    "arch": "x64",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "parallelism": 9
+  },
+  "design": {
+    "seed": 870000,
+    "games": 1200,
+    "block": 150,
+    "paths": 63000000,
+    "stride": 2048,
+    "selectN": 256,
+    "tail": 7,
+    "cap": 100000,
+    "timeoutMs": 12000
+  },
+  "summary": {
+    "games": 1200,
+    "nominated": 61,
+    "changed": 37,
+    "full": {
+      "mean": 0.035833333333333335,
+      "min": -4,
+      "max": 7,
+      "approx95": [
+        0.01173734653973936,
+        0.05992932012692731
+      ],
+      "signs": [
+        19,
+        1178,
+        3
+      ]
+    },
+    "changedOnly": {
+      "mean": 1.162162162162162,
+      "min": -4,
+      "max": 7,
+      "approx95": [
+        0.4639586399505511,
+        1.860365684373773
+      ],
+      "signs": [
+        19,
+        15,
+        3
+      ]
+    },
+    "accounting": {
+      "exact": 630,
+      "budgetFailures": 0
+    }
+  },
+  "identicalToFrozen": true,
+  "workers": 8,
+  "wallSeconds": {
+    "cached": 176.128,
+    "reference": 176.431,
+    "speedup": 1.001720339752907
+  }
+}

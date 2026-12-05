@@ -1,0 +1,56 @@
+{
+  "environment": {
+    "node": "v24.22.3",
+    "os": "linux",
+    "arch": "x64",
+    "cpu": "AMD EPYC 9V74 80-Core Processor"
+  },
+  "design": {
+    "seeds": [
+      860023,
+      860070,
+      860082,
+      860132,
+      860151,
+      860000,
+      860026,
+      860127,
+      860154,
+      860224
+    ],
+    "maxBoards": 256,
+    "repeats": 3,
+    "selectN": 256
+  },
+  "equivalence": {
+    "checkedActions": 12983,
+    "nominations": 77,
+    "accepted": 40
+  },
+  "metricTotals": {
+    "boardHits": 1111838,
+    "boardMisses": 499522,
+    "basePlans": 499522,
+    "secondPlans": 499522
+  },
+  "warmMs": {
+    "uncached": {
+      "n": 30,
+      "median": 1987.907812999998,
+      "p90": 2315.0910499999954,
+      "max": 2380.770669999998
+    },
+    "cached": {
+      "n": 30,
+      "median": 1034.421777999989,
+      "p90": 1226.003082000003,
+      "max": 1265.4885189999986
+    },
+    "pairedSpeedup": {
+      "n": 30,
+      "median": 1.901019124284288,
+      "p90": 1.9817302878305312,
+      "max": 2.074310494466313
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "seed": 594000,
+  "remaining": 9,
+  "originalCap": 400000,
+  "originalTimeoutMs": 40000,
+  "originalStates": 192555,
+  "compactStates": 95971,
+  "exactParityActions": 28
+}

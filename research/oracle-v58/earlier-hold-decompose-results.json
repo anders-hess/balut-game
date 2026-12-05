@@ -1,0 +1,81 @@
+{
+  "design": {
+    "pathSeed": 21000000,
+    "pairs": 256
+  },
+  "rows": [
+    {
+      "seed": 690001,
+      "phase": "early",
+      "baseline": "hold:200200",
+      "nominee": "hold:000200",
+      "priorEstimateBP": -0.1571723090277778,
+      "independent": {
+        "n": 256,
+        "seedBase": 21000000,
+        "mean": -0.10026041666666667,
+        "min": -1.7731481481481481,
+        "max": 1.4351851851851851,
+        "approx95": [
+          -0.16254791336857574,
+          -0.03797291996475761
+        ],
+        "interval": [
+          -0.19559842182264991,
+          -0.004922411510683414
+        ],
+        "verdict": "UNRESOLVED",
+        "wins": 133,
+        "ties": 4,
+        "losses": 119
+      },
+      "components": {
+        "feasible": 0.005407090734510011,
+        "bpFixedScore": -0.00343010107343616,
+        "scoringShift": -0.008837191807946171,
+        "continuationShift": -0.0968303155932305,
+        "modelScoreCost": {
+          "baseline": 0,
+          "nominee": 0.008837191807946171
+        }
+      }
+    },
+    {
+      "seed": 691010,
+      "phase": "middle",
+      "baseline": "hold:011110",
+      "nominee": "hold:000010",
+      "priorEstimateBP": -0.4337293836805556,
+      "independent": {
+        "n": 256,
+        "seedBase": 21001024,
+        "mean": -0.3526505835262344,
+        "min": -3.3433641975308643,
+        "max": 3.2646604938271606,
+        "approx95": [
+          -0.49432854830948914,
+          -0.21097261874297968
+        ],
+        "interval": [
+          -0.569504611255706,
+          -0.13579655579676286
+        ],
+        "verdict": "NEGATIVE",
+        "wins": 102,
+        "ties": 0,
+        "losses": 154
+      },
+      "components": {
+        "feasible": 0.0858656969799101,
+        "bpFixedScore": 0.10671101741146764,
+        "scoringShift": 0.020845320431557537,
+        "continuationShift": -0.45936160093770206,
+        "modelScoreCost": {
+          "baseline": 0.03885788371447511,
+          "nominee": 0.018012563282917567
+        }
+      }
+    }
+  ],
+  "elapsedMs": 56191
+}

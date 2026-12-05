@@ -1,0 +1,451 @@
+{
+  "design": {
+    "games": 48,
+    "seedBase": 680000,
+    "stateCap": 100000,
+    "timeoutMs": 12000
+  },
+  "rows": [
+    {
+      "seed": 680000,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680001,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680002,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680003,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680004,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680005,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680006,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680007,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680008,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680009,
+      "switched": true,
+      "realized": 0,
+      "status": "SOLVED_INTEGER",
+      "baseline": "hold:000002",
+      "nominee": "hold:000012",
+      "stopValueCount": 42,
+      "exact": {
+        "optimalGainBP": 0.07316110193784675,
+        "v1ScoringGainBP": 0.05788980202594484,
+        "gainNumerator": "2286860149233225599004264645303484229704862003171163992021465972540500542265439109120",
+        "denominator": "39503678872633023420521946711466143994775346134750732502780781099164095188067917234176"
+      },
+      "baselineOutcomes": {
+        "outcomes": 216,
+        "suboptimalScores": 52,
+        "scoringCostBP": 0.036413834932573934
+      },
+      "nomineeOutcomes": {
+        "outcomes": 36,
+        "suboptimalScores": 11,
+        "scoringCostBP": 0.05168513484447585
+      }
+    },
+    {
+      "seed": 680010,
+      "switched": true,
+      "realized": 1,
+      "status": "SOLVED_INTEGER",
+      "baseline": "hold:000002",
+      "nominee": "hold:000022",
+      "stopValueCount": 42,
+      "exact": {
+        "optimalGainBP": 0.060615381938038324,
+        "v1ScoringGainBP": 0.0496731555799168,
+        "gainNumerator": "1962272386619372700625842161063986333205441756685629596095284512590865831615263320832",
+        "denominator": "39503678872633023420521946711466143994775346134750732502780781099164095188067917234176"
+      },
+      "baselineOutcomes": {
+        "outcomes": 216,
+        "suboptimalScores": 163,
+        "scoringCostBP": 0.050495416626219716
+      },
+      "nomineeOutcomes": {
+        "outcomes": 6,
+        "suboptimalScores": 2,
+        "scoringCostBP": 0.06143764298434124
+      }
+    },
+    {
+      "seed": 680011,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680012,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680013,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680014,
+      "switched": true,
+      "realized": 0,
+      "status": "SOLVED_INTEGER",
+      "baseline": "hold:000100",
+      "nominee": "hold:110110",
+      "stopValueCount": 35,
+      "exact": {
+        "optimalGainBP": -0.009333371650723836,
+        "v1ScoringGainBP": 0.00021206756770769704,
+        "gainNumerator": "8377449094025225490097912210406966652719851076110066686735472387583524815715573896",
+        "denominator": "39503678872633023420521946711466143994775346134750732502780781099164095188067917234176"
+      },
+      "baselineOutcomes": {
+        "outcomes": 1296,
+        "suboptimalScores": 535,
+        "scoringCostBP": 0.01041913626585697
+      },
+      "nomineeOutcomes": {
+        "outcomes": 6,
+        "suboptimalScores": 1,
+        "scoringCostBP": 0.0008736970474254376
+      }
+    },
+    {
+      "seed": 680015,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680016,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680017,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680018,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680019,
+      "switched": true,
+      "realized": 0,
+      "status": "SOLVED_INTEGER",
+      "baseline": "hold:010111",
+      "nominee": "hold:000112",
+      "stopValueCount": 42,
+      "exact": {
+        "optimalGainBP": 0.032705779163114776,
+        "v1ScoringGainBP": 0.04998133875915281,
+        "gainNumerator": "1974446755965858872374947539159861103224664582742500748889957397841622670882149572608",
+        "denominator": "39503678872633023420521946711466143994775346134750732502780781099164095188067917234176"
+      },
+      "baselineOutcomes": {
+        "outcomes": 6,
+        "suboptimalScores": 5,
+        "scoringCostBP": 0.07265056620946411
+      },
+      "nomineeOutcomes": {
+        "outcomes": 6,
+        "suboptimalScores": 2,
+        "scoringCostBP": 0.05537500661342608
+      }
+    },
+    {
+      "seed": 680020,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680021,
+      "switched": true,
+      "realized": 0,
+      "status": "SOLVED_INTEGER",
+      "baseline": "hold:000000",
+      "nominee": "hold:000010",
+      "stopValueCount": 42,
+      "exact": {
+        "optimalGainBP": 0.01255226945571816,
+        "v1ScoringGainBP": 0.004784227991118552,
+        "gainNumerator": "188994606214609490485660607925676148192427248300904258436276156684345810399188439040",
+        "denominator": "39503678872633023420521946711466143994775346134750732502780781099164095188067917234176"
+      },
+      "baselineOutcomes": {
+        "outcomes": 7776,
+        "suboptimalScores": 365,
+        "scoringCostBP": 0.008042072257426706
+      },
+      "nomineeOutcomes": {
+        "outcomes": 1296,
+        "suboptimalScores": 110,
+        "scoringCostBP": 0.015810113722026314
+      }
+    },
+    {
+      "seed": 680022,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680023,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680024,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680025,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680026,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680027,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680028,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680029,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680030,
+      "switched": true,
+      "realized": 0,
+      "status": "SOLVED_INTEGER",
+      "baseline": "hold:011101",
+      "nominee": "hold:000101",
+      "stopValueCount": 48,
+      "exact": {
+        "optimalGainBP": 0.07762491700210764,
+        "v1ScoringGainBP": 0.034491301883062216,
+        "gainNumerator": "1362533313487532580632016332549532584538301170057051204678543164012953583742042548544",
+        "denominator": "39503678872633023420521946711466143994775346134750732502780781099164095188067917234176"
+      },
+      "baselineOutcomes": {
+        "outcomes": 6,
+        "suboptimalScores": 0,
+        "scoringCostBP": 0
+      },
+      "nomineeOutcomes": {
+        "outcomes": 216,
+        "suboptimalScores": 36,
+        "scoringCostBP": 0.04313361511904542
+      }
+    },
+    {
+      "seed": 680031,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680032,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680033,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680034,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680035,
+      "switched": true,
+      "realized": 0,
+      "status": "SOLVED_INTEGER",
+      "baseline": "hold:000200",
+      "nominee": "hold:000202",
+      "stopValueCount": 39,
+      "exact": {
+        "optimalGainBP": 0.08387451826881177,
+        "v1ScoringGainBP": 0.05489592912471804,
+        "gainNumerator": "2168591155557683923940482494487786938884475779380736564979244371782012110174264878336",
+        "denominator": "39503678872633023420521946711466143994775346134750732502780781099164095188067917234176"
+      },
+      "baselineOutcomes": {
+        "outcomes": 216,
+        "suboptimalScores": 130,
+        "scoringCostBP": 0.014176869795274482
+      },
+      "nomineeOutcomes": {
+        "outcomes": 6,
+        "suboptimalScores": 4,
+        "scoringCostBP": 0.043155458939368216
+      }
+    },
+    {
+      "seed": 680036,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680037,
+      "switched": true,
+      "realized": 0,
+      "status": "SOLVED_INTEGER",
+      "baseline": "hold:000021",
+      "nominee": "hold:000121",
+      "stopValueCount": 36,
+      "exact": {
+        "optimalGainBP": 0.017623077259357287,
+        "v1ScoringGainBP": 0.012225740782362769,
+        "gainNumerator": "482961737846512052915592146200512512474512564116540279122471983921005620056813780992",
+        "denominator": "39503678872633023420521946711466143994775346134750732502780781099164095188067917234176"
+      },
+      "baselineOutcomes": {
+        "outcomes": 36,
+        "suboptimalScores": 26,
+        "scoringCostBP": 0.047125417395334025
+      },
+      "nomineeOutcomes": {
+        "outcomes": 6,
+        "suboptimalScores": 4,
+        "scoringCostBP": 0.05252275387232855
+      }
+    },
+    {
+      "seed": 680038,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680039,
+      "switched": true,
+      "realized": 0,
+      "status": "SOLVED_INTEGER",
+      "baseline": "hold:011011",
+      "nominee": "hold:000011",
+      "stopValueCount": 36,
+      "exact": {
+        "optimalGainBP": 0.04138593398784829,
+        "v1ScoringGainBP": 0.018871602469662473,
+        "gainNumerator": "745497723773534658290790309881807697056112979461225832915258269071229565507357271040",
+        "denominator": "39503678872633023420521946711466143994775346134750732502780781099164095188067917234176"
+      },
+      "baselineOutcomes": {
+        "outcomes": 6,
+        "suboptimalScores": 0,
+        "scoringCostBP": 0
+      },
+      "nomineeOutcomes": {
+        "outcomes": 216,
+        "suboptimalScores": 21,
+        "scoringCostBP": 0.022514331518185816
+      }
+    },
+    {
+      "seed": 680040,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680041,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680042,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680043,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680044,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680045,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680046,
+      "switched": false,
+      "realized": 0
+    },
+    {
+      "seed": 680047,
+      "switched": false,
+      "realized": 0
+    }
+  ],
+  "summary": {
+    "roots": 48,
+    "switched": 9,
+    "solved": 9,
+    "capped": [],
+    "gains": 9,
+    "ties": 0,
+    "losses": 0,
+    "pairedConditional": {
+      "mean": 0.005896357628825963,
+      "min": 0,
+      "max": 0.05788980202594484,
+      "approx95": [
+        0.0014943343786586703,
+        0.010298380878993253
+      ],
+      "numerator": "11180535277792355103759694148783054513933517934991862543825237300832119259458234494408",
+      "denominator": "1896176585886385124185053442150374911749216614468035160133477492759876569027260027240448"
+    }
+  },
+  "elapsedMs": 83418
+}
