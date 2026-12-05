@@ -1,0 +1,79 @@
+{
+  "diagnosticOnly": true,
+  "rows": [
+    {
+      "seed": 751000,
+      "v1RegretBP": 0.15893461766073452,
+      "optimal": [
+        "hold:000112"
+      ],
+      "slates": {
+        "v1": {
+          "blindTopGainBP": 0,
+          "gainWithV1": [
+            0,
+            0.12732596555413536
+          ]
+        },
+        "one": {
+          "blindTopGainBP": 0,
+          "gainWithV1": [
+            0,
+            0.12732596555413536
+          ]
+        },
+        "two": {
+          "blindTopGainBP": 0,
+          "gainWithV1": [
+            0,
+            0.15893461766073452
+          ]
+        },
+        "highFour": {
+          "blindTopGainBP": 0.15893461766073452,
+          "gainWithV1": [
+            0.15893461766073452,
+            0.15893461766073452
+          ]
+        }
+      }
+    },
+    {
+      "seed": 751002,
+      "v1RegretBP": 0.03080785201147027,
+      "optimal": [
+        "hold:000112"
+      ],
+      "slates": {
+        "v1": {
+          "blindTopGainBP": 0,
+          "gainWithV1": [
+            0,
+            0.03080785201147027
+          ]
+        },
+        "one": {
+          "blindTopGainBP": 0,
+          "gainWithV1": [
+            0.03080785201147027,
+            0.03080785201147027
+          ]
+        },
+        "two": {
+          "blindTopGainBP": 0.03080785201147027,
+          "gainWithV1": [
+            0.03080785201147027,
+            0.03080785201147027
+          ]
+        },
+        "highFour": {
+          "blindTopGainBP": 0.03080785201147027,
+          "gainWithV1": [
+            0.03080785201147027,
+            0.03080785201147027
+          ]
+        }
+      }
+    }
+  ]
+}

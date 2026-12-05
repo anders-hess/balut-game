@@ -2073,3 +2073,34 @@ continuation, not V1 vs V2 whole-game scores. The measured runtime
 is too high to assume an interactive deployment. Next sample new
 11-turn last-reroll roots and use exact labels to test a lower-cost
 screen, with no change to the live app.
+
+### Fresh eleven-turn last-reroll shortlist audit
+
+`bash research/oracle-v58/run_eleven_turn_shortlist.sh` freezes
+the first 12 eligible V1 last-reroll decisions with 11 turns left
+from a new seed range starting at 760000. It compares available
+V1 ranks, one- and two-adaptive-turn feasible schedules, and the
+simple rule of keeping the highest four dice. The exact comparator
+includes all legal scoring and reroll actions. A shortlist includes
+V1 plus one or three alternatives; its measured gain is an
+optimistic ceiling assuming an exact selector within that slate,
+not a playable gain. Blind replacement is measured separately.
+
+At 500,000 states and 60 seconds, 7/12 solved and all five misses
+hit the state cap. On the seven solved roots V1 was already
+optimal, as were the top choices of both feasible schedules.
+Blindly keeping the four highest dice lost on five roots and
+cost 1.14828 expected final BP in total across those seven roots.
+The new sample did not validate replacing V1 or estimate a policy
+gain; capped roots have no exact label.
+
+`node research/oracle-v58/eleven-turn-shortlist.mjs --controls`
+checks the two previously known wins separately. The two-adaptive-
+turn shortlist with three alternatives includes the exact optimum
+in both; the one-adaptive-turn slate missed the optimum once but
+still included an improving action. These positive controls do not
+count toward fresh validation. Keep the feasible slate as a
+research tool; reject the highest-four rule as a standalone
+recommendation. Next label the five capped cases without changing
+the frozen slate rankings, then decide if a selective challenger
+screen merits new-seed confirmation. No app changes.
