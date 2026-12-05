@@ -2541,3 +2541,33 @@ not a new gameplay rule. Next test an unmodified two-stage scoring
 rule earlier in the game on disjoint seeds, with the current
 midgame and exact endgame identical in both arms. No change to
 the live app.
+
+### Early scoring transfer with the same midgame policy and exact tail
+
+`bash research/oracle-v58/run_early_confirm_exact_games.sh`
+reuses the two-stage scoring rule unchanged between 18 and 22 turns
+remaining. It tests the first eligible last-roll positive-category
+decision in that span. The candidate can change that one choice;
+both arms then use the same midgame policy and exact final seven.
+Midgame positions can differ after the early switch. A rejected
+early choice yields identical arms, counted as a zero without
+running a redundant pair. Approval uses 256 simulated continuations
+with no access to the actual game's future dice.
+`ORACLE_EARLY_REPLICATION=1` changes only the game and sampling seeds.
+
+| Cohort | Games | Nominations / changes | Wins / ties / losses | Mean final BP |
+| --- | ---: | ---: | ---: | ---: |
+| 910000–910599 | 600 | 40 / 15 | 8 / 590 / 2 | +0.0233 |
+| 920000–920599 | 600 | 34 / 12 | 2 / 595 / 3 | −0.0083 |
+| Combined | 1,200 | 74 / 27 | 10 / 1,185 / 5 | +0.0075 |
+
+Combined approximate paired 95% interval: −0.0097 to +0.0247
+Big Points. All 458 budgeted endgame solves were exact. The same
+midgame policy made one additional change in the candidate arm;
+it did not change any other scoring decision in those paired arms.
+`node research/oracle-v58/early-confirm-exact-summary.mjs`
+verifies disjoint seed ranges, matching designs, and replays deltas.
+The positive first sample did not replicate. Do not adopt this
+early rule. Next diagnose the 27 fixed candidate positions with
+fresh continuation dice and integrate out the exact tail, separating
+selection bias from whole-game variance. No live app changes.
