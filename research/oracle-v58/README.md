@@ -2361,3 +2361,34 @@ Keep the one-stage gate out of the app. Next freeze a second-stage
 paired-continuation check before accepting a midgame nomination.
 Test on new game seeds and keep screening and evaluation dice
 disjoint; report how many switches remain and any losses.
+
+### Frozen second-stage midgame confirmation
+
+`bash research/oracle-v58/run_midgame_score_confirm.sh` takes
+600 fresh games (seeds 850000–850599). It keeps the original
+midgame feasible schedule gate. For each nomination only, use
+256 paired V1 continuations to accept a switch if mean gain is
+at least +0.05 BP and the approximate lower endpoint is above
+zero. Then score *both accepted and rejected nominations* on
+512 new disjoint paths. Actual matched game streams are checked
+separately and do not affect selection.
+
+| Rule | Switches | Positive/negative evaluation means | Mean on switches | Mean on all prefixes |
+| --- | ---: | ---: | ---: | ---: |
+| Schedule alone | 36/600 | 29 / 7 | +0.257 | +0.0154 |
+| With confirmation | 19/600 | 19 / 0 | +0.443 | +0.0140 |
+
+Eighteen of the 19 accepted moves have approximate per-position
+intervals fully above zero on the evaluation paths. The stricter
+rule screened out all seven negative estimates, and ten positive
+ones, retaining most of the average prefix gain. Both rules
+averaged +0.0267 realized BP on the actual matched streams.
+With confirmation it was 6 wins, 592 ties and 2 losses; the
+approximate interval (−0.0043 to +0.0576) still includes zero.
+These results are for V1 continuation, not a proof of dominance
+or interactive latency.
+
+The research rule merits a check under equal exact final-seven
+continuation on both arms before a broader playable-policy test.
+Keep the scoring rule and any required computation out of the
+live app for now.
