@@ -11,12 +11,12 @@ import { compare } from './threshold-opportunity-cost.mjs';
 import { collect, screen } from './whole-board-score-gate.mjs';
 
 // Selection needs the total only; retain compare() for diagnostic attribution.
-export function compareTotals(root, start, n) {
+export function compareTotals(root, start, n, guide = fastV1Guide) {
   const values = [];
   for (let i = 0; i < n; i++) {
     const dice = fairRollStream(start + i);
-    const a = suffixScore(root.position, root.a.action, dice, fastV1Guide);
-    const b = suffixScore(root.position, root.b.action, dice, fastV1Guide);
+    const a = suffixScore(root.position, root.a.action, dice, guide);
+    const b = suffixScore(root.position, root.b.action, dice, guide);
     values.push(b - a);
   }
   return { total: summarize(values), n };

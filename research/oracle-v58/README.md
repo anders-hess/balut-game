@@ -2498,3 +2498,25 @@ dominate the nominated path. Next test sharing V1 evaluation work across
 rolls or across paths on the same board. Preserve dice-order tie breaking,
 floating-point reduction order, and all frozen selection results before
 checking performance. No changes to the live app.
+
+### Reuse V1 roll evaluations in the confirmation stage
+
+`node research/oracle-v58/midgame-confirm-cache.mjs` benchmarks
+a research-only, per-confirmation cache of up to 256 scorecards.
+With identical category cell values and turns remaining, reuse the
+score lookups and one-/two-reroll value tables. Enumerate legal
+root holds in the original physical dice order and retain the same
+floating-point reductions and tie rules. A fresh cache is used per
+timing sample, never across nominees.
+
+On ten timed frozen nominees (three repeated paired timings each),
+the 256-path confirmation median fell from 1,988 ms to 1,034 ms
+(paired median speedup 1.90×, p90 latency 2,315 → 1,226 ms) on the
+same Node 24 Linux test server. This is not a browser or mobile
+measurement. The cached engine matched 12,983 individual V1
+actions and values on the same paired paths, and preserved all 77
+archived nomination summaries and 40 acceptances from the first
+full-game cohort. The fixed board limit held on every replay.
+Neither the frozen rule nor the live app was switched. Next wire
+the cache as an opt-in to the whole-game runner, validate the
+independent cohort, and measure complete pipeline timing.

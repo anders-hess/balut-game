@@ -86,3 +86,77 @@ export function fastV1Guide({ currentDice, rollsRemaining, scorecard, turnsRemai
   }
   return best;
 }
+
+// Research-only V1 policy cache. A board's score and hold values do not
+// depend on actual dice order, but tie-breaking at the root still does.
+export function cachedV1Guide(maxBoards = 256) {
+  assert(Number.isInteger(maxBoards) && maxBoards > 0);
+  const boards = new Map();
+  const metrics = { boardHits: 0, boardMisses: 0, basePlans: 0, secondPlans: 0, maxBoards: 0 };
+  function guide({ currentDice, rollsRemaining, scorecard, turnsRemaining }) {
+    assert([0, 1, 2].includes(rollsRemaining));
+    const key = turnsRemaining + ':' + CATEGORIES.map(c => scorecard[c].join(',')).join('|');
+    let board = boards.get(key);
+    if (!board) {
+      metrics.boardMisses++;
+      if (boards.size === maxBoards) boards.delete(boards.keys().next().value);
+      const open = CATEGORIES.map((cat, c) => scorecard[cat].includes(null) ? c : -1).filter(c => c >= 0);
+      assert(open.length > 0);
+      board = { open, values: CATEGORIES.map(() => []) };
+      boards.set(key, board);
+      metrics.maxBoards = Math.max(metrics.maxBoards, boards.size);
+    } else {
+      metrics.boardHits++;
+      boards.delete(key);
+      boards.set(key, board);
+    }
+    const root = ROLL_ID.get(rollKey(currentDice));
+    assert(root !== undefined);
+    const { open, values } = board;
+    if (!rollsRemaining && open.length === 1) {
+      const c = open[0];
+      return { type: 'SCORE_NOW', category: CATEGORIES[c], smallPoints: ROLL_SCORE[root][c], bpiv: 0 };
+    }
+    function scoreQ(c, i) {
+      const score = ROLL_SCORE[i][c];
+      return values[c][score] ??= bpivScoreNow(CATEGORIES[c], ROLLS[i], scorecard, turnsRemaining).bpiv;
+    }
+    let best = null;
+    for (const c of open) {
+      const bpiv = scoreQ(c, root);
+      if (!best || bpiv > best.bpiv) {
+        best = { type: 'SCORE_NOW', category: CATEGORIES[c], smallPoints: ROLL_SCORE[root][c], bpiv };
+      }
+    }
+    if (!rollsRemaining) return best;
+    if (!board.once) {
+      const stops = ROLLS.map((_, i) => {
+        let top = -Infinity;
+        for (const c of open) {
+          const q = scoreQ(c, i);
+          if (q > top) top = q;
+        }
+        return top;
+      });
+      board.stops = stops;
+      board.once = holdQ(stops);
+      metrics.basePlans++;
+    }
+    if (rollsRemaining === 2 && !board.twice) {
+      const afterOne = board.stops.map((stop, i) => {
+        let top = stop;
+        for (const h of HOLDS_BY_ROLL[i]) if (board.once[h] > top) top = board.once[h];
+        return top;
+      });
+      board.twice = holdQ(afterOne);
+      metrics.secondPlans++;
+    }
+    const heldValues = rollsRemaining === 2 ? board.twice : board.once;
+    for (const held of legalHolds(currentDice)) {
+      const bpiv = heldValues[HOLD_ID.get(held.join(''))];
+      if (bpiv > best.bpiv) best = { type: 'REROLL', held, bpiv };
+    }
+    return best;
+  }
+  return { guide, metrics };
+}
