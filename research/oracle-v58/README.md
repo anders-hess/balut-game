@@ -2128,3 +2128,34 @@ scoring, in particular close choices between increasing the
 small-point bonus and securing a category threshold. Separate
 gains under a fixed continuation from whole-game gains and use
 unused seed ranges for any confirmation.
+
+### Early and middle scoring: threshold now versus more Small Points
+
+`bash research/oracle-v58/run_bonus_threshold_tradeoff.sh`
+takes eight distinct V1 game streams per phase (15–20 or 11–14
+turns left). Eligible decisions must present a strict trade-off
+between taking a non-Balut category threshold now and scoring more
+Small Points elsewhere. Eighteen challenger actions were tested.
+The test records final category BP, final bonus BP and final
+Small Points separately on paired dice, with the same fast V1
+continuation after each forced decision. Each position gets 64
+screen paths. The top positive option, if any, gets a disjoint
+512-path holdout. The checks reconcile bonus plus category with
+final Big Points on every path.
+
+No middle challenger had a positive screen mean. Three earlier
+challengers went to holdout. The strongest result was seed 770043
+with 18 turns left: Choice:25 versus V1 Fours:8 (which banks 2 BP
+now). Choice gained an estimated +0.299 final BP (approximate 95%
+interval +0.135 to +0.463): +0.236 category BP and +0.063 bonus
+BP. The other holdout estimates were +0.152 and −0.115, both with
+intervals spanning zero. One of those gained on categories despite
+losing bonus BP, so immediate higher Small Points is not a proxy
+for final bonus gain either.
+
+The +0.299 is a single-position estimate under fixed subsequent
+V1, not exact optimality or a general early-game rule. Next freeze
+a matcher for comparable *recoverable final-slot threshold* choices
+and measure how often they occur and whether the effect repeats on
+previously unseen cards, before testing full-game play. The app
+and production recommendations are unchanged.
