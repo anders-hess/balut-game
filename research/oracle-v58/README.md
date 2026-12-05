@@ -2301,3 +2301,35 @@ fresh selected actions under a common exact-endgame continuation,
 with a bounded test set and explicit accounting of any resource
 limits, before choosing whether to build a second-stage filter.
 No app changes.
+
+### Midgame scoring with a common exact seven-turn continuation
+
+`bash research/oracle-v58/run_midgame_score_exact_continuation.sh`
+builds a research-only integer pre-roll output. After computing
+the action table, it integrates the two rerolls and the first die
+histogram under optimal play (the same integer weights used by
+the recursive solver). It reuses solved successor states and
+returns a signed numerator over 7776 to the power of three
+times the remaining turns. The `--frozen` test independently
+integrates all 252 first-roll histograms on a nonconstant
+one-turn scorecard in JS, including multinomial counts. It also
+checks that the pre-roll value does not depend on the placeholder
+dice, while the legal root-action table does.
+
+For the 13 frozen midgame switches from the 360-game holdout,
+pair 16 new dice prefixes per switch, following V1 until seven
+turns remain on both arms. Replace further simulation by the
+exact expected outcome before the first roll of that turn.
+All 208 pairs had exact continuations for both arms. The mean
+estimated advantage across the 13 switches is +0.186 final BP
+(approximate across-position 95% interval −0.008 to +0.379);
+eight position estimates are positive, five negative. This is
+exact only after the boundary. The earlier moves and incoming
+dice prefixes still induce sampling uncertainty. The previously
+adverse switch at seed 840313 is still slightly negative on this
+small sample, but unresolved under the exact-tail continuation.
+
+Keep the gate out of the app. Next increase the prefix sample
+on a fixed set of disputed and promising roots, or test a
+second-stage midgame confirmation gate on entirely new seeds.
+Label observed separation as estimated, not game-wide proof.

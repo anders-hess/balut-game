@@ -11,11 +11,13 @@ const positive = (row) => row.filter((v) => v > 0).length;
 const epsilon = 1e-10; // only a comparison tolerance, not a proved rounding-error bound
 const qNumber = (n, denominator) => Number(n) / Number(denominator);
 
-export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 7, withPlan = false, withStopValues = false } = {}) {
+export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 7, withPlan = false, withStopValues = false, beforeRoll = false } = {}) {
   assert([7, 10, 11].includes(maxTurns));
   assert(typeof withPlan === 'boolean' && typeof withStopValues === 'boolean');
   if (withStopValues) assert.equal(position.rollsRemaining, 1, 'score-value export requires a single reroll');
   if (withPlan) assert.equal(position.rollsRemaining, 2, 'whole-turn plan requires first roll');
+  assert(typeof beforeRoll === 'boolean');
+  if (beforeRoll) assert.equal(position.rollsRemaining, 2, 'pre-roll value requires first-roll stage');
   assert(Number.isInteger(stateCap) && stateCap >= 1 && stateCap <= 1_000_000);
   assert(Number.isInteger(timeoutMs) && timeoutMs > 0);
   // This also validates the scorecard and gives the independent legal action set.
@@ -72,12 +74,20 @@ export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 
     }
     if (raw.constantStates !== undefined) assert(Number.isInteger(raw.constantStates) &&
       raw.constantStates >= 0 && raw.constantStates <= raw.states);
+    let turnStart;
+    if (beforeRoll) {
+      assert.match(raw.beforeRollNumerator, /^-?(0|[1-9]\d*)$/);
+      assert.match(raw.beforeRollDenominator, /^[1-9]\d*$/);
+      const n = BigInt(raw.beforeRollNumerator), d = BigInt(raw.beforeRollDenominator);
+      assert.equal(d, denominator * 7776n);
+      turnStart = { numerator: n, denominator: d };
+    }
     return { status: 'SOLVED_INTEGER', states: raw.states, solverMs: raw.seconds * 1000,
       ...(raw.constantStates === undefined ? {} : { constantStates: raw.constantStates }),
-      denominator, actions, ...(withPlan ? { laterRolls: raw.laterRolls } : {}),
+      denominator, actions, ...(turnStart ? { turnStart } : {}), ...(withPlan ? { laterRolls: raw.laterRolls } : {}),
       ...(withStopValues ? { stopValues } : {}) };
   }
-  assert(!withPlan && !withStopValues, 'value and plan export require integer solver');
+  assert(!withPlan && !withStopValues && !beforeRoll, 'value and plan export require integer solver');
   assert.equal(raw.status, 'EXACT_FLOAT64');
   const actions = Object.fromEntries(Object.entries(raw.actions).map(([id, q]) => [rename(id), q]));
   assert.deepEqual(Object.keys(actions).sort(), expectedIds);

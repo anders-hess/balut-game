@@ -281,9 +281,24 @@ int solve(Input const& input,Hist const& hist,int r,chrono::steady_clock::time_p
 #ifdef ORACLE_WHOLE_TURN_PLAN
  string plan;
 #endif
+#ifdef ORACLE_BEFORE_ROLL
+ string beforeRollNumerator;
+#endif
  if(r){
   auto stop=stops(s);
   auto previous=r==1?stop:reroll(stop,stop,D);
+#ifdef ORACLE_BEFORE_ROLL
+  if(r==2){
+   // Integrate over the first roll as well as both optional rerolls.
+   auto two=reroll(previous,stop,D*D);
+   auto const& den=denom[3*n];
+   Wide out;
+   for(int i=0;i<252;i++)out.addScaled(two[i],multiplicity[i]);
+   out.addScaled(den,static_cast<unsigned>(accruedShifted));
+   auto shift=den.scaled(2);
+   beforeRollNumerator=(out<shift?"-":"")+(out<shift?shift.minus(out):out.minus(shift)).decimal();
+  }
+#endif
 #ifdef ORACLE_WHOLE_TURN_PLAN
   if(r==2)plan=wholeTurnPlan(s,stop,previous);
 #endif
@@ -313,6 +328,10 @@ int solve(Input const& input,Hist const& hist,int r,chrono::steady_clock::time_p
    <<(v<shift?shift.minus(v):v.minus(shift)).decimal()<<"\"";
  }
  cout<<"}";
+#ifdef ORACLE_BEFORE_ROLL
+ if(!beforeRollNumerator.empty())
+  cout<<",\"beforeRollNumerator\":\""<<beforeRollNumerator<<"\",\"beforeRollDenominator\":\""<<denom[3*n].decimal()<<"\"";
+#endif
 #ifdef ORACLE_WHOLE_TURN_PLAN
  if(!plan.empty())cout<<",\"laterRolls\":"<<plan;
 #endif
