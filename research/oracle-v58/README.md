@@ -3200,3 +3200,34 @@ plays the intervening turns and only the last seven are exact.
 Use untouched prefixes and paired dice, integrating the exact
 tail score for each branch. Report incidence and estimated
 gain per game including nonswitches. App unchanged.
+
+### Transfer the frozen Straight-to-Balut switch to V1 middle play
+
+`bash research/oracle-v58/run_twelve_turn_straight_transfer.sh`
+applies the prior selective predicate unchanged on 1,600 new V1
+prefixes. V1 scratched Straight in 197, Balut was a legal scratch
+in 186, and the rule switched 37 times (2.31%). For each switched
+position, simulate four intervening turns with V1 for both
+actions using the same 64 fresh dice streams. Integrate the
+final seven turns exactly from their starting scorecards rather
+than sampling those outcomes. All 3,604 distinct requested
+tail values solved; 2,368 paired continuations contribute.
+
+- Conditional on switching: **+0.08338 expected Big Points**
+  (approx. 95% +0.06512 to +0.10164); 36 positive prefix
+  averages and one negative (−0.00819).
+- Including the 1,563 nonswitches as zeros: **+0.00193 expected
+  Big Points per tested game** (approx. 95% +0.00119 to +0.00267).
+
+Intervals treat each sampled prefix as the unit, not each
+continuation as an independent game. The gain transfers under
+this continuation design, but is small across a game because
+the switch is rare. The result is not realized game uplift or
+a proof of universal improvement, and does not justify the
+broader switch. Live app unchanged.
+
+Next validate the narrow scratch rule in new matched realized
+games, against the same exact last-seven reference and without
+opening or midgame scoring changes. Reuse shared play for
+nonswitches, and report the full game interval; a wide interval
+is expected for a change this rare.

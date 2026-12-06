@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { CATEGORIES } from '../../src/logic/gameConstants.js';
 import { recommend } from '../../src/logic/oracle/index.js';
 import { fastV1Guide } from './fast-v1-guide.mjs';
@@ -12,7 +13,7 @@ const load = name => JSON.parse(readFileSync(name));
 const file = name => load(new URL('./' + name + '.json', import.meta.url));
 const design = { seed: 192000000, games: 1024, perStratum: 16, turns: 12, cap: 1500000, timeoutMs: 120000 };
 const base = 'score:straight:0', alternative = 'score:balut:0';
-const selective = p => !p.scorecard.straight.includes(0) && p.scorecard.balut.filter(n => n === null).length >= 3;
+export const selective = p => !p.scorecard.straight.includes(0) && p.scorecard.balut.filter(n => n === null).length >= 3;
 function collect() {
   const prior = file('twelve-turn-scratch-audit-results').design;
   assert(prior.seed + prior.games <= design.seed);
@@ -38,8 +39,7 @@ function collect() {
   for (const roots of Object.values(groups)) assert.equal(roots.length, design.perStratum);
   return { roots: [...groups.selective, ...groups.other], incidence };
 }
-const { roots, incidence } = process.env.ORACLE_STRAIGHT_MANIFEST ?
-  load(process.env.ORACLE_STRAIGHT_MANIFEST) : collect();
+let roots, incidence;
 function inspect({ result }) {
   if (!result.actions) {
     assert(['TIMEOUT', 'STATE_LIMIT'].includes(result.status));
@@ -107,24 +107,29 @@ function solve(binary, root, timeoutMs) {
   return actions ? { ...meta, denominator: String(denominator),
     actions: Object.fromEntries(Object.entries(actions).map(([id, n]) => [id, String(n)])) } : meta;
 }
-const [mode, ...rest] = process.argv.slice(2);
-if (mode === '--manifest') console.log(JSON.stringify({ roots, incidence }));
-else if (mode === '--offsets') console.log(roots.map((_, i) => i).join(' '));
-else if (mode === '--merge') {
-  const rows = rest.map(load);
-  console.log(JSON.stringify({ design, incidence, rows, summary: report(rows) }, null, 2));
-} else if (mode === '--frozen') {
-  validated();
-  console.log('PASS: independent incidence, frozen strata and exact Straight-to-Balut comparisons');
-} else if (mode === '--reference') {
-  const rows = paritySample().map(root => ({ seed: root.seed, result: solve(rest[0], root, 240000) }));
-  console.log(JSON.stringify({ rows, verifiedActions: parityReport(rows) }, null, 2));
-} else if (mode === '--reference-frozen') {
-  const r = file('twelve-turn-straight-scratch-reference-results');
-  assert.equal(r.verifiedActions, parityReport(r.rows));
-  console.log('PASS: fixed-width reference matches both selective extremes and the largest broad-rule loss');
-} else {
-  const root = roots[Number(rest[0])], result = solve(mode, root, design.timeoutMs);
-  if (process.env.ORACLE_PROGRESS) console.error(root.seed, root.stratum, result.status, inspect({ result })?.gain);
-  console.log(JSON.stringify({ ...root, result }));
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const { roots: chosen, incidence: observed } = process.env.ORACLE_STRAIGHT_MANIFEST ?
+  load(process.env.ORACLE_STRAIGHT_MANIFEST) : collect();
+  roots = chosen; incidence = observed;
+  const [mode, ...rest] = process.argv.slice(2);
+  if (mode === '--manifest') console.log(JSON.stringify({ roots, incidence }));
+  else if (mode === '--offsets') console.log(roots.map((_, i) => i).join(' '));
+  else if (mode === '--merge') {
+    const rows = rest.map(load);
+    console.log(JSON.stringify({ design, incidence, rows, summary: report(rows) }, null, 2));
+  } else if (mode === '--frozen') {
+    validated();
+    console.log('PASS: independent incidence, frozen strata and exact Straight-to-Balut comparisons');
+  } else if (mode === '--reference') {
+    const rows = paritySample().map(root => ({ seed: root.seed, result: solve(rest[0], root, 240000) }));
+    console.log(JSON.stringify({ rows, verifiedActions: parityReport(rows) }, null, 2));
+  } else if (mode === '--reference-frozen') {
+    const r = file('twelve-turn-straight-scratch-reference-results');
+    assert.equal(r.verifiedActions, parityReport(r.rows));
+    console.log('PASS: fixed-width reference matches both selective extremes and the largest broad-rule loss');
+  } else {
+    const root = roots[Number(rest[0])], result = solve(mode, root, design.timeoutMs);
+    if (process.env.ORACLE_PROGRESS) console.error(root.seed, root.stratum, result.status, inspect({ result })?.gain);
+    console.log(JSON.stringify({ ...root, result }));
+  }
 }
