@@ -10,11 +10,13 @@ import { classifyOptions } from './threshold-score-audit.mjs';
 import { collect, screen } from './whole-board-score-gate.mjs';
 
 const load = name => JSON.parse(readFileSync(name));
-const archives = ['results', 'replication'].map(name =>
+const large = process.env.ORACLE_EARLY_LARGE === '1';
+const archives = (large ? ['large'] : ['results', 'replication']).map(name =>
   load(new URL('./early-confirm-exact-games-' + name + '.json', import.meta.url)));
 const selected = archives.flatMap(r => r.rows.filter(x => x.chosen).map(x => ({ ...x, base: r.design.seed })));
-const design = { v1: 91000000, prefix: 94000000, middle: 97000000, stride: 2048,
-  n: 16, selectN: 256, tail: 7, cap: 100000, timeoutMs: 12000 };
+const design = { v1: large ? 113000000 : 91000000, prefix: large ? 117000000 : 94000000,
+  middle: large ? 121000000 : 97000000, stride: 2048,
+  n: large ? 24 : 16, selectN: 256, tail: 7, cap: 100000, timeoutMs: 12000 };
 const D = 7776n ** BigInt(design.tail * 3);
 const DIV = Number(D);
 const dice = [1, 2, 3, 4, 5];
@@ -97,18 +99,33 @@ function check(rows) {
     stats: summarize(xs) });
   const middleChanges = rows.flatMap(r => r.pairs).reduce(([a, b], p) =>
     [a + Number(p.middle[0]), b + Number(p.middle[1])], [0, 0]);
+  const allComplete = complete.length === labels.length;
+  const bySeed = new Map(complete.map(r => [r.seed, r.hybrid.mean]));
+  assert.equal(bySeed.size, complete.length);
+  const population = archives.flatMap(({ design: d }) => Array.from({ length: d.games },
+    (_, i) => bySeed.get(d.seed + i) ?? 0));
   return { roots: labels.length, complete: complete.length,
     solvedPairs: labels.reduce((s, r) => s + r.solved, 0), pairs: labels.length * design.n,
     denominator: String(D), middleChanges, selectedV1: group(labels.map(r => r.prior)),
     freshV1: group(labels.map(r => r.freshV1.mean)),
-    hybrid: complete.length === labels.length ? group(complete.map(r => r.hybrid.mean)) : null, labels };
+    hybrid: allComplete ? group(complete.map(r => r.hybrid.mean)) : null,
+    ...(large ? { cohort: { games: population.length,
+      hybrid: allComplete ? group(population) : null } } : {}), labels };
 }
+
+const filename = large ? 'early-confirm-exact-transfer-large.json' : 'early-confirm-exact-transfer-results.json';
 const [mode, ...rest] = process.argv.slice(2);
 if (mode === '--merge') {
   const rows = rest.flatMap(load);
-  console.log(JSON.stringify({ design, rows, summary: check(rows) }, null, 2));
+  const summary = check(rows);
+  if (large) {
+    // One trace per line keeps the full replay artifact compact.
+    console.log('{"design":' + JSON.stringify(design) + ',"rows":[\n' +
+      rows.map(row => JSON.stringify(row)).join(',\n') +
+      '\n],"summary":' + JSON.stringify(summary, null, 2) + '}');
+  } else console.log(JSON.stringify({ design, rows, summary }, null, 2));
 } else if (mode === '--frozen') {
-  const report = load(new URL('./early-confirm-exact-transfer-results.json', import.meta.url));
+  const report = load(new URL(filename, import.meta.url));
   assert.deepEqual(report.design, design); assert.deepEqual(report.summary, check(report.rows));
   console.log('PASS: independent dice, complete frozen roots and exact-tail pairing');
 } else {

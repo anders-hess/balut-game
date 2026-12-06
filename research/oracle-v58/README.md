@@ -2624,3 +2624,27 @@ values for **all** 52 switches in the large cohort (and keep zeros
 for all nonswitches). This will estimate the population effect with
 less ending-dice variance, separately from the realized-game test.
 No live app changes.
+
+### Population estimate with the exact final-seven tail integrated
+
+`ORACLE_EARLY_LARGE=1 bash research/oracle-v58/run_early_confirm_exact_transfer.sh`
+replays all 52 accepted decisions of the 2,400-game holdout
+with 24 new paired prefixes each. Both arms use the same midgame
+rule. At seven turns remaining each paired board gets its exact
+value before rolling, not a sampled ending. The other 2,348 games
+have identical policies and contribute zero. Early and midgame
+continuations are still sampled; the confidence interval is
+approximate and computed across the 2,400 prefix-level values.
+
+All 1,248 pairs solved exactly at the tail boundary on both arms.
+Mean estimated gain: +0.356 BP per switch, with 42 positive and
+10 negative position means. Including nonswitches gives **+0.00771
+BP/game** (approximate paired 95% +0.00470 to +0.01073). This is
+consistent with the +0.00750 realized-game estimate whose interval
+includes zero. It is evidence for a tiny expected gain under the
+specified continuation, not a proof of early optimality or broad
+improvement. Keep the candidate research-only. The first six
+turns, opening rerolls and alternative score decisions were not
+tested by this gate. Next evaluate new first-turn hold candidates
+separately instead of tuning this rule on the holdout. Live app
+unchanged.
