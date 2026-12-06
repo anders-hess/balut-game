@@ -1,0 +1,607 @@
+{
+  "design": {
+    "seed": 204000000,
+    "games": 4800,
+    "tail": 7,
+    "cap": 100000,
+    "timeoutMs": 12000
+  },
+  "rows": [
+    {
+      "seed": 204000018,
+      "control": 10,
+      "switch": 10,
+      "calls": 16
+    },
+    {
+      "seed": 204000051,
+      "control": 10,
+      "switch": 14,
+      "calls": 13
+    },
+    {
+      "seed": 204000156,
+      "control": 6,
+      "switch": 7,
+      "calls": 14
+    },
+    {
+      "seed": 204000221,
+      "control": 11,
+      "switch": 11,
+      "calls": 14
+    },
+    {
+      "seed": 204000254,
+      "control": 7,
+      "switch": 7,
+      "calls": 15
+    },
+    {
+      "seed": 204000278,
+      "control": 10,
+      "switch": 10,
+      "calls": 18
+    },
+    {
+      "seed": 204000545,
+      "control": 9,
+      "switch": 9,
+      "calls": 18
+    },
+    {
+      "seed": 204000651,
+      "control": 4,
+      "switch": 5,
+      "calls": 18
+    },
+    {
+      "seed": 204000682,
+      "control": 7,
+      "switch": 7,
+      "calls": 14
+    },
+    {
+      "seed": 204000733,
+      "control": 4,
+      "switch": 4,
+      "calls": 18
+    },
+    {
+      "seed": 204000764,
+      "control": 7,
+      "switch": 7,
+      "calls": 13
+    },
+    {
+      "seed": 204000830,
+      "control": 12,
+      "switch": 12,
+      "calls": 18
+    },
+    {
+      "seed": 204001009,
+      "control": 7,
+      "switch": 7,
+      "calls": 18
+    },
+    {
+      "seed": 204001030,
+      "control": 5,
+      "switch": 5,
+      "calls": 18
+    },
+    {
+      "seed": 204001153,
+      "control": 9,
+      "switch": 14,
+      "calls": 18
+    },
+    {
+      "seed": 204001166,
+      "control": 9,
+      "switch": 9,
+      "calls": 18
+    },
+    {
+      "seed": 204001234,
+      "control": 9,
+      "switch": 9,
+      "calls": 18
+    },
+    {
+      "seed": 204001238,
+      "control": 4,
+      "switch": 4,
+      "calls": 15
+    },
+    {
+      "seed": 204001248,
+      "control": 4,
+      "switch": 4,
+      "calls": 12
+    },
+    {
+      "seed": 204001331,
+      "control": 7,
+      "switch": 7,
+      "calls": 18
+    },
+    {
+      "seed": 204001332,
+      "control": 5,
+      "switch": 5,
+      "calls": 14
+    },
+    {
+      "seed": 204001371,
+      "control": 9,
+      "switch": 9,
+      "calls": 18
+    },
+    {
+      "seed": 204001403,
+      "control": 5,
+      "switch": 5,
+      "calls": 12
+    },
+    {
+      "seed": 204001430,
+      "control": 6,
+      "switch": 6,
+      "calls": 9
+    },
+    {
+      "seed": 204001474,
+      "control": 7,
+      "switch": 7,
+      "calls": 14
+    },
+    {
+      "seed": 204001630,
+      "control": 10,
+      "switch": 10,
+      "calls": 18
+    },
+    {
+      "seed": 204001646,
+      "control": 6,
+      "switch": 6,
+      "calls": 14
+    },
+    {
+      "seed": 204001679,
+      "control": 10,
+      "switch": 10,
+      "calls": 12
+    },
+    {
+      "seed": 204001719,
+      "control": 7,
+      "switch": 7,
+      "calls": 18
+    },
+    {
+      "seed": 204001725,
+      "control": 12,
+      "switch": 12,
+      "calls": 18
+    },
+    {
+      "seed": 204001823,
+      "control": 7,
+      "switch": 7,
+      "calls": 18
+    },
+    {
+      "seed": 204001857,
+      "control": 9,
+      "switch": 9,
+      "calls": 12
+    },
+    {
+      "seed": 204001875,
+      "control": 8,
+      "switch": 9,
+      "calls": 18
+    },
+    {
+      "seed": 204001898,
+      "control": 7,
+      "switch": 7,
+      "calls": 12
+    },
+    {
+      "seed": 204001927,
+      "control": 11,
+      "switch": 11,
+      "calls": 18
+    },
+    {
+      "seed": 204001949,
+      "control": 6,
+      "switch": 6,
+      "calls": 15
+    },
+    {
+      "seed": 204001953,
+      "control": 5,
+      "switch": 5,
+      "calls": 12
+    },
+    {
+      "seed": 204002013,
+      "control": 5,
+      "switch": 8,
+      "calls": 18
+    },
+    {
+      "seed": 204002074,
+      "control": 7,
+      "switch": 7,
+      "calls": 16
+    },
+    {
+      "seed": 204002092,
+      "control": 10,
+      "switch": 10,
+      "calls": 11
+    },
+    {
+      "seed": 204002147,
+      "control": 4,
+      "switch": 7,
+      "calls": 18
+    },
+    {
+      "seed": 204002240,
+      "control": 9,
+      "switch": 9,
+      "calls": 14
+    },
+    {
+      "seed": 204002241,
+      "control": 5,
+      "switch": 5,
+      "calls": 18
+    },
+    {
+      "seed": 204002354,
+      "control": 5,
+      "switch": 5,
+      "calls": 18
+    },
+    {
+      "seed": 204002398,
+      "control": 7,
+      "switch": 7,
+      "calls": 18
+    },
+    {
+      "seed": 204002400,
+      "control": 12,
+      "switch": 12,
+      "calls": 12
+    },
+    {
+      "seed": 204002505,
+      "control": 9,
+      "switch": 9,
+      "calls": 14
+    },
+    {
+      "seed": 204002616,
+      "control": 12,
+      "switch": 12,
+      "calls": 16
+    },
+    {
+      "seed": 204002650,
+      "control": 9,
+      "switch": 9,
+      "calls": 18
+    },
+    {
+      "seed": 204002690,
+      "control": 7,
+      "switch": 7,
+      "calls": 16
+    },
+    {
+      "seed": 204002735,
+      "control": 6,
+      "switch": 7,
+      "calls": 18
+    },
+    {
+      "seed": 204002784,
+      "control": 12,
+      "switch": 12,
+      "calls": 18
+    },
+    {
+      "seed": 204002814,
+      "control": 14,
+      "switch": 14,
+      "calls": 14
+    },
+    {
+      "seed": 204002837,
+      "control": 9,
+      "switch": 9,
+      "calls": 13
+    },
+    {
+      "seed": 204002916,
+      "control": 4,
+      "switch": 4,
+      "calls": 18
+    },
+    {
+      "seed": 204002925,
+      "control": 9,
+      "switch": 9,
+      "calls": 18
+    },
+    {
+      "seed": 204002987,
+      "control": 6,
+      "switch": 6,
+      "calls": 11
+    },
+    {
+      "seed": 204003030,
+      "control": 7,
+      "switch": 7,
+      "calls": 11
+    },
+    {
+      "seed": 204003080,
+      "control": 7,
+      "switch": 7,
+      "calls": 18
+    },
+    {
+      "seed": 204003081,
+      "control": 12,
+      "switch": 12,
+      "calls": 12
+    },
+    {
+      "seed": 204003305,
+      "control": 3,
+      "switch": 3,
+      "calls": 18
+    },
+    {
+      "seed": 204003418,
+      "control": 2,
+      "switch": 2,
+      "calls": 16
+    },
+    {
+      "seed": 204003425,
+      "control": 4,
+      "switch": 4,
+      "calls": 18
+    },
+    {
+      "seed": 204003446,
+      "control": 9,
+      "switch": 9,
+      "calls": 18
+    },
+    {
+      "seed": 204003495,
+      "control": 4,
+      "switch": 4,
+      "calls": 18
+    },
+    {
+      "seed": 204003518,
+      "control": 7,
+      "switch": 7,
+      "calls": 9
+    },
+    {
+      "seed": 204003547,
+      "control": 7,
+      "switch": 7,
+      "calls": 15
+    },
+    {
+      "seed": 204003587,
+      "control": 9,
+      "switch": 9,
+      "calls": 15
+    },
+    {
+      "seed": 204003774,
+      "control": 5,
+      "switch": 5,
+      "calls": 18
+    },
+    {
+      "seed": 204003785,
+      "control": 2,
+      "switch": 2,
+      "calls": 18
+    },
+    {
+      "seed": 204004022,
+      "control": 7,
+      "switch": 7,
+      "calls": 18
+    },
+    {
+      "seed": 204004057,
+      "control": 7,
+      "switch": 7,
+      "calls": 12
+    },
+    {
+      "seed": 204004117,
+      "control": 7,
+      "switch": 7,
+      "calls": 16
+    },
+    {
+      "seed": 204004170,
+      "control": 9,
+      "switch": 10,
+      "calls": 16
+    },
+    {
+      "seed": 204004190,
+      "control": 6,
+      "switch": 6,
+      "calls": 14
+    },
+    {
+      "seed": 204004202,
+      "control": 7,
+      "switch": 7,
+      "calls": 18
+    },
+    {
+      "seed": 204004204,
+      "control": 9,
+      "switch": 9,
+      "calls": 18
+    },
+    {
+      "seed": 204004238,
+      "control": 7,
+      "switch": 7,
+      "calls": 12
+    },
+    {
+      "seed": 204004285,
+      "control": 7,
+      "switch": 7,
+      "calls": 11
+    },
+    {
+      "seed": 204004318,
+      "control": 9,
+      "switch": 9,
+      "calls": 18
+    },
+    {
+      "seed": 204004326,
+      "control": 9,
+      "switch": 9,
+      "calls": 11
+    },
+    {
+      "seed": 204004353,
+      "control": 3,
+      "switch": 3,
+      "calls": 18
+    },
+    {
+      "seed": 204004355,
+      "control": 10,
+      "switch": 10,
+      "calls": 17
+    },
+    {
+      "seed": 204004365,
+      "control": 5,
+      "switch": 5,
+      "calls": 16
+    },
+    {
+      "seed": 204004467,
+      "control": 9,
+      "switch": 4,
+      "calls": 18
+    },
+    {
+      "seed": 204004473,
+      "control": 14,
+      "switch": 14,
+      "calls": 12
+    },
+    {
+      "seed": 204004532,
+      "control": 9,
+      "switch": 10,
+      "calls": 14
+    },
+    {
+      "seed": 204004534,
+      "control": 4,
+      "switch": 4,
+      "calls": 18
+    },
+    {
+      "seed": 204004624,
+      "control": 10,
+      "switch": 10,
+      "calls": 18
+    },
+    {
+      "seed": 204004637,
+      "control": 9,
+      "switch": 9,
+      "calls": 18
+    },
+    {
+      "seed": 204004658,
+      "control": 12,
+      "switch": 10,
+      "calls": 16
+    },
+    {
+      "seed": 204004698,
+      "control": 7,
+      "switch": 7,
+      "calls": 16
+    },
+    {
+      "seed": 204004732,
+      "control": 5,
+      "switch": 5,
+      "calls": 14
+    },
+    {
+      "seed": 204004762,
+      "control": 7,
+      "switch": 7,
+      "calls": 11
+    }
+  ],
+  "summary": {
+    "switched": 94,
+    "solvedValues": 1467,
+    "affectedSigns": [
+      10,
+      82,
+      2
+    ],
+    "allSigns": [
+      10,
+      4788,
+      2
+    ],
+    "conditionalOnSwitch": {
+      "mean": 0.14893617021276595,
+      "min": -5,
+      "max": 5,
+      "approx95": [
+        -0.05203955974241262,
+        0.3499119001679445
+      ]
+    },
+    "perGame": {
+      "mean": 0.002916666666666667,
+      "min": -5,
+      "max": 5,
+      "approx95": [
+        -0.0010418242786021975,
+        0.0068751576119355316
+      ]
+    }
+  }
+}

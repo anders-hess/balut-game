@@ -3231,3 +3231,33 @@ games, against the same exact last-seven reference and without
 opening or midgame scoring changes. Reuse shared play for
 nonswitches, and report the full game interval; a wide interval
 is expected for a change this rare.
+
+### Realized whole-game test of the narrow Straight-to-Balut switch
+
+`bash research/oracle-v58/run_twelve_turn_straight_whole_games.sh`
+scans 4,800 new V1 game seeds with the unchanged rule. Both arms
+play V1 before the final seven turns, except the isolated
+score-zero move at 12 turns left; they then share the same exact
+endgame solver, but receive their own scorecards. Simulate both
+branches with identical physical dice on every switch. For a
+nonswitch the policies are identical, so the paired gap is
+exactly zero; no need to run the same endgame twice.
+
+- Switch incidence: 94/4,800 (1.96%), all 1,467 distinct deep
+  endgame solves successful.
+- Realized result: **+0.00292 Big Points per game**, 10 wins,
+  4,788 ties and 2 losses; paired approximate 95% from −0.00104
+  to +0.00688.
+- In the 94 switched games: +0.14894 Big Points on average
+  (approx. −0.05204 to +0.34991).
+
+This agrees directionally with the prior +0.00193 estimated
+game-wide effect but does not establish a nonzero realized
+gain. The narrow rule stays research-only. App unchanged.
+
+Next consolidate the exact-seven tail, frozen midgame scoring
+gate and selective scratch rule in one offline policy benchmark.
+Use independent matched games and expose ablations (same middle
+and tail with and without the scratch change); do not conflate an
+endgame gain with improvements earlier in the game. Keep opening
+changes out of this comparison and do not touch the live app.
