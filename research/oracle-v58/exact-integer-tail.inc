@@ -79,6 +79,9 @@ Wide scored(State const& s,int cat,int points){
 
 Values stops(State const& s){
  Values out;
+#ifdef ORACLE_NEUTRAL_SLOTS
+ if(s.neutral)out.fill(scored(s,-1,0));
+#endif
  for(int c=0;c<7;c++)if(s.k[c]){
   array<Wide,51> v;
   array<bool,51> seen{};

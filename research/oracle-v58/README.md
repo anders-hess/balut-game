@@ -2980,3 +2980,38 @@ Next investigate compressing interchangeable zero-reward scoring
 slots after the global bonus has locked. Check all action
 numerators against the uncompressed build, and report coverage
 on the same capped roots before testing any policy. App unchanged.
+
+### Neutral-slot quotient: exact, but not useful at the 12-turn frontier
+
+The opt-in `ORACLE_NEUTRAL_SLOTS` build groups open scoring slots
+whose rewards no longer depend on their dice outcomes. It requires
+both an irreversibly locked Small Points bonus and a category with
+no further Big Point reward. For every roll, each such slot admits
+the same transition: consume one open slot for zero incremental
+reward. Grouping by their combined count preserves the Bellman
+maximum by induction on remaining slots. Balut stays distinct,
+and the root retains real category IDs for scoring and plan export.
+No default behavior changes.
+
+`bash research/oracle-v58/run_neutral_slot_frontier.sh`:
+
+- On a prescribed seven-turn board with five neutral categories
+  and live Choice/Balut rewards, memo size fell from 126 to 22 in
+  each of the three reroll stages. All 31 root action numerators match.
+- On the 18 actual V1 12-turn positions, both builds solved the
+  same 2/18 at the 500,000-state limit. All 12 solved action
+  numerators match; the combined memo sizes were 974,262 without
+  the quotient and 974,256 with it. Concurrent runtimes were
+  53.5s and 56.6s, respectively. No frontier coverage or measured
+  runtime improvement.
+- In the `--late` incidence audit, none of 256 fresh V1 traces
+  had two neutral categories at the first roll with 7, 9 or 12
+  turns remaining. This only tests the observed root boards,
+  not every descendant reachable by an optimal policy.
+
+Do not turn this on by default. Next test depth-adaptive exact
+arithmetic: most recursive nodes need far fewer than the
+12-turn build's eight 64-bit limbs. Retain the same overflow
+checks and compare frozen action numerators and timings first;
+if speed improves, retry capped roots at a higher state budget.
+Live app unchanged.

@@ -12,22 +12,42 @@ int pi(int c){return c<3?c:(c==5?3:-1);}
 int bonus(int total){return total<300?-2:total<350?-1:total<400?0:total<450?1:2+(total-450)/50;}
 // phase: exact small total <450, 450 + remainder mod 50 thereafter.
 int phase(int total){return total<450?total:450+(total-450)%50;}
+#if defined(ORACLE_NEUTRAL_SLOTS) && (!defined(ORACLE_EXACT_INTEGER) || !defined(ORACLE_COMPACT_REWARD_STATE))
+#error "neutral slots require the compact integer solver"
+#endif
 struct State {
  array<uint8_t,7> k{};
  array<uint8_t,4> p{};
  uint16_t total=0; // quotient of accumulated total Small Points under potential shaping
  uint8_t alive=0;  // straight still all positive / full house still all positive
- bool operator==(const State& a) const{return k==a.k&&p==a.p&&total==a.total&&alive==a.alive;}
+#ifdef ORACLE_NEUTRAL_SLOTS
+ uint8_t neutral=0; // interchangeable zero-increment open slots
+#endif
+ bool operator==(const State& a) const{
+  return k==a.k&&p==a.p&&total==a.total&&alive==a.alive
+#ifdef ORACLE_NEUTRAL_SLOTS
+    &&neutral==a.neutral
+#endif
+  ;
+ }
 };
 struct Hash {size_t operator()(State const& a)const{
  uint64_t x=1469598103934665603ULL;auto mix=[&](uint32_t y){x=(x^(y+1u))*1099511628211ULL;};
- for(auto v:a.k)mix(v);for(auto v:a.p)mix(v);mix(a.total);mix(a.alive);return x;
+ for(auto v:a.k)mix(v);for(auto v:a.p)mix(v);mix(a.total);mix(a.alive);
+#ifdef ORACLE_NEUTRAL_SLOTS
+ mix(a.neutral);
+#endif
+ return x;
 }};
 struct Input{
  array<int,7> k{};array<int,4> p{};
  int st=0,fh=0,ba=0,total=0;
 };
-void canonicalize(State& s){
+void canonicalize(State& s
+#ifdef ORACLE_NEUTRAL_SLOTS
+ ,bool collapse=true
+#endif
+ ){
  // If the next Small Points bonus is not reachable even with all remaining
  // categories scoring their physical maxima, its current phase is immaterial
  // to all future *incremental* rewards.
@@ -52,10 +72,29 @@ void canonicalize(State& s){
  if(!s.k[3])s.alive&=~1;
  if(!s.k[4])s.alive&=~2;
 #endif
+#ifdef ORACLE_NEUTRAL_SLOTS
+ // After the global bonus is permanently locked, these slots all
+ // admit the same transition for every dice outcome: use one slot,
+ // obtain zero increment, leave all other reward state unchanged.
+ // Balut never qualifies while a slot is open.
+ if(collapse&&s.total==BONUS_LOCKED){
+  for(int c=0;c<6;c++)if(s.k[c]){
+   int j=pi(c);
+   bool inert=j>=0?s.p[j]==DEAD:(s.alive&(c==3?1:2))==0;
+   if(inert){s.neutral+=s.k[c];s.k[c]=0;}
+  }
+ }
+#endif
 }
 State shape(Input const& x){
  State s;for(int c=0;c<7;c++)s.k[c]=x.k[c];for(int j=0;j<4;j++)s.p[j]=min(T[j],x.p[j]);
- s.alive=(x.st==4-x.k[3]?1:0)|(x.fh==4-x.k[4]?2:0);s.total=phase(x.total);canonicalize(s);return s;
+ s.alive=(x.st==4-x.k[3]?1:0)|(x.fh==4-x.k[4]?2:0);s.total=phase(x.total);
+ // Keep real root category IDs for scoring/plan exports; collapse descendants.
+ canonicalize(s
+#ifdef ORACLE_NEUTRAL_SLOTS
+ ,false
+#endif
+ );return s;
 }
 int secured(Input const& x){
  int v=bonus(x.total)+2*x.ba;
@@ -64,9 +103,21 @@ int secured(Input const& x){
  if(x.k[4]==0&&x.fh==4)v+=3;
  return v;
 }
-int remaining(State const& a){int s=0;for(auto v:a.k)s+=v;return s;}
+int remaining(State const& a){
+ int s=0;for(auto v:a.k)s+=v;
+#ifdef ORACLE_NEUTRAL_SLOTS
+ s+=a.neutral;
+#endif
+ return s;
+}
 // One-step exact potential difference and normalized successor.
 pair<State,int> advance(State s,int c,int score){
+#ifdef ORACLE_NEUTRAL_SLOTS
+ if(c==-1){
+  if(!s.neutral||s.total!=BONUS_LOCKED||score!=0)throw logic_error("invalid neutral slot");
+  --s.neutral;return {s,0};
+ }
+#endif
  if(s.k[c]==0)throw runtime_error("closed category");
  int reward=s.total==BONUS_LOCKED?0:bonus(s.total+score)-bonus(s.total);
  int j=pi(c);if(j>=0&&s.p[j]!=DEAD){int old=s.p[j];s.p[j]=min(T[j],old+score);if(old<T[j]&&s.p[j]==T[j])reward+=2;}
