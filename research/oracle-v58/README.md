@@ -2648,3 +2648,30 @@ turns, opening rerolls and alternative score decisions were not
 tested by this gate. Next evaluate new first-turn hold candidates
 separately instead of tuning this rule on the holdout. Live app
 unchanged.
+
+### First-turn hold audit over all opening rolls
+
+`bash research/oracle-v58/run_opening_hold_screen.sh` enumerates
+all 252 opening histograms and weights them by the 7,776 ordered
+dice rolls. V1 chose the same action ID for every permutation in
+each histogram, and its actual recommendation matched the fast
+guide at all 252 sorted roots. Enumerate every legal hold, then
+nominate at most one alternative per histogram using the two-turn
+feasible schedule. Nomination uses an exact integer comparison
+against 0.05 BP. At 28 turns the denominator overflows Float64,
+so display values use scaled integer division only.
+
+The screen nominated 52 histograms (1,120 ordered rolls, 14.4%).
+A paired 96-path V1-continuation check accepted only one:
+1–1–1–4–6, where V1 keeps the 4 and the candidate keeps three 1s.
+Its fresh 256-path estimate was +0.156 BP on that roll; weighted
+across openings, +0.00040 BP (approximate dice-sampling 95%
+−0.00044 to +0.00124). The roll occurs 20/7,776 times. This does
+not establish an early gain or certify an optimal opening.
+On the original 1–3–4–4–5 fixture, the best alternative hold
+scored below V1 in the feasible schedule and did not pass.
+
+Do not adopt the opening rule. Next integrate first-turn outcomes,
+including the scoring action, and test the single accepted
+candidate independently under a shared exact tail before deciding
+whether the rare hold merits any further work. Keep live app unchanged.
