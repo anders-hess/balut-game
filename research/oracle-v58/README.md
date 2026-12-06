@@ -2598,3 +2598,29 @@ show an independent game-level gain. The 1,200-game result remains
 inconclusive. Keep the early rule out and next evaluate the unchanged
 rule on a larger untouched cohort, separating game-level results
 from this fixed-position diagnostic. No change to the live app.
+
+### Larger untouched early-scoring cohort
+
+`ORACLE_EARLY_LARGE=1 bash research/oracle-v58/run_early_confirm_exact_games.sh`
+changes only the population, seed streams, and block size. The
+nomination, confirmation, same downstream policies and budget are
+unchanged. Game seeds 950000–952399 and both confirmation streams
+are disjoint from the previous cohorts and the fixed-root audit.
+
+In 2,400 games, the rule nominated 133 moves, accepted 52, and
+made a mean difference of +0.0075 final Big Points (13 improved,
+2,379 tied, 8 worsened; approximate paired 95% interval −0.0048 to
++0.0198). All 881 budgeted deep-tail calls solved exactly.
+Across all 3,600 games, +0.0075 BP (23 / 3,564 / 13; approximate
+95% interval −0.0025 to +0.0175). Replicates the small positive
+point estimate across the pooled smaller and larger samples, not
+a demonstrated game-level gain. Keep the early rule research-only.
+
+`node research/oracle-v58/early-confirm-exact-summary.mjs --large`
+checks that only cohort parameters changed, checks seed separation,
+and rebuilds the pooled accounting. Next replace the single
+realized tail with independent paired prefixes and exact tail
+values for **all** 52 switches in the large cohort (and keep zeros
+for all nonswitches). This will estimate the population effect with
+less ending-dice variance, separately from the realized-game test.
+No live app changes.

@@ -7,7 +7,10 @@ g++ -O3 -std=c++20 -DORACLE_EXACT_INTEGER -DORACLE_COMPACT_REWARD_STATE \
   -DORACLE_HOLD_LATTICE ../oracle-v47/exact_reachable.cpp -o "$tmp/lattice"
 pids=()
 paths=()
-for offset in 0 75 150 225 300 375 450 525; do
+block=75
+if [[ "${ORACLE_EARLY_LARGE:-0}" == 1 ]]; then block=300; fi
+for ((i=0;i<8;i++)); do
+  offset=$((i * block))
   p="$tmp/$offset.json"
   paths+=("$p")
   node early-confirm-exact-games.mjs "$tmp/lattice" "$offset" > "$p" &

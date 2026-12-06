@@ -10,9 +10,14 @@ import { classifyOptions } from './threshold-score-audit.mjs';
 import { collect, screen } from './whole-board-score-gate.mjs';
 
 const replicate = process.env.ORACLE_EARLY_REPLICATION === '1';
-const design = { seed: replicate ? 920000 : 910000, games: 600, block: 75,
-  earlyPaths: replicate ? 83000000 : 71000000, middlePaths: replicate ? 87000000 : 75000000,
+const large = process.env.ORACLE_EARLY_LARGE === '1';
+assert(!(replicate && large));
+const design = { seed: large ? 950000 : replicate ? 920000 : 910000,
+  games: large ? 2400 : 600, block: large ? 300 : 75,
+  earlyPaths: large ? 101000000 : replicate ? 83000000 : 71000000,
+  middlePaths: large ? 107000000 : replicate ? 87000000 : 75000000,
   stride: 2048, n: 256, early: [18, 22], middle: [12, 16], tail: 7, cap: 100000, timeoutMs: 12000 };
+assert(design.earlyPaths + design.games * design.stride <= design.middlePaths);
 const inRange = (x, [lo, hi]) => x >= lo && x <= hi;
 const signs = xs => [1, 0, -1].map(s => xs.filter(x => Math.sign(x) === s).length);
 

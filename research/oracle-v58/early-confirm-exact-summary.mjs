@@ -37,11 +37,28 @@ function deltas(report) {
   return values;
 }
 const oldValues = deltas(original), newValues = deltas(replicate);
-console.log(JSON.stringify({ original: original.summary, replicate: replicate.summary, combined: {
-  games: oldValues.length + newValues.length,
-  changes: original.summary.changes + replicate.summary.changes,
-  nominations: original.summary.nominations + replicate.summary.nominations,
-  full: summary([...oldValues, ...newValues]),
+const cohorts = [original, replicate];
+const report = { original: original.summary, replicate: replicate.summary };
+let values = [...oldValues, ...newValues];
+if (process.argv.includes('--large')) {
+  const large = load('./early-confirm-exact-games-large.json');
+  const c = split(large);
+  const rule = ({ games, block, ...parameters }) => parameters;
+  assert.deepEqual(rule(c.shared), rule(a.shared));
+  assert(b.seed + b.shared.games <= c.seed);
+  assert(b.middlePaths + b.shared.games * stride <= c.earlyPaths);
+  assert(c.earlyPaths + c.shared.games * stride <= c.middlePaths);
+  assert(97000000 + 27 * 16 * stride <= c.earlyPaths); // fixed-root follow-up sampling
+  report.large = large.summary;
+  cohorts.push(large);
+  values = values.concat(deltas(large));
+}
+const sum = f => cohorts.reduce((s, r) => s + f(r.summary), 0);
+console.log(JSON.stringify({ ...report, combined: {
+  games: values.length,
+  changes: sum(x => x.changes),
+  nominations: sum(x => x.nominations),
+  full: summary(values),
   accounting: Object.fromEntries(Object.keys(original.summary.accounting).map(key =>
-    [key, original.summary.accounting[key] + replicate.summary.accounting[key]])),
+    [key, sum(x => x.accounting[key])])),
 } }, null, 2));
