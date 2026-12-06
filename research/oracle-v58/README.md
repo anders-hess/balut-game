@@ -2946,3 +2946,37 @@ integer build on fresh V1 positions with realistic scorecards
 and separate last-reroll and scoring roots. Include 11-turn
 parity controls and report budget-limited cases separately from
 solved roots. No app changes.
+
+### Exact 12-turn frontier with guarded integer arithmetic
+
+`bash research/oracle-v58/run_twelve_turn_frontier.sh` builds an
+opt-in 12-turn variant with 8 limbs (512 bits, against the
+conservative bound `13 * 3 * 12 + 6 = 474`). It does not change
+the playable defaults. On three 11-turn controls it preserves all
+84 exact action numerators, the denominator and state count.
+
+On real V1 scorecards sampled without looking at outcomes, a
+500,000-state / 60-second budget solved 2/6 score-only positions,
+0/6 with one reroll left and 0/6 with two. The other 16 hit the
+state limit, not the clock. V1 was optimal at both solved roots.
+
+`run_twelve_turn_frontier.sh --retry` raised the limit to
+1,000,000 states / 120 seconds on six diagnostic roots: both
+reroll stages for the two solved scorecards, and the scoring and
+first-roll roots of the first capped card. Four more solved
+exactly; the other two still hit the state cap. On **1-3-3-3-5**
+with two rerolls available, holding the three 3s rather than
+V1's single 5 gains **0.09507 expected Big Points** under optimal
+continuation. The solve used 531,828 states and about 32 seconds
+in the concurrent lattice benchmark. The `--reference` build
+using direct hold enumeration independently matched all 21
+action numerators on that position.
+
+This is the first exact strict improvement at 12 turns in this
+branch. Six of 18 sampled positions are now solved, with the
+larger budget only attempted on the selected six; no claim about
+the remaining positions, all 12-turn states, or app latency.
+Next investigate compressing interchangeable zero-reward scoring
+slots after the global bonus has locked. Check all action
+numerators against the uncompressed build, and report coverage
+on the same capped roots before testing any policy. App unchanged.

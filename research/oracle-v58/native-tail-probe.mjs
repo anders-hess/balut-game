@@ -12,7 +12,7 @@ const epsilon = 1e-10; // only a comparison tolerance, not a proved rounding-err
 const qNumber = (n, denominator) => Number(n) / Number(denominator);
 
 export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 7, withPlan = false, withStopValues = false, beforeRoll = false } = {}) {
-  assert([7, 10, 11].includes(maxTurns));
+  assert([7, 10, 11, 12].includes(maxTurns));
   assert(typeof withPlan === 'boolean' && typeof withStopValues === 'boolean');
   if (withStopValues) assert.equal(position.rollsRemaining, 1, 'score-value export requires a single reroll');
   if (withPlan) assert.equal(position.rollsRemaining, 2, 'whole-turn plan requires first roll');
