@@ -180,6 +180,10 @@ export function openingFactorMass(values) {
 }
 
 export function openingRerollMass(values) {
+  return openingRerollDesign(values).mass;
+}
+
+export function openingRerollDesign(values) {
   assert(values.length === ids.length && values.every(Number.isSafeInteger));
   const v1 = v1Policy(), { guide } = cachedV1Guide();
   const v1Holds = [null, ...[1, 2].map(n => roll.map((currentDice, i) => {
@@ -190,13 +194,15 @@ export function openingRerollMass(values) {
     if (v1[n][i].children) assert.equal(best.id, v1[n][i].id);
     return best;
   }))];
-  return Object.fromEntries(Object.entries({ baseline: false, hold: 'hold', timing: 'timing', reroll: 'roll' })
-    .map(([name, choice]) => {
-      const result = applyPlan(values, v1, choice, v1Holds);
-      const weights = mass(result.plan);
-      assert.equal(weights.reduce((s, w, i) => s + w * values[i], 0), result.weightedNumerator);
-      return [name, weights];
-    }));
+  const massByArm = {}, plans = {};
+  for (const [name, choice] of Object.entries({ baseline: false, hold: 'hold', timing: 'timing', reroll: 'roll' })) {
+    const result = applyPlan(values, v1, choice, v1Holds);
+    const weights = mass(result.plan);
+    assert.equal(weights.reduce((s, w, i) => s + w * values[i], 0), result.weightedNumerator);
+    massByArm[name] = weights;
+    plans[name] = result.plan.map(layer => layer.map(a => a.id));
+  }
+  return { mass: massByArm, plans };
 }
 
 export function openingSuccessor(id) {

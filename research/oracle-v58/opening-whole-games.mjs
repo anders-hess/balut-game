@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { CATEGORIES } from '../../src/logic/gameConstants.js';
 import { calculateScore } from '../../src/logic/scoring.js';
 import { DIST } from '../../src/logic/oracle/probabilities.js';
@@ -24,7 +25,7 @@ const policies = { control: plan.baselinePlan, old: plan.candidatePlan, direct: 
 assert.deepEqual(frozen.plan.baseline, plan.baseline);
 const empty = Object.fromEntries(CATEGORIES.map(c => [c, Array(4).fill(null)]));
 
-function findAction(policy, position) {
+export function findAction(policy, position) {
   const { currentDice, rollsRemaining } = position;
   const j = index.get(currentDice.slice().sort((a, b) => a - b).join(''));
   assert(j !== undefined);
@@ -41,7 +42,7 @@ function findAction(policy, position) {
   assert(held.length < 5);
   return { type: 'REROLL', held };
 }
-function opening(policy, stream) {
+export function opening(policy, stream) {
   let dice = stream[0][0];
   const actions = [];
   for (let step = 0; step < 3; step++) {
@@ -129,18 +130,20 @@ function check(rows) {
     directVsOld: compare('direct', 'old'), accounting,
     middleChanges: Object.fromEntries(names.map(name => [name, rows.filter(r => r[name].picked).length])) };
 }
-const [mode, ...rest] = process.argv.slice(2);
-if (mode === '--merge') {
-  const rows = rest.flatMap(load);
-  console.log('{"design":' + JSON.stringify(design) + ',"rows":[\n' +
-    rows.map(row => JSON.stringify(row)).join(',\n') +
-    '\n],"summary":' + JSON.stringify(check(rows), null, 2) + '}');
-} else if (mode === '--frozen') {
-  const r = file('opening-whole-games-results');
-  assert.deepEqual(r.design, design); assert.deepEqual(r.summary, check(r.rows));
-  console.log('PASS: matched streams, identical-successor reuse and complete whole games');
-} else {
-  const solver = makeDeepSolver(mode, design.cap, design.timeoutMs);
-  console.log(JSON.stringify(Array.from({ length: design.block }, (_, j) =>
-    game(design.seed + Number(rest[0]) + j, solver))));
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const [mode, ...rest] = process.argv.slice(2);
+  if (mode === '--merge') {
+    const rows = rest.flatMap(load);
+    console.log('{"design":' + JSON.stringify(design) + ',"rows":[\n' +
+      rows.map(row => JSON.stringify(row)).join(',\n') +
+      '\n],"summary":' + JSON.stringify(check(rows), null, 2) + '}');
+  } else if (mode === '--frozen') {
+    const r = file('opening-whole-games-results');
+    assert.deepEqual(r.design, design); assert.deepEqual(r.summary, check(r.rows));
+    console.log('PASS: matched streams, identical-successor reuse and complete whole games');
+  } else {
+    const solver = makeDeepSolver(mode, design.cap, design.timeoutMs);
+    console.log(JSON.stringify(Array.from({ length: design.block }, (_, j) =>
+      game(design.seed + Number(rest[0]) + j, solver))));
+  }
 }

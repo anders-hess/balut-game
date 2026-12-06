@@ -2917,3 +2917,32 @@ whole games with identical V1 middle play and exact final seven.
 Sample realized opening dice rather than averaging them away,
 and report each paired difference without tuning the policy.
 Keep the app unchanged.
+
+### Realized whole-game test of the frozen opening hold policy
+
+Run `bash research/oracle-v58/run_opening_hold_whole_games.sh`.
+Freeze the same hold-only plan and verify the exact successor
+masses against the prior run before sampling. In all 512 fresh
+pairs, both arms see the same physical dice stream and use V1
+for turns 2–21 and exact play for turns 22–28. Reuse an end result
+only when the first-turn score action leaves the same scorecard.
+The control's opening matches the actual V1 trace on every seed.
+
+- Hold policy vs V1 opening: **+0.0332 realized Big Points**
+  (67 wins / 389 ties / 56 losses; paired approximate 95%:
+  −0.1169 to +0.1833).
+- First-turn paths differed in 251 games; the scored successor
+  differed in 200. All 6,046 distinct deep solves succeeded
+  with no budget fallback.
+
+The measured mean is in line with the prior +0.0263 estimate,
+but the whole-game interval includes zero. The estimate integrated
+opening and endgame dice instead of sampling realized scores,
+so it has lower variance and is not another whole-game cohort.
+Keep the hold policy in research and do not tune it on these games.
+
+Next return to expanding exact coverage: test a guarded 12-turn
+integer build on fresh V1 positions with realistic scorecards
+and separate last-reroll and scoring roots. Include 11-turn
+parity controls and report budget-limited cases separately from
+solved roots. No app changes.
