@@ -2729,3 +2729,28 @@ common post-opening V1 policy with all first-turn dice integrated,
 not observed matched whole games or a proof of opening optimality.
 Next replay the 47 changed successor channels under independently
 sampled continuations and a common exact final seven. No live app changes.
+
+### Transfer the frozen whole-turn opening to an exact final seven
+
+`bash research/oracle-v58/run_opening_whole_turn_exact_tail.sh`
+holds the entire first-turn candidate and V1 distributions fixed.
+On 128 untouched common continuation streams evaluate all 47
+successor channels with different probability. Use the same
+V1 decisions after the first turn and before the last seven.
+Compare a sampled V1 finish to the exact optimal final-seven
+value calculated before the first tail roll. Both estimates
+integrate all first-turn dice. All 6,016 required successor tail
+values were solved within budget.
+
+| Continuation | Estimated gain per opening | Approximate paired 95% |
+| --- | ---: | ---: |
+| V1 through finish | +0.0748 | −0.0117 to +0.1612 |
+| Same V1 prefix, exact final seven | +0.0202 | −0.0419 to +0.0824 |
+| Exact finish effect on relative gain | −0.0545 | −0.1128 to +0.0038 |
+
+The apparent advantage shrinks with exact endgame play and is
+not confirmed in that setting. Do not adopt this plan. Next fit
+the 75 first-turn successor values directly against exact-tail
+continuation on fresh training streams; evaluate the resulting
+frozen plan on separate untouched streams before comparing
+with this V1-trained version. The live app is unchanged.

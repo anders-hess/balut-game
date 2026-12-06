@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { CATEGORIES } from '../../src/logic/gameConstants.js';
 import { DIST, uniqueSubsets } from '../../src/logic/oracle/probabilities.js';
 import { calculateScore } from '../../src/logic/scoring.js';
@@ -143,20 +144,29 @@ function evaluate(report, rows) {
   assert(rows.every(r => Number.isSafeInteger(r.numerator)));
   return summarize(rows.map(r => r.numerator / SCALE));
 }
-const [mode, ...rest] = process.argv.slice(2);
-if (mode === '--train') console.log(JSON.stringify(samples(design.trainSeed + Number(rest[0]), design.trainN / design.blocks)));
-else if (mode === '--freeze') console.log(JSON.stringify(freeze(rest.flatMap(load))));
-else if (mode === '--test') {
-  const { signed } = load(rest[0]);
-  console.log(JSON.stringify(samples(design.testSeed + Number(rest[1]), design.testN / design.blocks, signed)));
-} else if (mode === '--merge') {
-  const report = load(rest[0]), rows = rest.slice(1).flatMap(load);
-  console.log(JSON.stringify({ plan: report, heldOut: evaluate(report, rows), rows }, null, 2));
-} else if (mode === '--frozen') {
-  const r = load(new URL('./opening-whole-turn-results.json', import.meta.url));
-  assert.deepEqual(r.heldOut, evaluate(r.plan, r.rows));
-  const v1 = v1Policy(), x = applyPlan(r.plan.sum, v1, false), y = applyPlan(r.plan.sum, v1, true);
-  assert.deepEqual(mass(x.plan), r.plan.baseline); assert.deepEqual(mass(y.plan), r.plan.candidate);
-  assert.deepEqual(y.plan.map(arr => arr.map(a => a.id)), r.plan.candidatePlan);
-  console.log('PASS: independent holdout accounting and exact turn policy from frozen continuation values');
+export function openingSuccessor(id) {
+  const x = channels.get(id);
+  assert(x, 'unreachable first-turn successor');
+  return x.scorecard;
+}
+export { SCALE as openingMass };
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const [mode, ...rest] = process.argv.slice(2);
+  if (mode === '--train') console.log(JSON.stringify(samples(design.trainSeed + Number(rest[0]), design.trainN / design.blocks)));
+  else if (mode === '--freeze') console.log(JSON.stringify(freeze(rest.flatMap(load))));
+  else if (mode === '--test') {
+    const { signed } = load(rest[0]);
+    console.log(JSON.stringify(samples(design.testSeed + Number(rest[1]), design.testN / design.blocks, signed)));
+  } else if (mode === '--merge') {
+    const report = load(rest[0]), rows = rest.slice(1).flatMap(load);
+    console.log(JSON.stringify({ plan: report, heldOut: evaluate(report, rows), rows }, null, 2));
+  } else if (mode === '--frozen') {
+    const r = load(new URL('./opening-whole-turn-results.json', import.meta.url));
+    assert.deepEqual(r.heldOut, evaluate(r.plan, r.rows));
+    const v1 = v1Policy(), x = applyPlan(r.plan.sum, v1, false), y = applyPlan(r.plan.sum, v1, true);
+    assert.deepEqual(mass(x.plan), r.plan.baseline); assert.deepEqual(mass(y.plan), r.plan.candidate);
+    assert.deepEqual(y.plan.map(arr => arr.map(a => a.id)), r.plan.candidatePlan);
+    console.log('PASS: independent holdout accounting and exact turn policy from frozen continuation values');
+  }
 }
