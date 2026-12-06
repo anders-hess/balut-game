@@ -3128,3 +3128,39 @@ Next audit both scratch choices separately on a fresh targeted
 scratch if scratching. Report any exact gap against the best in
 each family; don't tune a heuristic on the 24-position holdout.
 App unchanged.
+
+### Separate scratch-category and scratch-versus-score errors at 12 turns
+
+`bash research/oracle-v58/run_twelve_turn_scratch_audit.sh` examined
+256 fresh V1 game prefixes. At the final roll with 12 turns
+left, V1 scratched in 64; 63 had at least two legal scratches
+and one positive score. The first 24 eligible positions were
+frozen in seed order. All 24 solved exactly within the
+1.5M-state / 120-second research budget.
+
+For each board, the regret of V1's scratch equals the loss
+inside the scratch family plus any advantage of the best
+positive score over the best scratch, with both computed from
+exact action numerators.
+
+- **Which category to scratch:** six positions offered a better
+  scratch, ranging +0.0040 to +0.2668 expected final Big Points.
+  All six V1 moves scratched Straight; the best scratch was
+  Balut in five and Sixes in one.
+- **Whether to scratch:** positive scoring beat even the best
+  scratch in two other positions (+0.0077 and +0.0587).
+- The old two-turn feasible schedule was not a safe selector
+  here. Its top scratch improved none and worsened one; a
+  strict positive-over-scratch lower-bound comparison gave
+  one better and one worse change. Lower bounds do not certify
+  the ordering of two moves.
+
+The `--reference` run matched all 36 action numerators on
+the eight improved positions with the fixed-width build.
+
+The exact gains are per position under optimal continuation.
+The targeted sample is not a denominator for whole-game
+improvement or a reason to always prefer scratching Balut.
+Next freeze and test the narrow Straight-to-Balut hypothesis on
+fresh V1 Straight scratches, reporting total incidence, ties
+and exact losses as well as gains. No app changes.
