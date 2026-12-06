@@ -2675,3 +2675,29 @@ Do not adopt the opening rule. Next integrate first-turn outcomes,
 including the scoring action, and test the single accepted
 candidate independently under a shared exact tail before deciding
 whether the rare hold merits any further work. Keep live app unchanged.
+
+### Exact current-turn and last-seven integration for the rare hold
+
+`bash research/oracle-v58/run_opening_hold_integrated.sh`
+tests the only accepted opening nomination, 1–1–1–4–6.
+Fix the first hold and use V1 for subsequent decisions. Integrate
+both remaining rolls of turn one over all ordered outcomes, with
+integer total mass 7,776² per arm. The first transition for both
+holds matches an independent 7,776-innovation enumeration.
+Then sample 48 independent common continuations from each of
+the 41 possible scored successors. In the hybrid estimate,
+use V1 after the first turn and integrate the exact optimal final
+seven from the scorecard before the first tail roll.
+
+All 1,968 required successor-tail evaluations solved exactly.
+The exact-turn/V1-continuation mean difference was −0.068 BP.
+With both ends integrated, mean −0.059 BP (approximate paired
+95% −0.228 to +0.110); weighted across opening rolls −0.00015
+BP/game. Keeping three ones increases both the chance of scoring
+a Balut (0.013% to 7.87%) and V1's chance of scratching Balut
+(10.51% to 47.30%). The earlier positive estimate was not
+confirmed, so do not adopt the hold. This does not rule out
+the hold under a better continuation within the first turn.
+Next test evaluating the whole first turn together using
+learned final-score values, with fresh continuation dice
+to test the resulting decisions. No live app changes.
