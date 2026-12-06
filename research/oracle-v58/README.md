@@ -2701,3 +2701,31 @@ the hold under a better continuation within the first turn.
 Next test evaluating the whole first turn together using
 learned final-score values, with fresh continuation dice
 to test the resulting decisions. No live app changes.
+
+### Plan the entire first turn from estimated successor values
+
+`bash research/oracle-v58/run_opening_whole_turn.sh` estimates
+the final Big Points value of each of the 75 reachable scored
+successors from 128 shared V1 continuation streams. Using those
+fixed estimates as terminal values, a backward integer recurrence
+maximizes across every legal score action and hold at each remaining
+roll. The turn is solved exactly for those estimates; the
+continuation estimates are not exact values of optimal play.
+
+All three V1 decisions were checked for invariance across the
+7,776 physical die orders on the empty card before using histogram
+compression. The probability mass of each first-turn policy is
+integrated exactly and agrees with the backward recurrence.
+The candidate differs from V1 for 94 of 252 first-roll histograms
+(4,060 of 7,776 physical rolls), 72 second-roll histograms and
+56 final-roll histograms (the latter two counts are unweighted
+and include potentially unreachable positions).
+
+Training gain +0.0780 final BP per opening. On 256 untouched
+shared continuation streams, evaluate the frozen difference of
+the two exact successor distributions: **+0.0560 BP** (approximate
+paired 95% +0.0042 to +0.1077). This is an estimate under a
+common post-opening V1 policy with all first-turn dice integrated,
+not observed matched whole games or a proof of opening optimality.
+Next replay the 47 changed successor channels under independently
+sampled continuations and a common exact final seven. No live app changes.
