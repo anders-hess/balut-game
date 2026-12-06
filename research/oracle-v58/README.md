@@ -2779,3 +2779,32 @@ these tests. Next run a larger untouched replication of the two
 frozen opening candidates, with the older candidate versus the
 V1 opening as primary, rather than tune on these prefixes.
 No live app changes.
+
+### Independent replication of the two frozen opening plans
+
+`bash research/oracle-v58/run_opening_exact_tail_fit_replication.sh`
+loads both existing plans without fitting or tuning. It samples
+320 untouched common continuation streams, integrates the entire
+first turn and exact last seven, and uses the same V1 policy in
+between. The primary comparison is the original V1-trained
+whole-turn candidate against V1's opening; comparisons with the
+exact-tail-trained candidate are secondary. All 15,040 required
+tail values solved exactly.
+
+| Comparison | Estimated BP per opening | Approximate paired 95% |
+| --- | ---: | ---: |
+| V1-trained plan vs V1 opening (primary) | +0.0519 | +0.0156 to +0.0881 |
+| Exact-tail-trained plan vs V1 opening | +0.0711 | +0.0291 to +0.1131 |
+| Exact-tail-trained vs V1-trained plan | +0.0192 | +0.0016 to +0.0368 |
+
+`node research/oracle-v58/opening-exact-tail-fit-summary.mjs`
+rechecks design/seed separation and pools the earlier holdouts
+for context. In those exploratory pooled estimates the
+V1-trained plan gains +0.0455 BP over 544 continuation streams;
+the exact-tail-trained plan gains +0.0652 over 416. The pooled
+difference between the plans is +0.0119 (approx. −0.0041 to
++0.0279), so do not select a winner from the latest secondary
+result. This is improvement evidence under the tested continuation,
+not global optimality or proof from realized games. Next evaluate
+the frozen opening plans in matched full games with the same
+midgame rule and exact endgame. Live app unchanged.

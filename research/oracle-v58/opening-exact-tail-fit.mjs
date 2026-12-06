@@ -9,10 +9,19 @@ import { suffixScore } from './rollout-screen.mjs';
 const load = name => JSON.parse(readFileSync(name));
 const { plan: earlier } = load(new URL('./opening-whole-turn-results.json', import.meta.url));
 const previousTransfer = load(new URL('./opening-whole-turn-exact-tail-results.json', import.meta.url));
-const design = { trainSeed: 148000000, trainN: 64, testSeed: 150000000, testN: 96,
+const replication = process.env.ORACLE_OPENING_REPLICATION === '1';
+const design = { trainSeed: 148000000, trainN: 64,
+  testSeed: replication ? 153000000 : 150000000, testN: replication ? 320 : 96,
   tail: 7, cap: 100000, timeoutMs: 12000, workers: 8 };
 assert(previousTransfer.design.seed + previousTransfer.design.n <= design.trainSeed);
 assert(design.trainSeed + design.trainN <= design.testSeed);
+const earlierFitURL = new URL('./opening-exact-tail-fit-results.json', import.meta.url);
+if (replication) {
+  const prior = load(earlierFitURL);
+  assert(prior.design.testSeed + prior.design.testN <= design.testSeed);
+  const omitTest = ({ testSeed, testN, ...rest }) => rest;
+  assert.deepEqual(omitTest(prior.design), omitTest(design));
+}
 const tailDenominator = 7776n ** BigInt(design.tail * 3);
 const denominator = BigInt(openingMass) * tailDenominator;
 const states = earlier.ids.map(id => openingSuccessor(id));
@@ -74,7 +83,12 @@ function evaluate(frozen, rows) {
     direct: stats('direct'), old: stats('old'), directVsOld: stats('directVsOld') };
 }
 const [mode, ...rest] = process.argv.slice(2);
-if (mode === '--train') {
+if (mode === '--archived-plan') {
+  assert(replication);
+  const { frozen } = load(earlierFitURL);
+  assert.deepEqual(frozen.plan, fitExactOpening(frozen.sums.map(BigInt)));
+  console.log(JSON.stringify(frozen));
+} else if (mode === '--train') {
   const rows = visit(rest[0], design.trainSeed + Number(rest[1]), design.trainN / design.workers,
     states.map((_, i) => i), (seed, values) => ({ seed, values: values.map(String) }));
   console.log(JSON.stringify(rows));
@@ -97,9 +111,10 @@ if (mode === '--train') {
   console.log(JSON.stringify({ design, denominator: String(denominator), frozen, rows,
     summary: evaluate(frozen, rows) }, null, 2));
 } else if (mode === '--frozen') {
-  const r = load(new URL('./opening-exact-tail-fit-results.json', import.meta.url));
+  const r = load(replication ? new URL('./opening-exact-tail-fit-replication.json', import.meta.url) : earlierFitURL);
   assert.deepEqual(r.design, design); assert.equal(r.denominator, String(denominator));
   assert.deepEqual(r.frozen.plan, fitExactOpening(r.frozen.sums.map(BigInt)));
+  if (replication) assert.deepEqual(r.frozen, load(earlierFitURL).frozen);
   assert.deepEqual(r.summary, evaluate(r.frozen, r.rows));
   console.log('PASS: exact-numerator opening fit, frozen policy and independent exact-tail replay');
 }
