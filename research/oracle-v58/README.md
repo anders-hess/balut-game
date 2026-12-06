@@ -2887,3 +2887,33 @@ its nominal interval only just clears zero (individual, not
 multiplicity-adjusted intervals). Keep both research-only. Next
 replicate the frozen hold-only contrast on more untouched
 continuations with the same exact tail. No live app changes.
+
+### Independent replication of the frozen opening hold policy
+
+Run `ORACLE_OPENING_HOLD_REPLICATION=1 bash research/oracle-v58/run_opening_reroll_factorial.sh`.
+The primary contrast is which dice to keep, with V1 deciding
+whether to reroll and which category to score. The policy,
+successor masses and solver settings are unchanged. Only the
+shared midgame streams change: 256 unused seeds, with exact
+integration of opening dice and the last seven turns (10,496
+required exact values across 41 affected successor cards).
+
+| First-turn change | Estimated final BP gain vs V1 | Approximate 95% |
+| --- | ---: | ---: |
+| Hold choice only (primary) | +0.02634 | +0.00555 to +0.04714 |
+| Timing only | +0.00183 | −0.00035 to +0.00400 |
+| Both | +0.02570 | +0.00450 to +0.04690 |
+| Extra timing after improved holds | −0.00065 | −0.00405 to +0.00276 |
+
+The exploratory pool of 352 streams gives +0.02684 for hold choice
+(+0.00815 to +0.04553). Intervals use one paired observation per
+continuation, not one per successor card. The hold-only estimate
+replicates on an untouched sample; timing adds no dependable
+benefit under this design. Neither contrast is a realized
+whole-game result or a proof of opening optimality.
+
+Next: replay the frozen hold-only policy on untouched matched
+whole games with identical V1 middle play and exact final seven.
+Sample realized opening dice rather than averaging them away,
+and report each paired difference without tuning the policy.
+Keep the app unchanged.
