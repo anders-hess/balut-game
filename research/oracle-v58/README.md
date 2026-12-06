@@ -3261,3 +3261,37 @@ Use independent matched games and expose ablations (same middle
 and tail with and without the scratch change); do not conflate an
 endgame gain with improvements earlier in the game. Keep opening
 changes out of this comparison and do not touch the live app.
+
+### Offline benchmark of the endgame, midgame scoring and scratch rules
+
+`bash research/oracle-v58/run_oracle_v2_policy_stack.sh` combines
+the exact final-seven tail with the frozen midgame positive
+scoring gate and the narrow 12-turn Straight-to-Balut switch.
+It plays 640 fresh matched whole games. Five arms use identical
+physical dice: V1, exact tail only, tail plus midgame scoring,
+tail plus scratch, and all three. Every arm leaves the opening
+unchanged. The full stack tests scratch eligibility on the board
+reached after any earlier midgame change.
+
+| Comparison | Realized Big Points/game | Approx. paired 95% |
+| --- | ---: | ---: |
+| Full stack vs V1 | +0.41250 | +0.28721 to +0.53779 |
+| Exact tail alone vs V1 | +0.37969 | +0.25691 to +0.50246 |
+| Midgame scoring vs same exact tail | +0.03281 | +0.00862 to +0.05701 |
+| Scratch alone vs same exact tail | 0.00000 | no differences observed |
+| Scratch added to midgame scoring | 0.00000 | no differences observed |
+
+The full stack had 188 wins, 378 ties and 74 losses; the
+midgame scoring arm changed 23 decisions (9 wins, 630 ties
+and 1 loss in the comparison to exact tail). The scratch rule
+activated in 12 games, with one overlap in the combined arm,
+and did not change a final score in this sample. All 5,713
+distinct deep endgame calls solved without fallback. These are
+paired realized outcomes; statistically positive mean gains are
+not wins on every dice stream, and most of the measured gain
+comes from the exact ending. No opening claim or app change.
+
+Next make larger ablation runs cheaper. Test replacing duplicate
+short-horizon JS work with the native exact solver (same legal
+action numerators, tie policy and realized outputs) before
+replicating the stack on an independent larger cohort.
