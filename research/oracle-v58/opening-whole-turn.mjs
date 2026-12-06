@@ -60,23 +60,26 @@ function v1Policy() {
 
 function applyPlan(values, v1, optimize) {
   const nodes = [], plan = [];
+  const exact = typeof values[0] === 'bigint';
+  const int = x => exact ? BigInt(x) : x;
+  const zero = int(0);
   for (let n = 0; n <= 2; n++) {
     nodes.push([]); plan.push([]);
     const scale = D ** n;
     for (let i = 0; i < roll.length; i++) {
-      const q = a => a.children ? a.children.reduce((s, [j, w]) => s + w * nodes[n - 1][j], 0) :
-        scale * values[a.next];
+      const q = a => a.children ? a.children.reduce((s, [j, w]) => s + int(w) * nodes[n - 1][j], zero) :
+        int(scale) * values[a.next];
       const policy = optimize ? reachable[i].filter(a => n > 0 || !a.children) : [v1[n][i]];
       let picked = v1[n][i], best = q(picked);
       for (const a of policy) {
         const candidate = q(a);
         if (candidate > best) { picked = a; best = candidate; }
       }
-      assert(Number.isSafeInteger(best));
+      assert(exact ? typeof best === 'bigint' : Number.isSafeInteger(best));
       nodes[n].push(best); plan[n].push(picked);
     }
   }
-  return { plan, weightedNumerator: nodes[2].reduce((s, n, i) => s + n * firstMass[i], 0) };
+  return { plan, weightedNumerator: nodes[2].reduce((s, n, i) => s + n * int(firstMass[i]), zero) };
 }
 
 function mass(plan) {
@@ -144,6 +147,21 @@ function evaluate(report, rows) {
   assert(rows.every(r => Number.isSafeInteger(r.numerator)));
   return summarize(rows.map(r => r.numerator / SCALE));
 }
+export function fitExactOpening(values) {
+  assert(values.length === ids.length && values.every(x => typeof x === 'bigint'));
+  const v1 = v1Policy();
+  const x = applyPlan(values, v1, false), y = applyPlan(values, v1, true);
+  assert(y.weightedNumerator >= x.weightedNumerator);
+  const baseline = mass(x.plan), candidate = mass(y.plan);
+  for (const [obj, weights] of [[x, baseline], [y, candidate]])
+    assert.equal(weights.reduce((s, w, i) => s + BigInt(w) * values[i], 0n), obj.weightedNumerator);
+  const initMass = x.plan[2].reduce((s, a, i) => s + (a.id !== y.plan[2][i].id ? firstMass[i] : 0), 0);
+  return { ids, baseline, candidate, initMass,
+    gains: String(y.weightedNumerator - x.weightedNumerator),
+    actionChanges: x.plan.map((arr, n) => arr.reduce((s, a, i) => s + Number(a.id !== y.plan[n][i].id), 0)),
+    candidatePlan: y.plan.map(arr => arr.map(a => a.id)) };
+}
+
 export function openingSuccessor(id) {
   const x = channels.get(id);
   assert(x, 'unreachable first-turn successor');

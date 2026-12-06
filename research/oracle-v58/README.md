@@ -2754,3 +2754,28 @@ the 75 first-turn successor values directly against exact-tail
 continuation on fresh training streams; evaluate the resulting
 frozen plan on separate untouched streams before comparing
 with this V1-trained version. The live app is unchanged.
+
+### Fit opening values directly to exact-tail continuations
+
+`bash research/oracle-v58/run_opening_exact_tail_fit.sh`
+estimates the 75 first-turn successor values on 64 new shared
+streams using the exact last seven. The fit retains the exact
+tail numerators and solves the whole opening turn with integer
+comparisons; only the V1-played gap before the tail is sampled.
+The frozen fit changes 106 initial histograms (4,240 of 7,776
+physical openings). Its training advantage was +0.1197 BP.
+
+Test on 96 wholly separate shared streams with the same exact
+finish for all three opening policies. All 4,800 required training
+and 4,512 test successor values solved. Relative to the V1
+opening, the exact-tail-trained opening estimated +0.0456 BP
+(approx. 95% −0.0249 to +0.1160); the prior V1-trained candidate
+estimated +0.0581 (approx. +0.0022 to +0.1141). Their direct
+difference was −0.0125 (approx. −0.0494 to +0.0243).
+The prior candidate's result over both independent exact-tail
+cohorts (224 streams, exploratory pooled estimate) is +0.0365
+BP, approx. −0.0064 to +0.0793. Neither fit earns adoption from
+these tests. Next run a larger untouched replication of the two
+frozen opening candidates, with the older candidate versus the
+V1 opening as primary, rather than tune on these prefixes.
+No live app changes.
