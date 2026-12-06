@@ -18,17 +18,35 @@ constexpr int LIMBS=5;
 #endif
 // D < 2^13 and the shifted physical Big Points reward is < 2^6.
 static_assert(64*LIMBS >= 13*3*MAX_TURNS+6);
+#ifdef ORACLE_DEPTH_LIMBS
+// A subtree with n turns never needs more than 3*n chances, each
+// with mass D. The fixed arrays and memo representation are unchanged.
+int activeLimbs=LIMBS;
+struct LimbScope {
+ const int saved=activeLimbs;
+ explicit LimbScope(int turns){activeLimbs=(13*3*turns+6+63)/64;}
+ ~LimbScope(){activeLimbs=saved;}
+ LimbScope(LimbScope const&)=delete;
+ LimbScope& operator=(LimbScope const&)=delete;
+};
+#else
+constexpr int activeLimbs=LIMBS;
+#endif
 struct Wide {
  array<uint64_t,LIMBS> w{};
  explicit Wide(uint64_t u=0){w[0]=u;}
  bool operator<(Wide const& rhs) const{
-  for(int i=LIMBS-1;i>=0;i--)if(w[i]!=rhs.w[i])return w[i]<rhs.w[i];
+  for(int i=activeLimbs-1;i>=0;i--)if(w[i]!=rhs.w[i])return w[i]<rhs.w[i];
   return false;
  }
  bool operator==(Wide const& rhs) const{return w==rhs.w;}
  void addScaled(Wide const& x,unsigned m){
+#if defined(ORACLE_DEPTH_LIMBS) && defined(ORACLE_CHECK_DEPTH_LIMBS)
+  for(int i=activeLimbs;i<LIMBS;i++)if(w[i]||x.w[i])
+   throw logic_error("nonzero high limb in narrowed Bellman operation");
+#endif
   unsigned __int128 carry=0;
-  for(int i=0;i<LIMBS;i++){
+  for(int i=0;i<activeLimbs;i++){
    carry+=static_cast<unsigned __int128>(x.w[i])*m+w[i];
    w[i]=static_cast<uint64_t>(carry);carry>>=64;
   }
@@ -167,6 +185,9 @@ Wide value(State const& s){
  if(memo.size()+active>=static_cast<size_t>(limitStates))
   throw runtime_error("EXACT_RESOURCE_LIMIT_NO_FALLBACK");
  ++active;
+#ifdef ORACLE_DEPTH_LIMBS
+ const LimbScope limbs(remaining(s));
+#endif
  auto stop=stops(s);
 #ifdef ORACLE_CONSTANT_STOPS
  // A constant exact stop table remains constant after any hold:
@@ -274,6 +295,9 @@ int solve(Input const& input,Hist const& hist,int r,chrono::steady_clock::time_p
 #endif
  denom[0]=Wide(1);
  for(size_t i=1;i<denom.size();i++)denom[i]=denom[i-1].scaled(D);
+#ifdef ORACLE_DEPTH_LIMBS
+ const LimbScope limbs(n);
+#endif
  Wide const& rootDen=denom[3*(n-1)+r];
  // For legal scorecards the accrued Big Points are at least -2. Do all
  // root arithmetic with a common +2 shift; then emit signed numerators.

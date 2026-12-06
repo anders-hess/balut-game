@@ -3015,3 +3015,45 @@ arithmetic: most recursive nodes need far fewer than the
 checks and compare frozen action numerators and timings first;
 if speed improves, retry capped roots at a higher state budget.
 Live app unchanged.
+
+### Depth-adaptive exact integer arithmetic
+
+`ORACLE_DEPTH_LIMBS` narrows arithmetic and comparison loops to
+`ceil((13 * 3 * n + 6) / 64)` limbs at a subtree with `n` turns.
+It keeps fixed storage, overflow checks and the same search.
+The width is scoped to the recursive call. Remaining turns only
+decrease in descendants; all probability intermediates are bounded
+by their complete chance mass times the reward bound. The checked
+build also tests that omitted input limbs are zero.
+
+`bash research/oracle-v58/run_depth_limb_frontier.sh` preserves
+all 108 root numerators, denominators and memo sizes across six
+solved 11–12-turn positions. It is faster on 6/6 in this timed
+pairing (97.0s vs 72.9s summed, **1.33x** wholesale speedup
+for these solves). The separate `--checked` pass confirms parity
+while checking high limbs. This is native test-server timing,
+not app or device latency.
+
+With `--broad`, the remaining ten 500k-capped 12-turn positions
+were retried at 1M states / 120s. Three additional roots solved,
+all from the same scorecard. Across the original 18 positions,
+this brings coverage to **9/18**, with three strict improvements.
+On the additional scorecard:
+
+- Two rerolls left, **1-2-3-4-6**: hold the 6 rather than
+  V1's 4 (**+0.05490 expected BP**).
+- No rerolls left, **3-3-6-6-6**: score Choice 24 instead of
+  Sixes 18 (**+0.03197 expected BP**).
+- With one reroll left, V1 already chose an exact best move.
+
+`--broad-reference` verified all 43 action numerators on the
+two new strict improvements with fixed-width direct hold
+enumeration. The gains are exact on these positions under
+optimal continuation, not a population-wide gain. Broader
+coverage reflects the larger state budget; the speed change skips
+unneeded arithmetic, not states. App unchanged.
+
+Next tighten the repeated unit-weight sums in the exact hold
+lattice. Try a guarded specialized addition and retain it only
+if the same states and action numerators solve faster on a
+matched benchmark.
