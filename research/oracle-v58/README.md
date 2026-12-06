@@ -2833,3 +2833,30 @@ opening/ending test. Next separate which first-turn gains come
 from choosing a hold versus picking a scoring category, using
 fresh shared continuations and exactly integrated dice at the
 start and finish. No live app changes.
+
+### Separate first-turn reroll decisions from category selection
+
+`bash research/oracle-v58/run_opening_factorial_exact_tail.sh`
+reuses the original 128-stream V1-trained first-turn values,
+without refitting. Four policies have their full first-turn dice
+probability integrated: V1; choose whether and what to reroll but
+keep V1's preferred category whenever scoring; choose the
+category but leave V1's rolls and stopping decisions alone;
+optimize both together. The first and fourth distributions must
+agree exactly with the previously frozen versions. Evaluate on
+96 fresh common V1 continuation streams up to seven turns left;
+all 4,512 required tail values solve exactly before the tail roll.
+
+| First-turn change | Estimated final BP gain vs V1 opening | Approximate 95% |
+| --- | ---: | ---: |
+| Reroll timing/hold only | +0.0528 | +0.0179 to +0.0877 |
+| Scoring category only | +0.0515 | +0.0002 to +0.1028 |
+| Together | +0.1167 | +0.0486 to +0.1849 |
+| Interaction beyond sum | +0.0125 | −0.0136 to +0.0385 |
+
+All contrasts share the same samples; intervals are individual,
+not multiplicity-adjusted. The initial reroll result supports a
+gain even when category selection is left to V1. It still combines
+stop/continue timing with which dice are held, and the category-only
+interval is marginal. Next isolate timing versus hold choice on
+fresh streams with frozen categories and keep app unchanged.

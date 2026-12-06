@@ -69,7 +69,9 @@ function applyPlan(values, v1, optimize) {
     for (let i = 0; i < roll.length; i++) {
       const q = a => a.children ? a.children.reduce((s, [j, w]) => s + int(w) * nodes[n - 1][j], zero) :
         int(scale) * values[a.next];
-      const policy = optimize ? reachable[i].filter(a => n > 0 || !a.children) : [v1[n][i]];
+      const policy = optimize === true ? reachable[i].filter(a => n > 0 || !a.children) :
+        optimize === 'roll' ? reachable[i].filter(a => a.id === v1[0][i].id || (n > 0 && a.children)) :
+        optimize === 'score' && !v1[n][i].children ? reachable[i].filter(a => !a.children) : [v1[n][i]];
       let picked = v1[n][i], best = q(picked);
       for (const a of policy) {
         const candidate = q(a);
@@ -160,6 +162,18 @@ export function fitExactOpening(values) {
     gains: String(y.weightedNumerator - x.weightedNumerator),
     actionChanges: x.plan.map((arr, n) => arr.reduce((s, a, i) => s + Number(a.id !== y.plan[n][i].id), 0)),
     candidatePlan: y.plan.map(arr => arr.map(a => a.id)) };
+}
+
+export function openingFactorMass(values) {
+  assert(values.length === ids.length && values.every(Number.isSafeInteger));
+  const v1 = v1Policy();
+  return Object.fromEntries(Object.entries({ baseline: false, roll: 'roll', score: 'score', full: true })
+    .map(([name, choice]) => {
+      const result = applyPlan(values, v1, choice);
+      const weights = mass(result.plan);
+      assert.equal(weights.reduce((s, w, i) => s + w * values[i], 0), result.weightedNumerator);
+      return [name, weights];
+    }));
 }
 
 export function openingSuccessor(id) {
