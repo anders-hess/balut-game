@@ -82,8 +82,80 @@ function checkReference(rows) {
     return n + equalQ(r.result, expected[i].result);
   }, 0);
 }
+const upper = { cap: 1500000, timeoutMs: 120000, maxTurns: 12 };
+function upperCohort() {
+  const broad = file('depth-limb-frontier-retry-results');
+  assert.deepEqual(broad.summary, checkBroader(broad.rows));
+  const settled = new Set([...retry.rows, ...broad.rows].filter(r => r.result.actions)
+    .map(r => r.seed + ':' + (r.rollsRemaining ?? r.rolls)));
+  return prior.rows.filter(r => !r.result.actions && !settled.has(r.seed + ':' + r.position.rollsRemaining));
+}
+function checkUpper(rows) {
+  const cohort = upperCohort();
+  assert.equal(cohort.length, 9); assert.equal(rows.length, cohort.length);
+  const solved = [];
+  for (const [i, r] of rows.entries()) {
+    const root = cohort[i];
+    assert.equal(r.seed, root.seed); assert.equal(r.rolls, root.position.rollsRemaining);
+    if (!r.result.actions) {
+      assert(['STATE_LIMIT', 'TIMEOUT'].includes(r.result.status));
+      continue;
+    }
+    const { actions, denominator, states, solverMs } = r.result;
+    assert.equal(r.result.status, 'SOLVED_INTEGER');
+    assert.equal(BigInt(denominator), 7776n ** BigInt(33 + r.rolls));
+    assert(states > design.cap && states <= upper.cap);
+    const v1 = BigInt(actions[root.v1]);
+    const max = Object.values(actions).map(BigInt).reduce((a, b) => a > b ? a : b);
+    const best = Object.keys(actions).filter(k => BigInt(actions[k]) === max).sort();
+    solved.push({ seed: r.seed, rolls: r.rolls, v1: root.v1, best, states, solverMs,
+      regretBP: Number(max - v1) / Number(denominator) });
+  }
+  return { attempted: rows.length, solved: solved.length, strict: solved.filter(r => r.regretBP > 0).length,
+    stateLimit: rows.filter(r => r.result.status === 'STATE_LIMIT').length,
+    timeout: rows.filter(r => r.result.status === 'TIMEOUT').length, solvedRows: solved };
+}
+const upperSolved = () => {
+  const prior = file('unit-hold-frontier-retry-results');
+  assert.deepEqual(prior.upper, upper);
+  assert.deepEqual(prior.summary, checkUpper(prior.rows));
+  return prior.rows.map((r, i) => ({ r, i })).filter(({ r }) => r.result.actions);
+};
+function upperParity(rows) {
+  const expected = upperSolved();
+  assert.equal(rows.length, expected.length);
+  return rows.reduce((n, r, i) => {
+    assert.equal(r.seed, expected[i].r.seed); assert.equal(r.rolls, expected[i].r.rolls);
+    return n + equalQ(r.result, expected[i].r.result);
+  }, 0);
+}
 const [mode, ...rest] = process.argv.slice(2);
 if (mode === '--offsets') console.log(roots.map((_, i) => i).join(' '));
+else if (mode === '--upper-reference-offsets') console.log(upperSolved().map(({ i }) => i).join(' '));
+else if (mode === '--upper-reference-merge') {
+  const rows = rest.map(load);
+  console.log(JSON.stringify({ rows, verifiedActions: upperParity(rows) }, null, 2));
+} else if (mode === '--upper-reference-frozen') {
+  const r = file('unit-hold-frontier-reference-results');
+  assert.equal(r.verifiedActions, upperParity(r.rows));
+  console.log('PASS: all larger-budget action values match unbatched arithmetic');
+}
+else if (mode === '--upper-offsets') console.log(upperCohort().map((_, i) => i).join(' '));
+else if (mode === '--upper') {
+  const root = upperCohort()[Number(rest[1])];
+  const result = nativeProbe(rest[0], root.position, upper.cap, upper.timeoutMs,
+    { maxTurns: upper.maxTurns, researchLargeStateCap: true });
+  const row = { seed: root.seed, rolls: root.position.rollsRemaining, result: result.actions ? pack(result) : result };
+  if (process.env.ORACLE_PROGRESS) console.error(row.seed, row.rolls, result.status, result.states);
+  console.log(JSON.stringify(row));
+} else if (mode === '--upper-merge') {
+  const rows = rest.map(load);
+  console.log(JSON.stringify({ upper, rows, summary: checkUpper(rows) }, null, 2));
+} else if (mode === '--upper-frozen') {
+  const r = file('unit-hold-frontier-retry-results');
+  assert.deepEqual(r.upper, upper); assert.deepEqual(r.summary, checkUpper(r.rows));
+  console.log('PASS: larger budget exact bounds and coverage accounting');
+}
 else if (mode === '--broad-reference') {
   const rows = strictBroad().map(({ seed, rolls }) => {
     const root = capped.find(r => r.seed === seed && r.position.rollsRemaining === rolls);
@@ -114,6 +186,13 @@ else if (mode === '--broad') {
   const r = file('depth-limb-frontier-retry-results');
   assert.deepEqual(r.design, design); assert.deepEqual(r.summary, checkBroader(r.rows));
   console.log('PASS: remaining capped cohort and exact-action accounting');
+} else if (mode === '--unit-frozen') {
+  const name = rest[0] === '--checked' ? 'unit-hold-frontier-checked-results' : 'unit-hold-frontier-results';
+  const base = file('depth-limb-frontier-results'), candidate = file(name);
+  assert.deepEqual(candidate.design, design);
+  assert.deepEqual(candidate.summary, report(candidate.rows));
+  for (const [i, row] of candidate.rows.entries()) equalQ(row.adaptive, base.rows[i].adaptive);
+  console.log('PASS: batched unit-weight hold sums match all frozen numerator and state counts');
 } else if (mode === '--checked-frozen') {
   const timing = file('depth-limb-frontier-results'), checked = file('depth-limb-frontier-checked-results');
   assert.deepEqual(checked.design, design); assert.deepEqual(checked.summary, report(checked.rows));

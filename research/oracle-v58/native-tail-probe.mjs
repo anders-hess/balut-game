@@ -11,14 +11,17 @@ const positive = (row) => row.filter((v) => v > 0).length;
 const epsilon = 1e-10; // only a comparison tolerance, not a proved rounding-error bound
 const qNumber = (n, denominator) => Number(n) / Number(denominator);
 
-export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 7, withPlan = false, withStopValues = false, beforeRoll = false } = {}) {
+export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 7, withPlan = false, withStopValues = false, beforeRoll = false, researchLargeStateCap = false } = {}) {
   assert([7, 10, 11, 12].includes(maxTurns));
   assert(typeof withPlan === 'boolean' && typeof withStopValues === 'boolean');
   if (withStopValues) assert.equal(position.rollsRemaining, 1, 'score-value export requires a single reroll');
   if (withPlan) assert.equal(position.rollsRemaining, 2, 'whole-turn plan requires first roll');
   assert(typeof beforeRoll === 'boolean');
   if (beforeRoll) assert.equal(position.rollsRemaining, 2, 'pre-roll value requires first-roll stage');
-  assert(Number.isInteger(stateCap) && stateCap >= 1 && stateCap <= 1_000_000);
+  assert(typeof researchLargeStateCap === 'boolean');
+  if (researchLargeStateCap) assert.equal(maxTurns, 12, 'large cap currently only for frozen 12-turn research');
+  const maxStates = researchLargeStateCap ? 1_500_000 : 1_000_000;
+  assert(Number.isInteger(stateCap) && stateCap >= 1 && stateCap <= maxStates);
   assert(Number.isInteger(timeoutMs) && timeoutMs > 0);
   // This also validates the scorecard and gives the independent legal action set.
   const bounds = evaluate({ ...position, lookahead: 1 });

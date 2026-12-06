@@ -3057,3 +3057,35 @@ Next tighten the repeated unit-weight sums in the exact hold
 lattice. Try a guarded specialized addition and retain it only
 if the same states and action numerators solve faster on a
 matched benchmark.
+
+### Batched exact hold sums and 12-turn coverage at 1.5M states
+
+`ORACLE_BATCH_UNIT_HOLDS` sums each column of the lattice's six
+equally likely child values once before carrying into the next
+limb. No change to probability, legal moves or memo traversal.
+The 128-bit intermediate accommodates the 67-bit maximum sum
+(including carry), and an overflowing final carry still throws.
+
+`bash research/oracle-v58/run_unit_hold_frontier.sh` preserves
+108 exact action numerators, denominators and state counts on
+six 11–12-turn positions. Relative to the depth-adaptive build
+without batching, native aggregate solve time fell from 73.8s
+to 61.4s (**1.20x speedup**, faster on 6/6 in this pairing).
+The separate `--checked` pass also compared against direct hold
+enumeration on coefficient fixtures and checked omitted limbs.
+
+With `--retry`, a research-only 1.5M-state / 120-second limit
+solved 4 of the 9 remaining frozen 12-turn positions. V1 was
+already optimal in all four, including a scratch with 12 turns
+left. The five others capped on states. Unbatched arithmetic
+reproduced all 84 action numerators on the four newly solved
+positions (`--retry-reference`).
+
+The original cohort now has **13/18** exact positions and
+**three** strict improvements over V1. This is coverage under
+escalating research budgets on one frozen cohort, not a
+general solve rate, and the extra solutions come from the
+higher state cap rather than a reduction in states. Next run
+a fresh 12-turn cohort spread over all three roll stages at
+the same budget, distinguishing hold, score and scratch
+gaps. App unchanged.

@@ -52,6 +52,28 @@ struct Wide {
   }
   if(carry)throw overflow_error("integer Bellman coefficient overflow");
  }
+#ifdef ORACLE_BATCH_UNIT_HOLDS
+ // Six equally likely next faces. Add a complete column of limbs
+ // before propagating its carry, rather than traversing six times.
+ template<size_t N>
+ void sumSix(array<Wide,N> const& src,array<int,6> const& kids){
+  auto const& a=src[kids[0]].w;auto const& b=src[kids[1]].w;
+  auto const& c=src[kids[2]].w;auto const& d=src[kids[3]].w;
+  auto const& e=src[kids[4]].w;auto const& f=src[kids[5]].w;
+#if defined(ORACLE_DEPTH_LIMBS) && defined(ORACLE_CHECK_DEPTH_LIMBS)
+  for(int i=activeLimbs;i<LIMBS;i++)if(a[i]||b[i]||c[i]||d[i]||e[i]||f[i])
+   throw logic_error("nonzero high limb in narrowed hold sum");
+#endif
+  unsigned __int128 carry=0;
+  for(int i=0;i<activeLimbs;i++){
+   // Each addition is widened before evaluation; the column sum
+   // of six 64-bit inputs and a carry fits in 67 bits.
+   carry+=static_cast<unsigned __int128>(a[i])+b[i]+c[i]+d[i]+e[i]+f[i];
+   w[i]=static_cast<uint64_t>(carry);carry>>=64;
+  }
+  if(carry)throw overflow_error("integer hold sum overflow");
+ }
+#endif
  Wide scaled(unsigned m)const{Wide r;r.addScaled(*this,m);return r;}
  Wide minus(Wide const& rhs)const{
   Wide r;unsigned borrow=0;
@@ -138,11 +160,16 @@ array<Wide,210> latticeHoldValues(Values const& previous){
  for(int h:lattice.order){
   auto const& kids=lattice.children[h];
   auto& value=subtotal[h];
+#ifdef ORACLE_BATCH_UNIT_HOLDS
+  if(holds[h].n==1)value.sumSix(previous,kids);
+  else value.sumSix(subtotal,kids);
+#else
   if(holds[h].n==1){
    for(int child:kids)value.addScaled(previous[child],1u);
   }else{
    for(int child:kids)value.addScaled(subtotal[child],1u);
   }
+#endif
   values[h]=value.scaled(POW6[5-holds[h].n]);
  }
  return values;
