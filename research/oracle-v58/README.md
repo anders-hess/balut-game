@@ -3164,3 +3164,39 @@ improvement or a reason to always prefer scratching Balut.
 Next freeze and test the narrow Straight-to-Balut hypothesis on
 fresh V1 Straight scratches, reporting total incidence, ties
 and exact losses as well as gains. No app changes.
+
+### A narrow Straight-to-Balut scratch switch passes a fresh exact test
+
+`bash research/oracle-v58/run_twelve_turn_straight_scratch.sh`
+starts from V1's final-roll Straight scratches with 12 turns left
+and a legal Balut scratch. The selective candidate switches only
+when Straight has not previously been scratched and Balut has at
+least three open slots. The broader comparison always switches
+within the eligible V1 positions. These filters were fixed before
+solving new positions. The prefix scan widened from 512 to 1,024
+before any values were solved to fill the selective quota.
+
+V1 scratched Straight in 113/1,024 prefixes; Balut could be
+scratched in 109; 18 matched the selective rule (1.76% of all
+prefixes). The benchmark solved the first 16 in each stratum
+under the same 1.5M-state cap, all exactly:
+
+| Switch on a solved board | Gains / ties / losses | Mean exact gain | Range |
+| --- | ---: | ---: | ---: |
+| Selective qualifies | 16 / 0 / 0 | +0.11007 BP | +0.02454 to +0.26884 |
+| Only the broader rule qualifies | 4 / 0 / 12 | −0.10199 BP | −0.35884 to +0.40915 |
+
+Balut was the exact best scratch in 16/16 selective roots and
+the overall best move in 13/16. The broader switch is unsafe.
+Even the selective switch is not proved universally safe;
+these gains assume optimal continuation and are conditional on
+a rare situation. No deployment.
+
+The `--reference` run matched all 17 exact action numerators
+on both selective gain extremes and the largest broad-rule loss.
+
+Next test whether the frozen selective rule transfers when V1
+plays the intervening turns and only the last seven are exact.
+Use untouched prefixes and paired dice, integrating the exact
+tail score for each branch. Report incidence and estimated
+gain per game including nonswitches. App unchanged.
