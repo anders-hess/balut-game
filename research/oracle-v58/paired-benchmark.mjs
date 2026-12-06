@@ -52,11 +52,12 @@ export function applyReroll(current, held, innovation) {
 const firstMaximum = (actions, value) =>
   actions.reduce((best, action) => best === null || value(action) > value(best) ? action : best, null);
 
-export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, schedulePolicy, preTailChoice, { scratchToPositive = false, lastHold = false, earlyScore = false, straightScratch = false, jointMidScratch = false, openingChoice } = {}) {
+export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, schedulePolicy, preTailChoice, { scratchToPositive = false, lastHold = false, earlyScore = false, straightScratch = false, jointMidScratch = false, openingChoice, shortExactSolver } = {}) {
   assert(Number.isInteger(tailTurns) && tailTurns >= 1 && tailTurns <= (deepSolver ? 10 : 4));
   const schedulePhase = mode === 'mid-experiment' ? 'middle' : mode === 'early-experiment' ? 'early' : null;
   assert(mode === 'v1' || mode === 'exact-tail' || (schedulePhase && schedulePolicy));
-  assert(!(preTailChoice || openingChoice) || mode === 'exact-tail');
+  assert(!(preTailChoice || openingChoice || shortExactSolver) || mode === 'exact-tail');
+  assert(!shortExactSolver || typeof shortExactSolver === 'function');
   assert([scratchToPositive, lastHold, earlyScore, straightScratch, jointMidScratch].filter(Boolean).length <= 1);
   assert(!(scratchToPositive || lastHold || earlyScore || straightScratch || jointMidScratch) || (preTailChoice && tailTurns === 7));
   let aligned = true;
@@ -106,7 +107,9 @@ export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, sched
           else if (deep.status === 'TIMEOUT') row.timeout++;
           else row.skipped++;
         }
-        const out = deep ?? evaluate({ ...position, lookahead: Math.min(tailTurns, 4) });
+        const short = !deep && shortExactSolver ? shortExactSolver(position) : null;
+        if (short) assert.equal(short.status, 'EXACT');
+        const out = deep ?? short ?? evaluate({ ...position, lookahead: Math.min(tailTurns, 4) });
         if (out.status === 'OPTIMAL_SET') {
           // A cached whole-turn plan contains exact optimal action IDs, not
           // counterfactual Q values for non-optimal actions.

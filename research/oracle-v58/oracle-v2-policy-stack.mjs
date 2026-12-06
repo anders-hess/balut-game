@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { cachedV1Guide } from './fast-v1-guide.mjs';
 import { makeDeepSolver } from './deep-paired-benchmark.mjs';
 import { compareTotals } from './midgame-confirm-runtime.mjs';
@@ -60,7 +61,7 @@ const arms = {
   scratch: { mid: false, scratch: true },
   both: { mid: true, scratch: true },
 };
-function game(seed, solver) {
+export function game(seed, solver, shortExactSolver) {
   const stream = fairRollStream(seed);
   const v1 = play(stream, 'v1');
   const memo = new Map(), confirmations = new Map();
@@ -78,7 +79,7 @@ function game(seed, solver) {
     const { mid, scratch } = arms[name];
     const g = guideFor(seed, scratch, mid, confirmations);
     const r = play(stream, 'exact-tail', v1.trace, design.tail, common, undefined,
-      (mid || scratch) ? g.choose : undefined, scratch ? { jointMidScratch: true } : {});
+      (mid || scratch) ? g.choose : undefined, { jointMidScratch: scratch, shortExactSolver });
     assert.deepEqual(r.trace.slice(0,12), v1.trace.slice(0,12));
     scores[name] = r.totalBig;
     changes[name] = g.changes();
@@ -119,17 +120,19 @@ function report(rows) {
     stackVsTail: stat(s=>s.both-s.tail), scratchAfterMiddle: stat(s=>s.both-s.mid),
     interaction: stat(s=>s.both+s.tail-s.mid-s.scratch) };
 }
-const [mode, ...rest] = process.argv.slice(2);
-if (mode === '--offsets') console.log(Array.from({ length: design.games / design.block }, (_, i) => i*design.block).join(' '));
-else if (mode === '--merge') {
-  const rows = rest.flatMap(load);
-  console.log('{"design":' + JSON.stringify(design) + ',"rows":[\n' + rows.map(row=>JSON.stringify(row)).join(',\n') +
-    '\n],"summary":' + JSON.stringify(report(rows),null,2) + '}');
-} else if (mode === '--frozen') {
-  const r = file('oracle-v2-policy-stack-results');
-  assert.deepEqual(r.design, design); assert.deepEqual(r.summary, report(r.rows));
-  console.log('PASS: independent paired games, policy identities and exact-tail attribution');
-} else {
-  const solver = makeDeepSolver(mode, design.cap, design.timeoutMs);
-  console.log(JSON.stringify(Array.from({ length: design.block }, (_, i) => game(design.seed + Number(rest[0]) + i, solver))));
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const [mode, ...rest] = process.argv.slice(2);
+  if (mode === '--offsets') console.log(Array.from({ length: design.games / design.block }, (_, i) => i*design.block).join(' '));
+  else if (mode === '--merge') {
+    const rows = rest.flatMap(load);
+    console.log('{"design":' + JSON.stringify(design) + ',"rows":[\n' + rows.map(row=>JSON.stringify(row)).join(',\n') +
+      '\n],"summary":' + JSON.stringify(report(rows),null,2) + '}');
+  } else if (mode === '--frozen') {
+    const r = file('oracle-v2-policy-stack-results');
+    assert.deepEqual(r.design, design); assert.deepEqual(r.summary, report(r.rows));
+    console.log('PASS: independent paired games, policy identities and exact-tail attribution');
+  } else {
+    const solver = makeDeepSolver(mode, design.cap, design.timeoutMs);
+    console.log(JSON.stringify(Array.from({ length: design.block }, (_, i) => game(design.seed + Number(rest[0]) + i, solver))));
+  }
 }

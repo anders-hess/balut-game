@@ -3295,3 +3295,34 @@ Next make larger ablation runs cheaper. Test replacing duplicate
 short-horizon JS work with the native exact solver (same legal
 action numerators, tie policy and realized outputs) before
 replicating the stack on an independent larger cohort.
+
+### Native short-tail route for larger policy benchmarks
+
+`bash research/oracle-v58/run_oracle_v2_short_tail_parity.sh`
+replays 24 frozen policy-stack games (12 with an earlier rule
+change, 12 without). An optional benchmark callback replaces
+the JavaScript Bellman calculations at 1–4 turns with native
+exact results cached per scorecard, dice and reroll stage.
+V1-on-tie and the exact action ranking are unchanged. The
+default JavaScript route is still available and unchanged.
+
+| Turns remaining | Matched distinct positions within games | Exact action numerators |
+| --- | ---: | ---: |
+| 1 | 93 | 1,255 |
+| 2 | 98 | 1,490 |
+| 3 | 97 | 1,594 |
+| 4 | 101 | 1,498 |
+| Total | 389 | 5,837 |
+
+All numerators and denominators match the JS solver, and all
+five arms reproduced the original scores and policy changes in
+all 24 games. The new route was faster on 23/24; summed
+game-runner times were 708.5s vs 412.4s under the paired test
+(**1.72x** faster), including both the native backend and reuse
+of repeated short positions, excluding the separate parity
+checks. These are aggregate offline timings, not app latency.
+
+Next run the same policy stack on a larger untouched cohort
+with the cached native short-tail route. Preserve the ablations
+and report the replication separately from the original 640
+games. No changes to the live app.

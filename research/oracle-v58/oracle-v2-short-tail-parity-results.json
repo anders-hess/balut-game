@@ -1,0 +1,1362 @@
+{
+  "design": {
+    "nPerStratum": 12,
+    "cap": 100000,
+    "timeoutMs": 12000
+  },
+  "rows": [
+    {
+      "seed": 208000000,
+      "first": "js",
+      "jsMs": 33321.919796999995,
+      "nativeMs": 17488.320916000004,
+      "result": {
+        "seed": 208000000,
+        "scores": {
+          "v1": 12,
+          "tail": 10,
+          "mid": 10,
+          "scratch": 10,
+          "both": 10
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": null,
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": false
+          },
+          "both": {
+            "mid": null,
+            "scratch": false
+          }
+        },
+        "exactSolves": 9
+      },
+      "checked": {
+        "1": {
+          "positions": 3,
+          "actions": 43
+        },
+        "2": {
+          "positions": 3,
+          "actions": 60
+        },
+        "3": {
+          "positions": 3,
+          "actions": 49
+        },
+        "4": {
+          "positions": 3,
+          "actions": 43
+        }
+      }
+    },
+    {
+      "seed": 208000001,
+      "first": "native",
+      "jsMs": 30451.239304000002,
+      "nativeMs": 14572.179729000003,
+      "result": {
+        "seed": 208000001,
+        "scores": {
+          "v1": 11,
+          "tail": 9,
+          "mid": 9,
+          "scratch": 9,
+          "both": 9
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": null,
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": false
+          },
+          "both": {
+            "mid": null,
+            "scratch": false
+          }
+        },
+        "exactSolves": 7
+      },
+      "checked": {
+        "1": {
+          "positions": 3,
+          "actions": 35
+        },
+        "2": {
+          "positions": 3,
+          "actions": 68
+        },
+        "3": {
+          "positions": 3,
+          "actions": 52
+        },
+        "4": {
+          "positions": 3,
+          "actions": 55
+        }
+      }
+    },
+    {
+      "seed": 208000002,
+      "first": "js",
+      "jsMs": 24777.348681999996,
+      "nativeMs": 13110.940763999999,
+      "result": {
+        "seed": 208000002,
+        "scores": {
+          "v1": 10,
+          "tail": 13,
+          "mid": 13,
+          "scratch": 13,
+          "both": 13
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": null,
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": false
+          },
+          "both": {
+            "mid": null,
+            "scratch": false
+          }
+        },
+        "exactSolves": 9
+      },
+      "checked": {
+        "1": {
+          "positions": 3,
+          "actions": 51
+        },
+        "2": {
+          "positions": 3,
+          "actions": 44
+        },
+        "3": {
+          "positions": 3,
+          "actions": 40
+        },
+        "4": {
+          "positions": 3,
+          "actions": 49
+        }
+      }
+    },
+    {
+      "seed": 208000003,
+      "first": "native",
+      "jsMs": 17420.199765,
+      "nativeMs": 18769.77962,
+      "result": {
+        "seed": 208000003,
+        "scores": {
+          "v1": 11,
+          "tail": 11,
+          "mid": 11,
+          "scratch": 11,
+          "both": 11
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": null,
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": false
+          },
+          "both": {
+            "mid": null,
+            "scratch": false
+          }
+        },
+        "exactSolves": 9
+      },
+      "checked": {
+        "1": {
+          "positions": 3,
+          "actions": 35
+        },
+        "2": {
+          "positions": 3,
+          "actions": 30
+        },
+        "3": {
+          "positions": 3,
+          "actions": 52
+        },
+        "4": {
+          "positions": 3,
+          "actions": 39
+        }
+      }
+    },
+    {
+      "seed": 208000004,
+      "first": "js",
+      "jsMs": 45417.66787600001,
+      "nativeMs": 17503.347424000007,
+      "result": {
+        "seed": 208000004,
+        "scores": {
+          "v1": -2,
+          "tail": -2,
+          "mid": -2,
+          "scratch": -2,
+          "both": -2
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": null,
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": false
+          },
+          "both": {
+            "mid": null,
+            "scratch": false
+          }
+        },
+        "exactSolves": 9
+      },
+      "checked": {
+        "1": {
+          "positions": 3,
+          "actions": 57
+        },
+        "2": {
+          "positions": 1,
+          "actions": 13
+        },
+        "3": {
+          "positions": 3,
+          "actions": 68
+        },
+        "4": {
+          "positions": 3,
+          "actions": 49
+        }
+      }
+    },
+    {
+      "seed": 208000005,
+      "first": "native",
+      "jsMs": 16380.38745000001,
+      "nativeMs": 14415.026481000008,
+      "result": {
+        "seed": 208000005,
+        "scores": {
+          "v1": 10,
+          "tail": 7,
+          "mid": 7,
+          "scratch": 7,
+          "both": 7
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": null,
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": false
+          },
+          "both": {
+            "mid": null,
+            "scratch": false
+          }
+        },
+        "exactSolves": 8
+      },
+      "checked": {
+        "1": {
+          "positions": 1,
+          "actions": 24
+        },
+        "2": {
+          "positions": 3,
+          "actions": 43
+        },
+        "3": {
+          "positions": 3,
+          "actions": 44
+        },
+        "4": {
+          "positions": 2,
+          "actions": 46
+        }
+      }
+    },
+    {
+      "seed": 208000006,
+      "first": "js",
+      "jsMs": 44672.483123,
+      "nativeMs": 14852.872982,
+      "result": {
+        "seed": 208000006,
+        "scores": {
+          "v1": 9,
+          "tail": 12,
+          "mid": 12,
+          "scratch": 12,
+          "both": 12
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": null,
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": false
+          },
+          "both": {
+            "mid": null,
+            "scratch": false
+          }
+        },
+        "exactSolves": 9
+      },
+      "checked": {
+        "1": {
+          "positions": 3,
+          "actions": 43
+        },
+        "2": {
+          "positions": 3,
+          "actions": 68
+        },
+        "3": {
+          "positions": 3,
+          "actions": 63
+        },
+        "4": {
+          "positions": 3,
+          "actions": 50
+        }
+      }
+    },
+    {
+      "seed": 208000007,
+      "first": "native",
+      "jsMs": 23749.835022000014,
+      "nativeMs": 13092.296266999998,
+      "result": {
+        "seed": 208000007,
+        "scores": {
+          "v1": 4,
+          "tail": 5,
+          "mid": 5,
+          "scratch": 5,
+          "both": 5
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": null,
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": false
+          },
+          "both": {
+            "mid": null,
+            "scratch": false
+          }
+        },
+        "exactSolves": 9
+      },
+      "checked": {
+        "1": {
+          "positions": 3,
+          "actions": 43
+        },
+        "2": {
+          "positions": 2,
+          "actions": 44
+        },
+        "3": {
+          "positions": 3,
+          "actions": 44
+        },
+        "4": {
+          "positions": 3,
+          "actions": 39
+        }
+      }
+    },
+    {
+      "seed": 208000008,
+      "first": "js",
+      "jsMs": 28966.096282000013,
+      "nativeMs": 11638.592998999986,
+      "result": {
+        "seed": 208000008,
+        "scores": {
+          "v1": 12,
+          "tail": 12,
+          "mid": 12,
+          "scratch": 12,
+          "both": 12
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": null,
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": false
+          },
+          "both": {
+            "mid": null,
+            "scratch": false
+          }
+        },
+        "exactSolves": 9
+      },
+      "checked": {
+        "1": {
+          "positions": 3,
+          "actions": 49
+        },
+        "2": {
+          "positions": 3,
+          "actions": 36
+        },
+        "3": {
+          "positions": 3,
+          "actions": 41
+        },
+        "4": {
+          "positions": 3,
+          "actions": 32
+        }
+      }
+    },
+    {
+      "seed": 208000009,
+      "first": "native",
+      "jsMs": 41552.148017,
+      "nativeMs": 17499.550106,
+      "result": {
+        "seed": 208000009,
+        "scores": {
+          "v1": 13,
+          "tail": 11,
+          "mid": 11,
+          "scratch": 11,
+          "both": 11
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": null,
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": false
+          },
+          "both": {
+            "mid": null,
+            "scratch": false
+          }
+        },
+        "exactSolves": 9
+      },
+      "checked": {
+        "1": {
+          "positions": 3,
+          "actions": 43
+        },
+        "2": {
+          "positions": 3,
+          "actions": 44
+        },
+        "3": {
+          "positions": 2,
+          "actions": 32
+        },
+        "4": {
+          "positions": 3,
+          "actions": 36
+        }
+      }
+    },
+    {
+      "seed": 208000010,
+      "first": "js",
+      "jsMs": 55925.83796399999,
+      "nativeMs": 14649.845693999989,
+      "result": {
+        "seed": 208000010,
+        "scores": {
+          "v1": 12,
+          "tail": 12,
+          "mid": 12,
+          "scratch": 12,
+          "both": 12
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": null,
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": false
+          },
+          "both": {
+            "mid": null,
+            "scratch": false
+          }
+        },
+        "exactSolves": 9
+      },
+      "checked": {
+        "1": {
+          "positions": 1,
+          "actions": 32
+        },
+        "2": {
+          "positions": 2,
+          "actions": 38
+        },
+        "3": {
+          "positions": 2,
+          "actions": 34
+        },
+        "4": {
+          "positions": 3,
+          "actions": 58
+        }
+      }
+    },
+    {
+      "seed": 208000011,
+      "first": "native",
+      "jsMs": 14983.36793800001,
+      "nativeMs": 11013.903221999994,
+      "result": {
+        "seed": 208000011,
+        "scores": {
+          "v1": 9,
+          "tail": 12,
+          "mid": 12,
+          "scratch": 12,
+          "both": 12
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": null,
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": false
+          },
+          "both": {
+            "mid": null,
+            "scratch": false
+          }
+        },
+        "exactSolves": 9
+      },
+      "checked": {
+        "1": {
+          "positions": 3,
+          "actions": 29
+        },
+        "2": {
+          "positions": 3,
+          "actions": 52
+        },
+        "3": {
+          "positions": 3,
+          "actions": 52
+        },
+        "4": {
+          "positions": 3,
+          "actions": 46
+        }
+      }
+    },
+    {
+      "seed": 208000018,
+      "first": "js",
+      "jsMs": 39576.020846,
+      "nativeMs": 22098.737051999997,
+      "result": {
+        "seed": 208000018,
+        "scores": {
+          "v1": 10,
+          "tail": 13,
+          "mid": 13,
+          "scratch": 13,
+          "both": 13
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": {
+              "turns": 15,
+              "before": "score:fours:12",
+              "after": "score:fullHouse:14"
+            },
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": false
+          },
+          "both": {
+            "mid": {
+              "turns": 15,
+              "before": "score:fours:12",
+              "after": "score:fullHouse:14"
+            },
+            "scratch": false
+          }
+        },
+        "exactSolves": 16
+      },
+      "checked": {
+        "1": {
+          "positions": 6,
+          "actions": 86
+        },
+        "2": {
+          "positions": 6,
+          "actions": 64
+        },
+        "3": {
+          "positions": 6,
+          "actions": 110
+        },
+        "4": {
+          "positions": 6,
+          "actions": 84
+        }
+      }
+    },
+    {
+      "seed": 208000023,
+      "first": "native",
+      "jsMs": 22547.813688999988,
+      "nativeMs": 19230.082941,
+      "result": {
+        "seed": 208000023,
+        "scores": {
+          "v1": 7,
+          "tail": 7,
+          "mid": 7,
+          "scratch": 7,
+          "both": 7
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": {
+              "turns": 12,
+              "before": "score:fives:15",
+              "after": "score:choice:25"
+            },
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": false
+          },
+          "both": {
+            "mid": {
+              "turns": 12,
+              "before": "score:fives:15",
+              "after": "score:choice:25"
+            },
+            "scratch": false
+          }
+        },
+        "exactSolves": 16
+      },
+      "checked": {
+        "1": {
+          "positions": 6,
+          "actions": 70
+        },
+        "2": {
+          "positions": 6,
+          "actions": 88
+        },
+        "3": {
+          "positions": 6,
+          "actions": 93
+        },
+        "4": {
+          "positions": 6,
+          "actions": 103
+        }
+      }
+    },
+    {
+      "seed": 208000037,
+      "first": "js",
+      "jsMs": 26566.559981,
+      "nativeMs": 15998.577029999986,
+      "result": {
+        "seed": 208000037,
+        "scores": {
+          "v1": 2,
+          "tail": 2,
+          "mid": 4,
+          "scratch": 2,
+          "both": 4
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": {
+              "turns": 12,
+              "before": "score:sixes:24",
+              "after": "score:choice:26"
+            },
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": false
+          },
+          "both": {
+            "mid": {
+              "turns": 12,
+              "before": "score:sixes:24",
+              "after": "score:choice:26"
+            },
+            "scratch": false
+          }
+        },
+        "exactSolves": 15
+      },
+      "checked": {
+        "1": {
+          "positions": 6,
+          "actions": 86
+        },
+        "2": {
+          "positions": 6,
+          "actions": 74
+        },
+        "3": {
+          "positions": 6,
+          "actions": 111
+        },
+        "4": {
+          "positions": 6,
+          "actions": 86
+        }
+      }
+    },
+    {
+      "seed": 208000043,
+      "first": "native",
+      "jsMs": 24279.746325,
+      "nativeMs": 20899.092819,
+      "result": {
+        "seed": 208000043,
+        "scores": {
+          "v1": 4,
+          "tail": 4,
+          "mid": 4,
+          "scratch": 4,
+          "both": 4
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": null,
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": true
+          },
+          "both": {
+            "mid": null,
+            "scratch": true
+          }
+        },
+        "exactSolves": 18
+      },
+      "checked": {
+        "1": {
+          "positions": 3,
+          "actions": 33
+        },
+        "2": {
+          "positions": 6,
+          "actions": 89
+        },
+        "3": {
+          "positions": 6,
+          "actions": 92
+        },
+        "4": {
+          "positions": 6,
+          "actions": 98
+        }
+      }
+    },
+    {
+      "seed": 208000096,
+      "first": "js",
+      "jsMs": 28156.150027999996,
+      "nativeMs": 21807.473136,
+      "result": {
+        "seed": 208000096,
+        "scores": {
+          "v1": 9,
+          "tail": 10,
+          "mid": 10,
+          "scratch": 10,
+          "both": 10
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": {
+              "turns": 16,
+              "before": "score:fives:15",
+              "after": "score:choice:25"
+            },
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": false
+          },
+          "both": {
+            "mid": {
+              "turns": 16,
+              "before": "score:fives:15",
+              "after": "score:choice:25"
+            },
+            "scratch": false
+          }
+        },
+        "exactSolves": 16
+      },
+      "checked": {
+        "1": {
+          "positions": 6,
+          "actions": 62
+        },
+        "2": {
+          "positions": 6,
+          "actions": 61
+        },
+        "3": {
+          "positions": 6,
+          "actions": 74
+        },
+        "4": {
+          "positions": 6,
+          "actions": 91
+        }
+      }
+    },
+    {
+      "seed": 208000138,
+      "first": "native",
+      "jsMs": 24727.084642999995,
+      "nativeMs": 21964.218200999996,
+      "result": {
+        "seed": 208000138,
+        "scores": {
+          "v1": 2,
+          "tail": 2,
+          "mid": 2,
+          "scratch": 2,
+          "both": 2
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": {
+              "turns": 16,
+              "before": "score:sixes:12",
+              "after": "score:choice:24"
+            },
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": false
+          },
+          "both": {
+            "mid": {
+              "turns": 16,
+              "before": "score:sixes:12",
+              "after": "score:choice:24"
+            },
+            "scratch": false
+          }
+        },
+        "exactSolves": 14
+      },
+      "checked": {
+        "1": {
+          "positions": 6,
+          "actions": 86
+        },
+        "2": {
+          "positions": 6,
+          "actions": 108
+        },
+        "3": {
+          "positions": 6,
+          "actions": 98
+        },
+        "4": {
+          "positions": 6,
+          "actions": 48
+        }
+      }
+    },
+    {
+      "seed": 208000151,
+      "first": "js",
+      "jsMs": 52791.684090999996,
+      "nativeMs": 22763.511710999992,
+      "result": {
+        "seed": 208000151,
+        "scores": {
+          "v1": 7,
+          "tail": 10,
+          "mid": 12,
+          "scratch": 10,
+          "both": 12
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": {
+              "turns": 14,
+              "before": "score:fours:8",
+              "after": "score:choice:24"
+            },
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": false
+          },
+          "both": {
+            "mid": {
+              "turns": 14,
+              "before": "score:fours:8",
+              "after": "score:choice:24"
+            },
+            "scratch": false
+          }
+        },
+        "exactSolves": 18
+      },
+      "checked": {
+        "1": {
+          "positions": 5,
+          "actions": 57
+        },
+        "2": {
+          "positions": 6,
+          "actions": 120
+        },
+        "3": {
+          "positions": 6,
+          "actions": 83
+        },
+        "4": {
+          "positions": 6,
+          "actions": 81
+        }
+      }
+    },
+    {
+      "seed": 208000155,
+      "first": "native",
+      "jsMs": 16684.611682000002,
+      "nativeMs": 15564.766751999996,
+      "result": {
+        "seed": 208000155,
+        "scores": {
+          "v1": 4,
+          "tail": 5,
+          "mid": 5,
+          "scratch": 5,
+          "both": 5
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": null,
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": true
+          },
+          "both": {
+            "mid": null,
+            "scratch": true
+          }
+        },
+        "exactSolves": 10
+      },
+      "checked": {
+        "1": {
+          "positions": 3,
+          "actions": 41
+        },
+        "2": {
+          "positions": 3,
+          "actions": 38
+        },
+        "3": {
+          "positions": 2,
+          "actions": 60
+        },
+        "4": {
+          "positions": 3,
+          "actions": 55
+        }
+      }
+    },
+    {
+      "seed": 208000160,
+      "first": "js",
+      "jsMs": 27998.68282500001,
+      "nativeMs": 18890.76084999999,
+      "result": {
+        "seed": 208000160,
+        "scores": {
+          "v1": 9,
+          "tail": 7,
+          "mid": 9,
+          "scratch": 7,
+          "both": 9
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": {
+              "turns": 16,
+              "before": "score:sixes:18",
+              "after": "score:choice:27"
+            },
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": false
+          },
+          "both": {
+            "mid": {
+              "turns": 16,
+              "before": "score:sixes:18",
+              "after": "score:choice:27"
+            },
+            "scratch": false
+          }
+        },
+        "exactSolves": 17
+      },
+      "checked": {
+        "1": {
+          "positions": 6,
+          "actions": 82
+        },
+        "2": {
+          "positions": 6,
+          "actions": 104
+        },
+        "3": {
+          "positions": 4,
+          "actions": 73
+        },
+        "4": {
+          "positions": 6,
+          "actions": 80
+        }
+      }
+    },
+    {
+      "seed": 208000168,
+      "first": "native",
+      "jsMs": 25392.877260999998,
+      "nativeMs": 20252.266359999998,
+      "result": {
+        "seed": 208000168,
+        "scores": {
+          "v1": 10,
+          "tail": 10,
+          "mid": 10,
+          "scratch": 10,
+          "both": 10
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": null,
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": true
+          },
+          "both": {
+            "mid": null,
+            "scratch": true
+          }
+        },
+        "exactSolves": 18
+      },
+      "checked": {
+        "1": {
+          "positions": 6,
+          "actions": 58
+        },
+        "2": {
+          "positions": 6,
+          "actions": 88
+        },
+        "3": {
+          "positions": 6,
+          "actions": 70
+        },
+        "4": {
+          "positions": 6,
+          "actions": 98
+        }
+      }
+    },
+    {
+      "seed": 208000218,
+      "first": "js",
+      "jsMs": 18465.24829299999,
+      "nativeMs": 15951.106881,
+      "result": {
+        "seed": 208000218,
+        "scores": {
+          "v1": 4,
+          "tail": 5,
+          "mid": 5,
+          "scratch": 5,
+          "both": 5
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": null,
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": true
+          },
+          "both": {
+            "mid": null,
+            "scratch": true
+          }
+        },
+        "exactSolves": 18
+      },
+      "checked": {
+        "1": {
+          "positions": 5,
+          "actions": 69
+        },
+        "2": {
+          "positions": 6,
+          "actions": 92
+        },
+        "3": {
+          "positions": 6,
+          "actions": 107
+        },
+        "4": {
+          "positions": 6,
+          "actions": 86
+        }
+      }
+    },
+    {
+      "seed": 208000226,
+      "first": "native",
+      "jsMs": 23683.636763000002,
+      "nativeMs": 18405.972358,
+      "result": {
+        "seed": 208000226,
+        "scores": {
+          "v1": 6,
+          "tail": 6,
+          "mid": 6,
+          "scratch": 6,
+          "both": 6
+        },
+        "changes": {
+          "tail": {
+            "mid": null,
+            "scratch": false
+          },
+          "mid": {
+            "mid": null,
+            "scratch": false
+          },
+          "scratch": {
+            "mid": null,
+            "scratch": true
+          },
+          "both": {
+            "mid": null,
+            "scratch": true
+          }
+        },
+        "exactSolves": 9
+      },
+      "checked": {
+        "1": {
+          "positions": 3,
+          "actions": 41
+        },
+        "2": {
+          "positions": 3,
+          "actions": 24
+        },
+        "3": {
+          "positions": 3,
+          "actions": 52
+        },
+        "4": {
+          "positions": 3,
+          "actions": 46
+        }
+      }
+    }
+  ],
+  "summary": {
+    "byTurns": {
+      "1": {
+        "positions": 93,
+        "actions": 1255
+      },
+      "2": {
+        "positions": 98,
+        "actions": 1490
+      },
+      "3": {
+        "positions": 97,
+        "actions": 1594
+      },
+      "4": {
+        "positions": 101,
+        "actions": 1498
+      }
+    },
+    "games": 24,
+    "jsMs": 708488.6476470002,
+    "nativeMs": 412433.222295,
+    "speedup": 1.7178263276284795,
+    "nativeFaster": 23
+  }
+}
