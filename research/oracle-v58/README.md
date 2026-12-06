@@ -2860,3 +2860,30 @@ gain even when category selection is left to V1. It still combines
 stop/continue timing with which dice are held, and the category-only
 interval is marginal. Next isolate timing versus hold choice on
 fresh streams with frozen categories and keep app unchanged.
+
+### Separate first-turn reroll timing from which dice are held
+
+`bash research/oracle-v58/run_opening_reroll_factorial.sh`
+keeps V1's preferred category whenever scoring. Hold-only
+re-optimizes which dice to keep only where V1 would reroll.
+Timing-only chooses whether to reroll, using V1's highest-ranked
+hold if rerolling (including counterfactual holds at V1 stops,
+resolved in canonical sorted dice order). The joint policy can
+change both and its exact successor masses match the prior test.
+
+On 96 new shared continuations, with all opening dice integrated
+and all 3,936 required exact endgame values solved:
+
+| First-turn change | Estimated final BP gain vs V1 | Approximate 95% |
+| --- | ---: | ---: |
+| Hold choice only | +0.0282 | −0.0123 to +0.0686 |
+| Timing only | +0.0042 | +0.0003 to +0.0082 |
+| Both | +0.0328 | −0.0084 to +0.0740 |
+| Interaction beyond sum | +0.0004 | −0.0023 to +0.0031 |
+
+Most of the point estimate is attributable to hold choice, but
+that component remains uncertain. The timing effect is tiny and
+its nominal interval only just clears zero (individual, not
+multiplicity-adjusted intervals). Keep both research-only. Next
+replicate the frozen hold-only contrast on more untouched
+continuations with the same exact tail. No live app changes.

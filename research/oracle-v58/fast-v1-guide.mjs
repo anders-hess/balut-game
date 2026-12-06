@@ -93,7 +93,8 @@ export function cachedV1Guide(maxBoards = 256) {
   assert(Number.isInteger(maxBoards) && maxBoards > 0);
   const boards = new Map();
   const metrics = { boardHits: 0, boardMisses: 0, basePlans: 0, secondPlans: 0, maxBoards: 0 };
-  function guide({ currentDice, rollsRemaining, scorecard, turnsRemaining }) {
+  function guide({ currentDice, rollsRemaining, scorecard, turnsRemaining }, { rerollOnly = false } = {}) {
+    assert(!rerollOnly || rollsRemaining > 0);
     assert([0, 1, 2].includes(rollsRemaining));
     const key = turnsRemaining + ':' + CATEGORIES.map(c => scorecard[c].join(',')).join('|');
     let board = boards.get(key);
@@ -152,9 +153,10 @@ export function cachedV1Guide(maxBoards = 256) {
       metrics.secondPlans++;
     }
     const heldValues = rollsRemaining === 2 ? board.twice : board.once;
+    if (rerollOnly) best = null;
     for (const held of legalHolds(currentDice)) {
       const bpiv = heldValues[HOLD_ID.get(held.join(''))];
-      if (bpiv > best.bpiv) best = { type: 'REROLL', held, bpiv };
+      if (!best || bpiv > best.bpiv) best = { type: 'REROLL', held, bpiv };
     }
     return best;
   }

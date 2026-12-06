@@ -58,7 +58,7 @@ function v1Policy() {
   return policy;
 }
 
-function applyPlan(values, v1, optimize) {
+function applyPlan(values, v1, optimize, v1Holds) {
   const nodes = [], plan = [];
   const exact = typeof values[0] === 'bigint';
   const int = x => exact ? BigInt(x) : x;
@@ -71,7 +71,10 @@ function applyPlan(values, v1, optimize) {
         int(scale) * values[a.next];
       const policy = optimize === true ? reachable[i].filter(a => n > 0 || !a.children) :
         optimize === 'roll' ? reachable[i].filter(a => a.id === v1[0][i].id || (n > 0 && a.children)) :
-        optimize === 'score' && !v1[n][i].children ? reachable[i].filter(a => !a.children) : [v1[n][i]];
+        optimize === 'score' && !v1[n][i].children ? reachable[i].filter(a => !a.children) :
+        optimize === 'hold' && v1[n][i].children ? reachable[i].filter(a => a.children) :
+        optimize === 'timing' && n > 0 ? [v1[0][i], v1Holds[n][i]] : [v1[n][i]];
+      assert(policy.includes(v1[n][i]));
       let picked = v1[n][i], best = q(picked);
       for (const a of policy) {
         const candidate = q(a);
@@ -170,6 +173,26 @@ export function openingFactorMass(values) {
   return Object.fromEntries(Object.entries({ baseline: false, roll: 'roll', score: 'score', full: true })
     .map(([name, choice]) => {
       const result = applyPlan(values, v1, choice);
+      const weights = mass(result.plan);
+      assert.equal(weights.reduce((s, w, i) => s + w * values[i], 0), result.weightedNumerator);
+      return [name, weights];
+    }));
+}
+
+export function openingRerollMass(values) {
+  assert(values.length === ids.length && values.every(Number.isSafeInteger));
+  const v1 = v1Policy(), { guide } = cachedV1Guide();
+  const v1Holds = [null, ...[1, 2].map(n => roll.map((currentDice, i) => {
+    const id = actionId(guide({ currentDice, rollsRemaining: n,
+      scorecard: empty, turnsRemaining: 28 }, { rerollOnly: true }));
+    const best = reachable[i].find(a => a.id === id);
+    assert(best?.children);
+    if (v1[n][i].children) assert.equal(best.id, v1[n][i].id);
+    return best;
+  }))];
+  return Object.fromEntries(Object.entries({ baseline: false, hold: 'hold', timing: 'timing', reroll: 'roll' })
+    .map(([name, choice]) => {
+      const result = applyPlan(values, v1, choice, v1Holds);
       const weights = mass(result.plan);
       assert.equal(weights.reduce((s, w, i) => s + w * values[i], 0), result.weightedNumerator);
       return [name, weights];
