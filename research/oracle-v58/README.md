@@ -3089,3 +3089,42 @@ higher state cap rather than a reduction in states. Next run
 a fresh 12-turn cohort spread over all three roll stages at
 the same budget, distinguishing hold, score and scratch
 gaps. App unchanged.
+
+### Fresh 12-turn holdout across scoring, scratches and rerolls
+
+`bash research/oracle-v58/run_twelve_turn_holdout.sh` freezes 24
+fresh V1 positions from disjoint seed ranges, eight at each
+stage (zero, one or two rerolls available). The sample uses the
+first eligible games per stage without selecting on score or
+eventual outcome. Each position comes from a distinct game.
+Budget: 1.5M states / 120 seconds per position (research only).
+
+| Rerolls remaining | Exact / sample | V1 strictly below optimum |
+| --- | ---: | ---: |
+| 0 | 7/8 | 3 |
+| 1 | 8/8 | 3 |
+| 2 | 4/8 | 1 |
+
+All five unresolved positions hit the state cap, not the clock.
+Among the solved positions, four V1 rerolls, one positive scoring
+choice and two scratches were strictly worse. In one of the
+scratch cases the optimal move was another scratch (Balut
+instead of Straight, **+0.11611** expected final BP). In the
+other the optimal move was to score Sixes instead of scratching
+Balut (**+0.03507**). The positive scoring gain was Choice 24
+instead of Sixes 18 (**+0.05226**). Reroll gains ran from
++0.00875 to +0.08422. Gains are exact conditional on optimal
+continuation from the sampled position, not measured uplift
+over entire games. Stage quotas and unsolved positions preclude
+a population-wide win-rate claim.
+
+The `--reference` run matched all 135 action numerators on
+the seven improved positions using fixed-width direct hold
+enumeration. This reference kept the same state cap and needed
+a longer wall-time limit; one case took 130 seconds.
+
+Next audit both scratch choices separately on a fresh targeted
+12-turn sample: when to score instead, and which category to
+scratch if scratching. Report any exact gap against the best in
+each family; don't tune a heuristic on the 24-position holdout.
+App unchanged.
