@@ -2808,3 +2808,28 @@ result. This is improvement evidence under the tested continuation,
 not global optimality or proof from realized games. Next evaluate
 the frozen opening plans in matched full games with the same
 midgame rule and exact endgame. Live app unchanged.
+
+### Matched whole games for the frozen opening plans
+
+`bash research/oracle-v58/run_opening_whole_games.sh` plays
+240 new common dice streams through all 28 turns. Compare the
+V1 opening to both frozen whole-turn plans. Every arm uses
+the same midgame policy and exact final seven (the actual midgame
+positions may differ). Reuse post-opening play only when the
+first-turn scored successor is identical. The initial V1 plan
+matches the actual V1 trace on every sampled first turn.
+
+| Opening comparison | Mean realized final BP | W / T / L | Approximate paired 95% |
+| --- | ---: | ---: | ---: |
+| V1-trained vs V1 opening (primary) | +0.0667 | 51 / 144 / 45 | −0.2024 to +0.3357 |
+| Exact-tail-trained vs V1 opening | +0.0458 | 56 / 136 / 48 | −0.2268 to +0.3185 |
+| Exact-tail-trained vs V1-trained | −0.0208 | 26 / 192 / 22 | −0.2080 to +0.1663 |
+
+The opening score changed in 137 primary and 147 secondary
+pairs. All 3,738 budgeted endgame values solved exactly.
+No measured whole-game improvement is established by this
+pilot; the uncertainty is much wider than in the integrated
+opening/ending test. Next separate which first-turn gains come
+from choosing a hold versus picking a scoring category, using
+fresh shared continuations and exactly integrated dice at the
+start and finish. No live app changes.

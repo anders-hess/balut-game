@@ -52,11 +52,11 @@ export function applyReroll(current, held, innovation) {
 const firstMaximum = (actions, value) =>
   actions.reduce((best, action) => best === null || value(action) > value(best) ? action : best, null);
 
-export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, schedulePolicy, preTailChoice, { scratchToPositive = false, lastHold = false, earlyScore = false } = {}) {
+export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, schedulePolicy, preTailChoice, { scratchToPositive = false, lastHold = false, earlyScore = false, openingChoice } = {}) {
   assert(Number.isInteger(tailTurns) && tailTurns >= 1 && tailTurns <= (deepSolver ? 10 : 4));
   const schedulePhase = mode === 'mid-experiment' ? 'middle' : mode === 'early-experiment' ? 'early' : null;
   assert(mode === 'v1' || mode === 'exact-tail' || (schedulePhase && schedulePolicy));
-  assert(!preTailChoice || mode === 'exact-tail');
+  assert(!(preTailChoice || openingChoice) || mode === 'exact-tail');
   assert([scratchToPositive, lastHold, earlyScore].filter(Boolean).length <= 1);
   assert(!(scratchToPositive || lastHold || earlyScore) || (preTailChoice && tailTurns === 7));
   let aligned = true;
@@ -180,6 +180,12 @@ export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, sched
           action = picked;
           aligned = false;
         }
+      }
+      if (openingChoice && t === 0) {
+        const picked = openingChoice(position);
+        assert(picked);
+        if (actionId(picked) !== actionId(v1)) aligned = false;
+        action = picked;
       }
       (trace[t] ??= []).push({ dice: currentDice.slice(), id: actionId(action), action });
       if (action.type === 'SCORE_NOW') {
