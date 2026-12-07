@@ -3403,3 +3403,42 @@ fresh 13-turn audit by reroll stage, enforce a conservative
 integer-depth bound and record how often the work cap binds.
 Before widening it, compare all exact root numerators with a
 fixed-width reference on the solved subset.
+
+### Thirteen-turn exact reference frontier
+
+`bash research/oracle-v58/run_thirteen_turn_holdout.sh`
+freezes 18 fresh V1 positions at 13 turns, six at each reroll
+stage. A research-only nine-limb build covers the conservative
+513-bit bound `13 × 3 × 13 + 6`. The usual 7–12-turn builds and
+their budgets are unchanged. At 1.5M states the build solved 8
+positions; `--retry` only retests the 10 capped positions at 2M,
+solving two more. All eight failures after retry are explicit
+state-limit results; no fallback is labeled exact.
+
+| Rerolls remaining | Exact at 1.5M | Exact after 2M retry | Strict upgrades over V1 |
+| --- | ---: | ---: | ---: |
+| 0 | 2/6 | 3/6 | 0 |
+| 1 | 3/6 | 4/6 | 2 |
+| 2 | 3/6 | 3/6 | 2 |
+| Total | 8/18 | 10/18 | 4 |
+
+For [4,6,4,6,5] with one reroll left, scoring Choice for 25
+instead of rerolling while keeping the two fours gains
+**0.23866 expected final BP** under optimal continuation.
+The other upgrades were hold choices (+0.01398, +0.02175, and
++0.03736 BP). Both `--reference` runs (set
+`ORACLE_RETRY_REFERENCE=1` for newly solved retry roots)
+matched all **171 legal-action numerators**, denominators and
+state counts against fixed-width direct enumeration. Initial
+solved roots took about 35–54 seconds in the parallel test;
+the two retry solves took 64–75 seconds. This is offline
+position-level evidence, not full coverage at 13, a whole-game
+uplift measurement, or interactive app timing.
+
+Next investigate a lossless packed key for the integer solver's
+canonical-state memo as an opt-in research comparison.
+Check that the remaining slot counts, capped category progress,
+bonus state and survival flags fit without collisions; retain
+the prior key for the reference. Compare bit-for-bit root
+numerators, visited states and elapsed time on the same solved
+12–13-turn roots before using it on capped positions.

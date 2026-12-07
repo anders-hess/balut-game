@@ -3,7 +3,10 @@
 // arithmetic, scaling and maximization below are exact.
 namespace integer_tail {
 constexpr unsigned D=7776;
-#if defined(ORACLE_TWELVE_INTEGER)
+#if defined(ORACLE_THIRTEEN_INTEGER)
+constexpr int MAX_TURNS=13;
+constexpr int LIMBS=9;
+#elif defined(ORACLE_TWELVE_INTEGER)
 constexpr int MAX_TURNS=12;
 constexpr int LIMBS=8;
 #elif defined(ORACLE_ELEVEN_INTEGER)
