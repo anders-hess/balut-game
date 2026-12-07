@@ -1,6 +1,9 @@
 // Included by the v47 native reference only in the opt-in integer build.
 // The v47 state quotient and reward shaping are shared; all probability
 // arithmetic, scaling and maximization below are exact.
+#ifdef ORACLE_REPORT_PEAK_RSS
+#include <sys/resource.h>
+#endif
 namespace integer_tail {
 constexpr unsigned D=7776;
 #if defined(ORACLE_THIRTEEN_INTEGER)
@@ -470,6 +473,14 @@ string finalScoreValues(State const& s,int accruedShifted){
 #endif
 
 int solve(Input const& input,Hist const& hist,int r,chrono::steady_clock::time_point started){
+#ifdef ORACLE_REPORT_PEAK_RSS
+ // On Linux ru_maxrss is KiB. Report even when the state cap unwinds solve.
+ std::atexit([]{
+  struct rusage usage{};
+  if(getrusage(RUSAGE_SELF,&usage)==0)
+   std::fprintf(stderr,"ORACLE_PEAK_RSS_KIB=%ld\n",usage.ru_maxrss);
+ });
+#endif
  for(auto k:input.k)if(k<0||k>4)throw runtime_error("invalid category capacity");
  for(int j=0;j<4;j++)if(input.p[j]<0||input.p[j]>4*M[j<3?j:5])throw runtime_error("invalid category subtotal");
  if(input.st<0||input.st>4-input.k[3]||input.fh<0||input.fh>4-input.k[4]||

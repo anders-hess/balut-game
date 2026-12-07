@@ -11,7 +11,7 @@ const positive = (row) => row.filter((v) => v > 0).length;
 const epsilon = 1e-10; // only a comparison tolerance, not a proved rounding-error bound
 const qNumber = (n, denominator) => Number(n) / Number(denominator);
 
-export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 7, withPlan = false, withStopValues = false, beforeRoll = false, researchLargeStateCap = false } = {}) {
+export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 7, withPlan = false, withStopValues = false, beforeRoll = false, researchLargeStateCap = false, researchFrontierStateCap = false } = {}) {
   assert([7, 10, 11, 12, 13].includes(maxTurns));
   assert(typeof withPlan === 'boolean' && typeof withStopValues === 'boolean');
   if (withStopValues) assert.equal(position.rollsRemaining, 1, 'score-value export requires a single reroll');
@@ -20,7 +20,10 @@ export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 
   if (beforeRoll) assert.equal(position.rollsRemaining, 2, 'pre-roll value requires first-roll stage');
   assert(typeof researchLargeStateCap === 'boolean');
   if (researchLargeStateCap) assert([12, 13].includes(maxTurns), 'large cap only for frozen 12–13-turn research');
-  const maxStates = researchLargeStateCap ? (maxTurns === 13 ? 2_000_000 : 1_500_000) : 1_000_000;
+  assert(typeof researchFrontierStateCap === 'boolean');
+  if (researchFrontierStateCap) assert(maxTurns === 13 && !researchLargeStateCap,
+    'frontier cap only for separate frozen 13-turn research');
+  const maxStates = researchFrontierStateCap ? 3_000_000 : researchLargeStateCap ? (maxTurns === 13 ? 2_000_000 : 1_500_000) : 1_000_000;
   assert(Number.isInteger(stateCap) && stateCap >= 1 && stateCap <= maxStates);
   assert(Number.isInteger(timeoutMs) && timeoutMs > 0);
   // This also validates the scorecard and gives the independent legal action set.
@@ -37,8 +40,12 @@ export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 
   const result = spawnSync(binary, args, { encoding: 'utf8', timeout: timeoutMs, maxBuffer: (withPlan ? 512 : 128) * 1024 });
   if (result.error?.code === 'ETIMEDOUT') return { status: 'TIMEOUT' };
   if (result.error) throw result.error;
-  if (result.status === 3 && result.stderr.trim() === 'EXACT_RESOURCE_LIMIT_NO_FALLBACK') {
-    return { status: 'STATE_LIMIT' };
+  const stderr = result.stderr.trim().split('\n');
+  const peak = stderr.at(-1)?.match(/^ORACLE_PEAK_RSS_KIB=([1-9]\d*)$/);
+  if (peak) stderr.pop();
+  const resource = peak ? { peakRSSKiB: Number(peak[1]) } : {};
+  if (result.status === 3 && stderr.join('\n') === 'EXACT_RESOURCE_LIMIT_NO_FALLBACK') {
+    return { status: 'STATE_LIMIT', ...resource };
   }
   assert.equal(result.status, 0, result.stderr || String(result.signal));
   const raw = JSON.parse(result.stdout);
@@ -85,7 +92,7 @@ export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 
       assert.equal(d, denominator * 7776n);
       turnStart = { numerator: n, denominator: d };
     }
-    return { status: 'SOLVED_INTEGER', states: raw.states, solverMs: raw.seconds * 1000,
+    return { status: 'SOLVED_INTEGER', states: raw.states, solverMs: raw.seconds * 1000, ...resource,
       ...(raw.constantStates === undefined ? {} : { constantStates: raw.constantStates }),
       ...(raw.phases === undefined ? {} : { phases: raw.phases }),
       denominator, actions, ...(turnStart ? { turnStart } : {}), ...(withPlan ? { laterRolls: raw.laterRolls } : {}),

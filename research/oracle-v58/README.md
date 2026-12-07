@@ -3534,3 +3534,44 @@ a higher state budget buys more exact solves within an offline
 time limit, while recording memory consumption. Match all newly
 solved numerators against the slower reference under a separate
 diagnostic time cap before reporting coverage.
+
+### Matched resource budget for the eight hard 13-turn positions
+
+`bash research/oracle-v58/run_thirteen_turn_budget.sh`
+retests the eight frozen roots still capped at 2M states.
+Both builds get 3M states and 120 s process wall time; only
+the exact hold-max lattice flag differs. Build order alternates
+by root. The test runs up to four pairs concurrently.
+
+| 13-turn retry outcome | Prior legal-hold scan | Exact hold maxima |
+| --- | ---: | ---: |
+| Exact | 1 | 3 |
+| State limit | 0 | 4 |
+| Timeout | 7 | 1 |
+
+The shared solve has identical action values and state count.
+The faster method brought two further roots under budget; it
+did not run faster on every individual retry. Along with the
+prior frozen solves, the frontier now covers **13/18** roots.
+Three new solves took roughly 69, 94 and 119 s by process wall
+time. Peak observed RSS in the faster build was about 384 MiB
+among completed (including state-limited) runs; timeouts have
+no detached peak measurement. The baseline RSS maximum is
+based on its one completed solve and is not comparable.
+
+On [6,6,6,6,1] with no reroll, assigning 25 to Choice rather
+than 24 to Sixes gains **0.24834 expected final BP** under
+optimal continuation. This is the fifth strictly improved
+position in the frozen 18-root sample. The fixed-width direct
+build (`--reference`, separate 480 s diagnostic cap) confirms
+all **50 action numerators**, denominators and state counts on
+the three newly solved roots. No resulting rule was promoted.
+This is small-sample offline coverage, not game-wide proof or
+a proposed interactive budget. App unchanged.
+
+Next freeze new 14-turn positions by reroll stage without
+selecting for likely gains. Use the same 3M/120 s as a
+diagnostic baseline, check the exact integer-depth bound
+before extending the opt-in build, and report caps honestly.
+Verify newly solved numerators against fixed-width direct
+enumeration before interpreting any action gaps.
