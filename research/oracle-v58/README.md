@@ -3442,3 +3442,33 @@ bonus state and survival flags fit without collisions; retain
 the prior key for the reference. Compare bit-for-bit root
 numerators, visited states and elapsed time on the same solved
 12–13-turn roots before using it on capped positions.
+
+### Lossless packed memo key: exact parity, negligible timing gain
+
+`bash research/oracle-v58/run_packed_state_key_benchmark.sh`
+compares the unchanged canonical-state memo to an opt-in
+60-bit key. It uses seven 3-bit slot counts, four 7-bit progress
+fields (127 encodes DEAD), a 9-bit bonus phase (511 encodes
+BONUS_LOCKED), and two survival bits. Each field is recoverable
+without losing any distinctions in the original key; the
+checked build decodes every visited key and compares it to its
+source state. This option is restricted to compact integer
+state without the separately experimental neutral-slot quotient.
+
+Four solved 12-turn and all ten solved 13-turn positions
+reproduced **228 exact legal-action numerators**, denominators
+and state counts (14,910,991 states summed across roots) in
+the original, packed, and checked builds. With paired order
+alternating by root, the original took 599.6 summed seconds
+and the unchecked packed key 595.4 seconds (1.007×, faster on
+9/14). The separately checked build always ran third, so its
+timing is not a controlled comparison. The unchecked gain is
+too small to claim a material speedup or to justify changing
+the default. It does not expand exact coverage. App unchanged.
+
+Next split the same native workload into exclusive time for
+stop-table construction, hold/reroll calculation, reduction,
+and memo/overhead. Use low-overhead sampling or paired timed
+builds so instrumentation does not become the main cost. Focus
+the next optimization on the measured bottleneck instead of
+further tuning the map hash on these fixtures.

@@ -105,7 +105,51 @@ struct Wide {
 constexpr array<unsigned,6> POW6={1,6,36,216,1296,7776};
 using Values=array<Wide,252>;
 array<Wide,3*MAX_TURNS+1> denom;
+#ifdef ORACLE_PACKED_STATE_KEY
+#if !defined(ORACLE_COMPACT_REWARD_STATE) || defined(ORACLE_NEUTRAL_SLOTS)
+#error "packed memo keys require the compact state without neutral slots"
+#endif
+// Canonical state fields: slots 0..4, progress 0..T[j] or DEAD,
+// bonus phase 0..499 or BONUS_LOCKED, and the two survival flags.
+static_assert(T[0]<127 && T[1]<127 && T[2]<127 && T[3]<127);
+static_assert(7*3 + 4*7 + 9 + 2 == 60);
+uint64_t memoKey(State const& s){
+ uint64_t key=0;
+ for(unsigned i=0;i<7;i++)key|=uint64_t(s.k[i])<<(3*i);
+ for(unsigned j=0;j<4;j++)key|=uint64_t(s.p[j]==DEAD?127:s.p[j])<<(21+7*j);
+ key|=uint64_t(s.total==BONUS_LOCKED?511:s.total)<<49;
+ key|=uint64_t(s.alive)<<58;
+#ifdef ORACLE_CHECK_PACKED_STATE_KEY
+ State out;
+ for(unsigned i=0;i<7;i++){
+  out.k[i]=(key>>(3*i))&7;
+  if(s.k[i]>4)throw logic_error("slot count outside packed key domain");
+ }
+ for(unsigned j=0;j<4;j++){
+  const auto q=(key>>(21+7*j))&127;
+  out.p[j]=q==127?DEAD:q;
+  if(s.p[j]!=DEAD&&s.p[j]>T[j])throw logic_error("progress outside packed key domain");
+ }
+ const auto phase=(key>>49)&511;
+ out.total=phase==511?BONUS_LOCKED:phase;
+ out.alive=(key>>58)&3;
+ if((s.total!=BONUS_LOCKED&&s.total>=500)||!(out==s)||key>>60)
+  throw logic_error("packed Bellman key failed lossless check");
+#endif
+ return key;
+}
+struct PackedHash {
+ size_t operator()(uint64_t x)const noexcept{
+  x=(x^(x>>30))*0xbf58476d1ce4e5b9ULL;
+  x=(x^(x>>27))*0x94d049bb133111ebULL;
+  return x^(x>>31);
+ }
+};
+unordered_map<uint64_t,Wide,PackedHash> memo;
+#else
+State const& memoKey(State const& s){return s;}
 unordered_map<State,Wide,Hash> memo;
+#endif
 size_t active=0;
 #ifdef ORACLE_CONSTANT_STOPS
 size_t constantStates=0;
@@ -211,7 +255,8 @@ Values reroll(Values const& previous,Values const& stop,unsigned stopScale){
 
 Wide value(State const& s){
  if(!remaining(s))return Wide();
- auto it=memo.find(s);if(it!=memo.end())return it->second;
+ const auto& key=memoKey(s);
+ auto it=memo.find(key);if(it!=memo.end())return it->second;
  if(memo.size()+active>=static_cast<size_t>(limitStates))
   throw runtime_error("EXACT_RESOURCE_LIMIT_NO_FALLBACK");
  ++active;
@@ -226,14 +271,14 @@ Wide value(State const& s){
  if(all_of(next(stop.begin()),stop.end(),[&](Wide const& q){return q==stop[0];})){
   auto out=stop[0].scaled(D*D).scaled(D);
   ++constantStates;
-  memo.emplace(s,out);--active;return out;
+  memo.emplace(key,out);--active;return out;
  }
 #endif
  auto one=reroll(stop,stop,D);
  auto two=reroll(one,stop,D*D);
  Wide out;
  for(int i=0;i<252;i++)out.addScaled(two[i],multiplicity[i]);
- memo.emplace(s,out);--active;return out;
+ memo.emplace(key,out);--active;return out;
 }
 
 #ifdef ORACLE_WHOLE_TURN_PLAN
