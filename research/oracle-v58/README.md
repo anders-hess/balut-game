@@ -3326,3 +3326,41 @@ Next run the same policy stack on a larger untouched cohort
 with the cached native short-tail route. Preserve the ablations
 and report the replication separately from the original 640
 games. No changes to the live app.
+
+### Independent 960-game policy-stack replication
+
+`ORACLE_STACK_REPLICATION=1 bash research/oracle-v58/run_oracle_v2_policy_stack.sh`
+runs the unchanged five policy arms against 960 new matched dice
+streams, with a disjoint confirmation-path seed range. The opt-in
+cached native solver handles 1–4 turns; the original benchmark
+still uses the default JS route for those turns. Both exact routes
+preserve V1 on ties. The replication completed 8,579 distinct
+deep and 11,354 distinct short exact solves without fallback
+in 27 minutes on the test server.
+
+| Realized BP per game | Original 640 | New 960 (approx. 95% interval) |
+| --- | ---: | ---: |
+| Full stack vs V1 | +0.41250 | +0.47188 [+0.37211, +0.57164] |
+| Exact final seven vs V1 | +0.37969 | +0.45417 [+0.35493, +0.55340] |
+| Midgame scoring vs exact final seven | +0.03281 | +0.00729 [−0.01626, +0.03085] |
+| Scratch after midgame vs no scratch | 0 | +0.01042 [−0.00281, +0.02364] |
+| Combined earlier rules vs exact final seven | +0.03281 | +0.01771 [−0.00929, +0.04471] |
+
+The full stack had 317 wins, 525 ties and 118 losses in the new
+cohort. There were 37 midgame changes and 19 scratch changes in
+the combined arm; 18 scratch changes without the midgame rule.
+One overlap produced no interaction in final scores. The observed
+whole-game gain over V1 replicated, driven chiefly by the exact
+ending. The earlier-rule increments in this cohort are uncertain.
+Across both disjoint cohorts (1,600 games, descriptive pooling),
+the full stack averaged +0.44813 BP vs V1 and exact ending alone
++0.42438. No opening changes; no guarantee across phases or
+individual games. No app changes.
+
+Next isolate a frozen opening hold policy on top of the exact
+ending and the midgame scoring candidate. Compare it to the
+same stack *without* opening changes using fresh matched full
+games; keep the uncertain scratch rule out of that attribution
+test. If an earlier change alters the distribution of midgame
+positions, reevaluate the midgame gate on that arm's actual
+scorecard rather than transplanting the V1 decision.

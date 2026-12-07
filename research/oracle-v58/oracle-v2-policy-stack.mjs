@@ -14,8 +14,16 @@ import { selective } from './twelve-turn-straight-scratch.mjs';
 
 const load = name => JSON.parse(readFileSync(name));
 const file = name => load(new URL('./' + name + '.json', import.meta.url));
-const design = { seed: 208000000, games: 640, block: 80, paths: 212000000, stride: 2048,
+const initial = { seed: 208000000, games: 640, block: 80, paths: 212000000, stride: 2048,
   selectN: 256, tail: 7, cap: 100000, timeoutMs: 12000 };
+const replicate = process.env.ORACLE_STACK_REPLICATION === '1' &&
+  process.argv[1] === fileURLToPath(import.meta.url);
+const design = replicate ? { ...initial, seed: 216000000, games: 960, block: 120,
+  paths: 220000000, shortBackend: 'cached-native' } : initial;
+const resultFile = replicate ? 'oracle-v2-policy-stack-replication-results' : 'oracle-v2-policy-stack-results';
+assert.equal(design.games % design.block, 0);
+assert(initial.seed + initial.games <= 216000000 &&
+  initial.paths + initial.games * initial.stride <= 220000000);
 const prior = file('twelve-turn-straight-whole-games-results').design;
 assert(prior.seed + prior.games <= design.seed && design.seed + design.games <= design.paths);
 const alt = { type: 'SCORE_NOW', category: 'balut', smallPoints: 0 };
@@ -93,11 +101,15 @@ export function game(seed, solver, shortExactSolver) {
 }
 function report(rows) {
   assert.equal(rows.length, design.games);
-  let exactSolves = 0;
+  let exactSolves = 0, shortSolves = 0;
   const n = { mid: 0, scratch: 0, scratchAfterMid: 0, overlaps: 0 };
   for (const [i, r] of rows.entries()) {
     assert.equal(r.seed, design.seed+i); assert(r.exactSolves > 0);
     exactSolves += r.exactSolves;
+    if (replicate) {
+      assert(Number.isInteger(r.shortSolves) && r.shortSolves >= 4);
+      shortSolves += r.shortSolves;
+    }
     const { scores: s, changes: c } = r;
     assert(Object.values(s).every(Number.isInteger));
     assert.deepEqual(c.tail, { mid: null, scratch: false });
@@ -115,7 +127,7 @@ function report(rows) {
     const d = rows.map(r => f(r.scores));
     return { ...summarize(d), signs: [1,0,-1].map(s=>d.filter(x=>Math.sign(x)===s).length) };
   };
-  return { n, exactSolves, stackVsV1: stat(s=>s.both-s.v1), tailVsV1: stat(s=>s.tail-s.v1),
+  return { n, exactSolves, ...(replicate ? { shortSolves } : {}), stackVsV1: stat(s=>s.both-s.v1), tailVsV1: stat(s=>s.tail-s.v1),
     middleVsTail: stat(s=>s.mid-s.tail), scratchVsTail: stat(s=>s.scratch-s.tail),
     stackVsTail: stat(s=>s.both-s.tail), scratchAfterMiddle: stat(s=>s.both-s.mid),
     interaction: stat(s=>s.both+s.tail-s.mid-s.scratch) };
@@ -128,11 +140,27 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     console.log('{"design":' + JSON.stringify(design) + ',"rows":[\n' + rows.map(row=>JSON.stringify(row)).join(',\n') +
       '\n],"summary":' + JSON.stringify(report(rows),null,2) + '}');
   } else if (mode === '--frozen') {
-    const r = file('oracle-v2-policy-stack-results');
+    const r = file(resultFile);
     assert.deepEqual(r.design, design); assert.deepEqual(r.summary, report(r.rows));
     console.log('PASS: independent paired games, policy identities and exact-tail attribution');
   } else {
     const solver = makeDeepSolver(mode, design.cap, design.timeoutMs);
-    console.log(JSON.stringify(Array.from({ length: design.block }, (_, i) => game(design.seed + Number(rest[0]) + i, solver))));
+    const rows = Array.from({ length: design.block }, (_, i) => {
+      const seed = design.seed + Number(rest[0]) + i;
+      if (!replicate) return game(seed, solver);
+      const short = new Map();
+      const nativeShort = p => {
+        assert(p.turnsRemaining >= 1 && p.turnsRemaining <= 4);
+        const key = JSON.stringify([p.scorecard, p.currentDice, p.rollsRemaining]);
+        if (!short.has(key)) {
+          const value = solver(p);
+          assert.equal(value.status, 'EXACT');
+          short.set(key, value);
+        }
+        return short.get(key);
+      };
+      return { ...game(seed, solver, nativeShort), shortSolves: short.size };
+    });
+    console.log(JSON.stringify(rows));
   }
 }
