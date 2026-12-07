@@ -1,0 +1,189 @@
+{
+  "design": {
+    "seed": 303000000,
+    "games": 360,
+    "screenSeed": 304000000,
+    "validationSeed": 305000000,
+    "stride": 512,
+    "screenPaths": 96,
+    "validationPaths": 128,
+    "minimumBP": 0.05,
+    "turns": [
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "nomination": "Frozen feasible-schedule gate; first V1 final-roll scoring decision with at least two classified options in the specified turn window",
+    "comparison": "V1 continuation and exact final four make independent acceptance decisions on the same initial paths; validate every nominated pair on fresh paths using the same exact final seven"
+  },
+  "summary": {
+    "eligible": 358,
+    "nominated": 27,
+    "v1": {
+      "selected": 12,
+      "replicated": 11,
+      "validationSigns": [
+        12,
+        0,
+        0
+      ],
+      "validationPerSelected": {
+        "mean": 0.33561512011432915,
+        "min": 0.16049182731678135,
+        "max": 0.5827809584604999,
+        "approx95": [
+          0.26152657466205803,
+          0.40970366556660026
+        ]
+      },
+      "validationPerTestedGame": {
+        "mean": 0.011187170670477638,
+        "min": 0,
+        "max": 0.5827809584604999,
+        "approx95": [
+          0.004520516419546323,
+          0.017853824921408953
+        ]
+      }
+    },
+    "four": {
+      "selected": 13,
+      "replicated": 13,
+      "validationSigns": [
+        13,
+        0,
+        0
+      ],
+      "validationPerSelected": {
+        "mean": 0.3470364858369664,
+        "min": 0.18511877121558729,
+        "max": 0.5827809584604999,
+        "approx95": [
+          0.28477754557503465,
+          0.40929542609889813
+        ]
+      },
+      "validationPerTestedGame": {
+        "mean": 0.012531873099668231,
+        "min": 0,
+        "max": 0.5827809584604999,
+        "approx95": [
+          0.005493667453879271,
+          0.01957007874545719
+        ]
+      }
+    },
+    "fourUnique": 2,
+    "v1Unique": 1,
+    "exact4": 5137,
+    "exact7": 6805,
+    "union": {
+      "selected": 14,
+      "replicated": 13,
+      "validationSigns": [
+        14,
+        0,
+        0
+      ],
+      "validationPerSelected": {
+        "mean": 0.3337118673712389,
+        "min": 0.16049182731678135,
+        "max": 0.5827809584604999,
+        "approx95": [
+          0.2704307888909181,
+          0.39699294585155975
+        ]
+      },
+      "validationPerTestedGame": {
+        "mean": 0.012977683731103735,
+        "min": 0,
+        "max": 0.5827809584604999,
+        "approx95": [
+          0.00589387981770687,
+          0.0200614876445006
+        ]
+      }
+    },
+    "intersection": {
+      "selected": 11,
+      "replicated": 11,
+      "validationSigns": [
+        11,
+        0,
+        0
+      ],
+      "validationPerSelected": {
+        "mean": 0.35153541945956074,
+        "min": 0.18511877121558729,
+        "max": 0.5827809584604999,
+        "approx95": [
+          0.27792479852664254,
+          0.42514604039247894
+        ]
+      },
+      "validationPerTestedGame": {
+        "mean": 0.010741360039042134,
+        "min": 0,
+        "max": 0.5827809584604999,
+        "approx95": [
+          0.004124468300506158,
+          0.01735825177757811
+        ]
+      }
+    },
+    "fourMinusV1": {
+      "mean": 0.0013447024291905936,
+      "min": -0.16049182731678135,
+      "max": 0.34233464833692684,
+      "approx95": [
+        -0.0012906877568124584,
+        0.003980092615193645
+      ]
+    },
+    "unionMinusV1": {
+      "mean": 0.0017905130606260973,
+      "min": 0,
+      "max": 0.34233464833692684,
+      "approx95": [
+        -0.0006923665274389333,
+        0.004273392648691128
+      ]
+    }
+  },
+  "fixtureCoverage": {
+    "firstSeed": 303000000,
+    "encoding": "N nominated, E eligible, - no qualifying root",
+    "tags": "EEEEEEEEEEEEEEEEEEEENEEEEEEEEENNEEEENEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEENNEEENEEEEEEEE-EEEEEEEEEENEEEEEEEEEEEEEEEEEEEEEEEEENEEENEEEEEEEENEEEEEEEEEEEEEEENEEEEEEEEEEEEEEEEEEENEEENEEEENEEEEEEENENEEEEEEEEEEEEEEEEEEEEEEEEEEENENEEEEEEENEEEENEEEEEEEEEEEENEEEEEEEEEENEEEEENEEEENEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE-EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEENEEEEEEEEEEENE"
+  },
+  "nominatedRows":[
+    {"seed":303000020,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[8,null,null,16],"fives":[15,10,null,null],"sixes":[12,18,null,null],"straight":[null,null,null,20],"fullHouse":[24,11,16,28],"choice":[28,null,null,null],"balut":[null,null,null,null]},"currentDice":[6,6,6,2,5],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:sixes:18","challenger":"score:choice:25","margin":0.2258839206290616,"initial":{"distinct":189,"exact":{"mean":0.4029274122468777,"min":-4.387653970156265,"max":4.046758604099947,"approx95":[0.15223723646628917,0.6536175880274663]},"v1":{"mean":0.46875,"min":-7,"max":5,"approx95":[0.09710054569397669,0.8403994543060234]}},"validation":{"distinct":256,"exact":{"mean":0.2506499582576816,"min":-3.245859727577478,"max":4.091678820242716,"approx95":[0.09121934402044754,0.4100805724949157]},"v1":null},"v1Accept":true,"fourAccept":true,"validationPositive":true},
+    {"seed":303000030,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[8,8,4,16],"fives":[10,10,null,null],"sixes":[12,18,null,null],"straight":[null,null,null,null],"fullHouse":[22,23,20,null],"choice":[null,null,null,null],"balut":[0,null,null,null]},"currentDice":[6,6,4,6,6],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:sixes:24","challenger":"score:choice:28","margin":0.16546887757073445,"initial":{"distinct":192,"exact":{"mean":-0.151076236509141,"min":-2.9871029595458274,"max":3.3978285691515024,"approx95":[-0.4453485778773766,0.14319610485909454]},"v1":{"mean":-0.125,"min":-5,"max":7,"approx95":[-0.5305731270726757,0.28057312707267573]}},"validation":{"distinct":254,"exact":{"mean":-0.28560454646752537,"min":-4.628843390184848,"max":4.011300625517023,"approx95":[-0.5337690588140308,-0.03744003412101993]},"v1":null},"v1Accept":false,"fourAccept":false,"validationPositive":false},
+    {"seed":303000031,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[12,null,null,16],"fives":[10,10,null,null],"sixes":[null,null,24,24],"straight":[null,null,null,null],"fullHouse":[19,16,12,null],"choice":[null,null,null,null],"balut":[45,0,0,null]},"currentDice":[4,3,3,4,4],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:fours:12","challenger":"score:fullHouse:18","margin":1.261644061676508,"initial":{"distinct":190,"exact":{"mean":-0.06678244800027698,"min":-4.3683002624907985,"max":3.847824020397959,"approx95":[-0.35582149184909295,0.22225659584853896]},"v1":{"mean":-0.19791666666666666,"min":-5,"max":4,"approx95":[-0.5396491565820136,0.14381582324868034]}},"validation":{"distinct":254,"exact":{"mean":-0.22866081232251895,"min":-3.1422943469062936,"max":4.240133776172264,"approx95":[-0.43377360878474874,-0.02354801586028915]},"v1":null},"v1Accept":false,"fourAccept":false,"validationPositive":false},
+    {"seed":303000036,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[12,12,null,null],"fives":[15,10,20,20],"sixes":[12,18,null,null],"straight":[null,null,null,null],"fullHouse":[19,20,20,null],"choice":[null,null,null,null],"balut":[0,null,null,null]},"currentDice":[1,4,4,1,4],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:fours:12","challenger":"score:fullHouse:14","margin":1.3325768712884156,"initial":{"distinct":189,"exact":{"mean":-0.05686331389138366,"min":-3.2781104142945425,"max":4.4354110037517245,"approx95":[-0.34853188415584735,0.23480525637308003]},"v1":{"mean":0.0625,"min":-3,"max":7,"approx95":[-0.36290581760140844,0.48790581760140844]}},"validation":{"distinct":252,"exact":{"mean":-0.18157651044224055,"min":-5.531918400214048,"max":4.459958114490564,"approx95":[-0.430943828600014,0.06779080771553292]},"v1":null},"v1Accept":false,"fourAccept":false,"validationPositive":false},
+    {"seed":303000072,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[8,4,8,null],"fives":[15,15,15,20],"sixes":[12,18,null,null],"straight":[null,null,null,null],"fullHouse":[18,19,14,23],"choice":[25,null,null,null],"balut":[0,null,null,null]},"currentDice":[5,5,4,5,5],"rollsRemaining":0,"turnsRemaining":13},"baseline":"score:fours:4","challenger":"score:choice:24","margin":0.1211129465764642,"initial":{"distinct":182,"exact":{"mean":0.3195149311982099,"min":-2.7384704070136494,"max":3.3577881542209793,"approx95":[0.11307765550011789,0.5259522068963018]},"v1":{"mean":0.4270833333333333,"min":-7,"max":6,"approx95":[0.10946762998316839,0.7446990366834982]}},"validation":{"distinct":223,"exact":{"mean":0.34878988549997575,"min":-2.7430484515569806,"max":2.7377170904781303,"approx95":[0.21318794371725933,0.48439182728269214]},"v1":null},"v1Accept":true,"fourAccept":true,"validationPositive":true},
+    {"seed":303000073,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[8,4,null,null],"fives":[10,10,null,null],"sixes":[12,null,null,24],"straight":[null,null,null,null],"fullHouse":[22,9,9,17],"choice":[null,null,null,null],"balut":[35,35,null,null]},"currentDice":[2,6,4,6,2],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:sixes:12","challenger":"score:fours:4","margin":0.05608021696128046,"initial":{"distinct":187,"exact":{"mean":0.23716888494553168,"min":-4.587415109411824,"max":5.508567000892075,"approx95":[-0.06501659209606969,0.539354361987133]},"v1":{"mean":0.2708333333333333,"min":-3,"max":5,"approx95":[-0.04242149772484316,0.5840881643915098]}},"validation":{"distinct":252,"exact":{"mean":0.4417764468212838,"min":-2.3067950278170457,"max":4.293537196612468,"approx95":[0.2430542025857394,0.6404986910568282]},"v1":null},"v1Accept":false,"fourAccept":false,"validationPositive":true},
+    {"seed":303000077,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[12,null,null,null],"fives":[15,null,null,null],"sixes":[18,18,null,null],"straight":[15,15,15,null],"fullHouse":[28,22,26,18],"choice":[26,null,null,null],"balut":[null,null,null,null]},"currentDice":[6,6,5,6,4],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:sixes:18","challenger":"score:choice:27","margin":0.4268531174555769,"initial":{"distinct":191,"exact":{"mean":0.3616253314375792,"min":-3.1047668194287494,"max":4.062110496737072,"approx95":[0.154068017945926,0.5691826449292323]},"v1":{"mean":0.3854166666666667,"min":-3,"max":7,"approx95":[0.06042658865797784,0.7104067446753555]}},"validation":{"distinct":249,"exact":{"mean":0.20080730975001726,"min":-4.237256499527122,"max":3.8292545763790136,"approx95":[0.01782162254439637,0.3837929969556382]},"v1":null},"v1Accept":true,"fourAccept":true,"validationPositive":true},
+    {"seed":303000097,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[8,8,null,16],"fives":[15,10,null,null],"sixes":[12,12,12,24],"straight":[null,null,null,null],"fullHouse":[17,24,null,null],"choice":[null,null,null,null],"balut":[0,null,null,null]},"currentDice":[5,4,6,4,5],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:fours:8","challenger":"score:choice:24","margin":0.05176820331379222,"initial":{"distinct":192,"exact":{"mean":0.24278158938260083,"min":-1.8618214481748285,"max":2.2709690006176126,"approx95":[0.11341629012949728,0.3721468886357044]},"v1":{"mean":0.0625,"min":-5,"max":3,"approx95":[-0.15819095045795395,0.28319095045795395]}},"validation":{"distinct":255,"exact":{"mean":0.30225005348846823,"min":-2.813823386678135,"max":3.536661178295505,"approx95":[0.1879747680541976,0.41652533892273885]},"v1":null},"v1Accept":false,"fourAccept":true,"validationPositive":true},
+    {"seed":303000123,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[8,12,null,null],"fives":[10,10,null,20],"sixes":[null,null,null,null],"straight":[null,null,null,null],"fullHouse":[14,27,13,24],"choice":[null,null,null,null],"balut":[25,25,40,null]},"currentDice":[6,6,5,6,6],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:sixes:24","challenger":"score:choice:29","margin":0.37948570973397244,"initial":{"distinct":192,"exact":{"mean":0.1207492960709123,"min":-5.132643500927035,"max":6.206579849092847,"approx95":[-0.21151807482646123,0.4530166669682858]},"v1":{"mean":0.03125,"min":-6,"max":7,"approx95":[-0.3543067644852712,0.4168067644852712]}},"validation":{"distinct":255,"exact":{"mean":0.0032921730403986603,"min":-2.517628387244044,"max":3.9639446858763048,"approx95":[-0.19092702964271788,0.1975113757235152]},"v1":null},"v1Accept":false,"fourAccept":false,"validationPositive":false},
+    {"seed":303000127,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[8,4,null,null],"fives":[15,10,null,null],"sixes":[null,null,null,null],"straight":[15,15,20,20],"fullHouse":[11,21,21,20],"choice":[null,null,null,null],"balut":[null,null,null,null]},"currentDice":[6,6,6,6,5],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:sixes:24","challenger":"score:choice:29","margin":0.3955140239613539,"initial":{"distinct":192,"exact":{"mean":-0.1372593227427264,"min":-5.070157473663526,"max":4.445206935550485,"approx95":[-0.4335387515602657,0.15902010607481293]},"v1":{"mean":-0.07291666666666667,"min":-7,"max":7,"approx95":[-0.49676732920882527,0.3509339958754919]}},"validation":{"distinct":254,"exact":{"mean":-0.32258179267066656,"min":-4.2434101814695895,"max":3.3661053456870844,"approx95":[-0.4940295686407614,-0.15113401670057167]},"v1":null},"v1Accept":false,"fourAccept":false,"validationPositive":false},
+    {"seed":303000136,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[null,null,null,null],"fives":[15,null,20,20],"sixes":[12,null,null,null],"straight":[15,null,20,20],"fullHouse":[21,23,null,null],"choice":[null,null,null,null],"balut":[0,0,0,null]},"currentDice":[6,5,4,5,6],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:choice:26","challenger":"score:fives:10","margin":0.20396580546501994,"initial":{"distinct":192,"exact":{"mean":-0.7870604674472627,"min":-5.333177173484054,"max":4.58451946268287,"approx95":[-1.0624763819900753,-0.5116445529044501]},"v1":{"mean":-0.5208333333333334,"min":-6,"max":8,"approx95":[-0.9424263769719164,-0.0992402896947503]}},"validation":{"distinct":256,"exact":{"mean":-0.6270059595419661,"min":-3.6884974731495213,"max":4.7071700154261205,"approx95":[-0.8040802529981388,-0.4499316660857935]},"v1":null},"v1Accept":false,"fourAccept":false,"validationPositive":false},
+    {"seed":303000152,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[12,12,null,null],"fives":[10,null,null,null],"sixes":[18,12,18,null],"straight":[null,null,null,null],"fullHouse":[21,12,28,null],"choice":[null,null,null,null],"balut":[50,40,40,null]},"currentDice":[6,6,6,2,5],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:sixes:18","challenger":"score:choice:25","margin":0.05752662505045648,"initial":{"distinct":191,"exact":{"mean":0.41595401444098706,"min":-3.776890989306516,"max":4.056314763237141,"approx95":[0.1664560573594821,0.665451971522492]},"v1":{"mean":0.3541666666666667,"min":-6,"max":8,"approx95":[-0.018643891108061528,0.7269772244413949]}},"validation":{"distinct":251,"exact":{"mean":0.34233464833692684,"min":-1.8219945057573002,"max":4.500465555474371,"approx95":[0.19197719317593964,0.49269210349791404]},"v1":null},"v1Accept":false,"fourAccept":true,"validationPositive":true},
+    {"seed":303000172,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[8,12,null,16],"fives":[10,null,null,null],"sixes":[18,null,null,null],"straight":[null,null,null,null],"fullHouse":[24,28,24,null],"choice":[26,26,null,null],"balut":[45,45,null,null]},"currentDice":[6,6,6,6,3],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:sixes:24","challenger":"score:choice:27","margin":0.29598681213634515,"initial":{"distinct":191,"exact":{"mean":-0.4802761016425868,"min":-3.8018469642668444,"max":3.6262670748252797,"approx95":[-0.7809575857404063,-0.1795946175447673]},"v1":{"mean":-0.2708333333333333,"min":-6,"max":6,"approx95":[-0.7171777362593607,0.17551106959269402]}},"validation":{"distinct":256,"exact":{"mean":-0.6801481074594656,"min":-4.1579971745102995,"max":3.503514999478634,"approx95":[-0.8986911420341575,-0.46160507288477376]},"v1":null},"v1Accept":false,"fourAccept":false,"validationPositive":false},
+    {"seed":303000176,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[8,4,8,12],"fives":[null,null,null,null],"sixes":[12,18,12,null],"straight":[null,null,null,null],"fullHouse":[13,11,24,26],"choice":[25,null,null,null],"balut":[null,null,null,null]},"currentDice":[5,2,6,6,6],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:sixes:18","challenger":"score:choice:25","margin":0.1339031310117044,"initial":{"distinct":185,"exact":{"mean":-0.0189149920791396,"min":-7.108338296818073,"max":5.461650470792086,"approx95":[-0.2892684354342042,0.251438451275925]},"v1":{"mean":0.010416666666666666,"min":-8,"max":7,"approx95":[-0.36857460518194335,0.3894079385152767]}},"validation":{"distinct":247,"exact":{"mean":0.15851843615596578,"min":-5.703018417101777,"max":3.6386277844683206,"approx95":[-0.0013202363597077382,0.3183571086716393]},"v1":null},"v1Accept":false,"fourAccept":false,"validationPositive":false},
+    {"seed":303000181,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[8,12,4,4],"fives":[15,10,null,null],"sixes":[18,null,null,null],"straight":[null,null,null,20],"fullHouse":[22,28,17,null],"choice":[null,null,null,null],"balut":[0,null,null,null]},"currentDice":[6,5,6,6,6],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:sixes:24","challenger":"score:choice:29","margin":0.206156276115029,"initial":{"distinct":192,"exact":{"mean":0.24198189217033703,"min":-5.9851164839508435,"max":7.689123120485825,"approx95":[-0.20029334553084796,0.684257129871522]},"v1":{"mean":0.34375,"min":-7,"max":12,"approx95":[-0.20988276450964893,0.8973827645096489]}},"validation":{"distinct":254,"exact":{"mean":0.19548727671095767,"min":-3.2131570134209673,"max":6.78545862231343,"approx95":[-0.0759524931166159,0.46692704653853123]},"v1":null},"v1Accept":false,"fourAccept":false,"validationPositive":false},
+    {"seed":303000189,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[12,8,null,16],"fives":[10,10,null,20],"sixes":[12,null,null,null],"straight":[null,null,null,null],"fullHouse":[18,24,24,20],"choice":[null,null,null,null],"balut":[40,null,null,null]},"currentDice":[5,6,5,4,5],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:fives:15","challenger":"score:choice:25","margin":0.10556743639260335,"initial":{"distinct":191,"exact":{"mean":0.593144559421746,"min":-2.2583161609310562,"max":4.166914359658642,"approx95":[0.4071145378072596,0.7791745810362325]},"v1":{"mean":0.71875,"min":-3,"max":7,"approx95":[0.4025187925977455,1.0349812074022546]}},"validation":{"distinct":243,"exact":{"mean":0.4683835894491358,"min":-3.8066652314791534,"max":3.45658763875335,"approx95":[0.32557124817485006,0.6111959307234215]},"v1":null},"v1Accept":true,"fourAccept":true,"validationPositive":true},
+    {"seed":303000191,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[12,8,4,4],"fives":[10,15,null,null],"sixes":[12,12,18,12],"straight":[null,null,null,null],"fullHouse":[17,null,null,null],"choice":[null,null,null,null],"balut":[40,null,null,null]},"currentDice":[6,2,5,6,5],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:fives:10","challenger":"score:choice:24","margin":0.05060815613125705,"initial":{"distinct":192,"exact":{"mean":0.5503983140752841,"min":-5.3672360947165885,"max":3.803262622472339,"approx95":[0.28215040445706663,0.8186462236935015]},"v1":{"mean":0.53125,"min":-6,"max":6,"approx95":[0.14514736246623972,0.9173526375337603]}},"validation":{"distinct":255,"exact":{"mean":0.47939772822243004,"min":-3.3248282490299936,"max":3.3175896235574878,"approx95":[0.3220135746609454,0.6367818817839147]},"v1":null},"v1Accept":true,"fourAccept":true,"validationPositive":true},
+    {"seed":303000219,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[12,12,null,16],"fives":[15,null,null,null],"sixes":[12,12,null,null],"straight":[15,null,null,20],"fullHouse":[null,null,null,null],"choice":[27,26,null,null],"balut":[50,0,null,null]},"currentDice":[1,6,6,6,6],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:sixes:24","challenger":"score:choice:25","margin":0.2433428051382874,"initial":{"distinct":192,"exact":{"mean":0.42270060808882626,"min":-4.804828352851689,"max":5.779162638637735,"approx95":[0.04720883868112935,0.7981923774965232]},"v1":{"mean":0.6041666666666666,"min":-8,"max":10,"approx95":[0.06702266651346311,1.1413106668198703]}},"validation":{"distinct":256,"exact":{"mean":0.18511877121558729,"min":-2.92436967307768,"max":4.350709331157152,"approx95":[0.0037900886243467102,0.36644745380682786]},"v1":null},"v1Accept":true,"fourAccept":true,"validationPositive":true},
+    {"seed":303000221,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[8,8,12,null],"fives":[10,15,null,null],"sixes":[18,18,24,24],"straight":[null,null,null,null],"fullHouse":[21,23,null,null],"choice":[29,null,null,null],"balut":[null,null,null,null]},"currentDice":[6,5,5,6,2],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:fives:10","challenger":"score:choice:24","margin":0.1892853109964733,"initial":{"distinct":190,"exact":{"mean":0.4402230149039538,"min":-4.562540516625302,"max":3.2041062620467007,"approx95":[0.24894941749251176,0.6314966123153959]},"v1":{"mean":0.5208333333333334,"min":-5,"max":5,"approx95":[0.24095680719539342,0.8007098594712734]}},"validation":{"distinct":256,"exact":{"mean":0.2697343842803573,"min":-2.630215317761638,"max":3.4558565633430356,"approx95":[0.13351561095088402,0.40595315760983053]},"v1":null},"v1Accept":true,"fourAccept":true,"validationPositive":true},
+    {"seed":303000229,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[12,8,8,4],"fives":[15,10,null,20],"sixes":[18,null,null,null],"straight":[null,null,null,20],"fullHouse":[null,null,null,null],"choice":[25,null,null,null],"balut":[0,0,0,null]},"currentDice":[6,2,5,6,5],"rollsRemaining":0,"turnsRemaining":15},"baseline":"score:sixes:12","challenger":"score:choice:24","margin":0.09424737797154183,"initial":{"distinct":192,"exact":{"mean":0.3068260283987563,"min":-4.695446064954784,"max":5.499964901375478,"approx95":[-0.03983942782258876,0.6534914846201013]},"v1":{"mean":0.5416666666666666,"min":-5,"max":7,"approx95":[0.09115393083537099,0.9921794024979622]}},"validation":{"distinct":254,"exact":{"mean":0.16049182731678135,"min":-3.289951024058639,"max":4.41862232152689,"approx95":[-0.08932815029621294,0.41031180492977565]},"v1":null},"v1Accept":true,"fourAccept":false,"validationPositive":false},
+    {"seed":303000234,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[12,12,12,16],"fives":[10,15,null,null],"sixes":[12,null,null,null],"straight":[null,null,null,20],"fullHouse":[24,null,null,null],"choice":[null,null,null,null],"balut":[0,0,0,null]},"currentDice":[5,4,5,6,5],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:fives:15","challenger":"score:choice:25","margin":0.06729330007842552,"initial":{"distinct":192,"exact":{"mean":0.36723423042511977,"min":-4.789263452065971,"max":3.0843656968252278,"approx95":[0.1270186274364301,0.6074498334138094]},"v1":{"mean":0.3958333333333333,"min":-9,"max":4,"approx95":[0.04334967480124807,0.7483169918654186]}},"validation":{"distinct":256,"exact":{"mean":0.5827809584604999,"min":-2.3491871607657875,"max":5.839163514117053,"approx95":[0.4174947583036287,0.7480671586173712]},"v1":null},"v1Accept":true,"fourAccept":true,"validationPositive":true},
+    {"seed":303000247,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[8,8,4,4],"fives":[10,10,null,null],"sixes":[12,null,null,null],"straight":[null,null,null,null],"fullHouse":[15,17,null,null],"choice":[26,null,null,null],"balut":[0,40,null,null]},"currentDice":[5,5,5,4,6],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:fives:15","challenger":"score:choice:25","margin":0.15240610900662224,"initial":{"distinct":192,"exact":{"mean":0.39986416294201305,"min":-4.478712092143264,"max":3.2182809462811113,"approx95":[0.19509352462318996,0.6046348012608361]},"v1":{"mean":0.3125,"min":-4,"max":5,"approx95":[0.02470846208019667,0.6002915379198033]}},"validation":{"distinct":256,"exact":{"mean":0.3557835438181452,"min":-1.418347857772045,"max":3.6778349595715967,"approx95":[0.24284532207565418,0.4687217655606362]},"v1":null},"v1Accept":true,"fourAccept":true,"validationPositive":true},
+    {"seed":303000258,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[12,8,null,null],"fives":[10,15,20,20],"sixes":[18,null,null,24],"straight":[null,null,null,null],"fullHouse":[13,20,null,null],"choice":[null,null,null,null],"balut":[0,0,null,null]},"currentDice":[6,5,6,4,1],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:sixes:12","challenger":"score:fours:4","margin":0.0768054388319524,"initial":{"distinct":184,"exact":{"mean":0.10234277299514762,"min":-4.40656803677873,"max":6.319891994886455,"approx95":[-0.2178225765389517,0.4225081225292469]},"v1":{"mean":0.25,"min":-5,"max":6,"approx95":[-0.11828716865578037,0.6182871686557804]}},"validation":{"distinct":243,"exact":{"mean":0.1696240587706989,"min":-5.746077925327811,"max":4.852989446726285,"approx95":[-0.044314152182641536,0.3835622697240393]},"v1":null},"v1Accept":false,"fourAccept":false,"validationPositive":false},
+    {"seed":303000264,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[8,12,8,4],"fives":[15,null,null,null],"sixes":[18,12,null,24],"straight":[null,null,null,null],"fullHouse":[15,20,null,null],"choice":[25,null,null,null],"balut":[0,50,null,null]},"currentDice":[5,5,4,6,4],"rollsRemaining":0,"turnsRemaining":15},"baseline":"score:fives:10","challenger":"score:choice:24","margin":0.07285772246116755,"initial":{"distinct":192,"exact":{"mean":0.906438588515634,"min":-1.7341674012586923,"max":3.9754649313665125,"approx95":[0.6706580448851229,1.142219132146145]},"v1":{"mean":1.0208333333333333,"min":-6,"max":6,"approx95":[0.625005983424724,1.4166606832419424]}},"validation":{"distinct":256,"exact":{"mean":0.40809854501681986,"min":-2.1031951258445605,"max":3.3785217896914435,"approx95":[0.22685537861589689,0.5893417114177428]},"v1":null},"v1Accept":true,"fourAccept":true,"validationPositive":true},
+    {"seed":303000269,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[12,null,null,null],"fives":[15,10,null,null],"sixes":[null,null,null,null],"straight":[15,null,null,null],"fullHouse":[20,17,14,27],"choice":[26,null,null,null],"balut":[0,0,0,null]},"currentDice":[6,3,6,6,6],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:sixes:24","challenger":"score:choice:27","margin":0.241399231959943,"initial":{"distinct":192,"exact":{"mean":0.08005650123343772,"min":-6.711694941776502,"max":5.72923074169247,"approx95":[-0.3616983770349127,0.5218113795017881]},"v1":{"mean":-0.10416666666666667,"min":-8,"max":6,"approx95":[-0.6725541917364651,0.4642208584031318]}},"validation":{"distinct":256,"exact":{"mean":0.08387100983632334,"min":-5.815933498497283,"max":5.335357720643727,"approx95":[-0.21967377172178915,0.3874157913944358]},"v1":null},"v1Accept":false,"fourAccept":false,"validationPositive":false},
+    {"seed":303000346,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[12,8,null,16],"fives":[15,10,null,null],"sixes":[12,null,null,24],"straight":[null,null,null,null],"fullHouse":[18,22,22,null],"choice":[null,null,null,null],"balut":[0,0,null,null]},"currentDice":[6,6,6,4,5],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:sixes:18","challenger":"score:choice:27","margin":0.2279127091772705,"initial":{"distinct":189,"exact":{"mean":0.6723768464126355,"min":-2.8621653097617505,"max":4.329864578269917,"approx95":[0.4372323256617339,0.9075213671635372]},"v1":{"mean":0.6041666666666666,"min":-3,"max":6,"approx95":[0.248115970903807,0.9602173624295263]}},"validation":{"distinct":253,"exact":{"mean":0.3173449400845178,"min":-3.3111226659651174,"max":3.8582707901434854,"approx95":[0.135015445998304,0.4996744341707316]},"v1":null},"v1Accept":true,"fourAccept":true,"validationPositive":true},
+    {"seed":303000358,"eligible":true,"selected":true,"position":{"scorecard":{"fours":[12,8,null,null],"fives":[15,15,10,10],"sixes":[null,null,null,null],"straight":[null,null,null,null],"fullHouse":[21,11,26,11],"choice":[28,null,null,null],"balut":[0,null,null,null]},"currentDice":[5,6,6,2,6],"rollsRemaining":0,"turnsRemaining":16},"baseline":"score:sixes:18","challenger":"score:choice:25","margin":0.1982488674520309,"initial":{"distinct":192,"exact":{"mean":-0.005620218381893039,"min":-4.722415358537028,"max":3.0540167518866554,"approx95":[-0.2528504130158005,0.24160997625201447]},"v1":{"mean":-0.041666666666666664,"min":-7,"max":4,"approx95":[-0.4132747967434739,0.3299414634101405]}},"validation":{"distinct":253,"exact":{"mean":-0.05240041640288127,"min":-2.910823069447419,"max":2.390270863407523,"approx95":[-0.18456195191678035,0.07976111911101783]},"v1":null},"v1Accept":false,"fourAccept":false,"validationPositive":false}
+  ]
+}

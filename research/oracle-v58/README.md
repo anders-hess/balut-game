@@ -4166,3 +4166,36 @@ Next freeze a larger independent sample and compare the old V1
 screen and exact-four screen, plus a prespecified union or direct
 seven-turn screen under its own independent validation. Evaluate
 the acceptance rule unchanged on paired full games before promotion.
+
+### Independent replication of the two midgame acceptance screens
+
+[Replication artifact](midgame-boundary-replication-results.json);
+run `bash research/oracle-v58/run_midgame_boundary_confirm.sh --replication`.
+The original 120-prefix pilot remains unchanged. This used 360 fresh
+prefixes, same frozen nominee and acceptance criteria, distinct seeds
+and paths, and no new fitted thresholds. The prespecified union
+accepts a nominated move if either evaluator accepts it, and the
+intersection requires both. Every nominee received the same independent
+128-path evaluation with an exact final seven, irrespective of acceptance.
+
+| Acceptance rule | Chosen / positive validation mean / positive validation interval | Conditional expected BP per tested prefix |
+| --- | ---: | ---: |
+| V1-only | 12 / 12 / 11 | +0.01119 (+0.00452 to +0.01785) |
+| Exact four | 13 / 13 / 13 | +0.01253 (+0.00549 to +0.01957) |
+| Union | 14 / 14 / 13 | +0.01298 (+0.00589 to +0.02006) |
+| Intersection | 11 / 11 / 11 | +0.01074 (+0.00412 to +0.01736) |
+
+27 nominees, 11,942 exact boundary evaluations and no fallback. The
+exact-four minus V1 screen difference was +0.00134 BP per tested
+prefix (nominal −0.00129 to +0.00398). Union minus V1 was +0.00179
+(−0.00069 to +0.00427). All are simulated continuation expectations
+on earlier V1 prefixes, not realized gains. The larger cohort supports
+screening individual moves, but does not establish that the exact-four
+or union screen beats the simpler screen.
+
+Next freeze the union and V1-only screens on wholly new paired full
+games, without validation-stream information reaching the live
+decision. Both arms share the same exact last-seven policy. Record
+game-level effects including zero for non-triggers; keep the two
+comparisons separate (each versus base, and union minus V1 screen).
+No live app changes.

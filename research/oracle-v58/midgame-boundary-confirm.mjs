@@ -8,11 +8,13 @@ import { actionId,suffixBoundary,suffixScore } from './rollout-screen.mjs';
 import { classifyOptions } from './threshold-score-audit.mjs';
 import { screen } from './whole-board-score-gate.mjs';
 
-const design={seed:300000000,games:120,screenSeed:301000000,validationSeed:302000000,
+const pilot={seed:300000000,games:120,screenSeed:301000000,validationSeed:302000000,
   stride:512,screenPaths:96,validationPaths:128,minimumBP:0.05,turns:[12,13,14,15,16],
   nomination:'Frozen feasible-schedule gate; first V1 final-roll scoring decision with at least two classified options in the specified turn window',
   comparison:'V1 continuation and exact final four make independent acceptance decisions on the same initial paths; validate every nominated pair on fresh paths using the same exact final seven',
 };
+const replicate=isMainThread?process.argv[3]==='--replication':workerData.replicate;
+const design=replicate?{...pilot,seed:303000000,games:360,screenSeed:304000000,validationSeed:305000000}:pilot;
 function findRoot(seed,guide){
   const stream=fairRollStream(seed);
   const opening={turnsRemaining:28,rollsRemaining:2,currentDice:stream[0][0],
@@ -69,24 +71,35 @@ if(isMainThread){
   assert(design.screenSeed+design.games*design.stride<design.validationSeed);
   const n=8;
   const rows=(await Promise.all(Array.from({length:n},(_,i)=>new Promise((resolve,reject)=>{
-    const w=new Worker(new URL(import.meta.url),{workerData:{binary,i,n}});
+    const w=new Worker(new URL(import.meta.url),{workerData:{binary,i,n,replicate}});
     w.once('message',resolve); w.once('error',reject);
     w.once('exit',code=>{if(code!==0)reject(new Error('worker exit '+code));});
   })))).flat().sort((a,b)=>a.seed-b.seed);
   assert.equal(rows.length,design.games);
   const picked=rows.filter(r=>r.selected);
-  const summarizeGate=k=>{
-    const yes=picked.filter(r=>r[k]);
+  const arm={
+    v1:r=>r.v1Accept, four:r=>r.fourAccept,
+    union:r=>r.v1Accept||r.fourAccept, intersection:r=>r.v1Accept&&r.fourAccept,
+  };
+  const expected=(r,acceptance)=>acceptance(r)?r.validation.exact.mean:0;
+  const summarizeGate=acceptance=>{
+    const yes=picked.filter(acceptance);
     return {selected:yes.length,replicated:yes.filter(r=>r.validationPositive).length,
       validationSigns:[1,0,-1].map(s=>yes.filter(r=>Math.sign(r.validation.exact.mean)===s).length),
       validationPerSelected:yes.length?summarize(yes.map(r=>r.validation.exact.mean)):null,
-      validationPerTestedGame:summarize(rows.map(r=>r[k]?r.validation.exact.mean:0))};
+      validationPerTestedGame:summarize(rows.map(r=>expected(r,acceptance)))};
   };
-  console.log(JSON.stringify({design,summary:{eligible:rows.filter(r=>r.eligible).length,nominated:picked.length,
-    v1:summarizeGate('v1Accept'),four:summarizeGate('fourAccept'),
+  const incremental=(a,b)=>summarize(rows.map(r=>expected(r,a)-expected(r,b)));
+  const summary={eligible:rows.filter(r=>r.eligible).length,nominated:picked.length,
+    v1:summarizeGate(arm.v1),four:summarizeGate(arm.four),
     fourUnique:picked.filter(x=>x.fourAccept&&!x.v1Accept).length,
     v1Unique:picked.filter(x=>x.v1Accept&&!x.fourAccept).length,
-    exact4:picked.reduce((s,x)=>s+x.initial.distinct,0),exact7:picked.reduce((s,x)=>s+x.validation.distinct,0)},rows},null,2));
+    exact4:picked.reduce((s,x)=>s+x.initial.distinct,0),exact7:picked.reduce((s,x)=>s+x.validation.distinct,0)};
+  if(replicate)Object.assign(summary,{
+    union:summarizeGate(arm.union),intersection:summarizeGate(arm.intersection),
+    fourMinusV1:incremental(arm.four,arm.v1),unionMinusV1:incremental(arm.union,arm.v1),
+  });
+  console.log(JSON.stringify({design,summary,rows},null,2));
 }else{
   const {binary,i,n}=workerData;
   const {guide}=cachedV1Guide();
