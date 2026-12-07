@@ -3739,3 +3739,39 @@ V1 hold on matched future dice, with the exact final seven
 integrated, and report conditional gain separately from
 overall gain including zero on non-triggering positions.
 Keep it diagnostic; do not promote on these eight labels.
+
+### Choice 25 transfer with an exact final seven
+
+`bash research/oracle-v58/run_choice25_stop_transfer.sh`
+freezes the narrow rule from the stopping audit: score
+Choice 25 rather than reroll [4,4,5,6,6] with one reroll
+left at 12–14 turns and an open Choice slot. Among 6,144
+fresh V1 prefixes, 97 games qualify (1.58%, with one repeat
+beyond the first trigger). Compare the switch at the first
+trigger only, with the same future dice. The V1 arm uses
+the last reroll and plays out scoring under V1; the trial
+arm stops immediately. Both follow V1 thereafter until
+the exact final seven before-roll value. The harness
+checks both routes against the independent suffix replay
+on the first and last continuation for every prefix.
+
+The 4,656 paired continuations (48 per prefix) integrated
+8,449 distinct exact ending values. Estimated gain was
+**+0.14927 BP/switch** (approx. 95% +0.11148 to +0.18707,
+80 positive versus 17 negative prefix means), or
+**+0.00236 BP per tested game** including non-switches
+(approx. +0.00160 to +0.00311). Conditional means were
++0.17562 at 12 turns (24 cases), +0.09861 at 13 (33),
+and +0.17526 at 14 (40). The final seven are integrated,
+but intervening dice are sampled and actions use V1, so it
+is neither a realized whole-game uplift nor globally optimal
+play. The average benefit does not rule out individual losses.
+
+Next keep the same rule and scout a larger set of untouched
+matched games before making any policy change. Realize the
+dice all the way through the exact final seven and solve
+both arms only on first-trigger games; every non-trigger
+has a known identical output. Recheck legal early stopping,
+do not allow additional switches after the first, and
+report wins, ties, losses and per-game score with uncertainty.
+App unchanged.
