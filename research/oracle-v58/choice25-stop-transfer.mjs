@@ -5,6 +5,7 @@ import { cachedV1Guide } from './fast-v1-guide.mjs';
 import { nativeProbe } from './native-tail-probe.mjs';
 import { applyReroll, fairRollStream, summarize } from './paired-benchmark.mjs';
 import { actionId, applyScore, suffixScore } from './rollout-screen.mjs';
+import { choice25 as contender, eligibleChoice25 } from './choice25-stop-eligibility.mjs';
 
 const load = name => JSON.parse(readFileSync(name));
 const file = name => load(new URL('./' + name + '.json', import.meta.url));
@@ -12,7 +13,6 @@ const design = { seed:264000000, games:6144, continuationSeed:268000000,
   samples:48, stride:128, tail:7, cap:100000, timeoutMs:12000, horizons:[12,13,14], dice:[4,4,5,6,6] };
 const prior = file('choice25-stop-audit-results').design;
 assert(prior.seed+prior.turns.length*prior.stride<=design.seed && design.seed+design.games<=design.continuationSeed);
-const contender = { type:'SCORE_NOW',category:'choice',smallPoints:25 };
 const den = 7776n ** BigInt(design.tail * 3);
 const { guide } = cachedV1Guide();
 function collect() {
@@ -26,9 +26,7 @@ function collect() {
     let hit=false;
     suffixScore(opening,guide(opening),stream,guide,(position,baseline)=>{
       const t=position.turnsRemaining;
-      if(!design.horizons.includes(t)||position.rollsRemaining!==1||
-          !position.scorecard.choice.includes(null)||baseline.type!=='REROLL'||
-          position.currentDice.slice().sort().join('')!==design.dice.join(''))return;
+      if(!eligibleChoice25(position, baseline))return;
       ++triggers[t];
       if(hit){++repeated;return;}
       hit=true; ++firstByTurn[t];

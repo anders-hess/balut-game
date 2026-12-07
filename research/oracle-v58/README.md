@@ -3775,3 +3775,40 @@ has a known identical output. Recheck legal early stopping,
 do not allow additional switches after the first, and
 report wins, ties, losses and per-game score with uncertainty.
 App unchanged.
+
+### Choice 25 in 16,384 untouched full-game pairs
+
+`bash research/oracle-v58/run_choice25_stop_whole_games.sh`
+keeps the rule and exact ending from the continuation test.
+A V1-only scan finds the first eligible switch. In each of
+the 283 triggering games, run both policies with identical
+dice all the way through the exact final seven. Validate
+the initial common trace, the legal score-now action on
+the second roll, and that no later switch occurs. Non-
+triggering games have a zero paired difference by
+construction; a separate rescan reproduces the incidence.
+All 4,549 deep and 6,093 short distinct ending calls were
+exact. This test isolates the stop rule; other experimental
+midgame rules are not stacked.
+
+| Measure | Observed difference vs V1 with the same exact ending |
+| --- | ---: |
+| Triggered | 283 / 16,384 (1.73%) |
+| Big Points per triggered game | +0.26855 (approx. 95% +0.05633 to +0.48077) |
+| Big Points per game, including non-triggers | **+0.00464** (approx. 95% +0.00094 to +0.00834) |
+| Higher / same / lower | 78 / 16,262 / 44 |
+
+A favorable mean for this narrow rule transferred to actual
+final scores, but the average difference is small and the
+rule can lose on individual boards. It is not proof of
+global optimality, a result for broader reroll timing, or
+an app deployment. No live code was changed.
+
+Next prototype an offline per-action report for the player:
+show expected final Big Points and the gap to the best
+evaluated option, before rounding. Clearly separate exact,
+bounded and estimated results, include all legal actions,
+and avoid declaring a winner from overlapping uncertainty
+intervals. Validate against native stop/hold references and
+test exact ties and very small gaps. Keep the report in the
+research draft without integrating it into the live app.

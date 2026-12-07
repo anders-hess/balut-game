@@ -1,3 +1,4 @@
+import { eligibleChoice25 } from './choice25-stop-eligibility.mjs';
 import { fileURLToPath } from 'node:url';
 import { strict as assert } from 'node:assert';
 import { CATEGORIES } from '../../src/logic/gameConstants.js';
@@ -52,14 +53,14 @@ export function applyReroll(current, held, innovation) {
 const firstMaximum = (actions, value) =>
   actions.reduce((best, action) => best === null || value(action) > value(best) ? action : best, null);
 
-export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, schedulePolicy, preTailChoice, { scratchToPositive = false, lastHold = false, earlyScore = false, straightScratch = false, jointMidScratch = false, openingChoice, shortExactSolver } = {}) {
+export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, schedulePolicy, preTailChoice, { scratchToPositive = false, lastHold = false, earlyScore = false, straightScratch = false, jointMidScratch = false, choiceStop = false, openingChoice, shortExactSolver } = {}) {
   assert(Number.isInteger(tailTurns) && tailTurns >= 1 && tailTurns <= (deepSolver ? 10 : 4));
   const schedulePhase = mode === 'mid-experiment' ? 'middle' : mode === 'early-experiment' ? 'early' : null;
   assert(mode === 'v1' || mode === 'exact-tail' || (schedulePhase && schedulePolicy));
   assert(!(preTailChoice || openingChoice || shortExactSolver) || mode === 'exact-tail');
   assert(!shortExactSolver || typeof shortExactSolver === 'function');
-  assert([scratchToPositive, lastHold, earlyScore, straightScratch, jointMidScratch].filter(Boolean).length <= 1);
-  assert(!(scratchToPositive || lastHold || earlyScore || straightScratch || jointMidScratch) || (preTailChoice && tailTurns === 7));
+  assert([scratchToPositive, lastHold, earlyScore, straightScratch, jointMidScratch, choiceStop].filter(Boolean).length <= 1);
+  assert(!(scratchToPositive || lastHold || earlyScore || straightScratch || jointMidScratch || choiceStop) || (preTailChoice && tailTurns === 7));
   let aligned = true;
   let scorecard = empty();
   const phases = {};
@@ -164,13 +165,15 @@ export function play(stream, mode, traceShared, tailTurns = 2, deepSolver, sched
         if (best.lower > baseline.lower) { action = best; row.overrides++; }
       }
       const scratchWindow = turnsRemaining >= 8 && turnsRemaining <= 10 && rollsRemaining === 0;
-      const selectionWindow = lastHold ? turnsRemaining === 8 && rollsRemaining === 1 :
+      const selectionWindow = choiceStop ? eligibleChoice25(position,v1) : lastHold ? turnsRemaining === 8 && rollsRemaining === 1 :
         straightScratch ? turnsRemaining === 12 && rollsRemaining === 0 :
         scratchToPositive ? scratchWindow : label === 'middle' || (earlyScore && label === 'early');
       if (preTailChoice && selectionWindow && turnsRemaining > tailTurns) {
         const picked = preTailChoice(position, v1);
         if (picked) {
-          if (lastHold) {
+          if (choiceStop) {
+            assert.equal(actionId(picked), 'score:choice:25');
+          } else if (lastHold) {
             assert.equal(picked.type, 'REROLL');
             assert.equal(v1.type, 'REROLL');
           } else {
