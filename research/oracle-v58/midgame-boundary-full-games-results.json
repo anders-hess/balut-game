@@ -1,0 +1,142 @@
+{
+  "design": {
+    "seed": 306000000,
+    "games": 960,
+    "screenSeed": 307000000,
+    "stride": 512,
+    "paths": 96,
+    "tailTurns": 7,
+    "scoreMinBP": 0.05,
+    "cap": 100000,
+    "timeoutMs": 12000,
+    "control": "V1 until exact final seven",
+    "test": "One frozen scoring-category switch in 12–16-turn window. Union accepts either V1-continuation or exact-four continuation criterion. V1-only uses just V1 criterion. All share the exact final seven after scoring and the same realized dice.",
+    "independence": "Selection uses separate paths from the realized games; no downstream validation paths used for selection."
+  },
+  "summary": {
+    "eligible": 954,
+    "nominated": 53,
+    "v1": {
+      "switched": 20,
+      "mean": 0.0125,
+      "min": -1,
+      "max": 3,
+      "approx95": [
+        0.001339508552798161,
+        0.02366049144720184
+      ],
+      "signs": [
+        8,
+        950,
+        2
+      ]
+    },
+    "four": {
+      "switched": 24,
+      "mean": 0.015625,
+      "min": -2,
+      "max": 6,
+      "approx95": [
+        -0.0013143541757208374,
+        0.03256435417572084
+      ],
+      "signs": [
+        8,
+        949,
+        3
+      ]
+    },
+    "union": {
+      "switched": 25,
+      "mean": 0.016666666666666666,
+      "min": -2,
+      "max": 6,
+      "approx95": [
+        -0.0003914611394496628,
+        0.033724794472782996
+      ],
+      "signs": [
+        9,
+        948,
+        3
+      ]
+    },
+    "unionMinusV1": {
+      "additional": 5,
+      "mean": 0.004166666666666667,
+      "min": -2,
+      "max": 6,
+      "approx95": [
+        -0.008750005886506821,
+        0.017083339219840156
+      ],
+      "signs": [
+        1,
+        958,
+        1
+      ]
+    },
+    "distinctExactDecisions": 993,
+    "distinctScreenValues": 10096
+  },
+  "fixtureCoverage": {
+    "firstSeed": 306000000,
+    "encoding": "N nominated, E eligible, - no qualifying root",
+    "tags": "EEEEEEEEEEEEEEE-EEEEEEEEEENEEEEEEEEEEEEEENEEEEEEEEEENEEEENEEENEEEEEEEEENEEEEEEEEEEENEEEEEEEEEEEEEEEEEENEEEEEEEEEEEEENEEEEEEEE-EEENEEEEEEEEEEEEE-EEEEEEEEEE-EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEENEEEEEEEEEEEEEEEEEEEEEEEEEEENEEEEEEEEEEEEEEEEEE-EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEENEEEEEEEEEEEENEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEENEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE-EEEEEEEEEENEEEEEEEEEEENEEEEEEEEEEEEEENNEEEENEEEEEEEEEEEENENEEEEEEEEEEEEENEEEEEEEEEEEEEENEEEEENEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEENEEEEEEEEEEEEEEENEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEENEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEENENNEEEEEENEEEENEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEENEEEEEENEEEEEEEEEEEEEEENEEEEEEEEEEEEEEEENEEEEENEEEEEENEEEEEEEEEEEEEEENEEEEEEEEEEEEEEENEEEEEEEEEEEEEEEEEEENEEEEEEEEEEENEEEEEENEEEEEEEEEEEEEEEEEEEEEEEEEEENEEEEEEEEEEEEEENEEEEEEEEEEEEEEENNEEENEEEEEEEEEEEEEEEEEEEEEENEEEENEEEEEEEEEENEEEEEEEEEEEENEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE"
+  },
+  "nominatedRows":[
+    {"seed":306000026,"eligible":true,"selected":true,"turns":16,"baseline":"score:fours:8","challenger":"score:choice:24","initial":{"distinct":192,"exact":{"mean":0.40733784580081084,"min":-5.715706185970923,"max":7.604407870785464,"approx95":[-0.024329760239334086,0.8390054518409558]},"v1":{"mean":0.07291666666666667,"min":-9,"max":13,"approx95":[-0.5374699651313914,0.6833032984647247]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000041,"eligible":true,"selected":true,"turns":16,"baseline":"score:fours:12","challenger":"score:fullHouse:16","initial":{"distinct":192,"exact":{"mean":0.21503776843239383,"min":-3.504382452513122,"max":6.642140465284948,"approx95":[-0.14597106436461435,0.576046601229402]},"v1":{"mean":0.20833333333333334,"min":-7,"max":8,"approx95":[-0.25051722012536803,0.6671838867920348]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000052,"eligible":true,"selected":true,"turns":16,"baseline":"score:fives:15","challenger":"score:choice:25","initial":{"distinct":190,"exact":{"mean":0.5776633341712113,"min":-1.198433486028499,"max":4.338636596815165,"approx95":[0.3757506923072591,0.7795759760351635]},"v1":{"mean":0.5833333333333334,"min":-3,"max":7,"approx95":[0.2366484485218881,0.9300182181447787]}},"v1":true,"four":true,"union":true,"result":{"baseBP":8,"switchedBP":8,"distinctExactDecisions":40}},
+    {"seed":306000057,"eligible":true,"selected":true,"turns":16,"baseline":"score:sixes:12","challenger":"score:fours:4","initial":{"distinct":188,"exact":{"mean":0.23944312421639094,"min":-4.038582178605384,"max":5.49719468093094,"approx95":[-0.04684015381636167,0.5257264022491436]},"v1":{"mean":0.28125,"min":-5,"max":5,"approx95":[-0.1023900922671363,0.6648900922671364]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000061,"eligible":true,"selected":true,"turns":16,"baseline":"score:fives:15","challenger":"score:choice:25","initial":{"distinct":192,"exact":{"mean":0.16355112387200246,"min":-2.9104281722792513,"max":3.5724741093337005,"approx95":[-0.0290314761919489,0.3561337239359538]},"v1":{"mean":0.16666666666666666,"min":-3,"max":6,"approx95":[-0.10509668928373891,0.4384300226170722]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000071,"eligible":true,"selected":true,"turns":15,"baseline":"score:sixes:24","challenger":"score:choice:26","initial":{"distinct":192,"exact":{"mean":-0.5621872794076727,"min":-4.785212685874322,"max":2.9915345999384493,"approx95":[-0.8747681474753494,-0.24960641133999595]},"v1":{"mean":-0.25,"min":-6,"max":6,"approx95":[-0.6686058733378959,0.16860587333789584]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000083,"eligible":true,"selected":true,"turns":16,"baseline":"score:sixes:18","challenger":"score:choice:23","initial":{"distinct":192,"exact":{"mean":-0.3790945518035976,"min":-5.017522841062219,"max":4.96727207619362,"approx95":[-0.7001236739468052,-0.05806542966038997]},"v1":{"mean":-0.59375,"min":-8,"max":6,"approx95":[-1.0179318040072878,-0.1695681959927121]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000102,"eligible":true,"selected":true,"turns":15,"baseline":"score:sixes:24","challenger":"score:choice:27","initial":{"distinct":190,"exact":{"mean":0.4402454116067751,"min":-2.5440839889018987,"max":6.297547180118363,"approx95":[0.21955898888920183,0.6609318343243484]},"v1":{"mean":0.2604166666666667,"min":-5,"max":7,"approx95":[-0.07961673973741024,0.6004500730707436]}},"v1":false,"four":true,"union":true,"result":{"baseBP":10,"switchedBP":10,"distinctExactDecisions":38}},
+    {"seed":306000116,"eligible":true,"selected":true,"turns":16,"baseline":"score:sixes:18","challenger":"score:choice:24","initial":{"distinct":192,"exact":{"mean":0.32277128000473804,"min":-5.920452538126572,"max":7.263005043241328,"approx95":[-0.1496396785549819,0.795182238564458]},"v1":{"mean":0.6979166666666666,"min":-7,"max":8,"approx95":[0.09107710586127571,1.3047562274720574]}},"v1":true,"four":false,"union":true,"result":{"baseBP":7,"switchedBP":8,"distinctExactDecisions":37}},
+    {"seed":306000129,"eligible":true,"selected":true,"turns":15,"baseline":"score:fours:4","challenger":"score:fives:5","initial":{"distinct":188,"exact":{"mean":0.1153917065851758,"min":-4.508889579985654,"max":6.787066650590694,"approx95":[-0.2092324339099983,0.44001584708034985]},"v1":{"mean":0,"min":-5,"max":5,"approx95":[-0.35429643649390646,0.35429643649390646]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000194,"eligible":true,"selected":true,"turns":14,"baseline":"score:fives:5","challenger":"score:choice:23","initial":{"distinct":192,"exact":{"mean":0.003750072794189292,"min":-4.658024961582958,"max":3.048197526996628,"approx95":[-0.31847403860138573,0.32597418418976437]},"v1":{"mean":0.2708333333333333,"min":-4,"max":6,"approx95":[-0.134977736339496,0.6766444030061627]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000222,"eligible":true,"selected":true,"turns":16,"baseline":"score:fours:4","challenger":"score:fives:5","initial":{"distinct":192,"exact":{"mean":0.04311476402145286,"min":-7.425135551425618,"max":6.996966372796582,"approx95":[-0.3836484800974689,0.4698780081403746]},"v1":{"mean":-0.13541666666666666,"min":-6,"max":7,"approx95":[-0.6477895845150288,0.3769562511816955]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000277,"eligible":true,"selected":true,"turns":16,"baseline":"score:fours:8","challenger":"score:choice:24","initial":{"distinct":192,"exact":{"mean":0.21128409652687616,"min":-4.08777635563731,"max":3.6387501067117713,"approx95":[-0.005537254104242356,0.4281054471579947]},"v1":{"mean":0.21875,"min":-6,"max":7,"approx95":[-0.16871395559582691,0.6062139555958269]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000290,"eligible":true,"selected":true,"turns":16,"baseline":"score:fives:15","challenger":"score:choice:25","initial":{"distinct":192,"exact":{"mean":0.4668516526136794,"min":-3.1045966589188523,"max":2.4393429582889623,"approx95":[0.26489034714233584,0.668812958085023]},"v1":{"mean":0.46875,"min":-5,"max":5,"approx95":[0.08047154451833405,0.857028455481666]}},"v1":true,"four":true,"union":true,"result":{"baseBP":6,"switchedBP":6,"distinctExactDecisions":39}},
+    {"seed":306000323,"eligible":true,"selected":true,"turns":15,"baseline":"score:sixes:12","challenger":"score:choice:24","initial":{"distinct":192,"exact":{"mean":0.4850155687528788,"min":-3.6354864448072743,"max":2.924051742436304,"approx95":[0.3227462048940465,0.6472849326117112]},"v1":{"mean":0.53125,"min":-5,"max":5,"approx95":[0.23107785458013447,0.8314221454198656]}},"v1":true,"four":true,"union":true,"result":{"baseBP":8,"switchedBP":8,"distinctExactDecisions":42}},
+    {"seed":306000375,"eligible":true,"selected":true,"turns":16,"baseline":"score:sixes:24","challenger":"score:choice:25","initial":{"distinct":189,"exact":{"mean":0.2250943688239865,"min":-2.880029124866135,"max":3.1406302572120772,"approx95":[0.050857463378875534,0.3993312742690975]},"v1":{"mean":0.10416666666666667,"min":-6,"max":5,"approx95":[-0.2196669917200021,0.42800032505333546]}},"v1":false,"four":true,"union":true,"result":{"baseBP":12,"switchedBP":12,"distinctExactDecisions":42}},
+    {"seed":306000387,"eligible":true,"selected":true,"turns":16,"baseline":"score:fours:4","challenger":"score:choice:24","initial":{"distinct":192,"exact":{"mean":0.6669241104128415,"min":-3.6324493903717983,"max":5.726312543246511,"approx95":[0.3955083495934386,0.9383398712322444]},"v1":{"mean":0.875,"min":-7,"max":9,"approx95":[0.42887192067984026,1.3211280793201596]}},"v1":true,"four":true,"union":true,"result":{"baseBP":7,"switchedBP":6,"distinctExactDecisions":42}},
+    {"seed":306000402,"eligible":true,"selected":true,"turns":16,"baseline":"score:sixes:18","challenger":"score:choice:25","initial":{"distinct":191,"exact":{"mean":0.11512481929448985,"min":-5.1074196547157245,"max":3.4543882616347608,"approx95":[-0.13285893106072721,0.3631085696497069]},"v1":{"mean":0.2916666666666667,"min":-6,"max":8,"approx95":[-0.0900068949043954,0.6733402282377288]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000403,"eligible":true,"selected":true,"turns":16,"baseline":"score:sixes:12","challenger":"score:fives:10","initial":{"distinct":184,"exact":{"mean":0.32755200962206216,"min":-3.226279674943763,"max":5.644515499500067,"approx95":[0.033772317844747324,0.621331701399377]},"v1":{"mean":0.34375,"min":-5,"max":7,"approx95":[-0.012713294104539807,0.7002132941045398]}},"v1":false,"four":true,"union":true,"result":{"baseBP":10,"switchedBP":8,"distinctExactDecisions":42}},
+    {"seed":306000408,"eligible":true,"selected":true,"turns":16,"baseline":"score:sixes:24","challenger":"score:choice:26","initial":{"distinct":192,"exact":{"mean":0.37352160814459295,"min":-2.877926372685647,"max":5.116934322493551,"approx95":[0.08030446879574943,0.6667387474934365]},"v1":{"mean":0.46875,"min":-4,"max":6,"approx95":[0.05119888825312341,0.8863011117468766]}},"v1":true,"four":true,"union":true,"result":{"baseBP":5,"switchedBP":7,"distinctExactDecisions":39}},
+    {"seed":306000421,"eligible":true,"selected":true,"turns":16,"baseline":"score:sixes:18","challenger":"score:choice:26","initial":{"distinct":191,"exact":{"mean":0.22938397529773155,"min":-4.961443355485728,"max":3.5870064410063516,"approx95":[-0.028050743762115388,0.4868186943575785]},"v1":{"mean":0.3333333333333333,"min":-6,"max":6,"approx95":[-0.040253203609307675,0.7069198702759742]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000423,"eligible":true,"selected":true,"turns":14,"baseline":"score:sixes:24","challenger":"score:choice:29","initial":{"distinct":190,"exact":{"mean":-0.19941290190435987,"min":-2.685436378870386,"max":5.910463105373341,"approx95":[-0.5213585971513088,0.12253279334258907]},"v1":{"mean":-0.28125,"min":-4,"max":6,"approx95":[-0.706547502942084,0.14404750294208396]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000437,"eligible":true,"selected":true,"turns":16,"baseline":"score:fives:10","challenger":"score:choice:24","initial":{"distinct":192,"exact":{"mean":0.8785766191949073,"min":-4.65106385193453,"max":6.686978203746711,"approx95":[0.5665552518922872,1.1905979864975273]},"v1":{"mean":0.8229166666666666,"min":-5,"max":8,"approx95":[0.3742044763358691,1.271628856997464]}},"v1":true,"four":true,"union":true,"result":{"baseBP":7,"switchedBP":9,"distinctExactDecisions":42}},
+    {"seed":306000452,"eligible":true,"selected":true,"turns":15,"baseline":"score:sixes:18","challenger":"score:choice:26","initial":{"distinct":192,"exact":{"mean":0.3174088206997619,"min":-2.8100161042264316,"max":3.624704176465734,"approx95":[0.10895342620571213,0.5258642151938117]},"v1":{"mean":0.2916666666666667,"min":-4,"max":6,"approx95":[-0.052885377458906924,0.6362187107922403]}},"v1":false,"four":true,"union":true,"result":{"baseBP":18,"switchedBP":18,"distinctExactDecisions":42}},
+    {"seed":306000458,"eligible":true,"selected":true,"turns":15,"baseline":"score:sixes:18","challenger":"score:choice:26","initial":{"distinct":191,"exact":{"mean":0.3429111870540052,"min":-3.865669722508072,"max":5.882835115716059,"approx95":[0.07214154933915345,0.613680824768857]},"v1":{"mean":0.375,"min":-4,"max":7,"approx95":[0.0030142192870383777,0.7469857807129616]}},"v1":true,"four":true,"union":true,"result":{"baseBP":5,"switchedBP":7,"distinctExactDecisions":41}},
+    {"seed":306000499,"eligible":true,"selected":true,"turns":16,"baseline":"score:sixes:18","challenger":"score:choice:25","initial":{"distinct":192,"exact":{"mean":0.7502619553295942,"min":-4.579813964113845,"max":5.662810782036607,"approx95":[0.39924351346182885,1.1012803971973595]},"v1":{"mean":0.8125,"min":-6,"max":8,"approx95":[0.33794857284215885,1.287051427157841]}},"v1":true,"four":true,"union":true,"result":{"baseBP":6,"switchedBP":5,"distinctExactDecisions":41}},
+    {"seed":306000515,"eligible":true,"selected":true,"turns":16,"baseline":"score:sixes:18","challenger":"score:choice:25","initial":{"distinct":190,"exact":{"mean":0.08563308360631677,"min":-4.422855736503361,"max":4.255760620727594,"approx95":[-0.14004675703589994,0.3113129242485335]},"v1":{"mean":0.16666666666666666,"min":-3,"max":8,"approx95":[-0.1800182181447785,0.5133515514781118]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000574,"eligible":true,"selected":true,"turns":16,"baseline":"score:fives:20","challenger":"score:choice:26","initial":{"distinct":189,"exact":{"mean":0.4028223383802116,"min":-3.1434508667667647,"max":4.121110583543339,"approx95":[0.17672634727697015,0.628918329483453]},"v1":{"mean":0.46875,"min":-3,"max":6,"approx95":[0.1643971039943639,0.7731028960056361]}},"v1":true,"four":true,"union":true,"result":{"baseBP":8,"switchedBP":8,"distinctExactDecisions":38}},
+    {"seed":306000629,"eligible":true,"selected":true,"turns":16,"baseline":"score:sixes:18","challenger":"score:choice:25","initial":{"distinct":192,"exact":{"mean":0.527581747106128,"min":-1.9193852946983474,"max":3.746188794184575,"approx95":[0.32141723033264635,0.7337462638796097]},"v1":{"mean":0.5208333333333334,"min":-5,"max":5,"approx95":[0.1713500158755661,0.8703166507911007]}},"v1":true,"four":true,"union":true,"result":{"baseBP":4,"switchedBP":4,"distinctExactDecisions":36}},
+    {"seed":306000631,"eligible":true,"selected":true,"turns":16,"baseline":"score:sixes:18","challenger":"score:choice:26","initial":{"distinct":188,"exact":{"mean":-0.08582324375251389,"min":-4.2626890638793045,"max":4.589938328572685,"approx95":[-0.36684144969096494,0.19519496218593718]},"v1":{"mean":-0.4270833333333333,"min":-7,"max":7,"approx95":[-0.8984573029425448,0.04429063627587815]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000632,"eligible":true,"selected":true,"turns":15,"baseline":"score:fours:4","challenger":"score:fives:5","initial":{"distinct":191,"exact":{"mean":0.4780554954561285,"min":-1.55262473936282,"max":4.166910883629764,"approx95":[0.24874763306278955,0.7073633578494675]},"v1":{"mean":0.5625,"min":-4,"max":5,"approx95":[0.2569600336246802,0.8680399663753198]}},"v1":true,"four":true,"union":true,"result":{"baseBP":15,"switchedBP":15,"distinctExactDecisions":37}},
+    {"seed":306000639,"eligible":true,"selected":true,"turns":14,"baseline":"score:sixes:12","challenger":"score:choice:24","initial":{"distinct":192,"exact":{"mean":0.6604168761697028,"min":-4.312877757414063,"max":4.7875658540783155,"approx95":[0.40600103177404956,0.914832720565356]},"v1":{"mean":0.6145833333333334,"min":-5,"max":5,"approx95":[0.28572786473786327,0.9434388019288035]}},"v1":true,"four":true,"union":true,"result":{"baseBP":8,"switchedBP":10,"distinctExactDecisions":36}},
+    {"seed":306000644,"eligible":true,"selected":true,"turns":16,"baseline":"score:fours:4","challenger":"score:fives:5","initial":{"distinct":192,"exact":{"mean":0.3670624096602422,"min":-4.1256491860989,"max":7.236607330724685,"approx95":[-0.02901171613477732,0.7631365354552617]},"v1":{"mean":0.1875,"min":-5,"max":8,"approx95":[-0.25868708706849264,0.6336870870684926]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000682,"eligible":true,"selected":true,"turns":16,"baseline":"score:sixes:18","challenger":"score:choice:25","initial":{"distinct":192,"exact":{"mean":0.10910245800235473,"min":-5.2696254103704305,"max":3.1774785250622273,"approx95":[-0.11308787761210008,0.3312927936168095]},"v1":{"mean":-0.07291666666666667,"min":-5,"max":5,"approx95":[-0.3692638698577566,0.22343053652442324]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000689,"eligible":true,"selected":true,"turns":16,"baseline":"score:fours:4","challenger":"score:choice:24","initial":{"distinct":192,"exact":{"mean":0.6287942615450853,"min":-1.3559416951578829,"max":3.482176359905967,"approx95":[0.4689670151321912,0.7886215079579795]},"v1":{"mean":0.71875,"min":-4,"max":7,"approx95":[0.3869192446151228,1.0505807553848772]}},"v1":true,"four":true,"union":true,"result":{"baseBP":6,"switchedBP":6,"distinctExactDecisions":39}},
+    {"seed":306000705,"eligible":true,"selected":true,"turns":16,"baseline":"score:sixes:18","challenger":"score:choice:25","initial":{"distinct":189,"exact":{"mean":0.030931307751272053,"min":-3.592533611873209,"max":3.5620728101412817,"approx95":[-0.19683854402949122,0.2587011595320353]},"v1":{"mean":0.041666666666666664,"min":-4,"max":4,"approx95":[-0.24991156554053376,0.3332448988738671]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000722,"eligible":true,"selected":true,"turns":16,"baseline":"score:sixes:24","challenger":"score:choice:29","initial":{"distinct":192,"exact":{"mean":-0.3937020145525674,"min":-5.312921368445923,"max":3.8488094936719612,"approx95":[-0.7257134451712517,-0.0616905839338831]},"v1":{"mean":-0.3958333333333333,"min":-7,"max":5,"approx95":[-0.7911282395305889,-0.0005384271360777682]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000728,"eligible":true,"selected":true,"turns":16,"baseline":"score:fives:15","challenger":"score:choice:25","initial":{"distinct":191,"exact":{"mean":-0.10952732824702267,"min":-6.705995157904195,"max":4.98646516177862,"approx95":[-0.4764427192994893,0.25738806280544396]},"v1":{"mean":-0.11458333333333333,"min":-9,"max":8,"approx95":[-0.5913992968714633,0.3622326302047966]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000735,"eligible":true,"selected":true,"turns":15,"baseline":"score:sixes:18","challenger":"score:choice:25","initial":{"distinct":191,"exact":{"mean":0.2560613016261006,"min":-3.332017125284831,"max":2.8037101397251045,"approx95":[0.11508626970016872,0.39703633355203244]},"v1":{"mean":0.21875,"min":-3,"max":3,"approx95":[0.013095116953054958,0.424404883046945]}},"v1":true,"four":true,"union":true,"result":{"baseBP":12,"switchedBP":12,"distinctExactDecisions":42}},
+    {"seed":306000751,"eligible":true,"selected":true,"turns":16,"baseline":"score:fives:10","challenger":"score:fours:4","initial":{"distinct":179,"exact":{"mean":-0.004360087632596674,"min":-6.422855702190455,"max":5.230589375166576,"approx95":[-0.4251188704475043,0.416398695182311]},"v1":{"mean":0.125,"min":-5,"max":6,"approx95":[-0.3660733857331698,0.6160733857331697]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000767,"eligible":true,"selected":true,"turns":15,"baseline":"score:sixes:18","challenger":"score:choice:25","initial":{"distinct":192,"exact":{"mean":0.40391053616042627,"min":-4.266105880218907,"max":3.652042274747788,"approx95":[0.2224347354153337,0.5853863369055188]},"v1":{"mean":0.375,"min":-6,"max":6,"approx95":[0.060710352610620744,0.6892896473893793]}},"v1":true,"four":true,"union":true,"result":{"baseBP":12,"switchedBP":13,"distinctExactDecisions":39}},
+    {"seed":306000787,"eligible":true,"selected":true,"turns":15,"baseline":"score:sixes:18","challenger":"score:choice:25","initial":{"distinct":191,"exact":{"mean":0.4365447962438041,"min":-2.8739305881583883,"max":4.815663351796817,"approx95":[0.21900769085646143,0.6540819016311468]},"v1":{"mean":0.5833333333333334,"min":-3,"max":6,"approx95":[0.23422687158072303,0.9324397950859438]}},"v1":true,"four":true,"union":true,"result":{"baseBP":8,"switchedBP":11,"distinctExactDecisions":42}},
+    {"seed":306000799,"eligible":true,"selected":true,"turns":16,"baseline":"score:fives:15","challenger":"score:choice:25","initial":{"distinct":191,"exact":{"mean":0.3596546338906585,"min":-0.8602169088380988,"max":3.1313280841903826,"approx95":[0.2536654189174029,0.4656438488639141]},"v1":{"mean":0.28125,"min":-6,"max":4,"approx95":[0.03547217769172803,0.5270278223082719]}},"v1":true,"four":true,"union":true,"result":{"baseBP":10,"switchedBP":10,"distinctExactDecisions":35}},
+    {"seed":306000806,"eligible":true,"selected":true,"turns":14,"baseline":"score:fours:4","challenger":"score:choice:24","initial":{"distinct":188,"exact":{"mean":0.23722407261899947,"min":-4.6994719860873895,"max":6.066398767128458,"approx95":[-0.04948733717672732,0.5239354824147262]},"v1":{"mean":0.14583333333333334,"min":-7,"max":7,"approx95":[-0.2990932244409418,0.5907598911076085]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000834,"eligible":true,"selected":true,"turns":15,"baseline":"score:sixes:18","challenger":"score:choice:24","initial":{"distinct":186,"exact":{"mean":0.136477133829956,"min":-3.4285266922629853,"max":5.583888560884587,"approx95":[-0.11475548157031443,0.3877097492302264]},"v1":{"mean":0.17708333333333334,"min":-4,"max":7,"approx95":[-0.1563830408843954,0.5105497075510621]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000849,"eligible":true,"selected":true,"turns":16,"baseline":"score:sixes:18","challenger":"score:choice:25","initial":{"distinct":192,"exact":{"mean":0.5160276076498591,"min":-4.2923489645394035,"max":5.787310037098699,"approx95":[0.27719601780661896,0.7548591974930993]},"v1":{"mean":0.59375,"min":-6,"max":7,"approx95":[0.17056239773532322,1.0169376022646768]}},"v1":true,"four":true,"union":true,"result":{"baseBP":7,"switchedBP":7,"distinctExactDecisions":40}},
+    {"seed":306000865,"eligible":true,"selected":true,"turns":16,"baseline":"score:fours:12","challenger":"score:fullHouse:18","initial":{"distinct":192,"exact":{"mean":0.10001740699878237,"min":-5.877232689792001,"max":4.933109651354125,"approx95":[-0.25580730816405883,0.45584212216162356]},"v1":{"mean":0.08333333333333333,"min":-7,"max":7,"approx95":[-0.374368272774749,0.5410349394414157]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000866,"eligible":true,"selected":true,"turns":15,"baseline":"score:sixes:24","challenger":"score:choice:27","initial":{"distinct":190,"exact":{"mean":-0.14211439465738215,"min":-3.233494193827386,"max":5.455124625296968,"approx95":[-0.44934922356970164,0.16512043425493736]},"v1":{"mean":0,"min":-4,"max":7,"approx95":[-0.3937155443014174,0.3937155443014174]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000870,"eligible":true,"selected":true,"turns":16,"baseline":"score:sixes:12","challenger":"score:choice:24","initial":{"distinct":192,"exact":{"mean":0.7116754906627457,"min":-4.768792837973082,"max":8.139352933112477,"approx95":[0.3029669910007917,1.1203839903246997]},"v1":{"mean":0.5104166666666666,"min":-8,"max":10,"approx95":[-0.0356832197019471,1.0565165530352805]}},"v1":false,"four":true,"union":true,"result":{"baseBP":12,"switchedBP":18,"distinctExactDecisions":41}},
+    {"seed":306000893,"eligible":true,"selected":true,"turns":16,"baseline":"score:fours:8","challenger":"score:fives:5","initial":{"distinct":183,"exact":{"mean":0.13431042232425122,"min":-6.693355202372721,"max":6.899765903653664,"approx95":[-0.22326247125182036,0.4918833159003228]},"v1":{"mean":-0.020833333333333332,"min":-8,"max":6,"approx95":[-0.461956691648739,0.42029002498207235]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000898,"eligible":true,"selected":true,"turns":16,"baseline":"score:fives:10","challenger":"score:choice:24","initial":{"distinct":192,"exact":{"mean":0.9635618775070021,"min":-4.194370041855951,"max":5.887225482932924,"approx95":[0.650698943162666,1.2764248118513382]},"v1":{"mean":1.1458333333333333,"min":-5,"max":7,"approx95":[0.7124164807206841,1.5792501859459824]}},"v1":true,"four":true,"union":true,"result":{"baseBP":13,"switchedBP":14,"distinctExactDecisions":41}},
+    {"seed":306000909,"eligible":true,"selected":true,"turns":16,"baseline":"score:sixes:12","challenger":"score:choice:24","initial":{"distinct":191,"exact":{"mean":0.12199889896668137,"min":-5.043583443223908,"max":2.4441127259091724,"approx95":[-0.10014605151938735,0.3441438494527501]},"v1":{"mean":0.2708333333333333,"min":-5,"max":6,"approx95":[-0.04775482360708111,0.5894214902737478]}},"v1":false,"four":false,"union":false,"result":null},
+    {"seed":306000922,"eligible":true,"selected":true,"turns":16,"baseline":"score:sixes:12","challenger":"score:choice:24","initial":{"distinct":192,"exact":{"mean":0.23986914019131214,"min":-5.1064476774738745,"max":4.9493877316660315,"approx95":[-0.07877861817319051,0.5585168985558148]},"v1":{"mean":0.2604166666666667,"min":-7,"max":6,"approx95":[-0.1634339958754918,0.6842673292088252]}},"v1":false,"four":false,"union":false,"result":null}
+  ]
+}

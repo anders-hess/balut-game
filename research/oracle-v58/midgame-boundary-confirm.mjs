@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { fileURLToPath } from 'node:url';
 import { isMainThread,parentPort,Worker,workerData } from 'node:worker_threads';
 import { CATEGORIES } from '../../src/logic/gameConstants.js';
 import { boundaryBatchValues } from './boundary-batch-values.mjs';
@@ -8,14 +9,15 @@ import { actionId,suffixBoundary,suffixScore } from './rollout-screen.mjs';
 import { classifyOptions } from './threshold-score-audit.mjs';
 import { screen } from './whole-board-score-gate.mjs';
 
-const pilot={seed:300000000,games:120,screenSeed:301000000,validationSeed:302000000,
+export const pilot={seed:300000000,games:120,screenSeed:301000000,validationSeed:302000000,
   stride:512,screenPaths:96,validationPaths:128,minimumBP:0.05,turns:[12,13,14,15,16],
   nomination:'Frozen feasible-schedule gate; first V1 final-roll scoring decision with at least two classified options in the specified turn window',
   comparison:'V1 continuation and exact final four make independent acceptance decisions on the same initial paths; validate every nominated pair on fresh paths using the same exact final seven',
 };
-const replicate=isMainThread?process.argv[3]==='--replication':workerData.replicate;
+const direct=isMainThread?process.argv[1]===fileURLToPath(import.meta.url):workerData?.task==='boundary-confirm';
+const replicate=isMainThread?process.argv[3]==='--replication':workerData?.replicate;
 const design=replicate?{...pilot,seed:303000000,games:360,screenSeed:304000000,validationSeed:305000000}:pilot;
-function findRoot(seed,guide){
+export function findRoot(seed,guide){
   const stream=fairRollStream(seed);
   const opening={turnsRemaining:28,rollsRemaining:2,currentDice:stream[0][0],
     scorecard:Object.fromEntries(CATEGORIES.map(c=>[c,Array(4).fill(null)]))};
@@ -30,7 +32,7 @@ function findRoot(seed,guide){
   });
   return found;
 }
-function pair(binary,root,actions,guide,paths,seed,tail,observeV1){
+export function pair(binary,root,actions,guide,paths,seed,tail,observeV1){
   const cache=new Map(), samples=[];
   for(let i=0;i<paths;i++){
     const stream=fairRollStream(seed+i);
@@ -50,7 +52,7 @@ function pair(binary,root,actions,guide,paths,seed,tail,observeV1){
     v1:observeV1?summarize(samples.map(([x,y])=>y.v1-x.v1)):null,
   };
 }
-const accept=x=>x.mean>=design.minimumBP&&(x.approx95?.[0]??-Infinity)>0;
+export const accept=x=>x.mean>=design.minimumBP&&(x.approx95?.[0]??-Infinity)>0;
 function audit(binary,index,guide){
   const seed=design.seed+index;
   const root=findRoot(seed,guide);
@@ -66,12 +68,12 @@ function audit(binary,index,guide){
   return {seed,eligible:true,selected:true,position,baseline:a.id,challenger:b.id,margin:plan.margin,
     initial,validation,v1Accept:accept(initial.v1),fourAccept:accept(initial.exact),validationPositive:accept(validation.exact)};
 }
-if(isMainThread){
+if(direct&&isMainThread){
   const binary=process.argv[2]; assert(binary);
   assert(design.screenSeed+design.games*design.stride<design.validationSeed);
   const n=8;
   const rows=(await Promise.all(Array.from({length:n},(_,i)=>new Promise((resolve,reject)=>{
-    const w=new Worker(new URL(import.meta.url),{workerData:{binary,i,n,replicate}});
+    const w=new Worker(new URL(import.meta.url),{workerData:{binary,i,n,replicate,task:'boundary-confirm'}});
     w.once('message',resolve); w.once('error',reject);
     w.once('exit',code=>{if(code!==0)reject(new Error('worker exit '+code));});
   })))).flat().sort((a,b)=>a.seed-b.seed);
@@ -100,7 +102,7 @@ if(isMainThread){
     fourMinusV1:incremental(arm.four,arm.v1),unionMinusV1:incremental(arm.union,arm.v1),
   });
   console.log(JSON.stringify({design,summary,rows},null,2));
-}else{
+}else if(direct){
   const {binary,i,n}=workerData;
   const {guide}=cachedV1Guide();
   const out=[];

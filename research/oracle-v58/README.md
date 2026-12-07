@@ -4199,3 +4199,35 @@ decision. Both arms share the same exact last-seven policy. Record
 game-level effects including zero for non-triggers; keep the two
 comparisons separate (each versus base, and union minus V1 screen).
 No live app changes.
+
+### Realized paired games for the frozen midgame screens
+
+[Reproduce](run_midgame_boundary_full_games.sh) or inspect the
+[game outcomes](midgame-boundary-full-games-results.json). The
+960 wholly new games use independent screening streams and
+the same actual dice across arms. The control follows V1 up to the
+exact seven-turn endgame. The union switches one nominated scoring
+decision if either frozen screen accepts; V1-only and exact-four
+are its respective subsets. For unchanged seeds both arms are
+identical by construction, so their difference is zero without a
+redundant exact replay. Every changed seed verified the same
+scorecard and dice up to the switch and completed without tail fallback.
+
+| Comparison | Changed games | Realized BP per game | Higher / same / lower |
+| --- | ---: | ---: | ---: |
+| V1 screen vs control | 20 | +0.01250 (+0.00134 to +0.02366) | 8 / 950 / 2 |
+| Exact-four screen vs control | 24 | +0.01563 (−0.00131 to +0.03256) | 8 / 949 / 3 |
+| Union vs control | 25 | +0.01667 (−0.00039 to +0.03372) | 9 / 948 / 3 |
+| Union minus V1 screen | 5 | +0.00417 (−0.00875 to +0.01708) | 1 / 958 / 1 |
+
+53 nominations, 10,096 exact screen boundary values and 993 distinct
+exact gameplay decisions on changed seeds. Only the V1 screen
+against the shared control had a positive nominal interval in this
+cohort. The union's positive additional point estimate was driven
+by a single +6 game offset in part by a −2 game; do not conclude
+superiority. This is separate from the previous 360-prefix estimate.
+No live app changes or new recommendation.
+
+Next replicate without tuning on these outcomes, checking the
+V1-only effect and the union's incremental advantage as distinct
+comparisons. Preserve the same exact tail on both arms.
