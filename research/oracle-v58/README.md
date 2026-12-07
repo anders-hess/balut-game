@@ -4104,3 +4104,35 @@ Keep the priority on better decisions: the two frozen opening
 contrasts from the last screen still need matched four/seven
 continuation estimates on more informative fresh dice. Keep the
 earlier 36-position pilot separate from these follow-up tests.
+
+### Stratified replay of the two frozen opening contrasts
+
+[Reproduce](run_opening_stratified_endpoints.sh) or inspect the
+[fixture and outcomes](opening-stratified-endpoints-results.json).
+No new action selected from these results. Freeze the two nominated
+holds and the corresponding V1 holds. Each position enumerates
+36 equally weighted pairs of first-reroll innovation faces at
+two die positions released by at least one arm, prioritizing shared
+positions. Sixteen fresh paths per stratum (576 per position) provide
+the remaining dice; both endpoint depths use the same path for each
+pair. Standard errors are computed from within-stratum paired
+variance. Each leaf at four or seven is exact, but earlier V1 play
+and the finite sample mean these are not exact opening values.
+
+| Opening fixture | Gain with exact final four | Gain with exact final seven | Seven minus four |
+| --- | ---: | ---: | ---: |
+| 295000000 | −0.096 | −0.092 (−0.218 to +0.034) | +0.004 |
+| 295000011 | +0.045 | +0.073 (−0.100 to +0.246) | +0.028 |
+
+There were 4,022 exact boundary evaluations summed across both
+depths, roots and worker batches; no fallback. The matched endpoint
+differences are small on both fixtures and neither interval excludes
+zero. Large positive screen estimates did not persist at either
+depth. Neither opening override qualifies. This rules out advancing
+these two candidate rules on this evidence, not the possibility of
+improving opening play.
+
+Next use the more efficient endpoint to revisit a prespecified
+middlegame scoring or reroll comparison on new independent roots.
+Report context-dependent failures and avoid retuning to these
+opening fixtures. Live app unchanged.
