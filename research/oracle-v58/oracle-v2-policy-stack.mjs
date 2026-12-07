@@ -28,7 +28,7 @@ const prior = file('twelve-turn-straight-whole-games-results').design;
 assert(prior.seed + prior.games <= design.seed && design.seed + design.games <= design.paths);
 const alt = { type: 'SCORE_NOW', category: 'balut', smallPoints: 0 };
 const { guide } = cachedV1Guide(256);
-function guideFor(seed, scratch, midfield, memo) {
+export function guideFor(seed, scratch, midfield, memo, config = design) {
   let checked = false, mid = null, switched = false;
   function choose(position, action) {
     const t = position.turnsRemaining;
@@ -51,9 +51,9 @@ function guideFor(seed, scratch, midfield, memo) {
       if (!gate.selected) memo.set(key, null);
       else {
         const b = options.find(o => o.id === gate.id);
-        const first = design.paths + (seed - design.seed) * design.stride;
+        const first = config.paths + (seed - config.seed) * config.stride;
         assert(b);
-        const selection = compareTotals({ ...root, b }, first, design.selectN, guide);
+        const selection = compareTotals({ ...root, b }, first, config.selectN, guide);
         memo.set(key, accept(selection) ? b.action : null);
       }
     }

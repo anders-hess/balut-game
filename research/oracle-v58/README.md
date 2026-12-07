@@ -3364,3 +3364,42 @@ games; keep the uncertain scratch rule out of that attribution
 test. If an earlier change alters the distribution of midgame
 positions, reevaluate the midgame gate on that arm's actual
 scorecard rather than transplanting the V1 decision.
+
+### Opening hold × midgame scoring under the exact final seven
+
+`bash research/oracle-v58/run_opening_hold_policy_stack.sh`
+runs a 2×2 ablation against 640 new matched full-game dice
+streams. All four experimental arms share the same exact ending;
+the frozen opening policy changes which dice to keep, not the
+stop or scoring rule at a given first-round dice state. The
+midgame score rule is independently applied to each actual
+board with common confirmation seeds. Scratch is disabled.
+Alongside the four arms a V1-only baseline measures the
+whole-game difference. Cached native calls solved 7,756 deep
+and 10,314 short distinct endgame states (no fallback).
+
+| Realized difference | BP/game | Approx. 95% interval |
+| --- | ---: | ---: |
+| Full opening/midgame/tail vs V1 | +0.50313 | [+0.32883, +0.67742] |
+| Exact final seven alone vs V1 | +0.52969 | [+0.40727, +0.65211] |
+| Add opening holds to midgame/tail | −0.01250 | [−0.14693, +0.12193] |
+| Add opening holds to tail alone | −0.02500 | [−0.15893, +0.10893] |
+| Add midgame to tail, no opening change | −0.01406 | [−0.04662, +0.01850] |
+| Add midgame to tail, with opening change | −0.00156 | [−0.03267, +0.02954] |
+
+The opening policy changed a hold in 307 games and the recorded
+first-round category or score in 243. The midgame override changed
+27 games without the opening rule and 22 with it; the selected
+override differed between streams in 13 games. The score
+interaction was +0.01250 BP/game, with interval spanning zero.
+Neither earlier change adds a reliable whole-game gain here.
+The positive result versus V1 is still driven by the exact
+ending. Do not adopt the opening rule based on its favorable
+continuation estimates. App unchanged.
+
+Next expand exact-position references rather than tuning the
+opening policy to these 640 seeds. In particular freeze a small
+fresh 13-turn audit by reroll stage, enforce a conservative
+integer-depth bound and record how often the work cap binds.
+Before widening it, compare all exact root numerators with a
+fixed-width reference on the solved subset.
