@@ -3695,3 +3695,47 @@ at each stage. Distinguish errors choosing *when* to stop
 from errors choosing *which* dice to keep, and use exact
 holdout data to decide what to test next, not to invent and
 validate the same new rule on the same fixtures.
+
+### Exact audit of stopping versus rerolling
+
+`node research/oracle-v58/exact-stop-hold-audit.mjs --frozen`
+consolidates the three untargeted 12–14-turn cohorts only.
+It keeps unresolved roots visible and reconciles 27 solved
+roots with their fixed-width direct action-value references.
+The exact regret split is within chosen family, then
+positive/scratch while stopping, then stopping/rerolling.
+Each step widens the allowed action set, and the sum equals
+best overall minus V1 in integer numerators.
+
+Of 60 positions, 39 solved and 16 had a strictly better
+move. Among the 26 solved roll positions where rerolling was
+legal, all V1 choices were rerolls. The best hold stood above
+V1's hold in 10; stopping beat **every** hold in two, both
+on the last reroll with [4,4,5,6,6] and the option to score
+Choice 25. One position had both a hold-selection and a
+stop-timing error. Five further final-roll positions had
+a scoring or scratch improvement. These are counts among
+solved roots, not estimates of mistake rates across the game.
+
+### Fresh Choice 25 stop-vs-hold audit
+
+`bash research/oracle-v58/run_choice25_stop_audit.sh`
+takes the first four fresh V1-reroll positions per horizon
+(12, 13 and 14 turns left) with that same roll, one reroll
+remaining and an open Choice slot. Selection does not depend
+on the exact solver's result. At 3M states and 120 s, eight
+of 12 solve (4/4, 2/4, 2/4). Scoring Choice 25 is strictly
+optimal in seven of those eight, ahead of the best hold by
+0.03908–0.11727 expected BP. In the remaining solved
+14-turn position, holding the two fours and two sixes is
+better by 0.04856 BP. The exact action values all reproduce
+with fixed-width direct enumeration. Do not blanket-override
+V1: one confirmed loss and four capped cases remain.
+The app is unchanged.
+
+Next measure how often this position arises on another
+untouched prefix cohort. Compare choosing Choice 25 to the
+V1 hold on matched future dice, with the exact final seven
+integrated, and report conditional gain separately from
+overall gain including zero on non-triggering positions.
+Keep it diagnostic; do not promote on these eight labels.
