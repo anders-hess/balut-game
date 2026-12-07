@@ -4136,3 +4136,33 @@ Next use the more efficient endpoint to revisit a prespecified
 middlegame scoring or reroll comparison on new independent roots.
 Report context-dependent failures and avoid retuning to these
 opening fixtures. Live app unchanged.
+
+### Matched midgame acceptance with and without the exact final four
+
+[Reproduce](run_midgame_boundary_confirm.sh) or inspect the
+[holdout positions and results](midgame-boundary-confirm-results.json).
+On 120 new V1 game prefixes, the frozen feasible-schedule screen
+nominated nine category switches at the first qualifying 12–16-turn
+scoring decision. Both acceptance methods used the same 96 paths and
+the same +0.05 BP floor and nominal paired lower bound: either V1 to
+the end, or V1 followed by an exact four-turn endpoint. All nine,
+including rejects, were evaluated on 128 new paths with the same
+exact seven-turn ending. This is measured conditional on sampled
+game prefixes, not a played whole-game benchmark.
+
+| Initial evaluator | Accepted | Independently positive at seven | Expected BP per tested prefix |
+| --- | ---: | ---: | ---: |
+| V1 through finish | 3 | 3 | +0.00910 (−0.00173 to +0.01993) |
+| Exact final four | 3 | 3 | +0.00826 (−0.00207 to +0.01859) |
+
+Two accepted moves overlapped. Each method found one other supported
+switch the other missed; three other nominees were positive in
+validation but were passed over by both. All 3,939 exact boundary
+queries succeeded. Neither method is proven better across games,
+and the exact-four screen did not outperform the simpler screen on
+this sample. Keep the current policy unchanged.
+
+Next freeze a larger independent sample and compare the old V1
+screen and exact-four screen, plus a prespecified union or direct
+seven-turn screen under its own independent validation. Evaluate
+the acceptance rule unchanged on paired full games before promotion.
