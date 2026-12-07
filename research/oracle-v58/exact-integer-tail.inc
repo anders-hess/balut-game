@@ -156,10 +156,32 @@ size_t constantStates=0;
 #endif
 Wide value(State const& s);
 
+#ifdef ORACLE_PROFILE_PHASES
+// This opt-in profile times the inner Bellman phases, not app latency.
+// Child calls have their own counters; subtract them from their parent's stop time.
+using ProfileClock=chrono::steady_clock;
+uint64_t nsSince(ProfileClock::time_point from){
+ return chrono::duration_cast<chrono::nanoseconds>(ProfileClock::now()-from).count();
+}
+struct PhaseTotals {
+ uint64_t stop=0,hold=0,choose=0,reduce=0,states=0;
+};
+array<PhaseTotals,MAX_TURNS+1> profile;
+uint64_t* profileStopChildren=nullptr;
+PhaseTotals* profileReroll=nullptr;
+#endif
+
 Wide scored(State const& s,int cat,int points){
  auto [next,inc]=advance(s,cat,points);
  if(inc<0)throw logic_error("negative incremental reward");
+#ifdef ORACLE_PROFILE_PHASES
+ auto* const parent=profileStopChildren;
+ const auto childStart=parent?ProfileClock::now():ProfileClock::time_point{};
+#endif
  Wide out=value(next);
+#ifdef ORACLE_PROFILE_PHASES
+ if(parent)*parent+=nsSince(childStart);
+#endif
  out.addScaled(denom[3*remaining(next)],static_cast<unsigned>(inc));
  return out;
 }
@@ -238,18 +260,87 @@ void checkHoldLattice(){
 #endif
 #endif
 
+#ifdef ORACLE_HOLD_MAX_LATTICE
+// The set of strict submultisets of a five-die roll is the union
+// of the (inclusive) submultisets of its distinct four-die parents.
+// Propagate only indices, not whole numerators. Tie handling at
+// the root is unchanged, as the recursion propagates values only.
+struct HoldMaxLattice {
+ struct Parents {array<int,6> ids{}; unsigned size=0;};
+ array<Parents,210> holdParents;
+ array<Parents,252> rollParents;
+ array<int,210> order{};
+ HoldMaxLattice(){
+  map<Hist,int> index;
+  for(size_t h=0;h<holds.size();++h){index.emplace(holds[h].h,h);order[h]=h;}
+  sort(order.begin(),order.end(),[](int a,int b){return holds[a].n>holds[b].n;});
+  auto fill=[&](Parents& parents,Hist h){
+   for(size_t f=0;f<h.size();++f)if(h[f]){
+    --h[f];parents.ids[parents.size++]=index.at(h);++h[f];
+   }
+  };
+  for(int h:order)fill(holdParents[h],holds[h].h);
+  for(size_t i=0;i<dice.size();++i)fill(rollParents[i],dice[i]);
+ }
+};
+Values holdMaxLattice(array<Wide,210> const& holdQ,Values const& stop,unsigned stopScale){
+ static const HoldMaxLattice lattice;
+ array<int,210> argmax;
+ for(int h:lattice.order){
+  int best=h;
+  const auto& p=lattice.holdParents[h];
+  for(unsigned j=0;j<p.size;++j){
+   const int alt=argmax[p.ids[j]];
+   if(holdQ[best]<holdQ[alt])best=alt;
+  }
+  argmax[h]=best;
+ }
+ Values out;
+ for(size_t i=0;i<dice.size();++i){
+  const auto& p=lattice.rollParents[i];
+  int best=argmax[p.ids[0]];
+  for(unsigned j=1;j<p.size;++j){
+   const int alt=argmax[p.ids[j]];
+   if(holdQ[best]<holdQ[alt])best=alt;
+  }
+  out[i]=stop[i].scaled(stopScale);
+  if(out[i]<holdQ[best])out[i]=holdQ[best];
+#ifdef ORACLE_CHECK_HOLD_MAX_LATTICE
+  Wide ref=stop[i].scaled(stopScale);
+  for(int hi:holdIds[i])if(ref<holdQ[hi])ref=holdQ[hi];
+  if(!(ref==out[i]))throw logic_error("hold maximum lattice differs from legal-hold scan");
+#endif
+ }
+ return out;
+}
+#endif
+
 Values reroll(Values const& previous,Values const& stop,unsigned stopScale){
+#ifdef ORACLE_PROFILE_PHASES
+ const auto holdStart=ProfileClock::now();
+#endif
 #ifdef ORACLE_HOLD_LATTICE
  auto holdQ=latticeHoldValues(previous);
 #else
  array<Wide,210> holdQ;
  for(int hi=0;hi<(int)holds.size();hi++)holdQ[hi]=holdValue(holds[hi],previous);
 #endif
+#ifdef ORACLE_PROFILE_PHASES
+ if(profileReroll)profileReroll->hold+=nsSince(holdStart);
+ const auto chooseStart=ProfileClock::now();
+#endif
+#ifdef ORACLE_HOLD_MAX_LATTICE
+ auto out=holdMaxLattice(holdQ,stop,stopScale);
+#else
  Values out;
  for(int i=0;i<252;i++){
   out[i]=stop[i].scaled(stopScale);
   for(int hi:holdIds[i])if(out[i]<holdQ[hi])out[i]=holdQ[hi];
  }
+#endif
+#ifdef ORACLE_PROFILE_PHASES
+ if(profileReroll)profileReroll->choose+=nsSince(chooseStart);
+#endif
  return out;
 }
 
@@ -263,7 +354,19 @@ Wide value(State const& s){
 #ifdef ORACLE_DEPTH_LIMBS
  const LimbScope limbs(remaining(s));
 #endif
+#ifdef ORACLE_PROFILE_PHASES
+ auto& phases=profile[remaining(s)];
+ ++phases.states;
+ uint64_t childTime=0;
+ auto* const parent=profileStopChildren;
+ profileStopChildren=&childTime;
+ const auto stopStart=ProfileClock::now();
+#endif
  auto stop=stops(s);
+#ifdef ORACLE_PROFILE_PHASES
+ phases.stop+=nsSince(stopStart)-childTime;
+ profileStopChildren=parent;
+#endif
 #ifdef ORACLE_CONSTANT_STOPS
  // A constant exact stop table remains constant after any hold:
  // total multiplicity, including the denominator scale, is D per roll.
@@ -274,10 +377,20 @@ Wide value(State const& s){
   memo.emplace(key,out);--active;return out;
  }
 #endif
+#ifdef ORACLE_PROFILE_PHASES
+ profileReroll=&phases;
+#endif
  auto one=reroll(stop,stop,D);
  auto two=reroll(one,stop,D*D);
+#ifdef ORACLE_PROFILE_PHASES
+ profileReroll=nullptr;
+ const auto reduceStart=ProfileClock::now();
+#endif
  Wide out;
  for(int i=0;i<252;i++)out.addScaled(two[i],multiplicity[i]);
+#ifdef ORACLE_PROFILE_PHASES
+ phases.reduce+=nsSince(reduceStart);
+#endif
  memo.emplace(key,out);--active;return out;
 }
 
@@ -442,6 +555,20 @@ int solve(Input const& input,Hist const& hist,int r,chrono::steady_clock::time_p
 #endif
 #ifdef ORACLE_STOP_VALUES
  if(!scoreValues.empty())cout<<",\"finalScoreValues\":"<<scoreValues;
+#endif
+#ifdef ORACLE_PROFILE_PHASES
+ cout<<",\"phases\":[";
+ bool firstPhase=true;
+ for(size_t depth=1;depth<profile.size();depth++){
+  const auto& p=profile[depth];
+  if(!p.states)continue;
+  if(!firstPhase)cout<<",";
+  firstPhase=false;
+  cout<<"{\"depth\":"<<depth<<",\"states\":"<<p.states
+   <<",\"stop\":"<<p.stop<<",\"hold\":"<<p.hold<<",\"choose\":"<<p.choose
+   <<",\"reduce\":"<<p.reduce<<"}";
+ }
+ cout<<"]";
 #endif
  cout<<"}\n";
  return 0;

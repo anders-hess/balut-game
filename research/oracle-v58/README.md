@@ -3472,3 +3472,65 @@ and memo/overhead. Use low-overhead sampling or paired timed
 builds so instrumentation does not become the main cost. Focus
 the next optimization on the measured bottleneck instead of
 further tuning the map hash on these fixtures.
+
+### Native phase profile: comparing legal holds dominates
+
+`bash research/oracle-v58/run_phase_profile_benchmark.sh`
+profiles nine solved 12–13-turn roots with the original canonical
+memo. Child calls are timed separately and removed from the
+stop-table parent's time; the two reroll passes separately time
+construction of hold expectations and choosing the maximum
+for each dice histogram. Counts cover every memoized state.
+The remaining time includes memoization, instrumentation,
+root work and un-attributed overhead.
+
+| Phase | Share of instrumented elapsed time |
+| --- | ---: |
+| Compare holds and stop values | 47.1% |
+| Compute hold expectations | 18.4% |
+| Construct stop tables, excluding child calls | 12.1% |
+| Reduce first-roll expectations | 2.0% |
+| Other | 20.4% |
+
+Alternating the order of plain and instrumented builds reproduced
+all 156 exact action numerators and 8,519,654 states across
+the nine roots. Instrumented summed time was 5.9% higher, so
+the shares identify a bottleneck rather than precise production
+timings.
+
+### Exact maximum over the lattice of legal holds
+
+Every strict submultiset of a five-die roll is contained in at
+least one of its distinct four-die parents. For smaller
+histograms, cache the index of the largest hold value among
+the histogram itself and the maxima from each parent. A
+five-die histogram then compares only its four-die parents'
+maxima and its own score-now value. This preserves Bellman
+values and leaves the root's full legal action list and tie
+handling unchanged. For the 252 roll histograms, one reroll
+pass uses 1,260 value comparisons instead of 4,116.
+
+`bash research/oracle-v58/run_hold_max_lattice_benchmark.sh`
+checks four solved 12-turn and ten solved 13-turn positions
+against the original scan, alternating timed build order.
+A third checked build also compares both algorithms on every
+individual reroll table. All **228 exact legal-action
+numerators**, denominators and state counts matched.
+
+| Roots | Summed baseline | Summed max-lattice build |
+| --- | ---: | ---: |
+| 4 at 12 turns | 77.3 s | 63.4 s |
+| 10 at 13 turns | 490.7 s | 397.4 s |
+| Total | 568.0 s | 460.8 s |
+
+The new build was faster on 14/14 roots: **19% less time**
+(1.23× speedup) on these offline runs. It is still opt-in and
+does not by itself cut the number of states or extend exact
+coverage. App unchanged.
+
+Next freeze a resource-budget comparison on the previously capped
+13-turn cases. With the verified faster maximization, test whether
+a higher state budget buys more exact solves within an offline
+time limit, while recording memory consumption. Match all newly
+solved numerators against the slower reference under a separate
+diagnostic time cap before reporting coverage.

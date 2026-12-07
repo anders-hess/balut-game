@@ -87,6 +87,7 @@ export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 
     }
     return { status: 'SOLVED_INTEGER', states: raw.states, solverMs: raw.seconds * 1000,
       ...(raw.constantStates === undefined ? {} : { constantStates: raw.constantStates }),
+      ...(raw.phases === undefined ? {} : { phases: raw.phases }),
       denominator, actions, ...(turnStart ? { turnStart } : {}), ...(withPlan ? { laterRolls: raw.laterRolls } : {}),
       ...(withStopValues ? { stopValues } : {}) };
   }
