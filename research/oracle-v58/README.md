@@ -3891,3 +3891,37 @@ subset of these reference positions and 32–64 paths per action.
 Verify the forced-action transition into the ending (including two
 rerolls), cache identical boundary boards, and report which gaps improve
 without weakening the continuation label. No live app integration.
+
+### Hybrid action-impact calibration with the exact last seven
+
+[Run the comparison](run_action_impact_hybrid_calibration.sh)
+against the [frozen output](action-impact-hybrid-calibration-results.json).
+Predeclared selection: lowest cross-checked standard fixture seed in
+each roll stage at 12 and 13 turns, six boards and all 116 legal actions.
+32 shared dice paths per action, with identical V1 decisions up to the
+turn before the last seven. At the seven-turn boundary, either continue
+V1 on the remaining dice or integrate them exactly before any are
+rolled. The hybrid still follows V1 between the forced action and the
+boundary; these are sampled policy values, not solved root values.
+
+| Measure against optimal play at the root | V1 through finish | V1 + exact last seven |
+| --- | ---: | ---: |
+| Mean absolute error, final BP | 0.908 | 0.435 |
+| Mean absolute error, difference between two actions | 0.222 | 0.106 |
+| Mean nominal sampling interval width, BP | 1.456 | 0.789 |
+| Exactly optimal leaders | 3/6 | 3/6 |
+| Mean exact regret of the leader, BP | 0.055 | 0.034 |
+
+All 1,214 distinct turn-start values across 3,712 forced-action paths
+solved exactly. Boundary checks cover immediate scoring, scratching and
+both reroll stages; refactored full V1 replay reproduces the fixed
+whole-game trace and the same final Big Points. The estimated score and
+estimated differences both got closer to exact labels on this small
+sample. Three leaders changed, but the count of optimal leaders was
+unchanged. This does not justify a new ranking policy or app integration.
+
+Next test an untouched set of cross-checked boards at a comparable
+compute budget. Compare exact four versus seven as ending evaluators
+and measure wall time per position along with pairwise gap accuracy.
+Keep the ability to display “too close to call” when estimated options
+overlap. No changes to the live app.

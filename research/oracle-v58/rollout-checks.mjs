@@ -49,3 +49,31 @@ const self = pairedRollouts(root, reroll, reroll, 8, 15900000);
 assert(self.pairs.every(({ delta }) => delta === 0));
 assert.equal(rolloutScreen({ ...root, rollsRemaining: 0 }, 8, 15900000).status, 'NO_CHALLENGER');
 console.log('PASS: V1 replay at roll checkpoints, conditional rerolls, root immutability and paired symmetry');
+
+// Every roll stage on one fixed V1 game splices to the identical card before
+// seven turns remain. An observer on the complete replay checks the boundary
+// and verifies that using the untouched dice there gives the same final BP.
+{
+  const {suffixBoundary}=await import('./rollout-screen.mjs');
+  const remaining=7;
+  let board=empty(), expectedCard;
+  const roots=new Map();
+  for(let turn=0;turn<28-remaining;turn++){
+    if(turn>=15){
+      for(const [j,{action,dice}] of reference.trace[turn].entries()){
+        roots.set(2-j,[{scorecard:board,currentDice:dice,rollsRemaining:2-j,turnsRemaining:28-turn},action]);
+      }
+    }
+    const last=reference.trace[turn].at(-1);
+    board=applyScore(board,last.dice,last.action); expectedCard=board;
+  }
+  assert.deepEqual([...roots.keys()].sort(),[0,1,2]);
+  for(const [p,forced] of roots.values()){
+    const card=suffixBoundary(p,forced,stream,remaining);
+    assert.deepEqual(card,expectedCard);
+    assert.equal(suffixScore(p,forced,stream,undefined,next=>{
+      if(next.turnsRemaining===remaining&&next.rollsRemaining===2)assert.deepEqual(next.scorecard,card);
+    }),reference.totalBig);
+    assert.throws(()=>suffixBoundary(p,forced,stream,p.turnsRemaining));
+  }
+}

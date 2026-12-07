@@ -25,10 +25,22 @@ export function applyScore(card, dice, action) {
 }
 
 export function suffixScore(root, forced, innovations, continuation = v1, onDecision) {
+  const scorecard = replayUntil(root, forced, innovations, 0, continuation, onDecision);
+  assert(CATEGORIES.every((cat) => scorecard[cat].every((x) => x !== null)));
+  return calcTotals(scorecard).totalBig;
+}
+
+// Return the scorecard before any dice have been rolled on the boundary turn.
+export function suffixBoundary(root, forced, innovations, tailTurns, continuation = v1) {
+  assert(Number.isInteger(tailTurns) && tailTurns >= 1 && tailTurns < root.turnsRemaining);
+  return replayUntil(root, forced, innovations, tailTurns, continuation);
+}
+
+function replayUntil(root, forced, innovations, tailTurns, continuation, onDecision) {
   let scorecard = root.scorecard;
   const start = 28 - root.turnsRemaining;
   let first = true;
-  for (let t = start; t < 28; t++) {
+  for (let t = start; t < 28 - tailTurns; t++) {
     assert(t >= 0 && t < 28);
     let dice = t === start ? root.currentDice : innovations[t][0];
     const startStep = t === start ? 2 - root.rollsRemaining : 0;
@@ -48,8 +60,8 @@ export function suffixScore(root, forced, innovations, continuation = v1, onDeci
       dice = applyReroll(dice, action.held, innovations[t][j + 1]);
     }
   }
-  assert(!first && CATEGORIES.every((cat) => scorecard[cat].every((x) => x !== null)));
-  return calcTotals(scorecard).totalBig;
+  assert(!first);
+  return scorecard;
 }
 
 function memoV1(guide) {
