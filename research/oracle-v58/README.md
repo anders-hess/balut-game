@@ -3615,3 +3615,42 @@ positive Fives scores when the category's bonus remains possible,
 and collect fresh late-roll V1 positions without selecting on
 their exact results. Compare the best scratch and best positive
 score separately so this example does not become an untested rule.
+
+### Fresh 14-turn audit: low Fives score versus scratch
+
+`bash research/oracle-v58/run_fourteen_turn_fives_audit.sh`
+starts from 2,048 new V1 game streams. At 14 turns and no
+reroll left, it selects V1 scoring 5 or 10 in Fives, with
+two or more Fives slots, a physically reachable unpaid
+65-point bonus before scoring, and a legal Straight scratch.
+The predefined tight stratum requires more than 20 per
+remaining Fives slot on average after scoring; the
+less-tight stratum requires 20 or less. Eligibility occurred
+on 76 and 37 streams respectively. The first eight of each
+were frozen before their exact values were measured.
+
+| Stratum | Exact | State cap | Timeout | Scratch beats every positive score |
+| --- | ---: | ---: | ---: | ---: |
+| Tight | 1/8 | 6 | 1 | 1 |
+| Less tight | 2/8 | 4 | 2 | 1 |
+
+The best scratch was Balut in all three solved positions.
+It improved on V1 by **0.03936** and **0.54930 expected BP**
+in two, but lost **0.05808** in the third. Straight was not
+the best scratch in any and lost against V1 in two, by
+0.28512 and 3.23129 BP respectively. In all three, V1 was
+the best positive score. The fixed-width direct build matched
+all **16 exact action numerators**, denominators and state
+counts. Results apply only to the solved positions; with
+13/16 unsolved there is no frequency or population claim.
+Do not promote a rule to scratch Straight or Balut merely
+because the Fives score is low. App unchanged.
+
+Next compare fixed legal Balut and Straight scratches with V1
+on an untouched prefix cohort. Use the same continuation dice
+and keep the candidate effects paired; report selection
+incidence, per-switch effects and overall average separately.
+A cheap V1-continuation screen can identify useful board
+features but is neither an exact result nor enough to promote
+a policy. If it finds a reliable candidate, confirm using a
+second independent sample with the exact final seven.
