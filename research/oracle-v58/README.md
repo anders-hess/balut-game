@@ -4032,3 +4032,39 @@ midgame alternatives and whether the most promising switches replicate
 under the seven-turn continuation. Keep the candidate filter frozen
 and the confirmation dice independent, then use matched whole games
 before proposing any new policy. No changes to the live app.
+
+### Frozen early and midgame screen with exact boundary confirmation
+
+[Reproduce](run_early_exact_boundary_screen.sh) or inspect the
+[fixture and outcomes](early-exact-boundary-screen-results.json).
+Twelve opening first rolls, twelve actual V1 scoring decisions at
+22 turns, and twelve at 18 turns, using a distinct initial seed per
+root. Every legal scoring and reroll action shared the same 32
+sampled paths and V1 play up to an exact four-turn endpoint.
+The highest challenger against V1 had to clear +0.10 BP and a
+positive nominal paired lower bound. Before looking at outcomes,
+the one nominated action per qualifying board was set to replay
+with 64 independent paths and exact final seven, requiring a
+positive lower bound and +0.05 BP. This is a fixed-action diagnostic,
+not a new policy. The screen interval is descriptive after selection.
+
+| Turns left | Legal actions tested | Nominees | Independently confirmed |
+| --- | ---: | ---: | ---: |
+| 28 | 332 | 2 | 0 |
+| 22 | 125 | 0 | 0 |
+| 18 | 148 | 0 | 0 |
+
+All 10,074 distinct screen boundary evaluations and 225 distinct
+confirmation endpoints solved exactly, with no silent fallbacks.
+Opening seed 295000000 estimated +0.471 in the screen then +0.191
+with the exact-seven continuation (nominal −0.142 to +0.523);
+seed 295000011 moved from +0.999 to −0.327 (−0.862 to +0.208).
+Do not promote either. No results from played full games or live
+app changes.
+
+Next freeze the two opening contrasts and use more informative
+paired paths (stratify immediate replacement dice, or increase the
+fresh pair budget). Compare exact-four and exact-seven continuation
+on the same dice paths to distinguish sampling variance from the
+choice of endpoint. Do not equate any fixed-position gain with a
+generally better opening rule.
