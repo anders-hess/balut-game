@@ -3997,3 +3997,38 @@ multiple boards of the same depth in a bounded native process, rather
 than sharing only complete root values. Check integer numerator
 parity and cap behavior before treating a timing improvement as real.
 The four-turn route has more overhead headroom. No live app changes.
+
+### Reusing exact subproblems across turn-start boards
+
+[Batch adapter](exact-boundary-batch.cpp),
+[reproduction](run_action_impact_boundary_batch.sh), and
+[results](action-impact-boundary-batch-results.json).
+This is an opt-in offline wrapper, not a change to the single-board
+solver. Each board requests the complete exact legal slate plus a
+turn-start expectation. Cold and shared modes use identical batches in
+the same order and both pay one process startup. Cold clears the memo
+before each request; shared keeps incremental reward values indexed by
+the existing compact state, capped at 200,000 stored states with a
+100,000-new-state budget per board. It clears on a depth change, before
+the cap reservation would be exceeded, and after a capped solve; a
+capped request has no fallback value. Root accrued rewards remain
+separate. Restart tests forced a cap in each fixture/depth pair and then
+reproduced the exact result on the next request.
+
+| Exact ending | Boundary boards | Cold/sharing new DP states | Summed cold/sharing batch elapsed | Speedup |
+| --- | ---: | ---: | ---: | ---: |
+| Four turns | 827 | 334,120 / 92,061 | 6.74 / 2.36 s | 2.85× |
+| Seven turns | 835 | 9,456,417 / 3,177,638 | 223.44 / 75.53 s | 2.96× |
+
+All 1,662 turn-start numerators and all 56,519 per-action numerators
+matched cold results precisely. Another 32 turn-start results matched
+the independent per-process wrapper. Peak recorded shared memo size
+was 112,206 states. These timings are summed worker times for the
+16-path batch and exclude rollout generation, so they are not app
+latency. The seven-turn route is still slow on some boards.
+
+Next test whether the faster four-turn adapter can screen early or
+midgame alternatives and whether the most promising switches replicate
+under the seven-turn continuation. Keep the candidate filter frozen
+and the confirmation dice independent, then use matched whole games
+before proposing any new policy. No changes to the live app.
