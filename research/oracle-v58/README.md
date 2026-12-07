@@ -3812,3 +3812,45 @@ and avoid declaring a winner from overlapping uncertainty
 intervals. Validate against native stop/hold references and
 test exact ties and very small gaps. Keep the report in the
 research draft without integrating it into the live app.
+
+### Player-facing per-action Big Points report (offline prototype)
+
+`node research/oracle-v58/action-impact-report-demo.mjs`
+generates [Danish examples](action-impact-report-examples.md)
+from real score/hold values. The report lists each legal
+category choice, scratch and unique dice hold. It shows
+expected final Big Points and the amount behind the best
+choice, not immediate Small Points or the number of Big
+Points gained on the current move. The report model is
+separate from app rendering and from the choice policy.
+
+* **Exact:** Keep a rational value per action, order it
+  before rounding, mark exact ties, and report a positive
+  gap smaller than 0.01 as “<0,01”.
+* **Bounded:** Show the proven full-game interval, widening
+  it when rounding. For action i its gap is between
+  max(0, max other lower − own upper) and
+  max(0, max other upper − own lower).
+  “Optimal” appears only when the own lower bound reaches
+  every other upper bound. An interval is not a forecast.
+* **Estimated:** Use common future dice streams and the
+  same V1 continuation for every legal action. Label the
+  continuation and marginal sampling intervals, and show
+  the gap to the highest estimate, not the global optimum.
+  Paired descriptive uncertainty is available for diagnostics;
+  the selected leader is never marked optimal from a sample.
+
+The exact demo is the 14-turn position with [4,4,5,6,6]:
+**5.19** final expected BP for Choice 25 vs **5.14** for
+keeping both fours and both sixes. The tests reproduce all
+306 archived native reference values from the 14-turn and
+Choice 25 audits and cover exact ties, tiny gaps, overlapping
+intervals, missing or incorrect actions, and deterministic
+estimates. No live app integration.
+
+Next calibrate the estimated report against frozen exact
+positions not used to fit a policy. Measure leader regret
+and how often action rankings change when doubling sampled
+dice; compare basic V1 continuation with incorporating the
+exact ending where affordable. Separate Monte Carlo noise
+from forecast bias under the chosen continuation.
