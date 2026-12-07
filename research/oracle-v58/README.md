@@ -3962,3 +3962,38 @@ material, test solving multiple boundary boards per process without
 altering any exact integer value. If DP dominates, measure whether
 equivalent board signatures or a calibrated shallow evaluator recover
 the runtime. Keep estimate labels and avoid live app edits.
+
+### Profile of the exact turn-start evaluator
+
+[Profile code](action-impact-boundary-profile.mjs) and
+[results](action-impact-boundary-profile-results.json) cover the eight
+depth-tradeoff fixtures with the first 16 paths for each legal action.
+Each boundary is exact, with the original full-scorecard cache.
+Reported solver time is measured inside the native process after
+initialization. The outside-solver call residual includes JS input
+validation, process startup, initialization, response serialization
+and scheduling contention. Percentages use summed worker elapsed
+time, not elapsed time of the concurrently running whole job.
+
+| Where time went | Exact final four | Exact final seven |
+| --- | ---: | ---: |
+| In native solve | 44.4% | 95.6% |
+| In call, outside native solve | 37.1% | 3.4% |
+| Outside call (replay, cache, orchestration) | 18.5% | 1.1% |
+
+A future-only board signature retained the compact native root shape:
+remaining slots, live thresholds, surviving filled-category bonuses,
+and the Small Points bonus phase (or permanently locked marker).
+The module subtracts secured Big Points before comparing entries, then
+adds them back for each board. Every duplicate was checked against a
+separate exact calculation, including 24 cases with different secured
+points. Raw board counts 827/835 fell to 784/804 across four/seven
+turns. Those avoided calls accounted for just 2.9%/2.6% of measured
+elapsed worker time; the experiment did not time a new cached route.
+
+Process batching alone is unlikely to make the exact-seven estimator
+interactive. Test reusing the exact incremental DP memo across
+multiple boards of the same depth in a bounded native process, rather
+than sharing only complete root values. Check integer numerator
+parity and cap behavior before treating a timing improvement as real.
+The four-turn route has more overhead headroom. No live app changes.

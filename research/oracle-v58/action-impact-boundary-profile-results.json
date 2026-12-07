@@ -1,0 +1,275 @@
+{
+  "design": {
+    "tailTurns": [
+      4,
+      7
+    ],
+    "paths": 16,
+    "cap": 100000,
+    "timeoutMs": 12000,
+    "fixtures": "First sixteen stream paths of each frozen depth-tradeoff fixture, with alternate mode order",
+    "timing": "Reported solver wall time excludes init and response serialization. The outside-solver residual includes JS validation, spawn, process init, result emission and any contention."
+  },
+  "summary": {
+    "4": {
+      "elapsedMs": 16988.371527000003,
+      "callsMs": 13837.118269000004,
+      "solverMs": 7538.97726,
+      "rawBoards": 827,
+      "shapedBoards": 784,
+      "offsetCollisions": 18,
+      "redundantMs": 500.58645700000284,
+      "redundantSolverMs": 212.717606,
+      "solverFraction": 0.44377280353317755,
+      "outsideSolverCallsFraction": 0.37073247420979855,
+      "outsideCallFraction": 0.1854947222570239
+    },
+    "7": {
+      "elapsedMs": 231008.75010200002,
+      "callsMs": 228582.19838000002,
+      "solverMs": 220840.419194,
+      "rawBoards": 835,
+      "shapedBoards": 804,
+      "offsetCollisions": 6,
+      "redundantMs": 5982.664084,
+      "redundantSolverMs": 5687.391496,
+      "solverFraction": 0.9559829188136367,
+      "outsideSolverCallsFraction": 0.03351292616657035,
+      "outsideCallFraction": 0.010504155019792885
+    }
+  },
+  "rows": [
+    {
+      "seed": 184000003,
+      "rolloutSeed": 294000000,
+      "arms": 5,
+      "modes": [
+        {
+          "tail": 4,
+          "elapsedMs": 1669.5595480000002,
+          "callsMs": 1398.2128110000015,
+          "solverMs": 773.1710200000001,
+          "rawBoards": 73,
+          "shapedBoards": 70,
+          "offsetCollisions": 3,
+          "redundantMs": 38.57020199999988,
+          "redundantSolverMs": 16.314506
+        },
+        {
+          "tail": 7,
+          "elapsedMs": 28023.924644,
+          "callsMs": 27889.633325000017,
+          "solverMs": 27168.77898200001,
+          "rawBoards": 72,
+          "shapedBoards": 70,
+          "offsetCollisions": 1,
+          "redundantMs": 923.7471509999996,
+          "redundantSolverMs": 906.097583
+        }
+      ]
+    },
+    {
+      "seed": 184001005,
+      "rolloutSeed": 294000256,
+      "arms": 28,
+      "modes": [
+        {
+          "tail": 7,
+          "elapsedMs": 20078.862517,
+          "callsMs": 19707.115265,
+          "solverMs": 18667.690168999998,
+          "rawBoards": 107,
+          "shapedBoards": 99,
+          "offsetCollisions": 1,
+          "redundantMs": 1327.5811220000016,
+          "redundantSolverMs": 1237.898081
+        },
+        {
+          "tail": 4,
+          "elapsedMs": 1841.2324569999982,
+          "callsMs": 1474.8290259999849,
+          "solverMs": 732.380186,
+          "rawBoards": 107,
+          "shapedBoards": 100,
+          "offsetCollisions": 0,
+          "redundantMs": 75.61629300000277,
+          "redundantSolverMs": 30.518899999999995
+        }
+      ]
+    },
+    {
+      "seed": 232000002,
+      "rolloutSeed": 294000512,
+      "arms": 7,
+      "modes": [
+        {
+          "tail": 4,
+          "elapsedMs": 2442.926365,
+          "callsMs": 2086.5724799999975,
+          "solverMs": 1248.19333,
+          "rawBoards": 103,
+          "shapedBoards": 100,
+          "offsetCollisions": 2,
+          "redundantMs": 57.25893400000018,
+          "redundantSolverMs": 36.704318
+        },
+        {
+          "tail": 7,
+          "elapsedMs": 36574.42213,
+          "callsMs": 36384.298880000024,
+          "solverMs": 35469.364297999986,
+          "rawBoards": 106,
+          "shapedBoards": 103,
+          "offsetCollisions": 2,
+          "redundantMs": 586.926324,
+          "redundantSolverMs": 563.6329989999999
+        }
+      ]
+    },
+    {
+      "seed": 232001001,
+      "rolloutSeed": 294000768,
+      "arms": 10,
+      "modes": [
+        {
+          "tail": 7,
+          "elapsedMs": 16918.600335,
+          "callsMs": 16684.978691000004,
+          "solverMs": 15845.689168000004,
+          "rawBoards": 88,
+          "shapedBoards": 80,
+          "offsetCollisions": 1,
+          "redundantMs": 1587.3929779999962,
+          "redundantSolverMs": 1502.6397769999999
+        },
+        {
+          "tail": 4,
+          "elapsedMs": 1600.782731000003,
+          "callsMs": 1334.0852420000083,
+          "solverMs": 645.5709019999998,
+          "rawBoards": 90,
+          "shapedBoards": 85,
+          "offsetCollisions": 1,
+          "redundantMs": 88.22982999999658,
+          "redundantSolverMs": 44.664035999999996
+        }
+      ]
+    },
+    {
+      "seed": 232002002,
+      "rolloutSeed": 294001024,
+      "arms": 22,
+      "modes": [
+        {
+          "tail": 4,
+          "elapsedMs": 3103.0106260000002,
+          "callsMs": 2526.586692000001,
+          "solverMs": 1499.7874659999993,
+          "rawBoards": 120,
+          "shapedBoards": 119,
+          "offsetCollisions": 1,
+          "redundantMs": 15.728089000000182,
+          "redundantSolverMs": 8.471032999999998
+        },
+        {
+          "tail": 7,
+          "elapsedMs": 46326.251491,
+          "callsMs": 46003.72101099998,
+          "solverMs": 44958.75339999999,
+          "rawBoards": 121,
+          "shapedBoards": 120,
+          "offsetCollisions": 0,
+          "redundantMs": 211.66011900000012,
+          "redundantSolverMs": 205.029356
+        }
+      ]
+    },
+    {
+      "seed": 236000001,
+      "rolloutSeed": 294001280,
+      "arms": 5,
+      "modes": [
+        {
+          "tail": 7,
+          "elapsedMs": 23833.4493,
+          "callsMs": 23625.810580000005,
+          "solverMs": 22810.433559,
+          "rawBoards": 78,
+          "shapedBoards": 75,
+          "offsetCollisions": 0,
+          "redundantMs": 772.888809,
+          "redundantSolverMs": 751.762278
+        },
+        {
+          "tail": 4,
+          "elapsedMs": 1415.987720000001,
+          "callsMs": 1214.1400280000162,
+          "solverMs": 691.3668280000002,
+          "rawBoards": 77,
+          "shapedBoards": 74,
+          "offsetCollisions": 0,
+          "redundantMs": 43.130575999999564,
+          "redundantSolverMs": 24.363258000000002
+        }
+      ]
+    },
+    {
+      "seed": 236001001,
+      "rolloutSeed": 294001536,
+      "arms": 28,
+      "modes": [
+        {
+          "tail": 4,
+          "elapsedMs": 2668.03213,
+          "callsMs": 2040.564870999998,
+          "solverMs": 1168.7545470000007,
+          "rawBoards": 96,
+          "shapedBoards": 95,
+          "offsetCollisions": 0,
+          "redundantMs": 23.568146999999954,
+          "redundantSolverMs": 11.182579
+        },
+        {
+          "tail": 7,
+          "elapsedMs": 32736.287850000004,
+          "callsMs": 32349.074373999993,
+          "solverMs": 31450.27154199999,
+          "rawBoards": 101,
+          "shapedBoards": 101,
+          "offsetCollisions": 0,
+          "redundantMs": 0,
+          "redundantSolverMs": 0
+        }
+      ]
+    },
+    {
+      "seed": 236002005,
+      "rolloutSeed": 294001792,
+      "arms": 22,
+      "modes": [
+        {
+          "tail": 7,
+          "elapsedMs": 26516.951835,
+          "callsMs": 25937.566253999976,
+          "solverMs": 24469.438076,
+          "rawBoards": 162,
+          "shapedBoards": 156,
+          "offsetCollisions": 1,
+          "redundantMs": 572.4675810000026,
+          "redundantSolverMs": 520.331422
+        },
+        {
+          "tail": 4,
+          "elapsedMs": 2246.8399500000014,
+          "callsMs": 1762.127118999997,
+          "solverMs": 779.7529810000001,
+          "rawBoards": 161,
+          "shapedBoards": 141,
+          "offsetCollisions": 11,
+          "redundantMs": 158.48438600000372,
+          "redundantSolverMs": 40.49897599999999
+        }
+      ]
+    }
+  ]
+}
