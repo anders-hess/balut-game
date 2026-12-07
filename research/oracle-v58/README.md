@@ -3854,3 +3854,40 @@ and how often action rankings change when doubling sampled
 dice; compare basic V1 continuation with incorporating the
 exact ending where affordable. Separate Monte Carlo noise
 from forecast bias under the chosen continuation.
+
+### Calibration against independently checked 12–14-turn values
+
+[Reproduce with the calibration runner](action-impact-calibration.mjs)
+and compare the [frozen summary](action-impact-calibration-results.json).
+This audits all 27 available independently cross-checked standard
+holdout positions (482 legal actions); it excludes targeted fixtures.
+The solved and cross-checked subset is not representative of all boards.
+All actions share fair dice streams within a position. The 128- and
+256-path runs are prefixes of the 512-path run; they are not independent
+replications. Leader regret is the exact expected BP gap from the
+chosen move to a mathematically best move on the same board.
+
+| Sampled paths per action | Highest estimate is exactly optimal | Mean exact regret | Mean estimate minus exact final BP | Misordered or tied pairs with exact gap ≥0.05 BP |
+| ---: | ---: | ---: | ---: | ---: |
+| 128 | 16/27 | 0.05486 | −0.67149 | 571/3,726 |
+| 256 | 18/27 | 0.04336 | −0.69592 | 378/3,726 |
+| 512 | 20/27 | 0.02124 | −0.71928 | 175/3,726 |
+
+The live V1 choice averaged 0.06179 exact regret on these same boards.
+The 512-path leader still did worse than the V1 choice on four boards;
+eight leaders changed from 256 to 512 paths. This is diagnostic evidence,
+not a new move policy or a whole-game result. Ranking improved with
+sampling, but absolute estimates did not approach optimal-play values
+on this set: the 512-path nominal sampling intervals contained just
+5/482 optimal-play values. That is not a failure of interval coverage
+for the V1 continuation mean; the reference plays optimally from the
+next decision, while the estimator follows V1. Do not label the latter
+as expected BP under optimal play or use the sampling interval to
+certify a winner.
+
+Next compare matched paths for V1 throughout versus V1 to a shared
+exact final seven, with every legal action on a small, predeclared
+subset of these reference positions and 32–64 paths per action.
+Verify the forced-action transition into the ending (including two
+rerolls), cache identical boundary boards, and report which gaps improve
+without weakening the continuation label. No live app integration.

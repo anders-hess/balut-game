@@ -3,7 +3,7 @@ import test from 'node:test';
 import { readFileSync } from 'node:fs';
 import { CATEGORIES } from '../../src/logic/gameConstants.js';
 import { evaluate } from './action-bellman.mjs';
-import { mathematicalReport, estimatedReport, renderDanish } from './action-impact-report.mjs';
+import { mathematicalReport, estimatedReport, estimatedReports, renderDanish } from './action-impact-report.mjs';
 
 const file=name=>JSON.parse(readFileSync(new URL('./'+name+'-results.json',import.meta.url)));
 const fourteen=file('fourteen-turn-holdout');
@@ -108,4 +108,13 @@ test('estimates import no claims of optimality and cover every legal hold and sc
   assert.equal(out.certifiedBest.length,0);
   assert(out.rows.some(x=>x.gapPairedNominal95&&x.gapPairedNominal95[0]<0&&x.gapPairedNominal95[1]>0));
   assert.doesNotMatch(renderDanish(out),/\(optimalt\)/);
+});
+
+test('nested budgets reproduce standalone estimates with identical stream prefixes',()=>{
+  const budgets=[4,8,16],seed=291000000;
+  const p={...example.position,rollsRemaining:0};
+  assert.deepEqual(estimatedReports(p,{budgets,seed}),
+    budgets.map(samples=>estimatedReport(p,{samples,seed})));
+  assert.throws(()=>estimatedReports(p,{budgets:[8,4],seed}));
+  assert.throws(()=>estimatedReports(p,{budgets:[4,4],seed}));
 });

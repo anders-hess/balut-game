@@ -65,27 +65,37 @@ function identityFromRow({lo,hi,...data}) { return data; }
 // dice streams and the same V1 continuation. No estimated value is passed off
 // as an exact or proved bound on globally optimal play.
 export function estimatedReport(position,{samples=256,seed=280000000}={}) {
-  assert(Number.isSafeInteger(samples)&&samples>=2&&samples<=4096);
-  assert(Number.isSafeInteger(seed)&&seed>=0&&seed+samples<=2**32);
+  return estimatedReports(position,{budgets:[samples],seed})[0];
+}
+
+// Nested budgets share the exact same prefix of paths, without replaying it.
+export function estimatedReports(position,{budgets,seed=280000000}) {
+  assert(Array.isArray(budgets)&&budgets.length>0&&budgets.every((n,i)=>
+    Number.isSafeInteger(n)&&n>=2&&n<=4096&&(!i||n>budgets[i-1])));
+  const largest=budgets.at(-1);
+  assert(Number.isSafeInteger(seed)&&seed>=0&&seed+largest<=2**32);
   const l=legal(position), {guide}=cachedV1Guide();
-  const streams=Array.from({length:samples},(_,i)=>fairRollStream(seed+i));
-  const scored=l.actions.map(a=>{
-    const values=streams.map(stream=>suffixScore(position,a,stream,guide));
-    const totals=summarize(values);
-    // Compare using the exact sample sum, not a rounded display number.
-    return {...identity(a), values, sum:values.reduce((s,n)=>s+n,0), totals};
-  }).sort((a,b)=>cmp(a.sum,b.sum)||a.id.localeCompare(b.id));
-  const lead=scored[0];
-  const rows=scored.map(({values,sum,totals,...a})=>({
-    ...a, finalBP:totals.mean, marginal95:totals.approx95,
-    gapToLeadingEstimateBP:(lead.sum-sum)/samples,
-    // These are paired descriptive differences to a data-selected leader,
-    // not a simultaneous significance test or an optimality certificate.
-    gapPairedNominal95:summarize(lead.values.map((n,i)=>n-values[i])).approx95,
+  const streams=Array.from({length:largest},(_,i)=>fairRollStream(seed+i));
+  const outcomes=l.actions.map(a=>({
+    ...identity(a), paths:streams.map(stream=>suffixScore(position,a,stream,guide)),
   }));
-  return { objective:'expected-final-big-points',method:'estimated',continuation:'v1',
-    samples,seed, leadingEstimateIds:scored.filter(x=>x.sum===lead.sum).map(x=>x.id),
-    certifiedBest:[],rows };
+  return budgets.map(samples=>{
+    const scored=outcomes.map(({paths,...a})=>{
+      const values=paths.slice(0,samples);
+      return {...a, values, sum:values.reduce((s,n)=>s+n,0), totals:summarize(values)};
+    }).sort((a,b)=>cmp(a.sum,b.sum)||a.id.localeCompare(b.id));
+    const lead=scored[0];
+    const rows=scored.map(({values,sum,totals,...a})=>({
+      ...a, finalBP:totals.mean, marginal95:totals.approx95,
+      gapToLeadingEstimateBP:(lead.sum-sum)/samples,
+      // Paired descriptive uncertainty around a data-selected leader is not
+      // a simultaneous significance test or an optimality certificate.
+      gapPairedNominal95:summarize(lead.values.map((n,i)=>n-values[i])).approx95,
+    }));
+    return { objective:'expected-final-big-points',method:'estimated',continuation:'v1',
+      samples,seed, leadingEstimateIds:scored.filter(x=>x.sum===lead.sum).map(x=>x.id),
+      certifiedBest:[],rows };
+  });
 }
 
 function decimal({numerator,denominator}, direction='nearest') {
