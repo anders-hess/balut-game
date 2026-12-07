@@ -118,3 +118,19 @@ test('nested budgets reproduce standalone estimates with identical stream prefix
   assert.throws(()=>estimatedReports(p,{budgets:[8,4],seed}));
   assert.throws(()=>estimatedReports(p,{budgets:[4,4],seed}));
 });
+
+test('hybrid report shows all actions but does not call estimates exact',async()=>{
+  const {hybridActionReport}=await import('./hybrid-action-report.mjs');
+  const p={...example.position,rollsRemaining:0};
+  const lookup=(cards,t)=>({denominator:7776n**BigInt(3*t),numerators:cards.map(()=>0n)});
+  const opts={tail:4,samples:4,seed:298000000,lookup};
+  const r=hybridActionReport(p,opts);
+  assert.equal(r.method,'estimated');
+  assert.equal(r.exactTailTurns,4);
+  assert.deepEqual(r.rows.map(x=>x.id).sort(),evaluate({...p,lookahead:1}).actions.map(a=>a.id).sort());
+  assert.equal(r.leadingEstimateIds.length,r.rows.length);
+  assert.equal(r.certifiedBest.length,0);
+  assert.match(renderDanish(r),/Estimat med v1 frem til de sidste 4 ture/);
+  assert.doesNotMatch(renderDanish(r),/\(optimalt\)/);
+  assert.throws(()=>hybridActionReport(p,{...opts,lookup:()=>({denominator:1n,numerators:[]})}));
+});

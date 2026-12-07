@@ -4068,3 +4068,39 @@ fresh pair budget). Compare exact-four and exact-seven continuation
 on the same dice paths to distinguish sampling variance from the
 choice of endpoint. Do not equate any fixed-position gain with a
 generally better opening rule.
+
+### End-to-end Big Points report with shared exact endings
+
+The [offline report](hybrid-action-report.mjs) now includes the
+shared batch evaluator. It renders all legal choices with expected
+final BP, difference from the highest estimate, and marginal and
+paired descriptive sampling uncertainty in the report data. The
+Danish output says that V1 plays up to the exact ending; it does not
+mark the estimated leader optimal.
+
+[Reproduce](run_hybrid_action_report_benchmark.sh) or see the
+[measured output](hybrid-action-report-benchmark-results.json).
+Same eight boards, all 127 legal actions, 32 paths each and the same
+streams as the depth tradeoff. The timed interval includes legal
+actions, V1 replay, exact boundary integration, ranking and rendering.
+Cold single-process-per-board and shared batch directions produced
+identical exact-value digests, reports and rendered text. The measured
+pairwise error and optimal leader counts also reproduced the archived
+depth tradeoff. Eight workers with a rotating order; not app latency.
+
+| Ending | Cold median | Shared median | Slowest shared | Mean gap error | Optimal leaders |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Exact last four | 4.48 s | **0.99 s** | 1.28 s | 0.150 BP | 3/8 |
+| Exact last seven | 53.75 s | **19.55 s** | 33.63 s | 0.117 BP | 3/8 |
+
+This is a full report speedup, not merely a solver batch speedup.
+Four exact ending turns are a plausible latency candidate on the
+test computer, but with worse estimates. Seven is still too slow
+for a routine request. Neither is deployed or shown to improve
+visible recommendations. Check more independent boards and actual
+device usage before deciding on an integration approach.
+
+Keep the priority on better decisions: the two frozen opening
+contrasts from the last screen still need matched four/seven
+continuation estimates on more informative fresh dice. Keep the
+earlier 36-position pilot separate from these follow-up tests.

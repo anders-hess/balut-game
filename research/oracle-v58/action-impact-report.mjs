@@ -19,7 +19,7 @@ function legal(position, bounds) {
   assert(x.actions.length,'no action report for a finished game');
   return x;
 }
-function identity(a) {
+export function actionIdentity(a) {
   if(a.type==='REROLL')return {id:a.id,kind:'hold',held:a.held};
   return {id:a.id,kind:a.score?'score':'scratch',category:a.category,smallPoints:a.score,column:a.column};
 }
@@ -43,7 +43,7 @@ export function mathematicalReport(position, result) {
     assert(lo<=hi&&(!exact||lo===hi));
     // These are full-game values; prohibit a wrong scale or an impossible interval.
     assert(lo*l.denominator>=a.lower*d && hi*l.denominator<=a.upper*d);
-    return {...identity(a),lo,hi};
+    return {...actionIdentity(a),lo,hi};
   }).sort((a,b)=>cmp(a.lo,b.lo)||cmp(a.hi,b.hi)||a.id.localeCompare(b.id));
   const rows=xs.map(a=>{
     const others=xs.filter(x=>a.id!==x.id);
@@ -77,7 +77,7 @@ export function estimatedReports(position,{budgets,seed=280000000}) {
   const l=legal(position), {guide}=cachedV1Guide();
   const streams=Array.from({length:largest},(_,i)=>fairRollStream(seed+i));
   const outcomes=l.actions.map(a=>({
-    ...identity(a), paths:streams.map(stream=>suffixScore(position,a,stream,guide)),
+    ...actionIdentity(a), paths:streams.map(stream=>suffixScore(position,a,stream,guide)),
   }));
   return budgets.map(samples=>{
     const scored=outcomes.map(({paths,...a})=>{
@@ -124,10 +124,13 @@ function label(a) {
 }
 export function renderDanish(report) {
   const method=report.method;
+  const continuationLabel=report.continuation==='v1-exact-ending'
+    ? 'Estimat med v1 frem til de sidste '+report.exactTailTurns+' ture, som beregnes eksakt.'
+    : 'Estimat med v1 efter valget.';
   const header={
     exact:'Eksakt beregnet med optimalt spil efter valget.',
     bounded:'Matematiske grænser, ikke et estimat. Intervaller kan overlappe.',
-    estimated:'Estimat med v1 efter valget. Intervallerne viser stikprøveusikkerhed, ikke usikkerhed om strategien.',
+    estimated:continuationLabel+' Intervallerne viser stikprøveusikkerhed, ikke usikkerhed om strategien.',
   }[method];
   assert(header);
   const out=['## Forventede Big Points ved spillets afslutning','',header,'',

@@ -1,0 +1,373 @@
+{
+  "design": {
+    "tails": [
+      4,
+      7
+    ],
+    "samples": 32,
+    "scope": "All 127 legal actions on eight frozen 12–14-turn fixtures; original seeds and paths",
+    "timing": "End to end: action generation, V1 replay, exact boundary integration, ranking and Danish table rendering. Not an app or device benchmark."
+  },
+  "summary": {
+    "4": {
+      "actions": 127,
+      "boundaries": 1646,
+      "optimalLeaders": 3,
+      "exactRegretBP": 0.08435051485798258,
+      "absoluteErrorBP": 0.44175906874971965,
+      "gapErrorBP": 0.14995789313600205,
+      "coldMedianMs": 4476.998265000001,
+      "sharedMedianMs": 986.1922019999988,
+      "slowestSharedMs": 1280.5800070000005
+    },
+    "7": {
+      "actions": 127,
+      "boundaries": 1641,
+      "optimalLeaders": 3,
+      "exactRegretBP": 0.045614028277817874,
+      "absoluteErrorBP": 0.28433337719720797,
+      "gapErrorBP": 0.1165496971719093,
+      "coldMedianMs": 53746.622185500004,
+      "sharedMedianMs": 19546.702526999998,
+      "slowestSharedMs": 33628.01086899999
+    }
+  },
+  "rows": [
+    {
+      "seed": 184000003,
+      "rolloutSeed": 294000000,
+      "modes": [
+        {
+          "tail": 4,
+          "processOrder": [
+            "cold",
+            "shared"
+          ],
+          "actions": 5,
+          "leader": "score:choice:18",
+          "optimal": false,
+          "regret": 0.15351015784147334,
+          "boundaryDigest": "ae7fd410fcaf785277a77f70d28a6068f736500a1c5404a96ea8da39f410d9df",
+          "boundaries": 147,
+          "coldMs": 3623.7609439999997,
+          "sharedMs": 691.1790820000001,
+          "absoluteErrorSum": 3.32340343874524,
+          "pairErrors": 10,
+          "pairErrorSum": 4.161310021897009
+        },
+        {
+          "tail": 7,
+          "processOrder": [
+            "cold",
+            "shared"
+          ],
+          "actions": 5,
+          "leader": "score:choice:18",
+          "optimal": false,
+          "regret": 0.15351015784147334,
+          "boundaryDigest": "bed4729c824bf843275bfd7bc3ca74e44874ae8f933ce52d4670d7295fc73ae1",
+          "boundaries": 145,
+          "coldMs": 59902.307257,
+          "sharedMs": 22890.010337,
+          "absoluteErrorSum": 1.7695270895286352,
+          "pairErrors": 10,
+          "pairErrorSum": 2.3117887210201253
+        }
+      ]
+    },
+    {
+      "seed": 184001005,
+      "rolloutSeed": 294000256,
+      "modes": [
+        {
+          "tail": 7,
+          "processOrder": [
+            "shared",
+            "cold"
+          ],
+          "actions": 28,
+          "leader": "hold:000020",
+          "optimal": false,
+          "regret": 0.008752260866818138,
+          "boundaryDigest": "ee79f305a6a296445b00423b9cb4f289315a48478caf4d2edec5ed2118f5219e",
+          "boundaries": 211,
+          "coldMs": 44164.438255,
+          "sharedMs": 12139.001947,
+          "absoluteErrorSum": 0.8017530511778101,
+          "pairErrors": 378,
+          "pairErrorSum": 14.11946901866997
+        },
+        {
+          "tail": 4,
+          "processOrder": [
+            "shared",
+            "cold"
+          ],
+          "actions": 28,
+          "leader": "hold:000020",
+          "optimal": false,
+          "regret": 0.008752260866818138,
+          "boundaryDigest": "5b6e897328ac4de4a4acc1b524fafd7f259d50ec6d6355d908b7cf8277eea29e",
+          "boundaries": 214,
+          "coldMs": 4063.924008000002,
+          "sharedMs": 897.6168689999977,
+          "absoluteErrorSum": 13.077690289593662,
+          "pairErrors": 378,
+          "pairErrorSum": 23.515308142819535
+        }
+      ]
+    },
+    {
+      "seed": 232000002,
+      "rolloutSeed": 294000512,
+      "modes": [
+        {
+          "tail": 4,
+          "processOrder": [
+            "cold",
+            "shared"
+          ],
+          "actions": 7,
+          "leader": "score:choice:20",
+          "optimal": false,
+          "regret": 0.34141020591466725,
+          "boundaryDigest": "397826db2df6160f823062c88f186d5605b47b6a3632df7f969d6dcd462c319b",
+          "boundaries": 208,
+          "coldMs": 4890.072522,
+          "sharedMs": 1074.767535,
+          "absoluteErrorSum": 3.6848511347417787,
+          "pairErrors": 21,
+          "pairErrorSum": 4.19726795609048
+        },
+        {
+          "tail": 7,
+          "processOrder": [
+            "cold",
+            "shared"
+          ],
+          "actions": 7,
+          "leader": "score:balut:0",
+          "optimal": false,
+          "regret": 0.026469130407218558,
+          "boundaryDigest": "428f2b26fb7182ddac702985a774d19d11419cecf914ef1a9125e99a71c379b7",
+          "boundaries": 207,
+          "coldMs": 77623.83263599999,
+          "sharedMs": 22373.939306999993,
+          "absoluteErrorSum": 2.6590360742102703,
+          "pairErrors": 21,
+          "pairErrorSum": 4.195956045520518
+        }
+      ]
+    },
+    {
+      "seed": 232001001,
+      "rolloutSeed": 294000768,
+      "modes": [
+        {
+          "tail": 7,
+          "processOrder": [
+            "shared",
+            "cold"
+          ],
+          "actions": 10,
+          "leader": "score:balut:35",
+          "optimal": true,
+          "regret": 0,
+          "boundaryDigest": "9968ee254207593792bad493800264d2df6b95da41bf451550f9601d58bb0909",
+          "boundaries": 172,
+          "coldMs": 32953.127878,
+          "sharedMs": 7991.873071,
+          "absoluteErrorSum": 3.8821134079611364,
+          "pairErrors": 45,
+          "pairErrorSum": 5.071520342192973
+        },
+        {
+          "tail": 4,
+          "processOrder": [
+            "shared",
+            "cold"
+          ],
+          "actions": 10,
+          "leader": "score:balut:35",
+          "optimal": true,
+          "regret": 0,
+          "boundaryDigest": "c09fe8976165d34583208d74c05d6d3e022a20ff16db20ae1671ef00c326edfb",
+          "boundaries": 182,
+          "coldMs": 3600.983766000005,
+          "sharedMs": 831.6396049999967,
+          "absoluteErrorSum": 8.612128712429499,
+          "pairErrors": 45,
+          "pairErrorSum": 5.6724791757072195
+        }
+      ]
+    },
+    {
+      "seed": 232002002,
+      "rolloutSeed": 294001024,
+      "modes": [
+        {
+          "tail": 4,
+          "processOrder": [
+            "cold",
+            "shared"
+          ],
+          "actions": 22,
+          "leader": "hold:000100",
+          "optimal": false,
+          "regret": 0.12693259637590462,
+          "boundaryDigest": "204f6fe3994da75b2419d7466d40421ad3c576a2e4f959168f00d4a2411dcd2f",
+          "boundaries": 235,
+          "coldMs": 5870.087336,
+          "sharedMs": 1243.7446300000001,
+          "absoluteErrorSum": 12.915705083456398,
+          "pairErrors": 231,
+          "pairErrorSum": 36.55674326200613
+        },
+        {
+          "tail": 7,
+          "processOrder": [
+            "cold",
+            "shared"
+          ],
+          "actions": 22,
+          "leader": "hold:020200",
+          "optimal": true,
+          "regret": 0,
+          "boundaryDigest": "116732507ce7053d043b1f015b4159e6a5cf2a9e01de922cd895d7b50694d1fa",
+          "boundaries": 237,
+          "coldMs": 87046.435807,
+          "sharedMs": 33628.01086899999,
+          "absoluteErrorSum": 17.66051260702349,
+          "pairErrors": 231,
+          "pairErrorSum": 26.526173356625137
+        }
+      ]
+    },
+    {
+      "seed": 236000001,
+      "rolloutSeed": 294001280,
+      "modes": [
+        {
+          "tail": 7,
+          "processOrder": [
+            "shared",
+            "cold"
+          ],
+          "actions": 5,
+          "leader": "score:straight:15",
+          "optimal": true,
+          "regret": 0,
+          "boundaryDigest": "32738794c397295b699a35c0bba96d31e77950a71bb28b5c1ff71452f604a2fc",
+          "boundaries": 155,
+          "coldMs": 47590.937114,
+          "sharedMs": 17617.656547,
+          "absoluteErrorSum": 1.4834840722353597,
+          "pairErrors": 10,
+          "pairErrorSum": 1.5816175934213774
+        },
+        {
+          "tail": 4,
+          "processOrder": [
+            "shared",
+            "cold"
+          ],
+          "actions": 5,
+          "leader": "score:straight:15",
+          "optimal": true,
+          "regret": 0,
+          "boundaryDigest": "f596c6b2d9792f3ab207fbf08e1c5d1d19c687bb693b2939ed6c3a13da8c2164",
+          "boundaries": 154,
+          "coldMs": 3384.0457469999965,
+          "sharedMs": 759.9244479999907,
+          "absoluteErrorSum": 3.015267856983968,
+          "pairErrors": 10,
+          "pairErrorSum": 2.283103224210116
+        }
+      ]
+    },
+    {
+      "seed": 236001001,
+      "rolloutSeed": 294001536,
+      "modes": [
+        {
+          "tail": 4,
+          "processOrder": [
+            "cold",
+            "shared"
+          ],
+          "actions": 28,
+          "leader": "hold:001010",
+          "optimal": false,
+          "regret": 0.04419889786499726,
+          "boundaryDigest": "16388f3b7424ac708e635d7e2cc2200a3c18fdb8a4034ac14bcb4779817ec2a5",
+          "boundaries": 192,
+          "coldMs": 5086.927674,
+          "sharedMs": 1280.5800070000005,
+          "absoluteErrorSum": 6.904484227442023,
+          "pairErrors": 378,
+          "pairErrorSum": 51.96188874198343
+        },
+        {
+          "tail": 7,
+          "processOrder": [
+            "cold",
+            "shared"
+          ],
+          "actions": 28,
+          "leader": "hold:001010",
+          "optimal": false,
+          "regret": 0.04419889786499726,
+          "boundaryDigest": "fa81d4db8737bfb4aec29863837ae53593dd3ebc0adb33850bc5997c0b00a6e2",
+          "boundaries": 199,
+          "coldMs": 65560.29538699999,
+          "sharedMs": 21475.748506999997,
+          "absoluteErrorSum": 2.1551563608004454,
+          "pairErrors": 378,
+          "pairErrorSum": 44.22224878868106
+        }
+      ]
+    },
+    {
+      "seed": 236002005,
+      "rolloutSeed": 294001792,
+      "modes": [
+        {
+          "tail": 7,
+          "processOrder": [
+            "shared",
+            "cold"
+          ],
+          "actions": 22,
+          "leader": "hold:001000",
+          "optimal": false,
+          "regret": 0.1319817792420357,
+          "boundaryDigest": "f29dc947edaa5aad0707f4dadb6d72b928fbb21d8c65615b5ef337e6f3ddaa3a",
+          "boundaries": 315,
+          "coldMs": 45153.19595,
+          "sharedMs": 11508.590079,
+          "absoluteErrorSum": 5.698756241108261,
+          "pairErrors": 231,
+          "pairErrorSum": 53.95203124603856
+        },
+        {
+          "tail": 4,
+          "processOrder": [
+            "shared",
+            "cold"
+          ],
+          "actions": 22,
+          "leader": "hold:000002",
+          "optimal": true,
+          "regret": 0,
+          "boundaryDigest": "f8ea22ef95437e435f4f8dcffc8dc40672a3306c10e06645242b0cc41c357e53",
+          "boundaries": 314,
+          "coldMs": 5560.338235000003,
+          "sharedMs": 1250.5005979999987,
+          "absoluteErrorSum": 4.569870987821836,
+          "pairErrors": 231,
+          "pairErrorSum": 67.19699212463277
+        }
+      ]
+    }
+  ]
+}
