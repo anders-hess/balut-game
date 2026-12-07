@@ -3925,3 +3925,40 @@ compute budget. Compare exact four versus seven as ending evaluators
 and measure wall time per position along with pairwise gap accuracy.
 Keep the ability to display “too close to call” when estimated options
 overlap. No changes to the live app.
+
+### Independent exact-ending depth and runtime tradeoff
+
+[Reproduce the 0/4/7 comparison](run_action_impact_tail_tradeoff.sh)
+or inspect its [snapshot](action-impact-tail-tradeoff-results.json).
+This used eight disjoint 12–14-turn positions from the cross-checked
+standard fixtures, excluding the previous hybrid pilot, and all 127
+legal actions. Each method used the same first 8, 16 or 32 sampled
+paths per action, with V1 playing until the applicable cutoff.
+Each offline worker rotated the order of the three variants; elapsed
+time includes V1 replays and native process startup, under concurrent
+load. Timings are neither device latency nor equal-time comparisons.
+
+| 32 paths per action | V1 through finish | Exact final four | Exact final seven |
+| --- | ---: | ---: | ---: |
+| Mean absolute error in final BP estimates | 0.657 | 0.442 | 0.284 |
+| Mean absolute error in differences between actions | 0.198 | 0.150 | 0.117 |
+| Optimal leaders | 4/8 | 3/8 | 3/8 |
+| Mean exact regret of the leader, BP | 0.066 | 0.084 | 0.046 |
+| Median offline wall time per position | 0.86 s | 4.62 s | 52.97 s |
+
+The direction of the previous impact-accuracy finding replicated, but
+not a higher count of optimal recommendations. More exact ending
+turns gave more accurate differences at the same path count but
+increased measured wall time sharply. Even seven with eight paths
+took 13.51 s median for 0.167 BP mean gap error, versus 4.62 s
+and 0.150 BP for four with 32 paths. The current native-per-call
+hybrid is therefore a research comparison, not a responsive app
+solution. The especially small number of boards does not justify
+universal 0.1 BP precision or choosing a final app configuration.
+
+Next profile boundary evaluation: measure native solve time separately
+from subprocess overhead and repeated boundary work; if startup is
+material, test solving multiple boundary boards per process without
+altering any exact integer value. If DP dominates, measure whether
+equivalent board signatures or a calibrated shallow evaluator recover
+the runtime. Keep estimate labels and avoid live app edits.
