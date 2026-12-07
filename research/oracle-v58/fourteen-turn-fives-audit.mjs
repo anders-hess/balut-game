@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { CATEGORIES } from '../../src/logic/gameConstants.js';
-import { calculateScore } from '../../src/logic/scoring.js';
+import { classifyFivesScratch } from './fourteen-turn-fives-eligibility.mjs';
 import { recommend } from '../../src/logic/oracle/index.js';
 import { fastV1Guide } from './fast-v1-guide.mjs';
 import { nativeProbe } from './native-tail-probe.mjs';
@@ -13,22 +13,6 @@ const file = name => load(new URL('./' + name + '.json', import.meta.url));
 const design = { turns: 14, seed: 240000000, seedWindow: 2048, perStratum: 8,
   cap: 3000000, timeoutMs: 120000, threshold: 65, highPerSlot: 20 };
 const strata = ['tight', 'lessTight'];
-const sum = values => values.reduce((a,b) => a+(b ?? 0),0);
-function classify(position, action) {
-  const { scorecard, currentDice, rollsRemaining } = position;
-  if (position.turnsRemaining !== design.turns || rollsRemaining !== 0 ||
-      !['score:fives:5','score:fives:10'].includes(action)) return null;
-  const slots = scorecard.fives.filter(v=>v === null).length;
-  const needed = design.threshold - sum(scorecard.fives);
-  const fiveScore = 5 * currentDice.filter(d=>d===5).length;
-  const straightScore = calculateScore('straight',currentDice) ?? 0;
-  if(slots < 2 || needed <= fiveScore || needed > 25*slots ||
-      !scorecard.straight.includes(null) || straightScore) return null;
-  const after = needed-fiveScore;
-  return { stratum: after > design.highPerSlot*(slots-1) ? 'tight' : 'lessTight',
-    slots, needed, fiveScore, after, afterMax:25*(slots-1),
-    straightAlive:scorecard.straight.every(v=>v===null||v>0) };
-}
 function collect() {
   const prior = file('fourteen-turn-holdout-results').design;
   assert(prior.seed + 3*prior.stride <= design.seed);
@@ -38,7 +22,7 @@ function collect() {
     const opening={turnsRemaining:28, rollsRemaining:2, currentDice:stream[0][0],
       scorecard:Object.fromEntries(CATEGORIES.map(c=>[c,Array(4).fill(null)]))};
     suffixScore(opening,fastV1Guide(opening),stream,fastV1Guide,(position,action)=>{
-      const v1=actionId(action), info=classify(position,v1);
+      const v1=actionId(action), info=classifyFivesScratch(position,v1);
       if(!info)return;
       const g=groups[info.stratum];
       ++g.count;

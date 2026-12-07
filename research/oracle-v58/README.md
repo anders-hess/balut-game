@@ -3654,3 +3654,44 @@ A cheap V1-continuation screen can identify useful board
 features but is neither an exact result nor enough to promote
 a policy. If it finds a reliable candidate, confirm using a
 second independent sample with the exact final seven.
+
+### Low Fives scratch rule: larger paired test and exact-ending confirmation
+
+`bash research/oracle-v58/run_fourteen_turn_fives_transfer.sh`
+reuses the frozen 14-turn eligibility predicate, not the
+earlier exact labels. In 4,096 new V1 prefixes, 223 qualify,
+with Balut scratch legal in 219. Each eligible prefix gets
+128 matched future dice streams under V1 continuation.
+
+| Scratch choice | Switches | Estimated BP per switch | BP including non-switches |
+| --- | ---: | ---: | ---: |
+| Straight on every eligible prefix | 223 | −0.80970 | −0.04408 |
+| Balut whenever legal | 219 | −0.08683 | −0.00464 |
+| Balut when only one slot is open | 87 | −0.28008 | −0.00595 |
+| Balut with at least two open slots | 132 | +0.04054 | +0.00131 |
+
+The last subgroup was exploratory despite a narrowly positive
+unadjusted interval. The tight and less-tight Fives strata
+both had negative average changes when scratching Balut
+whenever legal. No broad rule was promoted.
+
+`bash research/oracle-v58/run_fourteen_turn_fives_exact_confirm.sh`
+then freezes only the multi-slot Balut switch. Of 3,072
+independent prefixes it activated 95 times. The 48 paired
+continuations per switch use V1 for intervening rounds and
+integrate all final-seven dice exactly (8,732 distinct
+values solved). Estimated difference was **−0.00842 BP per
+switch** (approx. 95% interval −0.05186 to +0.03502), or
+**−0.00026 per prefix** including non-switches. It was
+positive on 37 and negative on 58 switch prefixes. These
+are continuation estimates, not realized whole-game results.
+The small discovery signal did not replicate with exact
+ending; the candidate stays out of the prototype. App unchanged.
+
+Next consolidate independently checked 12–14-turn action values
+into an audit of V1's reroll-versus-score boundary: compare
+the best hold, best positive score and best scratch separately
+at each stage. Distinguish errors choosing *when* to stop
+from errors choosing *which* dice to keep, and use exact
+holdout data to decide what to test next, not to invent and
+validate the same new rule on the same fixtures.
