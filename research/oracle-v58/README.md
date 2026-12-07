@@ -3575,3 +3575,43 @@ diagnostic baseline, check the exact integer-depth bound
 before extending the opt-in build, and report caps honestly.
 Verify newly solved numerators against fixed-width direct
 enumeration before interpreting any action gaps.
+
+### Fourteen-turn exact reference frontier
+
+`bash research/oracle-v58/run_fourteen_turn_holdout.sh`
+tests 18 new V1 positions at 14 turns, six at each reroll
+stage. Cases are selected before solving by seed and reroll
+stage, not by whether V1 appears to be wrong. The research-only
+nine-limb build has 576 bits for the conservative bound
+`13 × 3 × 14 + 6 = 552`. It uses the exact hold-max lattice
+with a 3M-state cap and 120 s process timeout.
+
+| Rerolls remaining | Exact | State limit | Timeout | Strict upgrades over V1 |
+| --- | ---: | ---: | ---: | ---: |
+| 0 | 2/6 | 2 | 2 | 1 |
+| 1 | 4/6 | 0 | 2 | 3 |
+| 2 | 1/6 | 3 | 2 | 0 |
+| Total | 7/18 | 5 | 6 | 4 |
+
+For [4,5,3,1,5] with no reroll, scratching Straight instead
+of assigning 10 to Fives gains **0.54552 expected final BP**
+under optimal continuation. It preserves room for better
+Fives scores even though the Straight category was still
+intact. With one reroll on [6,6,4,4,5], scoring Choice for
+25 is better than keeping the two fours and two sixes by
+**0.04743 expected BP**. Two other cases change which dice
+to keep (+0.05579 and +0.06066).
+The fixed-width direct build on a separate 480 s diagnostic
+cap reproduced **126 action numerators**, denominators and
+state counts. Solved candidate roots took 63–99 s; peak
+observed RSS was about 385 MiB including capped runs, with
+no RSS measure from timed-out processes. This is partial
+offline coverage, not an interactive policy or a game-wide
+win. App unchanged.
+
+Next audit whether the low Fives score versus scratch tradeoff
+is repeatable. Predefine an eligibility stratum for borderline
+positive Fives scores when the category's bonus remains possible,
+and collect fresh late-roll V1 positions without selecting on
+their exact results. Compare the best scratch and best positive
+score separately so this example does not become an untested rule.

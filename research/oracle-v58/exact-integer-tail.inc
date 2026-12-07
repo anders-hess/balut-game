@@ -6,7 +6,10 @@
 #endif
 namespace integer_tail {
 constexpr unsigned D=7776;
-#if defined(ORACLE_THIRTEEN_INTEGER)
+#if defined(ORACLE_FOURTEEN_INTEGER)
+constexpr int MAX_TURNS=14;
+constexpr int LIMBS=9;
+#elif defined(ORACLE_THIRTEEN_INTEGER)
 constexpr int MAX_TURNS=13;
 constexpr int LIMBS=9;
 #elif defined(ORACLE_TWELVE_INTEGER)
