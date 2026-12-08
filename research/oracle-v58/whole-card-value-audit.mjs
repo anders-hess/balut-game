@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { CATEGORIES } from '../../src/logic/gameConstants.js';
 import { calcTotals } from '../../src/logic/scoring.js';
 import { evaluate } from './action-bellman.mjs';
@@ -20,7 +21,7 @@ const cohorts=[
   ['fourteen-turn-holdout',['fourteen-turn-holdout-reference']],
 ];
 const card=()=>Object.fromEntries(CATEGORIES.map(c=>[c,Array(4).fill(null)]));
-function train(){
+export function trainWholeCardValue(){
   const {guide}=cachedV1Guide(512),traces=[];
   for(let i=0;i<design.games;i++){
     const stream=fairRollStream(design.trainingSeed+i);
@@ -115,13 +116,14 @@ function stats(rows){
     v1:{exactBest:count(r=>r.baselineRegret===0),meanRegret:avg(rows.map(r=>r.baselineRegret))},
     ordinal:report('ordinal'),conditioned:report('conditioned')};
 }
-if(process.argv[2]==='--frozen'){
+const entry=process.argv[1]===fileURLToPath(import.meta.url);
+if(entry&&process.argv[2]==='--frozen'){
   const r=file('whole-card-value-audit');
   assert.deepEqual(r.design,design);assert.deepEqual(stats(r.rows),r.summary);
   assert.deepEqual(r.rows.map(x=>x.seed),fixtures().map(x=>x.seed));
   console.log('PASS: frozen exact cohorts and aggregate');
-}else{
-  const start=performance.now(),model=train();
+}else if(entry){
+  const start=performance.now(),model=trainWholeCardValue();
   const checkedExactActions=exactChecks(model);
   const rows=fixtures().map(f=>audit(f,model));
   console.log(JSON.stringify({design,checkedExactActions,summary:stats(rows),rows,

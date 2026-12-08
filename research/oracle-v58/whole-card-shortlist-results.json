@@ -1,0 +1,3339 @@
+{
+  "design": {
+    "turns": [
+      28,
+      22,
+      17
+    ],
+    "rootsPerHorizon": 8,
+    "rootSeed": 526100000,
+    "screenSeed": 526200000,
+    "confirmSeed": 526300000,
+    "pathStride": 256,
+    "screenPaths": 48,
+    "confirmPaths": 96,
+    "screenTail": 4,
+    "confirmTail": 7,
+    "shortlist": 3,
+    "adaptiveTurns": 2,
+    "conditioningPrior": 32,
+    "nominalMinimum": 0.075,
+    "confirmMinimum": 0.05,
+    "selection": "First roll at 28 or 22 turns; V1 scoring decision at 17 turns. Distinct fresh trace games.",
+    "comparison": "Top three challengers per model excluding V1, equal per-arm samples; always evaluate the screen winner on independent paths."
+  },
+  "summary": {
+    "all": {
+      "n": 24,
+      "sameNominee": 16,
+      "exact": {
+        "screen": 3819,
+        "confirm": 4439
+      },
+      "schedule": {
+        "passed": 1,
+        "accepted": 0,
+        "validation": {
+          "mean": -0.1361150639460224,
+          "min": -0.7575321947290412,
+          "max": 0.4003157157434485,
+          "approx95": [
+            -0.24439844826772023,
+            -0.027831679624324604
+          ]
+        },
+        "positiveValidation": 6,
+        "acceptedGainPerRoot": 0
+      },
+      "wholeCard": {
+        "passed": 2,
+        "accepted": 0,
+        "validation": {
+          "mean": -0.131271143484654,
+          "min": -0.6396804833858875,
+          "max": 0.4003157157434485,
+          "approx95": [
+            -0.2335619301700021,
+            -0.028980356799305884
+          ]
+        },
+        "positiveValidation": 7,
+        "acceptedGainPerRoot": 0
+      },
+      "wholeCardMinusSchedule": {
+        "mean": 0.004843920461368402,
+        "min": -0.1998420499315319,
+        "max": 0.28697800038211235,
+        "approx95": [
+          -0.03632550778308849,
+          0.0460133487058253
+        ]
+      }
+    },
+    "byTurns": {
+      "17": {
+        "n": 8,
+        "sameNominee": 6,
+        "exact": {
+          "screen": 1740,
+          "confirm": 1685
+        },
+        "schedule": {
+          "passed": 1,
+          "accepted": 0,
+          "validation": {
+            "mean": -0.05141519387173353,
+            "min": -0.5648010113933497,
+            "max": 0.4003157157434485,
+            "approx95": [
+              -0.269867171140989,
+              0.16703678339752198
+            ]
+          },
+          "positiveValidation": 3,
+          "acceptedGainPerRoot": 0
+        },
+        "wholeCard": {
+          "passed": 2,
+          "accepted": 0,
+          "validation": {
+            "mean": -0.08297964690348486,
+            "min": -0.5648010113933497,
+            "max": 0.4003157157434485,
+            "approx95": [
+              -0.28110359566366727,
+              0.11514430185669758
+            ]
+          },
+          "positiveValidation": 3,
+          "acceptedGainPerRoot": 0
+        },
+        "wholeCardMinusSchedule": {
+          "mean": -0.031564453031751344,
+          "min": -0.18708580492239005,
+          "max": 0,
+          "approx95": [
+            -0.07791074358491118,
+            0.014781837521408485
+          ]
+        }
+      },
+      "22": {
+        "n": 8,
+        "sameNominee": 4,
+        "exact": {
+          "screen": 997,
+          "confirm": 1356
+        },
+        "schedule": {
+          "passed": 0,
+          "accepted": 0,
+          "validation": {
+            "mean": -0.11536491287051273,
+            "min": -0.3648665379903271,
+            "max": 0.140651113741489,
+            "approx95": [
+              -0.2249061236490758,
+              -0.005823702091949656
+            ]
+          },
+          "positiveValidation": 1,
+          "acceptedGainPerRoot": 0
+        },
+        "wholeCard": {
+          "passed": 0,
+          "accepted": 0,
+          "validation": {
+            "mean": -0.0956842949786108,
+            "min": -0.3648665379903271,
+            "max": 0.3006074589342215,
+            "approx95": [
+              -0.25454195502511406,
+              0.06317336506789245
+            ]
+          },
+          "positiveValidation": 2,
+          "acceptedGainPerRoot": 0
+        },
+        "wholeCardMinusSchedule": {
+          "mean": 0.019680617891901953,
+          "min": -0.1998420499315319,
+          "max": 0.28697800038211235,
+          "approx95": [
+            -0.0827072021114357,
+            0.1220684378952396
+          ]
+        }
+      },
+      "28": {
+        "n": 8,
+        "sameNominee": 6,
+        "exact": {
+          "screen": 1082,
+          "confirm": 1398
+        },
+        "schedule": {
+          "passed": 0,
+          "accepted": 0,
+          "validation": {
+            "mean": -0.24156508509582092,
+            "min": -0.7575321947290412,
+            "max": 0.08846388774787907,
+            "approx95": [
+              -0.45506311440478275,
+              -0.028067055786859058
+            ]
+          },
+          "positiveValidation": 2,
+          "acceptedGainPerRoot": 0
+        },
+        "wholeCard": {
+          "passed": 0,
+          "accepted": 0,
+          "validation": {
+            "mean": -0.21514948857186636,
+            "min": -0.6396804833858875,
+            "max": 0.08846388774787907,
+            "approx95": [
+              -0.39629706888113136,
+              -0.03400190826260138
+            ]
+          },
+          "positiveValidation": 2,
+          "acceptedGainPerRoot": 0
+        },
+        "wholeCardMinusSchedule": {
+          "mean": 0.02641559652395459,
+          "min": -0.009618843666255985,
+          "max": 0.2209436158578927,
+          "approx95": [
+            -0.028102166513550953,
+            0.08093335956146014
+          ]
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "seed": 526100000,
+      "index": 0,
+      "position": {
+        "turnsRemaining": 28,
+        "rollsRemaining": 2,
+        "scorecard": {
+          "fours": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          6,
+          5,
+          5,
+          5
+        ]
+      },
+      "baseline": "hold:000040",
+      "metrics": {
+        "schedule": {
+          "id": "hold:000030",
+          "slate": [
+            "hold:000030",
+            "hold:000031",
+            "score:fives:20"
+          ],
+          "pilot": {
+            "mean": -0.62406563803105,
+            "min": -7.255757595091738,
+            "max": 2.7558892239322024,
+            "approx95": [
+              -1.1448878862784122,
+              -0.10324338978368786
+            ]
+          },
+          "validation": {
+            "mean": -0.6396804833858875,
+            "min": -7.393209597321146,
+            "max": 6.319179356804647,
+            "approx95": [
+              -1.0083671182793095,
+              -0.2709938484924654
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "hold:000030",
+          "slate": [
+            "score:fives:20",
+            "hold:000030",
+            "hold:000031"
+          ],
+          "pilot": {
+            "mean": -0.62406563803105,
+            "min": -7.255757595091738,
+            "max": 2.7558892239322024,
+            "approx95": [
+              -1.1448878862784122,
+              -0.10324338978368786
+            ]
+          },
+          "validation": {
+            "mean": -0.6396804833858875,
+            "min": -7.393209597321146,
+            "max": 6.319179356804647,
+            "approx95": [
+              -1.0083671182793095,
+              -0.2709938484924654
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 97,
+        "confirm": 157
+      },
+      "sameNominee": true,
+      "nomineeDelta": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      }
+    },
+    {
+      "seed": 526100001,
+      "index": 1,
+      "position": {
+        "turnsRemaining": 28,
+        "rollsRemaining": 2,
+        "scorecard": {
+          "fours": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          1,
+          6,
+          6,
+          4,
+          2
+        ]
+      },
+      "baseline": "hold:000002",
+      "metrics": {
+        "schedule": {
+          "id": "hold:100002",
+          "slate": [
+            "hold:000102",
+            "hold:010002",
+            "hold:100002"
+          ],
+          "pilot": {
+            "mean": -0.04770596012830791,
+            "min": -2.5195842113325537,
+            "max": 4.2394158191244244,
+            "approx95": [
+              -0.280961196391443,
+              0.18554927613482722
+            ]
+          },
+          "validation": {
+            "mean": -0.23307794065373302,
+            "min": -5.375082386075783,
+            "max": 4.707676933628256,
+            "approx95": [
+              -0.5306682348738674,
+              0.06451235356640131
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "hold:100002",
+          "slate": [
+            "hold:000102",
+            "hold:010002",
+            "hold:100002"
+          ],
+          "pilot": {
+            "mean": -0.04770596012830791,
+            "min": -2.5195842113325537,
+            "max": 4.2394158191244244,
+            "approx95": [
+              -0.280961196391443,
+              0.18554927613482722
+            ]
+          },
+          "validation": {
+            "mean": -0.23307794065373302,
+            "min": -5.375082386075783,
+            "max": 4.707676933628256,
+            "approx95": [
+              -0.5306682348738674,
+              0.06451235356640131
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 101,
+        "confirm": 147
+      },
+      "sameNominee": true,
+      "nomineeDelta": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      }
+    },
+    {
+      "seed": 526100002,
+      "index": 2,
+      "position": {
+        "turnsRemaining": 28,
+        "rollsRemaining": 2,
+        "scorecard": {
+          "fours": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          5,
+          4,
+          4,
+          4
+        ]
+      },
+      "baseline": "hold:000300",
+      "metrics": {
+        "schedule": {
+          "id": "hold:000310",
+          "slate": [
+            "hold:000310",
+            "hold:001300",
+            "hold:000200"
+          ],
+          "pilot": {
+            "mean": -0.1546927817817246,
+            "min": -5.591913004485442,
+            "max": 2.777905962399523,
+            "approx95": [
+              -0.55408833207576,
+              0.24470276851231085
+            ]
+          },
+          "validation": {
+            "mean": -0.21941854809596892,
+            "min": -5.161020920542174,
+            "max": 1.9912415257584746,
+            "approx95": [
+              -0.40982807477704675,
+              -0.02900902141489109
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "hold:000310",
+          "slate": [
+            "hold:001300",
+            "hold:000310",
+            "hold:000200"
+          ],
+          "pilot": {
+            "mean": -0.1546927817817246,
+            "min": -5.591913004485442,
+            "max": 2.777905962399523,
+            "approx95": [
+              -0.55408833207576,
+              0.24470276851231085
+            ]
+          },
+          "validation": {
+            "mean": -0.21941854809596892,
+            "min": -5.161020920542174,
+            "max": 1.9912415257584746,
+            "approx95": [
+              -0.40982807477704675,
+              -0.02900902141489109
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 108,
+        "confirm": 126
+      },
+      "sameNominee": true,
+      "nomineeDelta": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      }
+    },
+    {
+      "seed": 526100003,
+      "index": 3,
+      "position": {
+        "turnsRemaining": 28,
+        "rollsRemaining": 2,
+        "scorecard": {
+          "fours": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          5,
+          2,
+          4,
+          5
+        ]
+      },
+      "baseline": "hold:000020",
+      "metrics": {
+        "schedule": {
+          "id": "hold:000021",
+          "slate": [
+            "hold:000021",
+            "hold:000120",
+            "hold:010020"
+          ],
+          "pilot": {
+            "mean": 0.4077082832483944,
+            "min": -3.3319844806276535,
+            "max": 8.68487863811166,
+            "approx95": [
+              -0.09898689942575861,
+              0.9144034659225475
+            ]
+          },
+          "validation": {
+            "mean": 0.08846388774787907,
+            "min": -5.406954755581079,
+            "max": 6.113881923750229,
+            "approx95": [
+              -0.19338552626101296,
+              0.3703133017567711
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "hold:000021",
+          "slate": [
+            "hold:000021",
+            "hold:000120",
+            "hold:010020"
+          ],
+          "pilot": {
+            "mean": 0.4077082832483944,
+            "min": -3.3319844806276535,
+            "max": 8.68487863811166,
+            "approx95": [
+              -0.09898689942575861,
+              0.9144034659225475
+            ]
+          },
+          "validation": {
+            "mean": 0.08846388774787907,
+            "min": -5.406954755581079,
+            "max": 6.113881923750229,
+            "approx95": [
+              -0.19338552626101296,
+              0.3703133017567711
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 115,
+        "confirm": 149
+      },
+      "sameNominee": true,
+      "nomineeDelta": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      }
+    },
+    {
+      "seed": 526100004,
+      "index": 4,
+      "position": {
+        "turnsRemaining": 28,
+        "rollsRemaining": 2,
+        "scorecard": {
+          "fours": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          5,
+          2,
+          5,
+          2
+        ]
+      },
+      "baseline": "hold:000020",
+      "metrics": {
+        "schedule": {
+          "id": "hold:001020",
+          "slate": [
+            "hold:001020",
+            "hold:010020",
+            "hold:020020"
+          ],
+          "pilot": {
+            "mean": 0.6381516302352986,
+            "min": -3.3548134413857142,
+            "max": 9.157131274926684,
+            "approx95": [
+              -0.04433474253876368,
+              1.320638003009361
+            ]
+          },
+          "validation": {
+            "mean": 0.06871716405256093,
+            "min": -5.215748421913798,
+            "max": 4.716834956137759,
+            "approx95": [
+              -0.2148488236885057,
+              0.35228315179362757
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "hold:001020",
+          "slate": [
+            "hold:001020",
+            "hold:010020",
+            "hold:000010"
+          ],
+          "pilot": {
+            "mean": 0.6381516302352986,
+            "min": -3.3548134413857142,
+            "max": 9.157131274926684,
+            "approx95": [
+              -0.04433474253876368,
+              1.320638003009361
+            ]
+          },
+          "validation": {
+            "mean": 0.06871716405256093,
+            "min": -5.215748421913798,
+            "max": 4.716834956137759,
+            "approx95": [
+              -0.2148488236885057,
+              0.35228315179362757
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 160,
+        "confirm": 146
+      },
+      "sameNominee": true,
+      "nomineeDelta": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      }
+    },
+    {
+      "seed": 526100005,
+      "index": 5,
+      "position": {
+        "turnsRemaining": 28,
+        "rollsRemaining": 2,
+        "scorecard": {
+          "fours": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          5,
+          3,
+          6,
+          3
+        ]
+      },
+      "baseline": "hold:002002",
+      "metrics": {
+        "schedule": {
+          "id": "hold:000012",
+          "slate": [
+            "hold:000002",
+            "hold:000012",
+            "hold:001002"
+          ],
+          "pilot": {
+            "mean": -0.05863660179030534,
+            "min": -5.847925918203706,
+            "max": 4.285872931620556,
+            "approx95": [
+              -0.5962198149939539,
+              0.4789466114133432
+            ]
+          },
+          "validation": {
+            "mean": -0.07298859458309498,
+            "min": -6.02609789309931,
+            "max": 4.691849861862973,
+            "approx95": [
+              -0.38333342232165235,
+              0.2373562331554624
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "hold:000012",
+          "slate": [
+            "hold:000002",
+            "hold:000012",
+            "hold:001002"
+          ],
+          "pilot": {
+            "mean": -0.05863660179030534,
+            "min": -5.847925918203706,
+            "max": 4.285872931620556,
+            "approx95": [
+              -0.5962198149939539,
+              0.4789466114133432
+            ]
+          },
+          "validation": {
+            "mean": -0.07298859458309498,
+            "min": -6.02609789309931,
+            "max": 4.691849861862973,
+            "approx95": [
+              -0.38333342232165235,
+              0.2373562331554624
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 115,
+        "confirm": 172
+      },
+      "sameNominee": true,
+      "nomineeDelta": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      }
+    },
+    {
+      "seed": 526100006,
+      "index": 6,
+      "position": {
+        "turnsRemaining": 28,
+        "rollsRemaining": 2,
+        "scorecard": {
+          "fours": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          5,
+          4,
+          3,
+          1
+        ]
+      },
+      "baseline": "score:straight:15",
+      "metrics": {
+        "schedule": {
+          "id": "hold:000010",
+          "slate": [
+            "hold:000010",
+            "hold:000110",
+            "hold:000100"
+          ],
+          "pilot": {
+            "mean": -1.0895074299324112,
+            "min": -8.382857838082277,
+            "max": 7.868486706260251,
+            "approx95": [
+              -1.858004785105484,
+              -0.3210100747593386
+            ]
+          },
+          "validation": {
+            "mean": -0.7575321947290412,
+            "min": -6.4865152541440185,
+            "max": 7.835181530698349,
+            "approx95": [
+              -1.2445901641623898,
+              -0.2704742252956927
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "hold:011110",
+          "slate": [
+            "hold:011110",
+            "hold:010110",
+            "hold:001110"
+          ],
+          "pilot": {
+            "mean": -0.571038448716294,
+            "min": -5.005216004025984,
+            "max": 7.868486706260251,
+            "approx95": [
+              -1.2016444879429398,
+              0.059567590510351764
+            ]
+          },
+          "validation": {
+            "mean": -0.5365885788711487,
+            "min": -7.083693492162465,
+            "max": 5.173464821042486,
+            "approx95": [
+              -0.906495398805785,
+              -0.1666817589365125
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 205,
+        "confirm": 255
+      },
+      "sameNominee": false,
+      "nomineeDelta": {
+        "mean": 0.2209436158578927,
+        "min": -7.405685893080955,
+        "max": 6.629430825385786,
+        "approx95": [
+          -0.29816425349022335,
+          0.7400514852060087
+        ]
+      }
+    },
+    {
+      "seed": 526100007,
+      "index": 7,
+      "position": {
+        "turnsRemaining": 28,
+        "rollsRemaining": 2,
+        "scorecard": {
+          "fours": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          2,
+          3,
+          2,
+          3
+        ]
+      },
+      "baseline": "score:fullHouse:13",
+      "metrics": {
+        "schedule": {
+          "id": "hold:013000",
+          "slate": [
+            "hold:003000",
+            "hold:013000",
+            "hold:000000"
+          ],
+          "pilot": {
+            "mean": -0.08373277481465756,
+            "min": -7.722592464085784,
+            "max": 8.836663497879774,
+            "approx95": [
+              -0.8765879288558311,
+              0.709122379226516
+            ]
+          },
+          "validation": {
+            "mean": -0.16700397111928186,
+            "min": -5.678188091650213,
+            "max": 5.729007180789782,
+            "approx95": [
+              -0.5070885409963478,
+              0.17308059875778406
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "hold:010000",
+          "slate": [
+            "hold:000000",
+            "hold:001000",
+            "hold:010000"
+          ],
+          "pilot": {
+            "mean": -0.19488908516362144,
+            "min": -7.722592464085784,
+            "max": 4.590946890039832,
+            "approx95": [
+              -0.8798578000366084,
+              0.49007962970936547
+            ]
+          },
+          "validation": {
+            "mean": -0.17662281478553798,
+            "min": -5.681542458463068,
+            "max": 7.310150817476961,
+            "approx95": [
+              -0.5680642318210627,
+              0.21481860224998667
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 181,
+        "confirm": 246
+      },
+      "sameNominee": false,
+      "nomineeDelta": {
+        "mean": -0.009618843666255985,
+        "min": -5.729007180789782,
+        "max": 7.310150817476961,
+        "approx95": [
+          -0.38657767945592236,
+          0.3673399921234104
+        ]
+      }
+    },
+    {
+      "seed": 526100008,
+      "index": 8,
+      "position": {
+        "turnsRemaining": 22,
+        "rollsRemaining": 2,
+        "scorecard": {
+          "fours": [
+            8,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            9,
+            17,
+            23,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          2,
+          4,
+          4,
+          1
+        ]
+      },
+      "baseline": "hold:000200",
+      "metrics": {
+        "schedule": {
+          "id": "hold:010200",
+          "slate": [
+            "hold:000210",
+            "hold:010200",
+            "hold:100200"
+          ],
+          "pilot": {
+            "mean": 0.1429872206843942,
+            "min": -0.9663456113690978,
+            "max": 4.7539491203866495,
+            "approx95": [
+              -0.08006699038339718,
+              0.3660414317521856
+            ]
+          },
+          "validation": {
+            "mean": -0.12715525095067226,
+            "min": -3.9332340755372046,
+            "max": 3.159074580986321,
+            "approx95": [
+              -0.3130455723365931,
+              0.05873507043524856
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "hold:000210",
+          "slate": [
+            "hold:010110",
+            "hold:110110",
+            "hold:000210"
+          ],
+          "pilot": {
+            "mean": 0.10276824685770941,
+            "min": -3.9265184414396175,
+            "max": 4.959761949499596,
+            "approx95": [
+              -0.34284457751088687,
+              0.5483810712263057
+            ]
+          },
+          "validation": {
+            "mean": 0.1598227494314401,
+            "min": -5.926046468831949,
+            "max": 5.954449519490856,
+            "approx95": [
+              -0.1338310038757542,
+              0.4534765027386344
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 135,
+        "confirm": 154
+      },
+      "sameNominee": false,
+      "nomineeDelta": {
+        "mean": 0.28697800038211235,
+        "min": -3.159074580986321,
+        "max": 5.954449519490856,
+        "approx95": [
+          0.00010626985421302582,
+          0.5738497309100117
+        ]
+      }
+    },
+    {
+      "seed": 526100009,
+      "index": 9,
+      "position": {
+        "turnsRemaining": 22,
+        "rollsRemaining": 2,
+        "scorecard": {
+          "fours": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            24
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            28,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          1,
+          5,
+          4,
+          2
+        ]
+      },
+      "baseline": "hold:010111",
+      "metrics": {
+        "schedule": {
+          "id": "hold:000110",
+          "slate": [
+            "hold:110110",
+            "hold:010110",
+            "hold:000110"
+          ],
+          "pilot": {
+            "mean": 0.3781330827566198,
+            "min": -4.919214725210372,
+            "max": 4.961592765737948,
+            "approx95": [
+              -0.1698099083101396,
+              0.9260760738233791
+            ]
+          },
+          "validation": {
+            "mean": -0.17863331381310862,
+            "min": -5.598283634544281,
+            "max": 6.608892267124393,
+            "approx95": [
+              -0.5658395678644744,
+              0.20857294023825715
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "hold:000110",
+          "slate": [
+            "hold:000001",
+            "hold:000011",
+            "hold:000110"
+          ],
+          "pilot": {
+            "mean": 0.3781330827566198,
+            "min": -4.919214725210372,
+            "max": 4.961592765737948,
+            "approx95": [
+              -0.1698099083101396,
+              0.9260760738233791
+            ]
+          },
+          "validation": {
+            "mean": -0.17863331381310862,
+            "min": -5.598283634544281,
+            "max": 6.608892267124393,
+            "approx95": [
+              -0.5658395678644744,
+              0.20857294023825715
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 180,
+        "confirm": 176
+      },
+      "sameNominee": true,
+      "nomineeDelta": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      }
+    },
+    {
+      "seed": 526100010,
+      "index": 10,
+      "position": {
+        "turnsRemaining": 22,
+        "rollsRemaining": 2,
+        "scorecard": {
+          "fours": [
+            8,
+            null,
+            null,
+            16
+          ],
+          "fives": [
+            10,
+            null,
+            null,
+            20
+          ],
+          "sixes": [
+            12,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            21,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          3,
+          2,
+          5,
+          3
+        ]
+      },
+      "baseline": "hold:000020",
+      "metrics": {
+        "schedule": {
+          "id": "hold:002020",
+          "slate": [
+            "hold:001020",
+            "hold:010020",
+            "hold:002020"
+          ],
+          "pilot": {
+            "mean": 0.105862006407432,
+            "min": -4.33087751095199,
+            "max": 3.1107968907277033,
+            "approx95": [
+              -0.23936559528764723,
+              0.4510896081025112
+            ]
+          },
+          "validation": {
+            "mean": -0.05724158618815165,
+            "min": -3.8888543114501957,
+            "max": 5.795313522463181,
+            "approx95": [
+              -0.3225778003402969,
+              0.2080946279639936
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "hold:000010",
+          "slate": [
+            "hold:001020",
+            "hold:010020",
+            "hold:000010"
+          ],
+          "pilot": {
+            "mean": -0.011189266081898947,
+            "min": -5.279302373894227,
+            "max": 6.277150764455037,
+            "approx95": [
+              -0.6549441790979443,
+              0.6325656469341464
+            ]
+          },
+          "validation": {
+            "mean": -0.25708363611968377,
+            "min": -5.435112298540596,
+            "max": 5.873688842574642,
+            "approx95": [
+              -0.6042371284653681,
+              0.09006985622600061
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 122,
+        "confirm": 214
+      },
+      "sameNominee": false,
+      "nomineeDelta": {
+        "mean": -0.1998420499315319,
+        "min": -5.450306536080391,
+        "max": 4.802129724231555,
+        "approx95": [
+          -0.5538609503864086,
+          0.15417685052334482
+        ]
+      }
+    },
+    {
+      "seed": 526100011,
+      "index": 11,
+      "position": {
+        "turnsRemaining": 22,
+        "rollsRemaining": 2,
+        "scorecard": {
+          "fours": [
+            8,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            null,
+            null,
+            20
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            8,
+            13,
+            24,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          6,
+          5,
+          3,
+          2
+        ]
+      },
+      "baseline": "hold:000020",
+      "metrics": {
+        "schedule": {
+          "id": "hold:000021",
+          "slate": [
+            "hold:000021",
+            "hold:001020",
+            "hold:010020"
+          ],
+          "pilot": {
+            "mean": 0.11829651326784886,
+            "min": -0.18002949310690958,
+            "max": 5.621272929983223,
+            "approx95": [
+              -0.11165456954824966,
+              0.3482475960839474
+            ]
+          },
+          "validation": {
+            "mean": -0.013043126900272239,
+            "min": -3.354363180973545,
+            "max": 2.602792547256755,
+            "approx95": [
+              -0.10997309112106085,
+              0.08388683732051638
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "hold:000021",
+          "slate": [
+            "hold:000021",
+            "hold:001020",
+            "hold:010020"
+          ],
+          "pilot": {
+            "mean": 0.11829651326784886,
+            "min": -0.18002949310690958,
+            "max": 5.621272929983223,
+            "approx95": [
+              -0.11165456954824966,
+              0.3482475960839474
+            ]
+          },
+          "validation": {
+            "mean": -0.013043126900272239,
+            "min": -3.354363180973545,
+            "max": 2.602792547256755,
+            "approx95": [
+              -0.10997309112106085,
+              0.08388683732051638
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 69,
+        "confirm": 110
+      },
+      "sameNominee": true,
+      "nomineeDelta": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      }
+    },
+    {
+      "seed": 526100012,
+      "index": 12,
+      "position": {
+        "turnsRemaining": 22,
+        "rollsRemaining": 2,
+        "scorecard": {
+          "fours": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            null,
+            null,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            17,
+            9,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            40,
+            50,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          5,
+          4,
+          2,
+          2
+        ]
+      },
+      "baseline": "hold:000001",
+      "metrics": {
+        "schedule": {
+          "id": "hold:000011",
+          "slate": [
+            "hold:000011",
+            "hold:000101",
+            "hold:000010"
+          ],
+          "pilot": {
+            "mean": 0.11944115461983068,
+            "min": -4.72415847095667,
+            "max": 4.994630116831007,
+            "approx95": [
+              -0.39505302755175337,
+              0.6339353367914147
+            ]
+          },
+          "validation": {
+            "mean": 0.140651113741489,
+            "min": -3.5244292893309237,
+            "max": 6.751387600675027,
+            "approx95": [
+              -0.15684121397464443,
+              0.4381434414576224
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "hold:010110",
+          "slate": [
+            "hold:010111",
+            "hold:010110",
+            "hold:000110"
+          ],
+          "pilot": {
+            "mean": -0.09677625055773076,
+            "min": -6.741763223344029,
+            "max": 9.075621454405269,
+            "approx95": [
+              -0.994266983400537,
+              0.8007144822850755
+            ]
+          },
+          "validation": {
+            "mean": 0.3006074589342215,
+            "min": -4.706869547073176,
+            "max": 4.806589621767428,
+            "approx95": [
+              -0.06749460257867046,
+              0.6687095204471135
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 163,
+        "confirm": 228
+      },
+      "sameNominee": false,
+      "nomineeDelta": {
+        "mean": 0.1599563451927325,
+        "min": -6.751387600675027,
+        "max": 4.706530693710716,
+        "approx95": [
+          -0.22652978397490442,
+          0.5464424743603694
+        ]
+      }
+    },
+    {
+      "seed": 526100013,
+      "index": 13,
+      "position": {
+        "turnsRemaining": 22,
+        "rollsRemaining": 2,
+        "scorecard": {
+          "fours": [
+            8,
+            null,
+            null,
+            16
+          ],
+          "fives": [
+            15,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            22,
+            14,
+            18,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          6,
+          2,
+          6,
+          5
+        ]
+      },
+      "baseline": "hold:000002",
+      "metrics": {
+        "schedule": {
+          "id": "hold:000012",
+          "slate": [
+            "hold:020002",
+            "hold:000012",
+            "hold:010002"
+          ],
+          "pilot": {
+            "mean": 0.2676868434995657,
+            "min": -2.3860721538884495,
+            "max": 7.817369401281939,
+            "approx95": [
+              -0.17598422934371183,
+              0.7113579163428432
+            ]
+          },
+          "validation": {
+            "mean": -0.27291381658188274,
+            "min": -5.901908257000927,
+            "max": 4.607604724391247,
+            "approx95": [
+              -0.5180102863519176,
+              -0.027817346811847943
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "hold:000012",
+          "slate": [
+            "hold:000012",
+            "hold:010002",
+            "hold:020002"
+          ],
+          "pilot": {
+            "mean": 0.2676868434995657,
+            "min": -2.3860721538884495,
+            "max": 7.817369401281939,
+            "approx95": [
+              -0.17598422934371183,
+              0.7113579163428432
+            ]
+          },
+          "validation": {
+            "mean": -0.27291381658188274,
+            "min": -5.901908257000927,
+            "max": 4.607604724391247,
+            "approx95": [
+              -0.5180102863519176,
+              -0.027817346811847943
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 91,
+        "confirm": 141
+      },
+      "sameNominee": true,
+      "nomineeDelta": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      }
+    },
+    {
+      "seed": 526100014,
+      "index": 14,
+      "position": {
+        "turnsRemaining": 22,
+        "rollsRemaining": 2,
+        "scorecard": {
+          "fours": [
+            8,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            16,
+            17,
+            27,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          5,
+          5,
+          3,
+          4
+        ]
+      },
+      "baseline": "hold:000020",
+      "metrics": {
+        "schedule": {
+          "id": "hold:002020",
+          "slate": [
+            "hold:002020",
+            "hold:000120",
+            "hold:001020"
+          ],
+          "pilot": {
+            "mean": 0.10303916690706531,
+            "min": -3.7052743851631593,
+            "max": 4.168724469585011,
+            "approx95": [
+              -0.31576105553088596,
+              0.5218393893450166
+            ]
+          },
+          "validation": {
+            "mean": -0.049716784281176235,
+            "min": -4.649252641865331,
+            "max": 3.5909503814444017,
+            "approx95": [
+              -0.2830149545734805,
+              0.18358138601112806
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "hold:000120",
+          "slate": [
+            "hold:000120",
+            "hold:001020",
+            "hold:001110"
+          ],
+          "pilot": {
+            "mean": 0.05932722893838984,
+            "min": -5.237959243794498,
+            "max": 4.442791869242679,
+            "approx95": [
+              -0.31693465333692744,
+              0.4355891112137071
+            ]
+          },
+          "validation": {
+            "mean": -0.13936413678927356,
+            "min": -6.625479709929982,
+            "max": 2.868615040244925,
+            "approx95": [
+              -0.3659872079915165,
+              0.08725893441296939
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 126,
+        "confirm": 164
+      },
+      "sameNominee": false,
+      "nomineeDelta": {
+        "mean": -0.08964735250809734,
+        "min": -6.625479709929982,
+        "max": 3.196945771402382,
+        "approx95": [
+          -0.33881143964491117,
+          0.15951673462871646
+        ]
+      }
+    },
+    {
+      "seed": 526100015,
+      "index": 15,
+      "position": {
+        "turnsRemaining": 22,
+        "rollsRemaining": 2,
+        "scorecard": {
+          "fours": [
+            8,
+            12,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            15,
+            10,
+            null
+          ],
+          "sixes": [
+            12,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          6,
+          6,
+          6,
+          1
+        ]
+      },
+      "baseline": "hold:000003",
+      "metrics": {
+        "schedule": {
+          "id": "hold:000002",
+          "slate": [
+            "hold:000013",
+            "hold:100003",
+            "hold:000002"
+          ],
+          "pilot": {
+            "mean": 0.13249610670120673,
+            "min": -2.98479979381874,
+            "max": 6.350675516690997,
+            "approx95": [
+              -0.35745599337388145,
+              0.622448206776295
+            ]
+          },
+          "validation": {
+            "mean": -0.3648665379903271,
+            "min": -3.481659508377612,
+            "max": 4.431748844768269,
+            "approx95": [
+              -0.577460109867025,
+              -0.15227296611362917
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "hold:000002",
+          "slate": [
+            "hold:000013",
+            "hold:100003",
+            "hold:000002"
+          ],
+          "pilot": {
+            "mean": 0.13249610670120673,
+            "min": -2.98479979381874,
+            "max": 6.350675516690997,
+            "approx95": [
+              -0.35745599337388145,
+              0.622448206776295
+            ]
+          },
+          "validation": {
+            "mean": -0.3648665379903271,
+            "min": -3.481659508377612,
+            "max": 4.431748844768269,
+            "approx95": [
+              -0.577460109867025,
+              -0.15227296611362917
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 111,
+        "confirm": 169
+      },
+      "sameNominee": true,
+      "nomineeDelta": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      }
+    },
+    {
+      "seed": 526100016,
+      "index": 16,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            12,
+            null,
+            null
+          ],
+          "fives": [
+            10,
+            15,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            18,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            11,
+            26,
+            23,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            45,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          6,
+          4,
+          2,
+          2
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 17
+      },
+      "baseline": "score:fours:4",
+      "metrics": {
+        "schedule": {
+          "id": "score:sixes:6",
+          "slate": [
+            "score:balut:0",
+            "score:straight:0",
+            "score:sixes:6"
+          ],
+          "pilot": {
+            "mean": 0.6143002222779618,
+            "min": -4.9258263694528575,
+            "max": 7.1291510512722205,
+            "approx95": [
+              -0.036742131175592774,
+              1.2653425757315162
+            ]
+          },
+          "validation": {
+            "mean": 0.3111583119679608,
+            "min": -5.221955519931316,
+            "max": 6.335051791864678,
+            "approx95": [
+              -0.049316579613585265,
+              0.6716332035495068
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "score:fives:0",
+          "slate": [
+            "score:sixes:6",
+            "score:fives:0",
+            "score:balut:0"
+          ],
+          "pilot": {
+            "mean": 0.7363828528707191,
+            "min": -5.35035616216441,
+            "max": 6.374440478122877,
+            "approx95": [
+              0.06371239038483756,
+              1.4090533153566007
+            ]
+          },
+          "validation": {
+            "mean": 0.12407250704557064,
+            "min": -5.072958876023283,
+            "max": 3.6148679709700633,
+            "approx95": [
+              -0.21840908586655555,
+              0.46655409995769687
+            ]
+          },
+          "passed": true,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 232,
+        "confirm": 287
+      },
+      "sameNominee": false,
+      "nomineeDelta": {
+        "mean": -0.18708580492239005,
+        "min": -6.60441271885632,
+        "max": 5.08471499360877,
+        "approx95": [
+          -0.4648364173847873,
+          0.09066480754000719
+        ]
+      }
+    },
+    {
+      "seed": 526100017,
+      "index": 17,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            8,
+            4,
+            4
+          ],
+          "fives": [
+            10,
+            5,
+            null,
+            null
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            22,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          5,
+          1,
+          1,
+          2
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 17
+      },
+      "baseline": "score:fives:5",
+      "metrics": {
+        "schedule": {
+          "id": "score:balut:0",
+          "slate": [
+            "score:straight:0",
+            "score:balut:0",
+            "score:sixes:0"
+          ],
+          "pilot": {
+            "mean": -0.20295253548947553,
+            "min": -5.9875831599691995,
+            "max": 4.222126036601092,
+            "approx95": [
+              -0.7568714163097445,
+              0.3509663453307934
+            ]
+          },
+          "validation": {
+            "mean": -0.12329800800118375,
+            "min": -7.483407159042355,
+            "max": 5.760536848683473,
+            "approx95": [
+              -0.5029469981328993,
+              0.2563509821305318
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "score:balut:0",
+          "slate": [
+            "score:balut:0",
+            "score:sixes:0",
+            "score:choice:11"
+          ],
+          "pilot": {
+            "mean": -0.20295253548947553,
+            "min": -5.9875831599691995,
+            "max": 4.222126036601092,
+            "approx95": [
+              -0.7568714163097445,
+              0.3509663453307934
+            ]
+          },
+          "validation": {
+            "mean": -0.12329800800118375,
+            "min": -7.483407159042355,
+            "max": 5.760536848683473,
+            "approx95": [
+              -0.5029469981328993,
+              0.2563509821305318
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 239,
+        "confirm": 192
+      },
+      "sameNominee": true,
+      "nomineeDelta": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      }
+    },
+    {
+      "seed": 526100018,
+      "index": 18,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            12,
+            4,
+            8
+          ],
+          "fives": [
+            15,
+            15,
+            null,
+            null
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            8,
+            16,
+            19,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          1,
+          4,
+          2,
+          5
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 17
+      },
+      "baseline": "score:fives:10",
+      "metrics": {
+        "schedule": {
+          "id": "score:straight:0",
+          "slate": [
+            "score:straight:0",
+            "score:balut:0",
+            "score:sixes:0"
+          ],
+          "pilot": {
+            "mean": 0.5234690396360141,
+            "min": -4.105399878459437,
+            "max": 4.180534991112518,
+            "approx95": [
+              0.04286449369586065,
+              1.0040735855761675
+            ]
+          },
+          "validation": {
+            "mean": 0.09446325991905241,
+            "min": -4.6708309973978395,
+            "max": 4.1152572030761645,
+            "approx95": [
+              -0.21616286791433037,
+              0.4050893877524352
+            ]
+          },
+          "passed": true,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "score:sixes:0",
+          "slate": [
+            "score:balut:0",
+            "score:sixes:0",
+            "score:choice:17"
+          ],
+          "pilot": {
+            "mean": 0.5074534383503472,
+            "min": -4.111769505387412,
+            "max": 4.800173119996039,
+            "approx95": [
+              0.03957622576722225,
+              0.975330650933472
+            ]
+          },
+          "validation": {
+            "mean": 0.02903344058743178,
+            "min": -5.165838399443016,
+            "max": 4.001374085826929,
+            "approx95": [
+              -0.2989955472822602,
+              0.35706242845712377
+            ]
+          },
+          "passed": true,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 219,
+        "confirm": 284
+      },
+      "sameNominee": false,
+      "nomineeDelta": {
+        "mean": -0.06542981933162069,
+        "min": -5.729564535539212,
+        "max": 4.399399208831524,
+        "approx95": [
+          -0.3065558012587415,
+          0.17569616259550014
+        ]
+      }
+    },
+    {
+      "seed": 526100019,
+      "index": 19,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            null,
+            16
+          ],
+          "fives": [
+            15,
+            15,
+            null,
+            20
+          ],
+          "sixes": [
+            18,
+            null,
+            null,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            13,
+            24,
+            28,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          5,
+          3,
+          5,
+          5
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 17
+      },
+      "baseline": "score:fives:15",
+      "metrics": {
+        "schedule": {
+          "id": "score:choice:24",
+          "slate": [
+            "score:choice:24",
+            "score:straight:0",
+            "score:balut:0"
+          ],
+          "pilot": {
+            "mean": -0.24593425176116537,
+            "min": -4.787371271974887,
+            "max": 3.285273483207478,
+            "approx95": [
+              -0.7080270762734997,
+              0.21615857275116898
+            ]
+          },
+          "validation": {
+            "mean": -0.25556695018509284,
+            "min": -3.932700049696555,
+            "max": 1.9342702354749264,
+            "approx95": [
+              -0.4805227832850325,
+              -0.030611117085153156
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "score:choice:24",
+          "slate": [
+            "score:fours:0",
+            "score:balut:0",
+            "score:choice:24"
+          ],
+          "pilot": {
+            "mean": -0.24593425176116537,
+            "min": -4.787371271974887,
+            "max": 3.285273483207478,
+            "approx95": [
+              -0.7080270762734997,
+              0.21615857275116898
+            ]
+          },
+          "validation": {
+            "mean": -0.25556695018509284,
+            "min": -3.932700049696555,
+            "max": 1.9342702354749264,
+            "approx95": [
+              -0.4805227832850325,
+              -0.030611117085153156
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 210,
+        "confirm": 191
+      },
+      "sameNominee": true,
+      "nomineeDelta": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      }
+    },
+    {
+      "seed": 526100020,
+      "index": 20,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            8,
+            4,
+            null
+          ],
+          "fives": [
+            15,
+            null,
+            null,
+            20
+          ],
+          "sixes": [
+            18,
+            12,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            14,
+            17,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          4,
+          3,
+          2,
+          2
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 17
+      },
+      "baseline": "score:fours:4",
+      "metrics": {
+        "schedule": {
+          "id": "score:balut:0",
+          "slate": [
+            "score:balut:0",
+            "score:straight:0",
+            "score:sixes:0"
+          ],
+          "pilot": {
+            "mean": -0.061853640295343786,
+            "min": -5.055687877319832,
+            "max": 2.94943330670242,
+            "approx95": [
+              -0.4215462190359014,
+              0.2978389384452138
+            ]
+          },
+          "validation": {
+            "mean": -0.05356660640972303,
+            "min": -3.680710616061843,
+            "max": 2.7682487488622445,
+            "approx95": [
+              -0.20430188365261545,
+              0.09716867083316941
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "score:balut:0",
+          "slate": [
+            "score:sixes:0",
+            "score:balut:0",
+            "score:choice:16"
+          ],
+          "pilot": {
+            "mean": -0.061853640295343786,
+            "min": -5.055687877319832,
+            "max": 2.94943330670242,
+            "approx95": [
+              -0.4215462190359014,
+              0.2978389384452138
+            ]
+          },
+          "validation": {
+            "mean": -0.05356660640972303,
+            "min": -3.680710616061843,
+            "max": 2.7682487488622445,
+            "approx95": [
+              -0.20430188365261545,
+              0.09716867083316941
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 220,
+        "confirm": 164
+      },
+      "sameNominee": true,
+      "nomineeDelta": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      }
+    },
+    {
+      "seed": 526100021,
+      "index": 21,
+      "position": {
+        "scorecard": {
+          "fours": [
+            12,
+            null,
+            null,
+            16
+          ],
+          "fives": [
+            10,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            null,
+            24,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            21,
+            19,
+            27,
+            17
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            50,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          5,
+          4,
+          4,
+          4
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 17
+      },
+      "baseline": "score:fours:12",
+      "metrics": {
+        "schedule": {
+          "id": "score:fives:10",
+          "slate": [
+            "score:fives:10",
+            "score:straight:0",
+            "score:balut:0"
+          ],
+          "pilot": {
+            "mean": -0.4899937127856859,
+            "min": -3.956641356182674,
+            "max": 2.707200885892392,
+            "approx95": [
+              -0.8969574802942342,
+              -0.08302994527713753
+            ]
+          },
+          "validation": {
+            "mean": -0.5648010113933497,
+            "min": -3.586150642839402,
+            "max": 3.264603970098607,
+            "approx95": [
+              -0.7938861839839448,
+              -0.3357158388027546
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "score:fives:10",
+          "slate": [
+            "score:fives:10",
+            "score:balut:0",
+            "score:choice:22"
+          ],
+          "pilot": {
+            "mean": -0.4899937127856859,
+            "min": -3.956641356182674,
+            "max": 2.707200885892392,
+            "approx95": [
+              -0.8969574802942342,
+              -0.08302994527713753
+            ]
+          },
+          "validation": {
+            "mean": -0.5648010113933497,
+            "min": -3.586150642839402,
+            "max": 3.264603970098607,
+            "approx95": [
+              -0.7938861839839448,
+              -0.3357158388027546
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 215,
+        "confirm": 186
+      },
+      "sameNominee": true,
+      "nomineeDelta": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      }
+    },
+    {
+      "seed": 526100022,
+      "index": 22,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            12,
+            12,
+            4
+          ],
+          "fives": [
+            10,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            22,
+            24,
+            22,
+            17
+          ],
+          "choice": [
+            28,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          2,
+          5,
+          5,
+          5,
+          6
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 17
+      },
+      "baseline": "score:fives:15",
+      "metrics": {
+        "schedule": {
+          "id": "score:balut:0",
+          "slate": [
+            "score:choice:23",
+            "score:straight:0",
+            "score:balut:0"
+          ],
+          "pilot": {
+            "mean": -0.1083397036223413,
+            "min": -2.2883458583745475,
+            "max": 2.6363176206036423,
+            "approx95": [
+              -0.3767282837872978,
+              0.16004887654261518
+            ]
+          },
+          "validation": {
+            "mean": -0.2200262626149806,
+            "min": -2.849250428358621,
+            "max": 0.9225798134177923,
+            "approx95": [
+              -0.3548974049554781,
+              -0.08515512027448308
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "score:balut:0",
+          "slate": [
+            "score:choice:23",
+            "score:sixes:6",
+            "score:balut:0"
+          ],
+          "pilot": {
+            "mean": -0.1083397036223413,
+            "min": -2.2883458583745475,
+            "max": 2.6363176206036423,
+            "approx95": [
+              -0.3767282837872978,
+              0.16004887654261518
+            ]
+          },
+          "validation": {
+            "mean": -0.2200262626149806,
+            "min": -2.849250428358621,
+            "max": 0.9225798134177923,
+            "approx95": [
+              -0.3548974049554781,
+              -0.08515512027448308
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 224,
+        "confirm": 189
+      },
+      "sameNominee": true,
+      "nomineeDelta": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      }
+    },
+    {
+      "seed": 526100023,
+      "index": 23,
+      "position": {
+        "scorecard": {
+          "fours": [
+            8,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            18,
+            12,
+            24,
+            24
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            14,
+            15,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          4,
+          6,
+          5,
+          2,
+          5
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 17
+      },
+      "baseline": "score:fives:10",
+      "metrics": {
+        "schedule": {
+          "id": "score:choice:22",
+          "slate": [
+            "score:fours:4",
+            "score:balut:0",
+            "score:choice:22"
+          ],
+          "pilot": {
+            "mean": 0.24004582683945205,
+            "min": -3.5504021575821954,
+            "max": 3.863238491566254,
+            "approx95": [
+              -0.27452633590289555,
+              0.7546179895817997
+            ]
+          },
+          "validation": {
+            "mean": 0.4003157157434485,
+            "min": -3.7674827222625957,
+            "max": 4.095983606861996,
+            "approx95": [
+              0.18729922723836567,
+              0.6133322042485313
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        },
+        "wholeCard": {
+          "id": "score:choice:22",
+          "slate": [
+            "score:fours:4",
+            "score:balut:0",
+            "score:choice:22"
+          ],
+          "pilot": {
+            "mean": 0.24004582683945205,
+            "min": -3.5504021575821954,
+            "max": 3.863238491566254,
+            "approx95": [
+              -0.27452633590289555,
+              0.7546179895817997
+            ]
+          },
+          "validation": {
+            "mean": 0.4003157157434485,
+            "min": -3.7674827222625957,
+            "max": 4.095983606861996,
+            "approx95": [
+              0.18729922723836567,
+              0.6133322042485313
+            ]
+          },
+          "passed": false,
+          "accepted": false
+        }
+      },
+      "exact": {
+        "screen": 181,
+        "confirm": 192
+      },
+      "sameNominee": true,
+      "nomineeDelta": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      }
+    }
+  ]
+}
