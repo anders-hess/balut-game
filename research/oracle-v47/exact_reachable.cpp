@@ -32,6 +32,46 @@ int pi(int c){return c<3?c:(c==5?3:-1);}
 int bonus(int total){return total<300?-2:total<350?-1:total<400?0:total<450?1:2+(total-450)/50;}
 // phase: exact small total <450, 450 + remainder mod 50 thereafter.
 int phase(int total){return total<450?total:450+(total-450)%50;}
+#ifdef ORACLE_BONUS_ATTAINABLE_SUM
+#if !defined(ORACLE_EXACT_INTEGER) || !defined(ORACLE_COMPACT_REWARD_STATE) || defined(ORACLE_NEUTRAL_SLOTS) || defined(ORACLE_BONUS_SCORE_LATTICE)
+#error "attainable bonus sum requires its own compact integer build"
+#endif
+constexpr int MAX_SMALL=4*(20+25+30+20+30+30+50);
+constexpr array<unsigned,7> SLOT_RADIX={1,5,25,125,625,3125,15625};
+struct BonusProfile {
+ bitset<MAX_SMALL+1> sums;
+ array<uint16_t,500> phase{};
+};
+array<bitset<51>,7> bonusScoreOptions;
+array<unique_ptr<BonusProfile>,78125> bonusProfiles;
+const BonusProfile& bonusProfile(unsigned code){
+ auto& ptr=bonusProfiles[code];
+ if(ptr)return *ptr;
+ ptr=make_unique<BonusProfile>();
+ if(code==0)ptr->sums.set(0);
+ else {
+  int c=0;
+  while((code/SLOT_RADIX[c])%5==0)++c;
+  const auto& child=bonusProfile(code-SLOT_RADIX[c]).sums;
+  for(int n=0;n<=M[c];n++)if(bonusScoreOptions[c].test(n))
+   ptr->sums|=child<<n;
+ }
+ // Zero in each score option makes this set contain every possible
+ // partial sum, not merely total additions after all slots close.
+ // A breakpoint occurs when *any* of those sums reaches a bonus edge.
+ bitset<500> split;
+ for(int s=0;s<=MAX_SMALL;s++)if(ptr->sums.test(s)){
+  for(int edge=max(300,((s+50)/50)*50);edge<s+500;edge+=50)
+   split.set(edge-s);
+ }
+ uint16_t rep=0;
+ for(unsigned i=0;i<500;i++){
+  if(split.test(i))rep=i;
+  ptr->phase[i]=rep;
+ }
+ return *ptr;
+}
+#endif
 #if defined(ORACLE_NEUTRAL_SLOTS) && (!defined(ORACLE_EXACT_INTEGER) || !defined(ORACLE_COMPACT_REWARD_STATE))
 #error "neutral slots require the compact integer solver"
 #endif
@@ -74,11 +114,15 @@ void canonicalize(State& s
  int maxadd=0;
 #ifdef ORACLE_BONUS_SCORE_LATTICE
  unsigned mask=0;
+#elif defined(ORACLE_BONUS_ATTAINABLE_SUM)
+ unsigned slotCode=0;
 #endif
  for(int c=0;c<7;c++){
   maxadd+=s.k[c]*M[c];
 #ifdef ORACLE_BONUS_SCORE_LATTICE
   if(s.k[c])mask|=1u<<c;
+#elif defined(ORACLE_BONUS_ATTAINABLE_SUM)
+  slotCode+=s.k[c]*SLOT_RADIX[c];
 #endif
  }
  if(s.total!=BONUS_LOCKED){
@@ -86,6 +130,8 @@ void canonicalize(State& s
   if(int(s.total)+maxadd<next)s.total=BONUS_LOCKED;
 #ifdef ORACLE_BONUS_SCORE_LATTICE
   else s.total-=s.total%bonusLattice[mask];
+#elif defined(ORACLE_BONUS_ATTAINABLE_SUM)
+  else s.total=bonusProfile(slotCode).phase[s.total];
 #endif
  }
  for(int j=0;j<4;j++){
@@ -183,6 +229,10 @@ void init(){
    tableScore[c][i]=score(c,dice[i]);
 #ifdef ORACLE_BONUS_SCORE_LATTICE
    if(tableScore[c][i]%SCORE_GCD[c])throw logic_error("score outside category lattice");
+#elif defined(ORACLE_BONUS_ATTAINABLE_SUM)
+   if(tableScore[c][i]>M[c])throw logic_error("score outside category maximum");
+   bonusScoreOptions[c].set(tableScore[c][i]);
+   bonusScoreOptions[c].set(0);
 #endif
   }
  }

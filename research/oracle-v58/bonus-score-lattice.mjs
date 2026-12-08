@@ -63,7 +63,9 @@ else if (mode === '--merge') {
   const rows = args.map(load);
   console.log(JSON.stringify({ cap, timeoutMs, rows, summary:inspect(rows) },null,2));
 } else if (mode === '--frozen') {
-  const r = file('bonus-score-lattice-results');
+  const name = args[0] ?? 'bonus-score-lattice-results';
+  assert(['bonus-score-lattice-results','bonus-attainable-sum-results'].includes(name));
+  const r = file(name);
   assert.equal(r.cap,cap); assert.equal(r.timeoutMs,timeoutMs);
   assert.deepEqual(r.summary,inspect(r.rows));
   console.log('PASS: archived exact values and frontier outcomes');
