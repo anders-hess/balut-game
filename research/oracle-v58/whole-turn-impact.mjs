@@ -17,10 +17,11 @@ const largest=a=>Object.values(a).reduce((x,y)=>x>y?x:y);
 // Only the card and the legal (category, score) successors have to be
 // exported. For a one-reroll choice, take the best legal score at each
 // possible final roll and sum its exact value with multinomial weights.
-export function prepareWholeTurnImpact(binary,root,cap,timeoutMs){
-  const run=nativeProbe(binary,root,cap,timeoutMs,{maxTurns:10,withPlan:true,withStopValues:true});
-  if(run.status!=='SOLVED_INTEGER')return run;
+export function prepareWholeTurnImpact(binary,root,cap,timeoutMs,{includePlan=true}={}){
+  assert(typeof includePlan==='boolean');
   assert.equal(root.rollsRemaining,2);
+  const run=nativeProbe(binary,root,cap,timeoutMs,{maxTurns:10,withPlan:includePlan,withStopValues:true});
+  if(run.status!=='SOLVED_INTEGER')return run;
   const denominator=run.denominator/(D*D),original=cardKey(root.scorecard);
   assert.equal(denominator,D**BigInt(3*(root.turnsRemaining-1)));
   const cats=scores(root.scorecard), distinct=new Set();
@@ -59,9 +60,12 @@ export function prepareWholeTurnImpact(binary,root,cap,timeoutMs){
     for(const held of uniqueSubsets(currentDice))if(held.length<5)actions['hold:'+diceKey(held)]=valueOfHold(held);
     return {status:'EXACT',denominator:denominator*D,actions};
   }
-  const stages=readLaterRolls(run.laterRolls,root.scorecard);
+  const stages=includePlan?readLaterRolls(run.laterRolls,root.scorecard):undefined;
+  const bytes=obj=>Buffer.byteLength(JSON.stringify(obj,(_,v)=>typeof v==='bigint'?String(v):v));
+  // Size of the core JSON data fields; does not include timing metadata.
+  const valueFields={denominator:run.denominator,numerators:run.actions,finalScoreValues:run.stopValues};
+  if(includePlan)valueFields.laterRolls=run.laterRolls;
   return {status:run.status,rootValues:{status:run.status,denominator:run.denominator,actions:run.actions},
     stages,laterValues,laterReport:p=>mathematicalReport(p,laterValues(p)),
-    successors:distinct.size,extraBytes:Buffer.byteLength(JSON.stringify(run.stopValues,(_,v)=>
-      typeof v==='bigint'?String(v):v))};
+    successors:distinct.size,extraBytes:bytes(run.stopValues),valueFieldsBytes:bytes(valueFields)};
 }

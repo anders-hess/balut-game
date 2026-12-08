@@ -14,8 +14,8 @@ const qNumber = (n, denominator) => Number(n) / Number(denominator);
 export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 7, withPlan = false, withStopValues = false, beforeRoll = false, researchLargeStateCap = false, researchFrontierStateCap = false } = {}) {
   assert([7, 10, 11, 12, 13, 14, 15].includes(maxTurns));
   assert(typeof withPlan === 'boolean' && typeof withStopValues === 'boolean');
-  if (withStopValues) assert(position.rollsRemaining === 1 || (withPlan && position.rollsRemaining === 2),
-    'score-value export requires a single reroll or an explicit whole-turn plan');
+  if (withStopValues) assert([1,2].includes(position.rollsRemaining),
+    'score-value export requires one or two rerolls remaining');
   if (withPlan) assert.equal(position.rollsRemaining, 2, 'whole-turn plan requires first roll');
   assert(typeof beforeRoll === 'boolean');
   if (beforeRoll) assert.equal(position.rollsRemaining, 2, 'pre-roll value requires first-roll stage');

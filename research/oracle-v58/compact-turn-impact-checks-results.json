@@ -1,0 +1,261 @@
+{
+  "design": {
+    "base": 812142700,
+    "boards": 24,
+    "stride": 5,
+    "cap": 250000,
+    "timeout": 12000
+  },
+  "summary": {
+    "rootActions": 536,
+    "stageMatches": 12096,
+    "actions": 147168,
+    "medianFullMs": 741.7460965000009,
+    "medianCompactMs": 731.929682500002,
+    "medianFullBytes": 19589.5,
+    "medianCompactBytes": 7425,
+    "reduction": 0.6160004885516759
+  },
+  "rows": [
+    {
+      "seed": 812142700,
+      "rootActions": 14,
+      "stageMatches": 504,
+      "actions": 5628,
+      "fullMs": 709.581608,
+      "compactMs": 719.687055,
+      "fullBytes": 17859,
+      "compactBytes": 5699
+    },
+    {
+      "seed": 812142705,
+      "rootActions": 26,
+      "stageMatches": 504,
+      "actions": 5628,
+      "fullMs": 934.1144789999998,
+      "compactMs": 944.504432,
+      "fullBytes": 20875,
+      "compactBytes": 8626
+    },
+    {
+      "seed": 812142710,
+      "rootActions": 20,
+      "stageMatches": 504,
+      "actions": 6636,
+      "fullMs": 1136.4555280000004,
+      "compactMs": 1137.1237620000002,
+      "fullBytes": 21087,
+      "compactBytes": 8918
+    },
+    {
+      "seed": 812142715,
+      "rootActions": 27,
+      "stageMatches": 504,
+      "actions": 6132,
+      "fullMs": 1357.2362809999995,
+      "compactMs": 1224.4569920000004,
+      "fullBytes": 21509,
+      "compactBytes": 9352
+    },
+    {
+      "seed": 812142720,
+      "rootActions": 21,
+      "stageMatches": 504,
+      "actions": 6132,
+      "fullMs": 638.032161000001,
+      "compactMs": 641.0467570000001,
+      "fullBytes": 18935,
+      "compactBytes": 6778
+    },
+    {
+      "seed": 812142725,
+      "rootActions": 26,
+      "stageMatches": 504,
+      "actions": 5628,
+      "fullMs": 722.2358239999994,
+      "compactMs": 707.1627829999998,
+      "fullBytes": 20533,
+      "compactBytes": 8226
+    },
+    {
+      "seed": 812142730,
+      "rootActions": 18,
+      "stageMatches": 504,
+      "actions": 5628,
+      "fullMs": 690.8786610000006,
+      "compactMs": 733.6520759999985,
+      "fullBytes": 18302,
+      "compactBytes": 6132
+    },
+    {
+      "seed": 812142735,
+      "rootActions": 21,
+      "stageMatches": 504,
+      "actions": 6132,
+      "fullMs": 894.3244760000016,
+      "compactMs": 973.5645970000005,
+      "fullBytes": 20480,
+      "compactBytes": 8304
+    },
+    {
+      "seed": 812142740,
+      "rootActions": 28,
+      "stageMatches": 504,
+      "actions": 6636,
+      "fullMs": 1148.7077020000015,
+      "compactMs": 1105.142056999999,
+      "fullBytes": 22074,
+      "compactBytes": 9782
+    },
+    {
+      "seed": 812142745,
+      "rootActions": 20,
+      "stageMatches": 504,
+      "actions": 5628,
+      "fullMs": 614.1158419999992,
+      "compactMs": 598.4892970000001,
+      "fullBytes": 20110,
+      "compactBytes": 7975
+    },
+    {
+      "seed": 812142750,
+      "rootActions": 27,
+      "stageMatches": 504,
+      "actions": 6132,
+      "fullMs": 762.8709669999989,
+      "compactMs": 787.1587990000007,
+      "fullBytes": 19596,
+      "compactBytes": 7425
+    },
+    {
+      "seed": 812142755,
+      "rootActions": 19,
+      "stageMatches": 504,
+      "actions": 6132,
+      "fullMs": 649.119544000001,
+      "compactMs": 626.7742770000004,
+      "fullBytes": 18832,
+      "compactBytes": 6561
+    },
+    {
+      "seed": 812142760,
+      "rootActions": 27,
+      "stageMatches": 504,
+      "actions": 6132,
+      "fullMs": 667.3774449999983,
+      "compactMs": 657.6074179999996,
+      "fullBytes": 19583,
+      "compactBytes": 7425
+    },
+    {
+      "seed": 812142765,
+      "rootActions": 23,
+      "stageMatches": 504,
+      "actions": 7140,
+      "fullMs": 2033.6739180000004,
+      "compactMs": 2125.499796,
+      "fullBytes": 22029,
+      "compactBytes": 9861
+    },
+    {
+      "seed": 812142770,
+      "rootActions": 27,
+      "stageMatches": 504,
+      "actions": 6132,
+      "fullMs": 1093.278959000003,
+      "compactMs": 1186.7139470000002,
+      "fullBytes": 19574,
+      "compactBytes": 7425
+    },
+    {
+      "seed": 812142775,
+      "rootActions": 26,
+      "stageMatches": 504,
+      "actions": 5628,
+      "fullMs": 312.31189000000086,
+      "compactMs": 302.7814069999986,
+      "fullBytes": 18841,
+      "compactBytes": 6699
+    },
+    {
+      "seed": 812142780,
+      "rootActions": 13,
+      "stageMatches": 504,
+      "actions": 6132,
+      "fullMs": 292.89996099999917,
+      "compactMs": 304.08398899999884,
+      "fullBytes": 18095,
+      "compactBytes": 5912
+    },
+    {
+      "seed": 812142785,
+      "rootActions": 21,
+      "stageMatches": 504,
+      "actions": 6132,
+      "fullMs": 593.4718260000009,
+      "compactMs": 549.7651869999972,
+      "fullBytes": 18920,
+      "compactBytes": 6777
+    },
+    {
+      "seed": 812142790,
+      "rootActions": 27,
+      "stageMatches": 504,
+      "actions": 6132,
+      "fullMs": 1090.5876989999997,
+      "compactMs": 1142.2080560000031,
+      "fullBytes": 19873,
+      "compactBytes": 7720
+    },
+    {
+      "seed": 812142795,
+      "rootActions": 21,
+      "stageMatches": 504,
+      "actions": 6132,
+      "fullMs": 370.5153979999959,
+      "compactMs": 368.13394100000005,
+      "fullBytes": 18913,
+      "compactBytes": 6777
+    },
+    {
+      "seed": 812142800,
+      "rootActions": 19,
+      "stageMatches": 504,
+      "actions": 6132,
+      "fullMs": 644.9259049999964,
+      "compactMs": 673.7741180000012,
+      "fullBytes": 18849,
+      "compactBytes": 6562
+    },
+    {
+      "seed": 812142805,
+      "rootActions": 22,
+      "stageMatches": 504,
+      "actions": 6636,
+      "fullMs": 1154.7244539999956,
+      "compactMs": 1017.5797429999948,
+      "fullBytes": 19703,
+      "compactBytes": 7503
+    },
+    {
+      "seed": 812142810,
+      "rootActions": 21,
+      "stageMatches": 504,
+      "actions": 6132,
+      "fullMs": 761.2563690000025,
+      "compactMs": 730.2072890000054,
+      "fullBytes": 18955,
+      "compactBytes": 6777
+    },
+    {
+      "seed": 812142815,
+      "rootActions": 22,
+      "stageMatches": 504,
+      "actions": 6636,
+      "fullMs": 1035.2812229999981,
+      "compactMs": 1092.4911779999966,
+      "fullBytes": 21346,
+      "compactBytes": 9135
+    }
+  ]
+}
