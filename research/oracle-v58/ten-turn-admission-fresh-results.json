@@ -1,0 +1,242 @@
+{
+  "design": {
+    "seedBase": 812222200,
+    "boards": 32,
+    "workers": 8,
+    "cap": 250000,
+    "timeout": 16000
+  },
+  "summary": {
+    "all": {
+      "attempted": 32,
+      "solved": 20,
+      "capped": 12,
+      "timeouts": 0,
+      "meanProbeMsPerRoot": 5721.440040812501,
+      "attemptedP95Ms": 8695.536102
+    },
+    "selected": {
+      "attempted": 22,
+      "solved": 18,
+      "capped": 4,
+      "timeouts": 0,
+      "meanProbeMsPerRoot": 3393.22178540625,
+      "attemptedP95Ms": 7758.939139
+    },
+    "limit": 191
+  },
+  "rows": [
+    {
+      "seed": 812222200,
+      "patterns": 179,
+      "status": "STATE_LIMIT",
+      "ms": 8739.84086
+    },
+    {
+      "seed": 812222201,
+      "patterns": 287,
+      "status": "STATE_LIMIT",
+      "ms": 7839.976151
+    },
+    {
+      "seed": 812222202,
+      "patterns": 79,
+      "status": "SOLVED_INTEGER",
+      "ms": 987.183662,
+      "states": 33052
+    },
+    {
+      "seed": 812222203,
+      "patterns": 287,
+      "status": "STATE_LIMIT",
+      "ms": 8383.08457
+    },
+    {
+      "seed": 812222204,
+      "patterns": 191,
+      "status": "SOLVED_INTEGER",
+      "ms": 3632.0936580000002,
+      "states": 118761
+    },
+    {
+      "seed": 812222205,
+      "patterns": 383,
+      "status": "STATE_LIMIT",
+      "ms": 8695.536102
+    },
+    {
+      "seed": 812222206,
+      "patterns": 191,
+      "status": "SOLVED_INTEGER",
+      "ms": 7740.828542,
+      "states": 249827
+    },
+    {
+      "seed": 812222207,
+      "patterns": 239,
+      "status": "STATE_LIMIT",
+      "ms": 8280.009229
+    },
+    {
+      "seed": 812222208,
+      "patterns": 179,
+      "status": "STATE_LIMIT",
+      "ms": 7411.7796880000005
+    },
+    {
+      "seed": 812222209,
+      "patterns": 127,
+      "status": "SOLVED_INTEGER",
+      "ms": 4458.279745,
+      "states": 148451
+    },
+    {
+      "seed": 812222210,
+      "patterns": 159,
+      "status": "SOLVED_INTEGER",
+      "ms": 3902.392097,
+      "states": 126942
+    },
+    {
+      "seed": 812222211,
+      "patterns": 191,
+      "status": "STATE_LIMIT",
+      "ms": 7441.515535
+    },
+    {
+      "seed": 812222212,
+      "patterns": 119,
+      "status": "SOLVED_INTEGER",
+      "ms": 4603.796076,
+      "states": 152405
+    },
+    {
+      "seed": 812222213,
+      "patterns": 143,
+      "status": "SOLVED_INTEGER",
+      "ms": 4180.171548,
+      "states": 144920
+    },
+    {
+      "seed": 812222214,
+      "patterns": 179,
+      "status": "STATE_LIMIT",
+      "ms": 7758.939139
+    },
+    {
+      "seed": 812222215,
+      "patterns": 239,
+      "status": "STATE_LIMIT",
+      "ms": 7848.829425
+    },
+    {
+      "seed": 812222216,
+      "patterns": 179,
+      "status": "SOLVED_INTEGER",
+      "ms": 3655.396292999998,
+      "states": 155673
+    },
+    {
+      "seed": 812222217,
+      "patterns": 159,
+      "status": "SOLVED_INTEGER",
+      "ms": 6781.123792999999,
+      "states": 211358
+    },
+    {
+      "seed": 812222218,
+      "patterns": 239,
+      "status": "STATE_LIMIT",
+      "ms": 8028.247609999999
+    },
+    {
+      "seed": 812222219,
+      "patterns": 143,
+      "status": "SOLVED_INTEGER",
+      "ms": 2836.6315729999988,
+      "states": 102009
+    },
+    {
+      "seed": 812222220,
+      "patterns": 239,
+      "status": "STATE_LIMIT",
+      "ms": 8512.836648
+    },
+    {
+      "seed": 812222221,
+      "patterns": 119,
+      "status": "SOLVED_INTEGER",
+      "ms": 2575.3607379999994,
+      "states": 95658
+    },
+    {
+      "seed": 812222222,
+      "patterns": 179,
+      "status": "SOLVED_INTEGER",
+      "ms": 6888.936,
+      "states": 234093
+    },
+    {
+      "seed": 812222223,
+      "patterns": 287,
+      "status": "SOLVED_INTEGER",
+      "ms": 5667.164296000003,
+      "states": 196248
+    },
+    {
+      "seed": 812222224,
+      "patterns": 287,
+      "status": "STATE_LIMIT",
+      "ms": 6232.834111999997
+    },
+    {
+      "seed": 812222225,
+      "patterns": 119,
+      "status": "SOLVED_INTEGER",
+      "ms": 1125.6512019999973,
+      "states": 50339
+    },
+    {
+      "seed": 812222226,
+      "patterns": 179,
+      "status": "SOLVED_INTEGER",
+      "ms": 6520.218168000001,
+      "states": 209913
+    },
+    {
+      "seed": 812222227,
+      "patterns": 215,
+      "status": "SOLVED_INTEGER",
+      "ms": 5014.466030000003,
+      "states": 187126
+    },
+    {
+      "seed": 812222228,
+      "patterns": 99,
+      "status": "SOLVED_INTEGER",
+      "ms": 4929.2723750000005,
+      "states": 183561
+    },
+    {
+      "seed": 812222229,
+      "patterns": 119,
+      "status": "SOLVED_INTEGER",
+      "ms": 5321.836849000001,
+      "states": 176283
+    },
+    {
+      "seed": 812222230,
+      "patterns": 179,
+      "status": "SOLVED_INTEGER",
+      "ms": 5104.079922000001,
+      "states": 207304
+    },
+    {
+      "seed": 812222231,
+      "patterns": 127,
+      "status": "SOLVED_INTEGER",
+      "ms": 1987.7696700000015,
+      "states": 84309
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "allDesign": {
+    "attempted": 48,
+    "solved": 39,
+    "capped": 9,
+    "gainWithTheoreticalNine": 0.0733825730497877,
+    "archivedProbeMsPerRoot": 4672.023036562499,
+    "archivedAttemptP95Ms": 8564.722326
+  },
+  "trained": [
+    {
+      "key": "slotPatterns",
+      "limit": 191,
+      "design": {
+        "attempted": 40,
+        "solved": 34,
+        "capped": 6,
+        "gainWithTheoreticalNine": 0.07084618917700483,
+        "archivedProbeMsPerRoot": 3586.7488590416665,
+        "archivedAttemptP95Ms": 8404.734853000002
+      }
+    },
+    {
+      "key": "rewardStates",
+      "limit": 7727,
+      "design": {
+        "attempted": 46,
+        "solved": 38,
+        "capped": 8,
+        "gainWithTheoreticalNine": 0.07249683398727551,
+        "archivedProbeMsPerRoot": 4392.279537645832,
+        "archivedAttemptP95Ms": 8554.274065
+      }
+    },
+    {
+      "key": "rewardAndBonus",
+      "limit": 946400,
+      "design": {
+        "attempted": 41,
+        "solved": 37,
+        "capped": 4,
+        "gainWithTheoreticalNine": 0.07015145856000461,
+        "archivedProbeMsPerRoot": 3613.7489207708327,
+        "archivedAttemptP95Ms": 8242.583797000003
+      }
+    }
+  ],
+  "selected": "slotPatterns",
+  "allHoldout": {
+    "attempted": 64,
+    "solved": 49,
+    "capped": 15,
+    "gainWithTheoreticalNine": 0.05725638759975086,
+    "archivedProbeMsPerRoot": 4758.828600453126,
+    "archivedAttemptP95Ms": 7906.782004000001
+  },
+  "held": {
+    "attempted": 54,
+    "solved": 44,
+    "capped": 10,
+    "gainWithTheoreticalNine": 0.05561454639728541,
+    "archivedProbeMsPerRoot": 3747.1921151093766,
+    "archivedAttemptP95Ms": 7755.107616000001
+  },
+  "skippedHoldout": [
+    {
+      "seed": 812212111,
+      "status": "STATE_LIMIT"
+    },
+    {
+      "seed": 812212121,
+      "status": "STATE_LIMIT"
+    },
+    {
+      "seed": 812212128,
+      "status": "SOLVED_INTEGER"
+    },
+    {
+      "seed": 812212129,
+      "status": "SOLVED_INTEGER"
+    },
+    {
+      "seed": 812212147,
+      "status": "SOLVED_INTEGER"
+    },
+    {
+      "seed": 812212148,
+      "status": "SOLVED_INTEGER"
+    },
+    {
+      "seed": 812212151,
+      "status": "STATE_LIMIT"
+    },
+    {
+      "seed": 812212154,
+      "status": "STATE_LIMIT"
+    },
+    {
+      "seed": 812212160,
+      "status": "STATE_LIMIT"
+    },
+    {
+      "seed": 812212162,
+      "status": "SOLVED_INTEGER"
+    }
+  ]
+}
