@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { isMainThread,parentPort,workerData,Worker } from 'node:worker_threads';
 import { CATEGORIES } from '../../src/logic/gameConstants.js';
 import { evaluate } from './action-bellman.mjs';
@@ -58,19 +59,20 @@ function collect(){
   return {incidence:{matchingRolls,matchingGames,eligibleTurns,eligibleGames,byHorizon},roots};
 }
 const avg=x=>x.reduce((s,n)=>s+n,0)/x.length;
-function perBoard(means,variance,raw,exactValues){
+function perBoard(means,variance,raw,exactValues,design){
   assert.equal(means.length,design.strata);
   const mean=avg(means),se=Math.sqrt(variance.reduce((a,b)=>a+b,0)/design.pathsPerStratum)/design.strata;
   return {mean,standardError:se,approx95:[mean-1.96*se,mean+1.96*se],
     min:Math.min(...raw),max:Math.max(...raw),exactValues,stratumMeans:means};
 }
-function estimate(binary,r){
+export function estimateSixesHouse(binary,r,designConfig=design){
+  const design=designConfig,baseline=r.baseline??design.baseline;
   const p=r.position,{guide}=cachedV1Guide(1024);
-  assert.equal(actionId(guide(p)),design.baseline);
+  assert.equal(actionId(guide(p)),baseline);
   const a=evaluate({...p,lookahead:1}).actions;
-  const arms=[design.baseline,design.challenger].map(id=>a.find(x=>x.id===id));
+  const arms=[baseline,design.challenger].map(id=>a.find(x=>x.id===id));
   assert(arms[0]?.type==='SCORE_NOW'&&arms[1]?.type==='REROLL');
-  const axes=p.currentDice.flatMap((x,i)=>x===2?[i]:[]);
+  const axes=p.currentDice.flatMap((x,i)=>x!==6?[i]:[]);
   assert.equal(axes.length,2);
   assert.deepEqual(applyReroll(p.currentDice,arms[1].held,[7,7,7,7,7]).flatMap((x,i)=>x===7?[i]:[]),axes);
   const cards=new Map(), slots=[];
@@ -94,7 +96,7 @@ function estimate(binary,r){
   const means=samples.map(avg);
   const variance=samples.map((x,s)=>x.reduce((sum,y)=>sum+(y-means[s])**2,0)/(x.length-1));
   return {...r,axes,pathSeed:design.pathSeed+r.index*design.pathStride,
-    ...perBoard(means,variance,samples.flat(),cards.size)};
+    ...perBoard(means,variance,samples.flat(),cards.size,design)};
 }
 function stats(rows){
   const s=summarize(rows.map(r=>r.mean));
@@ -104,7 +106,8 @@ function stats(rows){
     negativeIntervals:rows.filter(r=>r.approx95[1]<0).length,
     paths:rows.length*design.strata*design.pathsPerStratum};
 }
-if(isMainThread){
+const entry=process.argv[1]===fileURLToPath(import.meta.url);
+if(isMainThread&&entry){
   const {incidence,roots}=collect();
   const mode=process.argv[2];
   if(mode==='--incidence')console.log(JSON.stringify({design,incidence,roots},null,2));
@@ -129,10 +132,10 @@ if(isMainThread){
     assert.equal(new Set(rows.map(x=>x.seed)).size,rows.length);
     console.log(JSON.stringify({design,incidence,summary:stats(rows),rows},null,2));
   }
-}else{
+}else if(entry){
   const {binary,chunk}=workerData;
   parentPort.postMessage(chunk.map(r=>{
-    const v=estimate(binary,r);
+    const v=estimateSixesHouse(binary,r);
     console.error('completed',v.seed,v.position.turnsRemaining,v.mean,v.approx95);
     return v;
   }));
