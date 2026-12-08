@@ -124,8 +124,10 @@ function label(a) {
 }
 export function renderDanish(report) {
   const method=report.method;
+  const fallbackLabel=report.boundaryFallback
+    ? ' Otte slutture overskred beregningsloftet, så alle valg er beregnet på samme grundlag med syv.' : '';
   const continuationLabel=report.continuation==='v1-exact-ending'
-    ? 'Estimat med v1 frem til de sidste '+report.exactTailTurns+' ture, som beregnes eksakt.'
+    ? 'Estimat med v1 frem til de sidste '+report.exactTailTurns+' ture, som beregnes eksakt.'+fallbackLabel
     : 'Estimat med v1 efter valget.';
   const header={
     exact:'Eksakt beregnet med optimalt spil efter valget.',

@@ -5,11 +5,12 @@ import { actionIdentity } from './action-impact-report.mjs';
 import { cachedV1Guide } from './fast-v1-guide.mjs';
 import { fairRollStream, summarize } from './paired-benchmark.mjs';
 import { suffixBoundary } from './rollout-screen.mjs';
+import { ExactBoundaryLimit } from './boundary-batch-values.mjs';
 
 // Offline all-action estimates. The ending is exact, but the root value
 // follows V1 up to it, and averages only the sampled continuations.
 export function hybridActionReport(position,{tail,samples,seed,lookup}){
-  assert([4,7].includes(tail)&&position.turnsRemaining>tail);
+  assert([4,7,8].includes(tail)&&position.turnsRemaining>tail);
   assert(Number.isSafeInteger(samples)&&samples>=2&&samples<=64);
   assert(Number.isSafeInteger(seed)&&seed>=0&&seed+samples<=2**32);
   const legal=evaluate({...position,lookahead:1}).actions;
@@ -46,4 +47,19 @@ export function hybridActionReport(position,{tail,samples,seed,lookup}){
     boundaryValueCount:cards.size,
     boundaryDigest:createHash('sha256').update(numerators.map(String).join(',')).digest('hex'),
   };
+}
+
+// Never compare some actions with exact eight and others with exact seven.
+// The entire report is retried at seven on the same samples.
+export function hybridEightOrSevenReport(position,opts){
+  assert(position.turnsRemaining>8);
+  try{
+    return hybridActionReport(position,{...opts,tail:8});
+  }catch(e){
+    if(!(e instanceof ExactBoundaryLimit))throw e;
+    return {
+      ...hybridActionReport(position,{...opts,tail:7}),
+      boundaryFallback:{requestedTail:8,reason:e.reason,failed:e.count,total:e.total}
+    };
+  }
 }
