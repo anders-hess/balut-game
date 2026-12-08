@@ -21,7 +21,7 @@ export function boundaryBatchValues(binary,cards,tail,opts={}){
 }
 
 export function extendedBoundaryBatchValues(binary,cards,tail,opts={}){
-  assert([7,8].includes(tail));
+  assert([7,8,9].includes(tail));
   return query(binary,cards,tail,{...opts,deep:true});
 }
 
