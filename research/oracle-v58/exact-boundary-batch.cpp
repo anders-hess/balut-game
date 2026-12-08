@@ -8,7 +8,16 @@ int main(int argc,char** argv){
  using integer_tail::active;
  if(argc!=2||(string(argv[1])!="cold"&&string(argv[1])!="shared"))return 2;
  const bool shared=string(argv[1])=="shared";
+#ifdef ORACLE_RESEARCH_DEEP_BATCH
+ static_assert(integer_tail::MAX_TURNS>=10);
+ constexpr size_t hardCap=500000;
+ constexpr int maxPerBoard=250000;
+ const auto validHorizon=[](int n){return n==4||(n>=7&&n<=10);};
+#else
  constexpr size_t hardCap=200000;
+ constexpr int maxPerBoard=100000;
+ const auto validHorizon=[](int n){return n==4||n==7;};
+#endif
  ios::sync_with_stdio(false);
  init();
  string line;
@@ -24,7 +33,7 @@ int main(int argc,char** argv){
   string extra;
   int remaining=0;
   for(int v:input.k){if(v<0||v>4)good=false;else remaining+=v;}
-  if(!good||(row>>extra)||perBoard<1||perBoard>100000||(remaining!=4&&remaining!=7)){
+  if(!good||(row>>extra)||perBoard<1||perBoard>maxPerBoard||!validHorizon(remaining)){
    cerr<<"invalid exact batch request\n";return 2;
   }
   const bool cleared=!shared||depth!=remaining||memo.size()+size_t(perBoard)>hardCap;
