@@ -1,0 +1,59 @@
+{
+  "design": {
+    "seed": 522400000,
+    "paths": 256,
+    "stride": 1024,
+    "tail": 7,
+    "selection": "Highest pilot mean within each phase, only as a check for false-negative screening. Same forced action on fresh paths.",
+    "fixtures": [
+      522100001,
+      522100016
+    ]
+  },
+  "rows": [
+    {
+      "seed": 522100001,
+      "phase": "early",
+      "bank": "score:fullHouse:22",
+      "hold": "hold:000003",
+      "rollsRemaining": 1,
+      "pilotMean": 0.25573820671403674,
+      "paths": 256,
+      "independentSeed": 522400000,
+      "priorScreenGateUnchanged": true,
+      "exactValues": 507,
+      "independent": {
+        "id": "hold:000003",
+        "mean": 0.02570374212683804,
+        "min": -6.011902705481383,
+        "max": 5.685768114826371,
+        "approx95": [
+          -0.2122304089137644,
+          0.26363789316744046
+        ]
+      }
+    },
+    {
+      "seed": 522100016,
+      "phase": "middle",
+      "bank": "score:fullHouse:22",
+      "hold": "hold:000003",
+      "rollsRemaining": 2,
+      "pilotMean": 0.4473097497580155,
+      "paths": 256,
+      "independentSeed": 522401024,
+      "priorScreenGateUnchanged": true,
+      "exactValues": 500,
+      "independent": {
+        "id": "hold:000003",
+        "mean": 0.19388061182724858,
+        "min": -5.605049548585501,
+        "max": 5.599336934641554,
+        "approx95": [
+          -0.000711747150177966,
+          0.38847297080467513
+        ]
+      }
+    }
+  ]
+}
