@@ -9,12 +9,17 @@ import { actionId, suffixScore } from './rollout-screen.mjs';
 
 const load = name => JSON.parse(readFileSync(name));
 const file = name => load(new URL('./' + name + '.json', import.meta.url));
-const design = { turns: 14, seed: 236000000, stride: 1000, perStage: 6,
-  cap: 3000000, timeoutMs: 120000 };
+const turns = Number(process.env.ORACLE_FRONTIER_TURNS ?? 14);
+assert([14, 15].includes(turns));
+const dataset = turns === 14 ? 'fourteen-turn-holdout' : 'fifteen-turn-holdout';
+// The 15-turn traces reuse seeds from Choice25 transfer at a different
+// horizon. This is a fixed budget diagnostic, not independent strategy evidence.
+const design = { turns, seed: turns === 14 ? 236000000 : 264000000,
+  stride: 1000, perStage: turns === 14 ? 6 : 3, cap: 3000000, timeoutMs: 120000 };
 const stages = [0, 1, 2];
 const family = id => id.startsWith('hold:') ? 'hold' : id.endsWith(':0') ? 'scratch' : 'score';
 function collect() {
-  const prior = file('thirteen-turn-holdout-results').design;
+  const prior = file(turns === 14 ? 'thirteen-turn-holdout-results' : 'fourteen-turn-holdout-results').design;
   assert(prior.seed + 3 * prior.stride <= design.seed);
   return stages.flatMap(rolls => {
     const roots = [];
@@ -82,12 +87,14 @@ function report(rows) {
   return { stages, families, improvements, peakRSSKiB };
 }
 function frozen() {
-  const r = file('fourteen-turn-holdout-results');
+  const r = file(dataset + '-results');
   assert.deepEqual(r.design, design); assert.deepEqual(r.summary, report(r.rows));
   return r;
 }
 function solvedRoots() {
-  return frozen().rows.filter(x => x.result.status === 'SOLVED_INTEGER');
+  const rows = frozen().rows.filter(x => x.result.status === 'SOLVED_INTEGER');
+  assert(rows.length > 0, 'no solved roots to cross-check against the reference');
+  return rows;
 }
 
 function verifyReference(rows) {
@@ -108,7 +115,7 @@ else if (mode === '--merge') {
   console.log(JSON.stringify({ design, rows, summary: report(rows) }, null, 2));
 } else if (mode === '--frozen') {
   frozen();
-  console.log('PASS: independent 14-turn sample, all action denominators and V1 regret');
+  console.log(`PASS: frozen ${turns}-turn statuses and any exact action values`);
 } else if (mode === '--reference-offsets') console.log(solvedRoots().map((_, i) => i).join(' '));
 else if (mode === '--reference') {
   const root = solvedRoots()[Number(rest[1])];
@@ -119,10 +126,10 @@ else if (mode === '--reference') {
   const rows = rest.map(load);
   console.log(JSON.stringify({ timeoutMs: referenceTimeoutMs, rows, verifiedActions: verifyReference(rows) }, null, 2));
 } else if (mode === '--reference-frozen') {
-  const r = file('fourteen-turn-holdout-reference-results');
+  const r = file(dataset + '-reference-results');
   assert.equal(r.timeoutMs, referenceTimeoutMs);
   assert.equal(r.verifiedActions, verifyReference(r.rows));
-  console.log('PASS: all solved 14-turn action values match fixed-width direct enumeration');
+  console.log(`PASS: all solved ${turns}-turn action values match fixed-width direct enumeration`);
 } else {
   const root = roots[Number(rest[0])];
   const result = run(mode, root);

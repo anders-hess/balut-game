@@ -3,7 +3,12 @@ set -euo pipefail
 cd "$(dirname "$0")"
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
-base=(-O3 -std=c++20 -DORACLE_EXACT_INTEGER -DORACLE_COMPACT_REWARD_STATE -DORACLE_FOURTEEN_INTEGER -DORACLE_REPORT_PEAK_RSS)
+case "${ORACLE_FRONTIER_TURNS:-14}" in
+  14) width=ORACLE_FOURTEEN_INTEGER ;;
+  15) width=ORACLE_FIFTEEN_INTEGER ;;
+  *) echo "Unsupported frontier depth" >&2; exit 2 ;;
+esac
+base=(-O3 -std=c++20 -DORACLE_EXACT_INTEGER -DORACLE_COMPACT_REWARD_STATE "-D$width" -DORACLE_REPORT_PEAK_RSS)
 solver="$tmp/solver"
 if [[ "${1:-}" == "--reference" ]]; then
   g++ "${base[@]}" ../oracle-v47/exact_reachable.cpp -o "$solver"

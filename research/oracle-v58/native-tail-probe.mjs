@@ -12,7 +12,7 @@ const epsilon = 1e-10; // only a comparison tolerance, not a proved rounding-err
 const qNumber = (n, denominator) => Number(n) / Number(denominator);
 
 export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 7, withPlan = false, withStopValues = false, beforeRoll = false, researchLargeStateCap = false, researchFrontierStateCap = false } = {}) {
-  assert([7, 10, 11, 12, 13, 14].includes(maxTurns));
+  assert([7, 10, 11, 12, 13, 14, 15].includes(maxTurns));
   assert(typeof withPlan === 'boolean' && typeof withStopValues === 'boolean');
   if (withStopValues) assert.equal(position.rollsRemaining, 1, 'score-value export requires a single reroll');
   if (withPlan) assert.equal(position.rollsRemaining, 2, 'whole-turn plan requires first roll');
@@ -21,8 +21,8 @@ export function nativeProbe(binary, position, stateCap, timeoutMs, { maxTurns = 
   assert(typeof researchLargeStateCap === 'boolean');
   if (researchLargeStateCap) assert([12, 13].includes(maxTurns), 'large cap only for frozen 12–13-turn research');
   assert(typeof researchFrontierStateCap === 'boolean');
-  if (researchFrontierStateCap) assert([13, 14].includes(maxTurns) && !researchLargeStateCap,
-    'frontier cap only for separate frozen 13–14-turn research');
+  if (researchFrontierStateCap) assert([13, 14, 15].includes(maxTurns) && !researchLargeStateCap,
+    'frontier cap only for separate frozen 13–15-turn research');
   const maxStates = researchFrontierStateCap ? 3_000_000 : researchLargeStateCap ? (maxTurns === 13 ? 2_000_000 : 1_500_000) : 1_000_000;
   assert(Number.isInteger(stateCap) && stateCap >= 1 && stateCap <= maxStates);
   assert(Number.isInteger(timeoutMs) && timeoutMs > 0);
