@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { isMainThread, parentPort, Worker, workerData } from 'node:worker_threads';
 import { CATEGORIES } from '../../src/logic/gameConstants.js';
 import { recommend } from '../../src/logic/oracle/index.js';
@@ -17,7 +18,7 @@ const holdout={seedBase:812142700,games:128,prefixSource:null,cap:250000,timeout
 const total=(a)=>a.reduce((s,n)=>s+n,0n);
 const sorted=dice=>dice.slice().sort((a,b)=>a-b);
 
-function reachEighth(seed,guide,archived,i){
+export function reachEighth(seed,guide,archived,i){
   const stream=fairRollStream(seed);
   let scorecard=Object.fromEntries(CATEGORIES.map(c=>[c,Array(4).fill(null)]));
   for(let turn=0;turn<20;turn++){
@@ -153,7 +154,7 @@ function checkMass(){
   assert.deepEqual(new Map([...v.leaves].map(([k,x])=>[k,x.count])),expected);
 }
 if(!isMainThread)parentPort.postMessage(run(...workerData));
-else{
+else if(process.argv[1]===fileURLToPath(import.meta.url)){
   const args=process.argv.slice(2);
   const independent=args[0]==='--holdout';
   const config=independent?holdout:design;
