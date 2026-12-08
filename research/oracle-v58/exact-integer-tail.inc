@@ -450,6 +450,9 @@ string wholeTurnPlan(State const& s,Values const& stop,Values const& one){
 }
 #endif
 
+#if defined(ORACLE_WHOLE_TURN_SCORE_VALUES) && (!defined(ORACLE_STOP_VALUES) || !defined(ORACLE_WHOLE_TURN_PLAN))
+#error "whole-turn score-value export requires a stop-values and a whole-turn plan build"
+#endif
 #ifdef ORACLE_STOP_VALUES
 // All successor states already occur in stops(s). Export their exact
 // payoff numerators once per score/category, not once per dice histogram.
@@ -544,7 +547,11 @@ int solve(Input const& input,Hist const& hist,int r,chrono::steady_clock::time_p
  }
 #ifdef ORACLE_STOP_VALUES
  string scoreValues;
- if(r==1)scoreValues=finalScoreValues(s,accruedShifted);
+ if(r==1
+#ifdef ORACLE_WHOLE_TURN_SCORE_VALUES
+    ||r==2
+#endif
+ )scoreValues=finalScoreValues(s,accruedShifted);
 #endif
  const Wide shift=rootDen.scaled(2);
  auto elapsed=chrono::duration<double>(chrono::steady_clock::now()-started).count();
