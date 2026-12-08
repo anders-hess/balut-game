@@ -8,6 +8,26 @@ using Hist=array<unsigned char,6>;
 constexpr int T[4]={52,65,78,100};
 constexpr int M[7]={20,25,30,20,30,30,50};
 constexpr int DEAD=255, BONUS_LOCKED=65535;
+#ifdef ORACLE_BONUS_SCORE_LATTICE
+#if !defined(ORACLE_EXACT_INTEGER) || !defined(ORACLE_COMPACT_REWARD_STATE) || defined(ORACLE_NEUTRAL_SLOTS)
+#error "bonus score lattice requires compact integer state without neutral slots"
+#endif
+// Every legal score (including a scratch) is a multiple of SCORE_GCD[c].
+// Every small-total threshold is a multiple of 50. For an open-category
+// mask, round down to the common divisor of 50 and all legal increments.
+// This preserves bonus(t + sum) for every possible future sum, not just
+// the expectation. As categories close the divisor can only grow.
+constexpr array<int,7> SCORE_GCD={4,5,6,5,1,1,5};
+constexpr auto bonusLattice=[] {
+ array<uint8_t,128> result{};
+ for(int mask=0;mask<128;mask++){
+  int unit=50;
+  for(int c=0;c<7;c++)if(mask&(1<<c))unit=gcd(unit,SCORE_GCD[c]);
+  result[mask]=unit;
+ }
+ return result;
+}();
+#endif
 int pi(int c){return c<3?c:(c==5?3:-1);}
 int bonus(int total){return total<300?-2:total<350?-1:total<400?0:total<450?1:2+(total-450)/50;}
 // phase: exact small total <450, 450 + remainder mod 50 thereafter.
@@ -51,10 +71,22 @@ void canonicalize(State& s
  // If the next Small Points bonus is not reachable even with all remaining
  // categories scoring their physical maxima, its current phase is immaterial
  // to all future *incremental* rewards.
- int maxadd=0;for(int c=0;c<7;c++)maxadd+=s.k[c]*M[c];
+ int maxadd=0;
+#ifdef ORACLE_BONUS_SCORE_LATTICE
+ unsigned mask=0;
+#endif
+ for(int c=0;c<7;c++){
+  maxadd+=s.k[c]*M[c];
+#ifdef ORACLE_BONUS_SCORE_LATTICE
+  if(s.k[c])mask|=1u<<c;
+#endif
+ }
  if(s.total!=BONUS_LOCKED){
   int next=s.total<300?300:s.total<350?350:s.total<400?400:s.total<450?450:500;
   if(int(s.total)+maxadd<next)s.total=BONUS_LOCKED;
+#ifdef ORACLE_BONUS_SCORE_LATTICE
+  else s.total-=s.total%bonusLattice[mask];
+#endif
  }
  for(int j=0;j<4;j++){
   int c=j<3?j:5;
@@ -147,7 +179,12 @@ void init(){
  enumerate(5,0,{},dice);sort(dice.begin(),dice.end(),greater<Hist>());
  for(int i=0;i<(int)dice.size();i++){
   diceID[dice[i]]=i;int m=fac(5);for(auto v:dice[i])m/=fac(v);multiplicity.push_back(m);
-  for(int c=0;c<7;c++)tableScore[c][i]=score(c,dice[i]);
+  for(int c=0;c<7;c++){
+   tableScore[c][i]=score(c,dice[i]);
+#ifdef ORACLE_BONUS_SCORE_LATTICE
+   if(tableScore[c][i]%SCORE_GCD[c])throw logic_error("score outside category lattice");
+#endif
+  }
  }
  vector<Hist> small;for(int n=0;n<=4;n++)enumerate(n,0,{},small);
  for(auto h:small){
