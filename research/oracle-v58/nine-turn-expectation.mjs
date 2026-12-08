@@ -13,6 +13,8 @@ const D=7776n;
 const design={seedBase:812181800,boards:48,workers:8,cap:250000,timeout:12000};
 const holdout={seedBase:812191900,boards:96,workers:8,cap:150000,timeout:12000};
 const ten={seedBase:812202000,boards:48,workers:8,cap:250000,timeout:16000,turns:10};
+const recovery={seedBase:812212100,boards:64,workers:8,cap:250000,timeout:16000,turns:10,
+  fallback:{nineCap:150000,eightCap:100000,timeout:12000}};
 const peak=a=>a.reduce((x,y)=>x>y?x:y);
 const percentile=(a,p)=>[...a].sort((x,y)=>x-y)[Math.ceil(p*a.length)-1];
 function block(binary,batch,indices,config){
@@ -25,7 +27,30 @@ function block(binary,batch,indices,config){
     const ms=performance.now()-started;
     if(q.status!=='SOLVED_INTEGER'){
       assert(['STATE_LIMIT','TIMEOUT'].includes(q.status));
-      return {seed,ms,status:q.status};
+      const row={seed,ms,status:q.status};
+      if(config.fallback){
+        // Replay the same fair-roll stream through the V1 turn. This probes
+        // the next actual recommendation, not every possible scoring successor.
+        row.fallback=[];
+        const {nineCap,eightCap,timeout}=config.fallback;
+        for(const [t,cap] of [[9,nineCap],[8,eightCap]]){
+          const next=reachFirstRoll(seed,guide,t,i%16===0);
+          const start=performance.now();
+          const r=nativeProbe(binary,next,cap,timeout,{maxTurns:10});
+          assert(['SOLVED_INTEGER','STATE_LIMIT','TIMEOUT'].includes(r.status));
+          const sample={turns:t,status:r.status,ms:performance.now()-start};
+          if(r.status==='SOLVED_INTEGER'){
+            assert.equal(r.denominator,D**BigInt(3*t-1));
+            const chosen=actionId(guide(next));
+            const regret=peak(Object.values(r.actions))-r.actions[chosen];
+            assert(regret>=0n);
+            Object.assign(sample,{states:r.states,v1FirstChoiceRegret:String(regret)});
+          }
+          row.fallback.push(sample);
+          if(r.status==='SOLVED_INTEGER')break;
+        }
+      }
+      return row;
     }
     const v1=v1TerminalMass(p,guide);
     assert.equal(v1.first,actionId(recommend(p).actions[0]));
@@ -46,6 +71,29 @@ function block(binary,batch,indices,config){
       first:v1.first,baseline:String(observed),v1FirstThenOptimal:String(v1First),optimal:String(optimal)};
   });
 }
+function recoverySummary(rows,config){
+  const failed=rows.filter(r=>r.status!=='SOLVED_INTEGER');
+  for(const r of rows){
+    if(r.status==='SOLVED_INTEGER'){assert.equal(r.fallback,undefined);continue;}
+    const [a,b]=r.fallback;
+    assert.equal(a.turns,9);
+    assert.equal(Boolean(b),a.status!=='SOLVED_INTEGER');
+    if(b)assert.equal(b.turns,8);
+    for(const f of r.fallback){
+      assert(Number.isFinite(f.ms)&&f.ms>=0);
+      if(f.status==='SOLVED_INTEGER'){
+        assert(f.states<=(f.turns===9?config.fallback.nineCap:config.fallback.eightCap));
+        assert(BigInt(f.v1FirstChoiceRegret)>=0n);
+      }else assert(['STATE_LIMIT','TIMEOUT'].includes(f.status));
+    }
+  }
+  return [9,8].map(t=>{
+    const attempted=failed.flatMap(r=>r.fallback).filter(x=>x.turns===t);
+    return {turns:t,attempted:attempted.length,solved:attempted.filter(x=>x.status==='SOLVED_INTEGER').length,
+      medianMs:attempted.length?percentile(attempted.map(x=>x.ms),.5):null,
+      maxMs:attempted.length?Math.max(...attempted.map(x=>x.ms)):null};
+  });
+}
 function summary(rows,config,independent){
   assert.equal(rows.length,config.boards);
   rows.forEach((r,i)=>assert.equal(r.seed,config.seedBase+i));
@@ -63,7 +111,7 @@ function summary(rows,config,independent){
     solvedGain:summarize(gains),first:summarize(first),later:summarize(gains.map((x,i)=>x-first[i])),
     parity:ok.reduce((s,r)=>s+r.parity,0),caps,
     medianMs:percentile(ok.map(r=>r.ms),.5),p95Ms:percentile(ok.map(r=>r.ms),.95),
-    maxSolvedStates:Math.max(...ok.map(r=>r.states)),...(independent?{
+    maxSolvedStates:Math.max(...ok.map(r=>r.states)),...(config.fallback?{observedRecovery:recoverySummary(rows,config)}:{}),...(independent?{
     boundedPolicyGain:summarize(cappedPolicy(config.cap)),
     allRequestsMedianMs:percentile(rows.map(r=>r.ms),.5),
     allRequestsP95Ms:percentile(rows.map(r=>r.ms),.95),
@@ -73,11 +121,12 @@ function summary(rows,config,independent){
 if(!isMainThread)parentPort.postMessage(block(...workerData));
 else{
   const argv=process.argv.slice(2);
-  const tenth=argv[0]==='--ten';
+  const withRecovery=argv[0]==='--ten-recovery';
+  const tenth=withRecovery||argv[0]==='--ten';
   const independent=tenth||argv[0]==='--holdout';
-  const config=tenth?ten:independent?holdout:design;
+  const config=withRecovery?recovery:tenth?ten:independent?holdout:design;
   const [binary,batch]=independent?argv.slice(1):argv;
-  const base=tenth?'ten-turn-expectation':independent?'nine-turn-expectation-holdout':'nine-turn-expectation';
+  const base=withRecovery?'ten-turn-recovery':tenth?'ten-turn-expectation':independent?'nine-turn-expectation-holdout':'nine-turn-expectation';
   if(binary==='--frozen'){
     const a=JSON.parse(readFileSync(new URL('./'+base+'-results.json',import.meta.url)));
     assert.deepEqual(a.design,config);assert.deepEqual(a.summary,summary(a.rows,config,independent));
