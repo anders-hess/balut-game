@@ -7,11 +7,13 @@ import { fairRollStream,play,summarize } from './paired-benchmark.mjs';
 import { actionId } from './rollout-screen.mjs';
 import { screen } from './whole-board-score-gate.mjs';
 
-const design={seed:306000000,games:960,screenSeed:307000000,stride:512,paths:pilot.screenPaths,
+const pilotDesign={seed:306000000,games:960,screenSeed:307000000,stride:512,paths:pilot.screenPaths,
   tailTurns:7,scoreMinBP:pilot.minimumBP,cap:100000,timeoutMs:12000,
   control:'V1 until exact final seven',
   test:'One frozen scoring-category switch in 12–16-turn window. Union accepts either V1-continuation or exact-four continuation criterion. V1-only uses just V1 criterion. All share the exact final seven after scoring and the same realized dice.',
   independence:'Selection uses separate paths from the realized games; no downstream validation paths used for selection.'};
+const replicate=isMainThread?process.argv[4]==='--replication':workerData.replicate;
+const design=replicate?{...pilotDesign,seed:308000000,games:2400,screenSeed:309000000}:pilotDesign;
 const stats=xs=>({...summarize(xs),signs:[1,0,-1].map(s=>xs.filter(x=>Math.sign(x)===s).length)});
 function fullPair(seed,root,b,solve){
   const stream=fairRollStream(seed);
@@ -66,9 +68,10 @@ function game(batch,solve,guide,i){
 if(isMainThread){
   const [batch,single]=process.argv.slice(2);
   assert(batch&&single&&design.seed+design.games<design.screenSeed);
+  if(replicate)assert(pilotDesign.screenSeed+pilotDesign.games*pilotDesign.stride<design.seed);
   const n=8;
   const rows=(await Promise.all(Array.from({length:n},(_,i)=>new Promise((resolve,reject)=>{
-    const w=new Worker(new URL(import.meta.url),{workerData:{batch,single,i,n}});
+    const w=new Worker(new URL(import.meta.url),{workerData:{batch,single,i,n,replicate}});
     w.once('message',resolve); w.once('error',reject);
     w.once('exit',code=>{if(code!==0)reject(new Error('worker exit '+code));});
   })))).flat().sort((a,b)=>a.seed-b.seed);

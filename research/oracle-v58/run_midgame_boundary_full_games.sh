@@ -6,4 +6,4 @@ trap 'rm -rf "$tmp"' EXIT
 opts=(-O3 -std=c++20 -DORACLE_EXACT_INTEGER -DORACLE_COMPACT_REWARD_STATE -DORACLE_HOLD_LATTICE -DORACLE_BEFORE_ROLL -DORACLE_DEPTH_LIMBS -DORACLE_BATCH_UNIT_HOLDS -DORACLE_HOLD_MAX_LATTICE)
 g++ "${opts[@]}" exact-boundary-batch.cpp -o "$tmp/batch"
 g++ "${opts[@]}" ../oracle-v47/exact_reachable.cpp -o "$tmp/single"
-node midgame-boundary-full-games.mjs "$tmp/batch" "$tmp/single"
+node midgame-boundary-full-games.mjs "$tmp/batch" "$tmp/single" "$@"

@@ -4231,3 +4231,35 @@ No live app changes or new recommendation.
 Next replicate without tuning on these outcomes, checking the
 V1-only effect and the union's incremental advantage as distinct
 comparisons. Preserve the same exact tail on both arms.
+
+### Independent realized-game replication of the frozen midgame screens
+
+[Held-out cohort](midgame-boundary-full-games-replication-results.json):
+run `bash research/oracle-v58/run_midgame_boundary_full_games.sh --replication`.
+All decision thresholds, the 96 selection paths, and the same exact
+last-seven control were frozen; only the 2,400 game and rollout seeds
+changed. The [aggregate check](midgame-boundary-game-aggregate.mjs)
+rebuilds each comparison from both completely disjoint outcome cohorts,
+including the unchanged games, rather than averaging confidence intervals.
+
+| Rule vs shared exact-tail control | Replication, 2,400 games | Pooled, 3,360 games |
+| --- | ---: | ---: |
+| Simpler V1-continuation screen | +0.00583 (−0.00524 to +0.01691) | +0.00774 (−0.00079 to +0.01627) |
+| Exact-four continuation screen | +0.00792 (−0.00257 to +0.01840) | +0.01012 (+0.00120 to +0.01904) |
+| Union | +0.00708 (−0.00432 to +0.01849) | +0.00982 (+0.00033 to +0.01931) |
+| Union minus simpler screen | +0.00125 (−0.00146 to +0.00396) | +0.00208 (−0.00208 to +0.00625) |
+
+None of the replication intervals excludes zero. The two positive
+pooled intervals are nominal comparisons, not evidence that the
+broader screens beat the simpler one. In the pooled incremental
+comparison, four games scored higher, three lower, and 3,353 tied.
+The +7 total BP incremental effect included one +6 game; without it,
+the mean is +0.00030 BP. There were 2,700 exact changed-game decisions
+and 25,670 distinct exact screen values in replication, no fallback.
+Keep all three as research policies. Do not mix these small marginal
+effects with the documented exact endgame gains. Live app unchanged.
+
+Next separate the midgame shortlist from the search for wider
+improvement. Test an independently defined high-incidence decision
+or accelerate exact earlier coverage. Do not repeatedly retune the
+frozen scoring gate on these two whole-game cohorts.
