@@ -13,6 +13,7 @@ import { nativeProbe } from './native-tail-probe.mjs';
 const file=name=>JSON.parse(readFileSync(new URL('./'+name+'-results.json',import.meta.url)));
 const D=7776n;
 const design={seedBase:812081500,games:96,prefixSource:'eight-turn-paired',cap:250000,timeoutMs:12000};
+const holdout={seedBase:812142700,games:128,prefixSource:null,cap:250000,timeoutMs:12000};
 const total=(a)=>a.reduce((s,n)=>s+n,0n);
 const sorted=dice=>dice.slice().sort((a,b)=>a-b);
 
@@ -32,6 +33,7 @@ function reachEighth(seed,guide,archived,i){
   }
   let currentDice=stream[20][0];
   const root={scorecard,currentDice,rollsRemaining:2,turnsRemaining:8};
+  if(!archived)return root;
   for(let n=0;n<3;n++){
     const p={...root,currentDice,rollsRemaining:2-n};
     const a=guide(p);
@@ -90,12 +92,15 @@ export function v1TerminalMass(root,guide){
   return {first:actionId(first),leaves,orderedRerollOutcomes:stage1.size};
 }
 
-function run(binary,batch,starts){
-  return starts.map(({archived,i})=>{
-    const seed=archived.seed, {guide}=cachedV1Guide();
+function run(binary,batch,starts,config){
+  return starts.map(({seed,archived,i})=>{
+    const {guide}=cachedV1Guide();
     const root=reachEighth(seed,guide,archived,i);
     const ev=v1TerminalMass(root,guide);
-    const ref=nativeProbe(binary,root,design.cap,design.timeoutMs,{maxTurns:10});
+    if(!archived)assert.equal(ev.first,actionId(recommend(root).actions[0]));
+    const begin=performance.now();
+    const ref=nativeProbe(binary,root,config.cap,config.timeoutMs,{maxTurns:10});
+    const rootMs=performance.now()-begin;
     assert.equal(ref.status,'SOLVED_INTEGER');
     const exact=Object.values(ref.actions).reduce((a,b)=>a>b?a:b);
     const endpoints=[...ev.leaves.values()];
@@ -104,23 +109,27 @@ function run(binary,batch,starts){
     const current=total(endpoints.map((x,j)=>x.count*numerators[j]));
     const afterFirst=ref.actions[ev.first];
     assert(exact>=afterFirst&&afterFirst>=current);
-    assert.equal(exact>afterFirst,archived.firstRegret>0);
+    if(archived)assert.equal(exact>afterFirst,archived.firstRegret>0);
     return {seed,first:ev.first,terminalScores:endpoints.length,orderedRerollOutcomes:ev.orderedRerollOutcomes,
-      baseline:String(current),v1FirstThenOptimal:String(afterFirst),optimal:String(exact)};
+      baseline:String(current),v1FirstThenOptimal:String(afterFirst),optimal:String(exact),...(!archived?{states:ref.states,rootMs}:{})};
   });
 }
-function aggregate(rows){
+function aggregate(rows,config){
   const den=D**23n, gains=[], first=[], later=[];
   let terminalScores=0, orderedRerollOutcomes=0;
-  assert.equal(rows.length,design.games);
+  assert.equal(rows.length,config.games);
   rows.forEach((r,i)=>{
-    assert.equal(r.seed,design.seedBase+i);
+    assert.equal(r.seed,config.seedBase+i);
     const [a,b,c]=[r.baseline,r.v1FirstThenOptimal,r.optimal].map(BigInt);
     assert(c>=b&&b>=a);
     gains.push(Number(c-a)/Number(den));first.push(Number(c-b)/Number(den));later.push(Number(b-a)/Number(den));
     terminalScores+=r.terminalScores;orderedRerollOutcomes+=r.orderedRerollOutcomes;
   });
-  return {denominator:String(den),terminalScores,orderedRerollOutcomes,
+  const runtime=rows.map(r=>r.rootMs).sort((a,b)=>a-b);
+  return {...(!config.prefixSource?{
+    maxStates:Math.max(...rows.map(r=>r.states)),
+    medianRootMs:(runtime[(runtime.length-1)>>1]+runtime[runtime.length>>1])/2,
+    maxRootMs:runtime.at(-1)}:{}),denominator:String(den),terminalScores,orderedRerollOutcomes,
     strictBoards:gains.filter(x=>x>0).length,
     extraTurn:summarize(gains),firstChoice:summarize(first),afterFirst:summarize(later)};
 }
@@ -145,13 +154,17 @@ function checkMass(){
 }
 if(!isMainThread)parentPort.postMessage(run(...workerData));
 else{
-  const [binary,batch]=process.argv.slice(2);
+  const args=process.argv.slice(2);
+  const independent=args[0]==='--holdout';
+  const config=independent?holdout:design;
+  const [binary,batch]=independent?args.slice(1):args;
+  const resultName=independent?'eight-turn-expectation-holdout':'eight-turn-expectation';
   if(binary==='--frozen'){
-    const a=file('eight-turn-expectation');
-    assert.deepEqual(a.design,design);assert.deepEqual(a.summary,aggregate(a.rows));
+    const a=file(resultName);
+    assert.deepEqual(a.design,config);assert.deepEqual(a.summary,aggregate(a.rows,config));
     checkMass();
-    const archived=file(design.prefixSource).rows;
-    for(const [i,r] of a.rows.entries()){
+    const archived=config.prefixSource?file(config.prefixSource).rows:[];
+    for(const [i,r] of (archived.length?a.rows:[]).entries()){
       assert.equal(r.first,archived[i].moves[0][0]);
       const first=Number(BigInt(r.optimal)-BigInt(r.v1FirstThenOptimal))/Number(BigInt(a.summary.denominator));
       assert(Math.abs(first-archived[i].firstRegret)<1e-14);
@@ -159,13 +172,15 @@ else{
     console.log('PASS: frozen exact eighth-turn expectations');
   } else {
     assert(binary&&batch);
-    const cohort=file(design.prefixSource).rows.map((archived,i)=>({archived,i}));
+    const recorded=config.prefixSource?file(config.prefixSource).rows:[];
+    const cohort=Array.from({length:config.games},(_,i)=>({i,seed:config.seedBase+i,archived:recorded[i]}));
+    const perWorker=cohort.length/8;
     const chunks=await Promise.all(Array.from({length:8},(_,i)=>new Promise((resolve,reject)=>{
-      const w=new Worker(new URL(import.meta.url),{workerData:[binary,batch,cohort.slice(12*i,12*(i+1))]});
+      const w=new Worker(new URL(import.meta.url),{workerData:[binary,batch,cohort.slice(perWorker*i,perWorker*(i+1)),config]});
       w.once('message',resolve);w.once('error',reject);w.once('exit',c=>{if(c)reject(Error('worker '+c));});
     })));
-    const rows=chunks.flat(),summary=aggregate(rows);
-    console.log(JSON.stringify({design,summary},null,2).slice(0,-2)+',\n  "rows": [\n'+
+    const rows=chunks.flat(),summary=aggregate(rows,config);
+    console.log(JSON.stringify({design:config,summary},null,2).slice(0,-2)+',\n  "rows": [\n'+
       rows.map(row=>'    '+JSON.stringify(row)).join(',\n')+'\n  ]\n}');
   }
 }
