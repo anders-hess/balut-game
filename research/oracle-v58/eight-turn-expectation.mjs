@@ -18,23 +18,30 @@ const holdout={seedBase:812142700,games:128,prefixSource:null,cap:250000,timeout
 const total=(a)=>a.reduce((s,n)=>s+n,0n);
 const sorted=dice=>dice.slice().sort((a,b)=>a-b);
 
-export function reachEighth(seed,guide,archived,i){
+export function reachFirstRoll(seed,guide,target,checkPrefix=false){
+  assert(Number.isSafeInteger(target)&&target>=1&&target<=28);
+  const targetIndex=28-target;
   const stream=fairRollStream(seed);
   let scorecard=Object.fromEntries(CATEGORIES.map(c=>[c,Array(4).fill(null)]));
-  for(let turn=0;turn<20;turn++){
+  for(let turn=0;turn<targetIndex;turn++){
     let currentDice=stream[turn][0];
     const turnsRemaining=28-turn;
     for(let n=0;n<3;n++){
       const p={scorecard,currentDice,rollsRemaining:2-n,turnsRemaining};
       const a=guide(p);
-      if(i%24===0)assert.equal(actionId(a),actionId(recommend(p).actions[0]));
+      if(checkPrefix)assert.equal(actionId(a),actionId(recommend(p).actions[0]));
       if(a.type==='SCORE_NOW'){scorecard=applyScore(scorecard,currentDice,a);break;}
       currentDice=applyReroll(currentDice,a.held,stream[turn][n+1]);
     }
   }
-  let currentDice=stream[20][0];
-  const root={scorecard,currentDice,rollsRemaining:2,turnsRemaining:8};
+  return {scorecard,currentDice:stream[targetIndex][0],rollsRemaining:2,turnsRemaining:target};
+}
+
+export function reachEighth(seed,guide,archived,i){
+  const root=reachFirstRoll(seed,guide,8,i%24===0);
+  let currentDice=root.currentDice;
   if(!archived)return root;
+  const stream=fairRollStream(seed);
   for(let n=0;n<3;n++){
     const p={...root,currentDice,rollsRemaining:2-n};
     const a=guide(p);
@@ -153,7 +160,7 @@ function checkMass(){
   assert.equal(v.orderedRerollOutcomes,36);
   assert.deepEqual(new Map([...v.leaves].map(([k,x])=>[k,x.count])),expected);
 }
-if(!isMainThread)parentPort.postMessage(run(...workerData));
+if(process.argv[1]===fileURLToPath(import.meta.url)&&!isMainThread)parentPort.postMessage(run(...workerData));
 else if(process.argv[1]===fileURLToPath(import.meta.url)){
   const args=process.argv.slice(2);
   const independent=args[0]==='--holdout';
