@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { pathToFileURL } from 'node:url';
 import { isMainThread, parentPort, Worker, workerData } from 'node:worker_threads';
 import { DIST } from '../../src/logic/oracle/probabilities.js';
 import { evaluateFeasibleSchedule } from './action-bellman.mjs';
@@ -59,10 +60,10 @@ function orderedFirst(root,hold){
   assert.equal(sum([...out.values()].map(x=>x.mass)),W);
   return [...out.values()];
 }
-function simulate(i){
-  const seed=design.seedBase+i,{guide}=cachedV1Guide(),p=reachFirstRoll(seed,guide,11,i%16===0);
+export function scorePairReachability(seed,audit=false,withBranches=false){
+  const {guide}=cachedV1Guide(),p=reachFirstRoll(seed,guide,11,audit);
   const first=guide(p),zero=()=>Object.fromEntries(design.budgets.map(k=>[k,{optimal:0,marginal:0}]));
-  if(first.type==='SCORE_NOW')return {seed,total:0,secondHolds:0,early:zero(),late:zero(),planMs:0};
+  if(first.type==='SCORE_NOW')return {seed,total:0,secondHolds:0,early:zero(),late:zero(),planMs:0,...(withBranches?{branches:[],card:p.scorecard}:{})};
   const started=performance.now();
   const plans=[1,2].map(adaptiveTurns=>makeTurnPolicy(p.scorecard,evaluateFeasibleSchedule({
     ...p,rollsRemaining:1,adaptiveTurns,withStopValues:true,
@@ -77,8 +78,10 @@ function simulate(i){
     if(!holds.has(key))holds.set(key,{held:a.held,mass:0});
     holds.get(key).mass+=mass;
   }
-  const whole=new Map(),late=zero(),cache=new Map();
+  const whole=new Map(),late=zero(),cache=new Map(),branches=[];
+  const setupMs=performance.now()-started;
   for(const {held,mass} of holds.values()){
+    const branchStart=performance.now();
     const branch=new Map();let normalizer=0;
     for(const {values,prob} of DIST[5-held.length]){
       const weight=Math.round(prob*W);normalizer+=weight;
@@ -96,6 +99,7 @@ function simulate(i){
       }
     }
     assert.equal(normalizer,W);
+    if(withBranches&&branch.size)branches.push({held,mass,edges:[...branch.values()],planMs:setupMs+performance.now()-branchStart});
     for(const k of design.budgets){
       const sel=select([...branch.values()],k);
       for(const field of ['optimal','marginal'])late[k][field]+=sel[field]*mass;
@@ -103,7 +107,7 @@ function simulate(i){
   }
   const es=[...whole.values()],total=sum(es.map(e=>e.mass));
   const early=Object.fromEntries(design.budgets.map(k=>[k,select(es,k)]));
-  return {seed,total,secondHolds:holds.size,early,late,planMs:performance.now()-started};
+  return {seed,total,secondHolds:holds.size,early,late,planMs:performance.now()-started,...(withBranches?{branches,card:p.scorecard}:{})};
 }
 function summary(rows){
   assert.deepEqual(rows.map(x=>x.seed),Array.from({length:design.boards},(_,i)=>design.seedBase+i));
@@ -133,12 +137,14 @@ function checks(){
   }
   assert.deepEqual(select([],4),{optimal:0,marginal:0});
 }
-if(!isMainThread)parentPort.postMessage(Array.from({length:design.boards},(_,i)=>i)
+const invoked=!isMainThread?workerData?.kind!=='score-pair-deadline':process.argv[1]&&pathToFileURL(process.argv[1]).href===import.meta.url;
+const simulate=i=>scorePairReachability(design.seedBase+i,i%16===0);
+if(invoked&&!isMainThread)parentPort.postMessage(Array.from({length:design.boards},(_,i)=>i)
   .flatMap(i=>i%design.workers===workerData?[simulate(i)]:[]));
-else if(process.argv[2]==='--frozen'){
+else if(invoked&&process.argv[2]==='--frozen'){
   checks();const f=file('eleven-turn-score-pair-prefetch');assert.deepEqual(f.design,design);
   assert.deepEqual(f.summary,summary(f.rows));console.log('PASS: frozen exact reachability and optimal budget allocation');
-}else{
+}else if(invoked){
   checks();
   const chunks=await Promise.all(Array.from({length:design.workers},(_,i)=>new Promise((res,rej)=>{
     const w=new Worker(new URL(import.meta.url),{workerData:i});

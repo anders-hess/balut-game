@@ -1,0 +1,135 @@
+{
+  "design": {
+    "base": 812379000,
+    "boards": 48,
+    "workers": 5,
+    "cap": 125000,
+    "deadlines": [
+      1000,
+      3000,
+      6000,
+      9000
+    ]
+  },
+  "summary": {
+    "boards": 48,
+    "eligible": 12,
+    "probes": 45,
+    "rejectedByCount": 33,
+    "cappedInSolver": 0,
+    "timedOut": 0,
+    "opportunityPerTurn": 0.013702834457399787,
+    "unlimitedComputeK2Ceiling": {
+      "conditional": 0.620266776737416,
+      "perTurn": 0.008499412961057766
+    },
+    "deadlines": [
+      {
+        "ms": 1000,
+        "finished": 0,
+        "hits": {
+          "conditional": 0,
+          "perTurn": 0
+        },
+        "chooseChoice": {
+          "conditional": 0,
+          "perTurn": 0
+        },
+        "keepSixes": 0,
+        "expectedGainPerTurn": 0
+      },
+      {
+        "ms": 3000,
+        "finished": 8,
+        "hits": {
+          "conditional": 0.04861940865938172,
+          "perTurn": 0.0006662237082761774
+        },
+        "chooseChoice": {
+          "conditional": 0.04861940865938172,
+          "perTurn": 0.0006662237082761774
+        },
+        "keepSixes": 0,
+        "expectedGainPerTurn": 0.00013923274243151062
+      },
+      {
+        "ms": 6000,
+        "finished": 12,
+        "hits": {
+          "conditional": 0.07912059264408768,
+          "perTurn": 0.0010841763831732968
+        },
+        "chooseChoice": {
+          "conditional": 0.07912059264408768,
+          "perTurn": 0.0010841763831732968
+        },
+        "keepSixes": 0,
+        "expectedGainPerTurn": 0.00034555823631735234
+      },
+      {
+        "ms": 9000,
+        "finished": 12,
+        "hits": {
+          "conditional": 0.07912059264408768,
+          "perTurn": 0.0010841763831732968
+        },
+        "chooseChoice": {
+          "conditional": 0.07912059264408768,
+          "perTurn": 0.0010841763831732968
+        },
+        "keepSixes": 0,
+        "expectedGainPerTurn": 0.00034555823631735234
+      }
+    ]
+  },
+  "rows": [
+    {"seed":812379000,"total":0,"probes":[]},
+    {"seed":812379001,"total":0,"probes":[]},
+    {"seed":812379002,"total":0,"probes":[]},
+    {"seed":812379003,"total":0,"probes":[]},
+    {"seed":812379004,"total":0,"probes":[]},
+    {"seed":812379005,"total":0,"probes":[]},
+    {"seed":812379006,"total":0,"probes":[]},
+    {"seed":812379007,"total":8398080,"probes":[{"held":[6,6,6],"l":"score:sixes:18","r":"score:choice:26","mass":3359232,"planMs":89.11417699999993,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":254.5024309999999},{"held":[6,6,6,6],"l":"score:sixes:24","r":"score:choice:28","mass":2799360,"planMs":88.52662099999998,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":241.12894799999992}]},
+    {"seed":812379008,"total":0,"probes":[]},
+    {"seed":812379009,"total":0,"probes":[]},
+    {"seed":812379010,"total":0,"probes":[]},
+    {"seed":812379011,"total":3359232,"probes":[{"held":[4,4,4],"l":"score:sixes:6","r":"score:choice:23","mass":1119744,"planMs":129.2040669999999,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":377.7399969999999},{"held":[4,4,4,6],"l":"score:sixes:6","r":"score:choice:23","mass":2239488,"planMs":128.97448899999995,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":358.59413400000005}]},
+    {"seed":812379012,"total":0,"probes":[]},
+    {"seed":812379013,"total":38880,"probes":[{"held":[6,6],"l":"score:sixes:18","r":"score:choice:24","mass":23328,"planMs":163.39748599999984,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":419.67914199999973},{"held":[6,6,6],"l":"score:sixes:18","r":"score:choice:24","mass":15552,"planMs":162.90769399999988,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":390.8149129999997}]},
+    {"seed":812379014,"total":0,"probes":[]},
+    {"seed":812379015,"total":0,"probes":[]},
+    {"seed":812379016,"total":0,"probes":[]},
+    {"seed":812379017,"total":7585488,"probes":[{"held":[6],"l":"score:sixes:12","r":"score:choice:24","mass":314928,"planMs":127.76349100000016,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":336.72577900000033},{"held":[6,6],"l":"score:sixes:18","r":"score:choice:25","mass":1119744,"planMs":127.09216100000003,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":337.40793400000007},{"held":[4,5],"l":"score:sixes:12","r":"score:choice:24","mass":23328,"planMs":127.06968800000004,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":344.4336680000001},{"held":[6,6,6],"l":"score:sixes:18","r":"score:choice:25","mass":653184,"planMs":126.86003900000014,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":333.3680059999999},{"held":[3,4,5,6],"l":"score:sixes:12","r":"score:choice:24","mass":466560,"planMs":126.84226200000012,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":323.277059},{"held":[5,5,6,6],"l":"score:sixes:12","r":"score:choice:24","mass":373248,"planMs":126.84215200000017,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":331.8725840000002},{"held":[6,6,6,6],"l":"score:sixes:24","r":"score:choice:28","mass":155520,"planMs":126.84295300000008,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":316.00062000000025}]},
+    {"seed":812379018,"total":0,"probes":[]},
+    {"seed":812379019,"total":0,"probes":[]},
+    {"seed":812379020,"total":0,"probes":[]},
+    {"seed":812379021,"total":1765152,"probes":[{"held":[5,5],"l":"score:sixes:12","r":"score:choice:24","mass":248832,"planMs":90.64404399999967,"status":"EXACT","n":["4185513139585664093483196822634763535268278824525783463999831670549247050603053069500448454437476365852060879182680064","4496301288401363556396119818150575118679665604052073847908230336410288723416767778805907604390656144765229273014951936"],"elapsedMs":4402.113343000001},{"held":[5,5,6],"l":"score:sixes:12","r":"score:choice:24","mass":746496,"planMs":89.96463200000017,"status":"EXACT","n":["4185513139585664093483196822634763535268278824525783463999831670549247050603053069500448454437476365852060879182680064","4496301288401363556396119818150575118679665604052073847908230336410288723416767778805907604390656144765229273014951936"],"elapsedMs":4051.890488000001},{"held":[6,6],"l":"score:sixes:18","r":"score:choice:25","mass":186624,"planMs":90.5696340000004,"status":"EXACT","n":["4602024591267005049270453548752536463000335046594853362680966139819108795999004098344868424229118478862367975554945024","4633657594390923997450279955340178173808750328596658932402143221607887949778049732528336052707072329600826569429106688"],"elapsedMs":4086.292115},{"held":[6,6,6],"l":"score:sixes:18","r":"score:choice:25","mass":31104,"planMs":89.89351799999986,"status":"EXACT","n":["4602024591267005049270453548752536463000335046594853362680966139819108795999004098344868424229118478862367975554945024","4633657594390923997450279955340178173808750328596658932402143221607887949778049732528336052707072329600826569429106688"],"elapsedMs":3982.1601819999996}]},
+    {"seed":812379022,"total":0,"probes":[]},
+    {"seed":812379023,"total":0,"probes":[]},
+    {"seed":812379024,"total":855360,"probes":[{"held":[5,5],"l":"score:sixes:12","r":"score:choice:24","mass":435456,"planMs":111.29361500000005,"status":"EXACT","n":["3611875320146375053432578686793898779022080832103059920297867968014186423203823500066278350377035328500131342592385024","3716668038423776430309600505269721908560746329821804208237852194764911535931457153582812203071294693362278011765325824"],"elapsedMs":1605.537789},{"held":[5,5,6,6],"l":"score:sixes:12","r":"score:choice:24","mass":419904,"planMs":110.59124900000006,"status":"EXACT","n":["3611875320146375053432578686793898779022080832103059920297867968014186423203823500066278350377035328500131342592385024","3716668038423776430309600505269721908560746329821804208237852194764911535931457153582812203071294693362278011765325824"],"elapsedMs":1608.3188410000002}]},
+    {"seed":812379025,"total":3044736,"probes":[{"held":[6],"l":"score:sixes:12","r":"score:choice:24","mass":708480,"planMs":95.2945439999994,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":285.52656599999864},{"held":[6,6],"l":"score:sixes:12","r":"score:choice:24","mass":1071360,"planMs":94.36403100000007,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":285.264819},{"held":[5,5],"l":"score:sixes:12","r":"score:choice:24","mass":62208,"planMs":94.91542500000014,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":295.86368500000026},{"held":[6,6,6],"l":"score:sixes:18","r":"score:choice:28","mass":194400,"planMs":94.31368699999985,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":266.83775200000036},{"held":[4,4,4],"l":"score:sixes:12","r":"score:choice:24","mass":25920,"planMs":94.38723600000048,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":255.6842800000004}]},
+    {"seed":812379026,"total":0,"probes":[]},
+    {"seed":812379027,"total":0,"probes":[]},
+    {"seed":812379028,"total":0,"probes":[]},
+    {"seed":812379029,"total":0,"probes":[]},
+    {"seed":812379030,"total":0,"probes":[]},
+    {"seed":812379031,"total":0,"probes":[]},
+    {"seed":812379032,"total":0,"probes":[]},
+    {"seed":812379033,"total":1842912,"probes":[{"held":[5,5],"l":"score:sixes:6","r":"score:choice:23","mass":909792,"planMs":126.46922199999995,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":363.42349699999977},{"held":[4,4,4],"l":"score:sixes:6","r":"score:choice:23","mass":15552,"planMs":126.01996899999995,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":333.91214700000023}]},
+    {"seed":812379034,"total":0,"probes":[]},
+    {"seed":812379035,"total":4278528,"probes":[{"held":[6],"l":"score:sixes:12","r":"score:choice:24","mass":404352,"planMs":145.35005,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":349.8675739999999},{"held":[6,6],"l":"score:sixes:18","r":"score:choice:25","mass":622080,"planMs":144.28092099999958,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":351.52591799999936},{"held":[5,5,6],"l":"score:sixes:12","r":"score:choice:24","mass":186624,"planMs":144.22568899999987,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":341.8997359999994},{"held":[6,6,6],"l":"score:sixes:18","r":"score:choice:25","mass":622080,"planMs":144.228744,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":346.70918100000017},{"held":[5,5,6,6],"l":"score:sixes:12","r":"score:choice:24","mass":373248,"planMs":144.20976500000052,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":358.00489700000253},{"held":[6,6,6,6],"l":"score:sixes:24","r":"score:choice:26","mass":155520,"planMs":144.21012700000028,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":347.17299699999967}]},
+    {"seed":812379036,"total":0,"probes":[]},
+    {"seed":812379037,"total":0,"probes":[]},
+    {"seed":812379038,"total":0,"probes":[]},
+    {"seed":812379039,"total":0,"probes":[]},
+    {"seed":812379040,"total":0,"probes":[]},
+    {"seed":812379041,"total":0,"probes":[]},
+    {"seed":812379042,"total":0,"probes":[]},
+    {"seed":812379043,"total":0,"probes":[]},
+    {"seed":812379044,"total":6514560,"probes":[{"held":[6],"l":"score:sixes:12","r":"score:choice:24","mass":590976,"planMs":140.92455599999994,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":368.05617600000005},{"held":[6,6],"l":"score:sixes:18","r":"score:choice:25","mass":995328,"planMs":140.15836599999966,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":359.6282279999996},{"held":[6,6,6],"l":"score:sixes:18","r":"score:choice:25","mass":622080,"planMs":140.2338869999994,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":355.55841899999905},{"held":[5,5,6,6],"l":"score:sixes:12","r":"score:choice:24","mass":373248,"planMs":140.11094499999945,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":332.31564199999866},{"held":[6,6,6,6],"l":"score:sixes:24","r":"score:choice:29","mass":155520,"planMs":140.1094839999996,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":366.97531699999945}]},
+    {"seed":812379045,"total":769824,"probes":[{"held":[4,4],"l":"score:sixes:12","r":"score:choice:23","mass":209952,"planMs":129.02264300000206,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":350.74503000000186},{"held":[4,4,6,6],"l":"score:sixes:12","r":"score:choice:23","mass":559872,"planMs":128.5541209999992,"status":"EXCEEDS_COUNT","n":null,"elapsedMs":307.68613599999844}]},
+    {"seed":812379046,"total":0,"probes":[]},
+    {"seed":812379047,"total":1318032,"probes":[{"held":[],"l":"score:sixes:12","r":"score:choice:24","mass":64800,"planMs":58.8995019999993,"status":"EXACT","n":["5153383370389827594563049367193676391539526353248196890898980654147779855223792232505199600838021809952158088210456576","5268158429372606616169995419649577616837762357197121098555207988219208764369892785197098689660904001708433662601392128"],"elapsedMs":2351.621205999998},{"held":[6],"l":"score:sixes:12","r":"score:choice:24","mass":259200,"planMs":57.31164699999863,"status":"EXACT","n":["5153383370389827594563049367193676391539526353248196890898980654147779855223792232505199600838021809952158088210456576","5268158429372606616169995419649577616837762357197121098555207988219208764369892785197098689660904001708433662601392128"],"elapsedMs":2091.211896999999},{"held":[5,5,6,6],"l":"score:sixes:12","r":"score:choice:24","mass":419904,"planMs":57.2355349999998,"status":"EXACT","n":["5153383370389827594563049367193676391539526353248196890898980654147779855223792232505199600838021809952158088210456576","5268158429372606616169995419649577616837762357197121098555207988219208764369892785197098689660904001708433662601392128"],"elapsedMs":2144.580002999999},{"held":[3,4,5],"l":"score:sixes:12","r":"score:choice:24","mass":46656,"planMs":57.241643999998814,"status":"EXACT","n":["5153383370389827594563049367193676391539526353248196890898980654147779855223792232505199600838021809952158088210456576","5268158429372606616169995419649577616837762357197121098555207988219208764369892785197098689660904001708433662601392128"],"elapsedMs":2192.8674759999976},{"held":[3,4,5,6],"l":"score:sixes:12","r":"score:choice:24","mass":279936,"planMs":57.23617599999943,"status":"EXACT","n":["5153383370389827594563049367193676391539526353248196890898980654147779855223792232505199600838021809952158088210456576","5268158429372606616169995419649577616837762357197121098555207988219208764369892785197098689660904001708433662601392128"],"elapsedMs":2191.9446310000003},{"held":[4,4,4],"l":"score:sixes:12","r":"score:choice:24","mass":7776,"planMs":57.24154299999918,"status":"EXACT","n":["5153383370389827594563049367193676391539526353248196890898980654147779855223792232505199600838021809952158088210456576","5268158429372606616169995419649577616837762357197121098555207988219208764369892785197098689660904001708433662601392128"],"elapsedMs":2022.4767250000004}]}
+  ]
+}
