@@ -1,0 +1,97 @@
+{
+  "design": {
+    "base": 812382000,
+    "boards": 36,
+    "workers": 6,
+    "cap": 250000,
+    "timeout": 24000
+  },
+  "summary": {
+    "boards": 36,
+    "solved": 30,
+    "capped": 6,
+    "actionChecks": 769,
+    "successorChecks": 1521,
+    "attempts": {
+      "struct": {
+        "meanMs": 3055.9849995833333,
+        "p95Ms": 6327.762489000001,
+        "medianRssKiB": 31216,
+        "p95RssKiB": 31916
+      },
+      "packedHash": {
+        "meanMs": 2976.572384888889,
+        "p95Ms": 6702.889670999997,
+        "medianRssKiB": 31216,
+        "p95RssKiB": 31712
+      },
+      "flat": {
+        "meanMs": 2814.2419491388896,
+        "p95Ms": 6098.166215000001,
+        "medianRssKiB": 31216,
+        "p95RssKiB": 31916
+      }
+    },
+    "pairedSolved": [
+      {
+        "turns": null,
+        "solved": 30,
+        "structToPacked": 1.0441502169243149,
+        "packedToFlat": 1.043272916234741,
+        "structToFlat": 1.0834074173218045
+      },
+      {
+        "turns": 9,
+        "solved": 18,
+        "structToPacked": 1.068739395495781,
+        "packedToFlat": 1.0461074782967434,
+        "structToFlat": 1.0836615292989873
+      },
+      {
+        "turns": 10,
+        "solved": 12,
+        "structToPacked": 1.0353061285303577,
+        "packedToFlat": 0.9996873453596262,
+        "structToFlat": 1.0159382189821542
+      }
+    ]
+  },
+  "rows": [
+    {"seed":812382000,"turns":9,"first":"struct","status":"SOLVED_INTEGER","results":{"struct":{"ms":1673.730971,"rss":30248},"packedHash":{"ms":1440.597232000001,"rss":30596},"flat":{"ms":1377.102508,"rss":31052}},"states":59492,"actions":27,"successors":42},
+    {"seed":812382001,"turns":9,"first":"struct","status":"SOLVED_INTEGER","results":{"struct":{"ms":4322.465338,"rss":31124},"flat":{"ms":3732.1488579999987,"rss":30732},"packedHash":{"ms":4040.9302449999996,"rss":31712}},"states":163657,"actions":21,"successors":60},
+    {"seed":812382002,"turns":9,"first":"packedHash","status":"SOLVED_INTEGER","results":{"packedHash":{"ms":1353.3874399999986,"rss":31252},"struct":{"ms":1456.238351,"rss":31216},"flat":{"ms":1297.2515810000004,"rss":31216}},"states":54375,"actions":27,"successors":57},
+    {"seed":812382003,"turns":9,"first":"packedHash","status":"SOLVED_INTEGER","results":{"packedHash":{"ms":1318.4282289999974,"rss":31216},"flat":{"ms":1194.0112240000017,"rss":31216},"struct":{"ms":1293.9040289999975,"rss":31216}},"states":52992,"actions":22,"successors":63},
+    {"seed":812382004,"turns":9,"first":"flat","status":"SOLVED_INTEGER","results":{"flat":{"ms":1857.4444629999998,"rss":31216},"struct":{"ms":1841.5870370000011,"rss":31216},"packedHash":{"ms":1864.6549410000007,"rss":31216}},"states":78562,"actions":20,"successors":48},
+    {"seed":812382005,"turns":9,"first":"flat","status":"SOLVED_INTEGER","results":{"flat":{"ms":591.9582819999996,"rss":31216},"packedHash":{"ms":671.4298830000043,"rss":31216},"struct":{"ms":808.9953319999986,"rss":31216}},"states":29663,"actions":28,"successors":43},
+    {"seed":812382006,"turns":10,"first":"struct","status":"SOLVED_INTEGER","results":{"struct":{"ms":3374.632775,"rss":29100},"packedHash":{"ms":3285.365094,"rss":28944},"flat":{"ms":2680.421894,"rss":30500}},"states":110499,"actions":20,"successors":48},
+    {"seed":812382007,"turns":10,"first":"struct","status":"SOLVED_INTEGER","results":{"struct":{"ms":2446.223980999999,"rss":31124},"flat":{"ms":2351.4727509999993,"rss":31916},"packedHash":{"ms":2412.561082000002,"rss":31236}},"states":102585,"actions":15,"successors":42},
+    {"seed":812382008,"turns":10,"first":"packedHash","status":"SOLVED_INTEGER","results":{"packedHash":{"ms":2522.3145049999985,"rss":30732},"struct":{"ms":2458.2224859999988,"rss":31252},"flat":{"ms":2590.176137999999,"rss":31252}},"states":99327,"actions":19,"successors":57},
+    {"seed":812382009,"turns":10,"first":"packedHash","status":"STATE_LIMIT","results":{"packedHash":{"ms":6702.889670999997,"rss":31216},"flat":{"ms":6098.166215000001,"rss":31216},"struct":{"ms":6242.388772999999,"rss":31216}}},
+    {"seed":812382010,"turns":10,"first":"flat","status":"SOLVED_INTEGER","results":{"flat":{"ms":3683.0998990000007,"rss":30100},"struct":{"ms":4042.510226000006,"rss":30100},"packedHash":{"ms":3804.473533000004,"rss":30100}},"states":160734,"actions":28,"successors":48},
+    {"seed":812382011,"turns":10,"first":"flat","status":"SOLVED_INTEGER","results":{"flat":{"ms":5376.368658000007,"rss":30100},"packedHash":{"ms":5275.790656000005,"rss":30100},"struct":{"ms":5462.058399000001,"rss":30056}},"states":216676,"actions":29,"successors":54},
+    {"seed":812382012,"turns":9,"first":"struct","status":"SOLVED_INTEGER","results":{"struct":{"ms":926.4077340000003,"rss":30432},"packedHash":{"ms":760.4553730000007,"rss":30500},"flat":{"ms":707.2007669999994,"rss":30756}},"states":30843,"actions":28,"successors":63},
+    {"seed":812382013,"turns":9,"first":"struct","status":"SOLVED_INTEGER","results":{"struct":{"ms":372.63156099999924,"rss":31596},"flat":{"ms":440.8033850000011,"rss":30924},"packedHash":{"ms":421.52617100000134,"rss":31052}},"states":17267,"actions":26,"successors":36},
+    {"seed":812382014,"turns":9,"first":"packedHash","status":"SOLVED_INTEGER","results":{"packedHash":{"ms":2338.4694439999985,"rss":31584},"struct":{"ms":2414.6013810000004,"rss":31916},"flat":{"ms":2056.845324,"rss":31236}},"states":98143,"actions":35,"successors":45},
+    {"seed":812382015,"turns":9,"first":"packedHash","status":"SOLVED_INTEGER","results":{"packedHash":{"ms":621.1785580000014,"rss":30732},"flat":{"ms":462.53810599999997,"rss":30732},"struct":{"ms":558.9178579999971,"rss":30852}},"states":22400,"actions":27,"successors":42},
+    {"seed":812382016,"turns":9,"first":"flat","status":"SOLVED_INTEGER","results":{"flat":{"ms":425.3505519999999,"rss":31712},"struct":{"ms":408.06419800000003,"rss":31712},"packedHash":{"ms":363.4650309999997,"rss":31712}},"states":18244,"actions":26,"successors":35},
+    {"seed":812382017,"turns":9,"first":"flat","status":"SOLVED_INTEGER","results":{"flat":{"ms":1416.8693600000006,"rss":31252},"packedHash":{"ms":1534.9080390000017,"rss":31252},"struct":{"ms":1535.0467739999985,"rss":31252}},"states":63093,"actions":28,"successors":63},
+    {"seed":812382018,"turns":10,"first":"struct","status":"SOLVED_INTEGER","results":{"struct":{"ms":5049.675284,"rss":29100},"packedHash":{"ms":4452.114125,"rss":30032},"flat":{"ms":4120.7096010000005,"rss":31124}},"states":160551,"actions":36,"successors":48},
+    {"seed":812382019,"turns":10,"first":"struct","status":"STATE_LIMIT","results":{"struct":{"ms":6327.762489000001,"rss":31236},"flat":{"ms":5870.095809999999,"rss":31252},"packedHash":{"ms":6349.087469000002,"rss":31216}}},
+    {"seed":812382020,"turns":10,"first":"packedHash","status":"STATE_LIMIT","results":{"packedHash":{"ms":6736.880914000001,"rss":31216},"struct":{"ms":6249.086564999998,"rss":31172},"flat":{"ms":6120.062697000001,"rss":30100}}},
+    {"seed":812382021,"turns":10,"first":"packedHash","status":"SOLVED_INTEGER","results":{"packedHash":{"ms":4465.548125000001,"rss":30100},"flat":{"ms":4466.944736000005,"rss":30100},"struct":{"ms":4526.697911999996,"rss":30100}},"states":179719,"actions":27,"successors":57},
+    {"seed":812382022,"turns":10,"first":"flat","status":"STATE_LIMIT","results":{"flat":{"ms":5847.3395850000015,"rss":30056},"struct":{"ms":5993.6687889999885,"rss":29452},"packedHash":{"ms":6235.141666999989,"rss":29408}}},
+    {"seed":812382023,"turns":10,"first":"flat","status":"STATE_LIMIT","results":{"flat":{"ms":5729.387984000001,"rss":28740},"packedHash":{"ms":5951.967095,"rss":28740},"struct":{"ms":6020.870066000003,"rss":28740}}},
+    {"seed":812382024,"turns":9,"first":"struct","status":"SOLVED_INTEGER","results":{"struct":{"ms":4311.342164,"rss":30188},"packedHash":{"ms":3947.5905550000007,"rss":31124},"flat":{"ms":3714.646580999999,"rss":32076}},"states":154239,"actions":28,"successors":63},
+    {"seed":812382025,"turns":9,"first":"struct","status":"SOLVED_INTEGER","results":{"struct":{"ms":1447.8710859999992,"rss":31420},"flat":{"ms":1391.1477300000006,"rss":31228},"packedHash":{"ms":1306.6670019999983,"rss":31252}},"states":60583,"actions":22,"successors":48},
+    {"seed":812382026,"turns":9,"first":"packedHash","status":"SOLVED_INTEGER","results":{"packedHash":{"ms":673.9468679999991,"rss":31252},"struct":{"ms":569.0415180000018,"rss":31252},"flat":{"ms":527.051287000002,"rss":31260}},"states":25154,"actions":27,"successors":42},
+    {"seed":812382027,"turns":9,"first":"packedHash","status":"SOLVED_INTEGER","results":{"packedHash":{"ms":825.3647500000006,"rss":31260},"flat":{"ms":790.3720390000017,"rss":31216},"struct":{"ms":744.1437170000027,"rss":31216}},"states":33496,"actions":35,"successors":42},
+    {"seed":812382028,"turns":9,"first":"flat","status":"SOLVED_INTEGER","results":{"flat":{"ms":1351.7052179999991,"rss":31216},"struct":{"ms":1552.5032589999973,"rss":31216},"packedHash":{"ms":1356.7181299999975,"rss":31216}},"states":60320,"actions":15,"successors":57},
+    {"seed":812382029,"turns":9,"first":"flat","status":"SOLVED_INTEGER","results":{"flat":{"ms":3622.034265000002,"rss":31216},"packedHash":{"ms":3651.7436789999992,"rss":31216},"struct":{"ms":3902.7623319999984,"rss":31216}},"states":155646,"actions":22,"successors":63},
+    {"seed":812382030,"turns":10,"first":"struct","status":"SOLVED_INTEGER","results":{"struct":{"ms":4504.392313,"rss":29100},"packedHash":{"ms":4240.846990999999,"rss":29168},"flat":{"ms":3555.257137999999,"rss":31092}},"states":153279,"actions":27,"successors":45},
+    {"seed":812382031,"turns":10,"first":"struct","status":"SOLVED_INTEGER","results":{"struct":{"ms":3032.694906999999,"rss":32044},"flat":{"ms":2653.419377000002,"rss":30732},"packedHash":{"ms":2787.1856219999972,"rss":31712}},"states":115635,"actions":27,"successors":57},
+    {"seed":812382032,"turns":10,"first":"packedHash","status":"SOLVED_INTEGER","results":{"packedHash":{"ms":1725.6198339999974,"rss":31252},"struct":{"ms":1801.8063239999974,"rss":31260},"flat":{"ms":1829.6938560000017,"rss":31216}},"states":76177,"actions":21,"successors":42},
+    {"seed":812382033,"turns":10,"first":"packedHash","status":"SOLVED_INTEGER","results":{"packedHash":{"ms":1694.8204790000018,"rss":31216},"flat":{"ms":1712.856616000001,"rss":31216},"struct":{"ms":1736.3022380000002,"rss":31216}},"states":72108,"actions":28,"successors":63},
+    {"seed":812382034,"turns":10,"first":"flat","status":"SOLVED_INTEGER","results":{"flat":{"ms":4032.9197380000005,"rss":31216},"struct":{"ms":4064.7212290000025,"rss":31216},"packedHash":{"ms":3770.7052110000004,"rss":30496}},"states":163681,"actions":28,"successors":48},
+    {"seed":812382035,"turns":10,"first":"flat","status":"STATE_LIMIT","results":{"flat":{"ms":5637.835945999999,"rss":30100},"packedHash":{"ms":6251.8322130000015,"rss":30100},"struct":{"ms":6541.490589000001,"rss":30100}}}
+  ]
+}
