@@ -1,0 +1,147 @@
+{
+  "design": {
+    "base": 812380000,
+    "boards": 40,
+    "workers": 5,
+    "steps": [
+      {
+        "turns": 11,
+        "cap": 250000,
+        "deadline": 5000
+      },
+      {
+        "turns": 10,
+        "cap": 250000,
+        "deadline": 5000
+      },
+      {
+        "turns": 9,
+        "cap": 150000,
+        "deadline": 3500
+      },
+      {
+        "turns": 8,
+        "cap": 100000,
+        "deadline": 2500
+      },
+      {
+        "turns": 7,
+        "cap": 250000,
+        "deadline": 10000
+      }
+    ]
+  },
+  "summary": {
+    "boards": 40,
+    "unresolved": 0,
+    "requests": [
+      {
+        "turns": 11,
+        "asked": 40,
+        "solved": 3,
+        "hitCap": 32,
+        "hitDeadline": 5,
+        "countTimeouts": 0,
+        "strict": 0,
+        "meanGainOnSolved": 0,
+        "medianMs": 445.18647300000157,
+        "p95Ms": 5003.906238999996,
+        "medianSolvedMs": 3953.2561060000007
+      },
+      {
+        "turns": 10,
+        "asked": 37,
+        "solved": 17,
+        "hitCap": 10,
+        "hitDeadline": 10,
+        "countTimeouts": 0,
+        "strict": 7,
+        "meanGainOnSolved": 0.020733373918465102,
+        "medianMs": 3602.97466,
+        "p95Ms": 5010.193489999998,
+        "medianSolvedMs": 3602.97466
+      },
+      {
+        "turns": 9,
+        "asked": 20,
+        "solved": 15,
+        "hitCap": 0,
+        "hitDeadline": 5,
+        "countTimeouts": 0,
+        "strict": 8,
+        "meanGainOnSolved": 0.02120259209560901,
+        "medianMs": 2568.295661,
+        "p95Ms": 3508.3675329999987,
+        "medianSolvedMs": 2175.987451000001
+      },
+      {
+        "turns": 8,
+        "asked": 5,
+        "solved": 4,
+        "hitCap": 0,
+        "hitDeadline": 1,
+        "countTimeouts": 0,
+        "strict": 2,
+        "meanGainOnSolved": 0.019343368432500674,
+        "medianMs": 2016.5927859999974,
+        "p95Ms": 2503.491085999998,
+        "medianSolvedMs": 1098.163504
+      },
+      {
+        "turns": 7,
+        "asked": 1,
+        "solved": 1,
+        "hitCap": 0,
+        "hitDeadline": 0,
+        "countTimeouts": 0,
+        "strict": 1,
+        "meanGainOnSolved": 0.09553721152632008,
+        "medianMs": 783.9668529999981,
+        "p95Ms": 783.9668529999981,
+        "medianSolvedMs": 783.9668529999981
+      }
+    ]
+  },
+  "rows": [
+    {"seed":812380000,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":344.6572379999998,"v1":"hold:020002","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"STATE_LIMIT","ms":472.4567310000002,"v1":"hold:000001","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":9,"status":"TIMEOUT","ms":3508.3675329999987,"v1":"hold:200020"},{"turns":8,"status":"SOLVED_INTEGER","ms":1013.2475169999998,"v1":"hold:000001","states":40366,"actions":27,"winner":"hold:000011","gap":"6182102383587475766919725522810426783691917061809660119958627677127488828737392588422656"}]},
+    {"seed":812380001,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":518.737223,"v1":"hold:011110","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"TIMEOUT","ms":5006.894247,"v1":"hold:001010","pre":{"status":"FITS_COUNT","states":181977}},{"turns":9,"status":"SOLVED_INTEGER","ms":1665.804032,"v1":"hold:111010","states":61103,"actions":26,"winner":"hold:011010","gap":"3244829764649131590403274589533405351415399222076885861801049522472516311013161627857288480667963904"}]},
+    {"seed":812380002,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":486.874104,"v1":"hold:030000","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"SOLVED_INTEGER","ms":4437.21381,"v1":"hold:000300","states":141897,"pre":{"status":"FITS_COUNT","states":141897},"actions":20,"winner":"hold:000300","gap":"0"}]},
+    {"seed":812380003,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":458.367367,"v1":"hold:001100","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"STATE_LIMIT","ms":512.8051209999999,"v1":"hold:011110","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":9,"status":"TIMEOUT","ms":3509.91551,"v1":"hold:000020"},{"turns":8,"status":"SOLVED_INTEGER","ms":1098.163504,"v1":"hold:000003","states":46797,"actions":19,"winner":"hold:000003","gap":"0"}]},
+    {"seed":812380004,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":393.101803,"v1":"hold:000002","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"TIMEOUT","ms":5016.180842,"v1":"hold:000020","pre":{"status":"FITS_COUNT","states":213930}},{"turns":9,"status":"SOLVED_INTEGER","ms":2568.295661,"v1":"hold:000011","states":99784,"actions":35,"winner":"hold:000011","gap":"0"}]},
+    {"seed":812380005,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":419.4471259999991,"v1":"hold:000100","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"SOLVED_INTEGER","ms":4518.224258999999,"v1":"hold:010111","states":161396,"pre":{"status":"FITS_COUNT","states":161396},"actions":36,"winner":"hold:010111","gap":"0"}]},
+    {"seed":812380006,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":444.3419469999999,"v1":"hold:000020","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"STATE_LIMIT","ms":485.527188,"v1":"hold:000020","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":9,"status":"SOLVED_INTEGER","ms":2175.987451000001,"v1":"hold:000020","states":76214,"actions":23,"winner":"hold:000020","gap":"0"}]},
+    {"seed":812380007,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":335.0976930000006,"v1":"hold:000020","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"STATE_LIMIT","ms":370.04548499999964,"v1":"hold:011001","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":9,"status":"SOLVED_INTEGER","ms":2136.3343569999997,"v1":"hold:001011","states":87160,"actions":28,"winner":"hold:000011","gap":"3057544670070974714335584190307398555456409921975820345839236074461170596122355481179572130563854080"}]},
+    {"seed":812380008,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":345.9611139999997,"v1":"hold:000300","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"SOLVED_INTEGER","ms":4586.075147,"v1":"hold:000001","states":146528,"pre":{"status":"FITS_COUNT","states":146528},"actions":22,"winner":"hold:000001","gap":"0"}]},
+    {"seed":812380009,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":606.9828809999999,"v1":"hold:000200","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"TIMEOUT","ms":5004.826832000001,"v1":"hold:000200","pre":{"status":"FITS_COUNT","states":230877}},{"turns":9,"status":"SOLVED_INTEGER","ms":2216.562637000001,"v1":"hold:000030","states":76186,"actions":20,"winner":"hold:000030","gap":"0"}]},
+    {"seed":812380010,"steps":[{"turns":11,"status":"TIMEOUT","ms":5005.570614,"v1":"score:straight:15","pre":{"status":"FITS_COUNT","states":186254}},{"turns":10,"status":"SOLVED_INTEGER","ms":3380.7213369999954,"v1":"hold:111010","states":115151,"pre":{"status":"FITS_COUNT","states":115151},"actions":27,"winner":"hold:111010","gap":"0"}]},
+    {"seed":812380011,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":503.67791699999907,"v1":"hold:000030","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"SOLVED_INTEGER","ms":4426.432898999999,"v1":"hold:000001","states":142790,"pre":{"status":"FITS_COUNT","states":142790},"actions":28,"winner":"hold:000011","gap":"1354191936222310329330690051627117210577247226307361394615040156719499393290562505290911464558289166871617537536"}]},
+    {"seed":812380012,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":377.9613930000014,"v1":"hold:000000","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"SOLVED_INTEGER","ms":3305.6552360000023,"v1":"hold:000002","states":100217,"pre":{"status":"FITS_COUNT","states":100217},"actions":27,"winner":"hold:000002","gap":"0"}]},
+    {"seed":812380013,"steps":[{"turns":11,"status":"SOLVED_INTEGER","ms":4687.3783459999995,"v1":"hold:000002","states":160867,"pre":{"status":"FITS_COUNT","states":160867},"actions":21,"winner":"hold:000002","gap":"0"}]},
+    {"seed":812380014,"steps":[{"turns":11,"status":"TIMEOUT","ms":5003.714655000002,"v1":"hold:000300","pre":{"status":"FITS_COUNT","states":144138}},{"turns":10,"status":"SOLVED_INTEGER","ms":2087.8122079999994,"v1":"hold:000001","states":65111,"pre":{"status":"FITS_COUNT","states":65111},"actions":27,"winner":"hold:000001","gap":"0"}]},
+    {"seed":812380015,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":422.01635699999315,"v1":"hold:010100","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"STATE_LIMIT","ms":375.52130000000034,"v1":"hold:000003","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":9,"status":"SOLVED_INTEGER","ms":1417.2702539999955,"v1":"hold:010100","states":52040,"actions":19,"winner":"hold:000001","gap":"7689118570378376133016975124567655512996431788956699757796165682226964374399782318783155769123821824"}]},
+    {"seed":812380016,"steps":[{"turns":11,"status":"SOLVED_INTEGER","ms":2896.9352130000007,"v1":"hold:000002","states":80536,"pre":{"status":"FITS_COUNT","states":80536},"actions":21,"winner":"hold:000002","gap":"0"}]},
+    {"seed":812380017,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":423.59321799999816,"v1":"score:straight:20","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"STATE_LIMIT","ms":448.26347499999974,"v1":"hold:000101","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":9,"status":"TIMEOUT","ms":3502.7041610000015,"v1":"hold:000001"},{"turns":8,"status":"SOLVED_INTEGER","ms":2016.5927859999974,"v1":"hold:000001","states":77697,"actions":36,"winner":"hold:000001","gap":"0"}]},
+    {"seed":812380018,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":516.3384859999987,"v1":"hold:000020","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"STATE_LIMIT","ms":519.3757020000012,"v1":"hold:000100","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":9,"status":"TIMEOUT","ms":3503.6818710000007,"v1":"hold:000001"},{"turns":8,"status":"TIMEOUT","ms":2503.491085999998,"v1":"hold:000100"},{"turns":7,"status":"SOLVED_INTEGER","ms":783.9668529999981,"v1":"hold:000010","states":27730,"actions":28,"winner":"hold:000011","gap":"62416239527410549504020944614967850590443380754601014486522032722718357989520"}]},
+    {"seed":812380019,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":397.11356499999965,"v1":"hold:000020","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"TIMEOUT","ms":5004.919745000003,"v1":"hold:000001","pre":{"status":"FITS_COUNT","states":205106}},{"turns":9,"status":"SOLVED_INTEGER","ms":2946.302080999998,"v1":"hold:000001","states":115656,"actions":35,"winner":"hold:000011","gap":"2211264268353915782678435369304925170492978716790017231677200262412237155165333156396763796593402808"}]},
+    {"seed":812380020,"steps":[{"turns":11,"status":"TIMEOUT","ms":5003.087204999996,"v1":"hold:010100","pre":{"status":"FITS_COUNT","states":200414}},{"turns":10,"status":"SOLVED_INTEGER","ms":3602.97466,"v1":"hold:000110","states":130820,"pre":{"status":"FITS_COUNT","states":130820},"actions":27,"winner":"hold:000011","gap":"7563525730310900332609517034926404832381870846143114569865353756773898177051780178187356912120246355864191524864"}]},
+    {"seed":812380021,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":563.6201050000018,"v1":"hold:000001","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"TIMEOUT","ms":5004.395884000001,"v1":"hold:000100","pre":{"status":"FITS_COUNT","states":180159}},{"turns":9,"status":"SOLVED_INTEGER","ms":2013.5900479999982,"v1":"hold:000030","states":72593,"actions":20,"winner":"hold:000030","gap":"0"}]},
+    {"seed":812380022,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":373.5109709999997,"v1":"hold:000001","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"SOLVED_INTEGER","ms":3748.1318150000006,"v1":"hold:000001","states":130297,"pre":{"status":"FITS_COUNT","states":130297},"actions":27,"winner":"hold:000011","gap":"1092629504436550266771931707912821906423958784410475901908833325304139007858278879345095942539528345766068915968"}]},
+    {"seed":812380023,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":411.842525,"v1":"hold:000010","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"STATE_LIMIT","ms":464.9346750000004,"v1":"hold:000002","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":9,"status":"TIMEOUT","ms":3503.052007000002,"v1":"hold:000001"},{"turns":8,"status":"SOLVED_INTEGER","ms":2091.728059000001,"v1":"hold:000010","states":85502,"actions":28,"winner":"hold:000011","gap":"17585528235807804509541475906305411245126333541367753353980583929846279472632438020179840"}]},
+    {"seed":812380024,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":364.35353600000235,"v1":"hold:000110","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"STATE_LIMIT","ms":369.08313699999417,"v1":"hold:110110","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":9,"status":"SOLVED_INTEGER","ms":2744.0236349999977,"v1":"hold:001011","states":98580,"actions":28,"winner":"hold:000021","gap":"4604585671437379763122951294556875523263245383821311886677282286498945407850963966731420453120292608"}]},
+    {"seed":812380025,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":441.970319,"v1":"score:fullHouse:22","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"SOLVED_INTEGER","ms":2056.9628899999952,"v1":"hold:000030","states":79826,"pre":{"status":"FITS_COUNT","states":79826},"actions":19,"winner":"hold:000030","gap":"0"}]},
+    {"seed":812380026,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":469.75612399999955,"v1":"hold:000021","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"TIMEOUT","ms":5004.503478999999,"v1":"hold:000001","pre":{"status":"FITS_COUNT","states":219997}},{"turns":9,"status":"SOLVED_INTEGER","ms":2709.3041200000007,"v1":"hold:000002","states":98167,"actions":27,"winner":"hold:000012","gap":"1494309944190578886013121641752377199504973526951704514155662502524120769591899022977736275992248320"}]},
+    {"seed":812380027,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":433.9704980000024,"v1":"hold:000110","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"SOLVED_INTEGER","ms":3930.0294649999996,"v1":"hold:011110","states":148639,"pre":{"status":"FITS_COUNT","states":148639},"actions":27,"winner":"hold:011110","gap":"0"}]},
+    {"seed":812380028,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":369.5647209999988,"v1":"hold:000011","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"SOLVED_INTEGER","ms":4794.055232999999,"v1":"hold:011100","states":165244,"pre":{"status":"FITS_COUNT","states":165244},"actions":28,"winner":"hold:111100","gap":"1601347590835931341940089984996662041946245532550012638250713715067930259289507717073950337785224852383735021568"}]},
+    {"seed":812380029,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":460.61887099999876,"v1":"hold:000022","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"TIMEOUT","ms":5003.400052999998,"v1":"hold:011110","pre":{"status":"FITS_COUNT","states":211825}},{"turns":9,"status":"SOLVED_INTEGER","ms":2682.0486930000043,"v1":"hold:000300","states":101260,"actions":20,"winner":"hold:000300","gap":"0"}]},
+    {"seed":812380030,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":422.1858250000005,"v1":"hold:000021","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"STATE_LIMIT","ms":430.1486799999984,"v1":"hold:000001","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":9,"status":"SOLVED_INTEGER","ms":1133.5031769999987,"v1":"hold:002200","states":51443,"actions":23,"winner":"hold:000200","gap":"6088520558386351721889986339885415081758369166573538236640172610394070571194447727231602401203167232"}]},
+    {"seed":812380031,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":400.3328309999997,"v1":"hold:000220","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"TIMEOUT","ms":5002.88207,"v1":"hold:000200","pre":{"status":"FITS_COUNT","states":199667}},{"turns":9,"status":"SOLVED_INTEGER","ms":811.3111330000029,"v1":"hold:000011","states":32868,"actions":27,"winner":"hold:000011","gap":"0"}]},
+    {"seed":812380032,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":445.18647300000157,"v1":"hold:000020","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"SOLVED_INTEGER","ms":2306.5369400000054,"v1":"hold:000011","states":75640,"pre":{"status":"FITS_COUNT","states":75640},"actions":27,"winner":"hold:000111","gap":"472537335312022949673874997021318414341540310373808237942359619369891244633544578358545885571335647785045725184"}]},
+    {"seed":812380033,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":446.30434299999615,"v1":"hold:000001","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"SOLVED_INTEGER","ms":3783.329281999999,"v1":"hold:200002","states":133657,"pre":{"status":"FITS_COUNT","states":133657},"actions":21,"winner":"hold:000012","gap":"9566567658458811067655772244431691744565326743231312702421962261731390779365964166342759128013318632250582237184"}]},
+    {"seed":812380034,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":485.7805110000045,"v1":"hold:200020","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"TIMEOUT","ms":5010.193489999998,"v1":"hold:030000","pre":{"status":"FITS_COUNT","states":185222}},{"turns":9,"status":"SOLVED_INTEGER","ms":1777.257537999998,"v1":"hold:200000","states":68469,"actions":27,"winner":"hold:000011","gap":"17544725702252115440894536306670585054431814165707738842947292496636371375428325889071822870345154560"}]},
+    {"seed":812380035,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":433.5320639999991,"v1":"hold:002020","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"SOLVED_INTEGER","ms":2866.3017729999992,"v1":"hold:000001","states":109745,"pre":{"status":"FITS_COUNT","states":109745},"actions":27,"winner":"hold:000001","gap":"0"}]},
+    {"seed":812380036,"steps":[{"turns":11,"status":"STATE_LIMIT","ms":546.1042119999984,"v1":"hold:002002","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":10,"status":"TIMEOUT","ms":5010.128688999997,"v1":"hold:010100","pre":{"status":"FITS_COUNT","states":238942}},{"turns":9,"status":"SOLVED_INTEGER","ms":3279.8894870000004,"v1":"hold:011010","states":105976,"actions":29,"winner":"hold:011010","gap":"0"}]},
+    {"seed":812380037,"steps":[{"turns":11,"status":"TIMEOUT","ms":5006.125978999997,"v1":"hold:000001","pre":{"status":"FITS_COUNT","states":164217}},{"turns":10,"status":"SOLVED_INTEGER","ms":2953.578521999996,"v1":"hold:000001","states":102193,"pre":{"status":"FITS_COUNT","states":102193},"actions":27,"winner":"hold:000021","gap":"2285124787936383047977954386497087725733746225373594000133278628418132389394790355988685605280681459487540787200"}]},
+    {"seed":812380038,"steps":[{"turns":11,"status":"TIMEOUT","ms":5003.906238999996,"v1":"hold:220000","pre":{"status":"FITS_COUNT","states":235909}},{"turns":10,"status":"SOLVED_INTEGER","ms":2174.373284000001,"v1":"hold:003000","states":76646,"pre":{"status":"FITS_COUNT","states":76646},"actions":15,"winner":"hold:003000","gap":"0"}]},
+    {"seed":812380039,"steps":[{"turns":11,"status":"SOLVED_INTEGER","ms":3953.2561060000007,"v1":"hold:003000","states":146641,"pre":{"status":"FITS_COUNT","states":146641},"actions":19,"winner":"hold:003000","gap":"0"}]}
+  ]
+}
