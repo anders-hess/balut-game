@@ -12,7 +12,10 @@ import { elevenTurnSuccessorBatchValues } from './boundary-batch-values.mjs';
 import { actionId } from './rollout-screen.mjs';
 import { summarize } from './paired-benchmark.mjs';
 
-const config={seedBase:812290600,boards:48,workers:8,cap:250000,profileCap:500000,timeout:25000};
+const wide=isMainThread?process.argv[2]==='--wide':workerData[0];
+const config=wide?
+  {seedBase:812300700,boards:40,workers:8,cap:500000,profileCap:750000,timeout:45000}:
+  {seedBase:812290600,boards:48,workers:8,cap:250000,profileCap:500000,timeout:25000};
 const D=7776n, den=D**32n;
 function count(binary,p,cap){
   const c=p.scorecard,{totalSmall,categoryTotals}=calcTotals(c);
@@ -61,9 +64,19 @@ function block(counter,solver,deep,worker){
     let parity=0;
     if(i%4===0){
       const ids=[...v1.leaves.keys()].slice(0,2);
-      const ref=elevenTurnSuccessorBatchValues(deep,ids.map(id=>v1.leaves.get(id).card),{cap:config.cap});
-      assert.equal(ref.denominator,D**30n);
-      assert.deepEqual(ref.numerators,ids.map(id=>q.stopValues[id]));
+      if(wide){
+        for(const id of ids){
+          const sub={scorecard:v1.leaves.get(id).card,currentDice:[1,2,3,4,5],rollsRemaining:2,turnsRemaining:10};
+          const cold=nativeProbe(deep,sub,config.cap,config.timeout,{maxTurns:10,beforeRoll:true});
+          assert.equal(cold.status,'SOLVED_INTEGER');
+          assert.equal(cold.turnStart.denominator,D**30n);
+          assert.equal(cold.turnStart.numerator,q.stopValues[id]);
+        }
+      }else{
+        const ref=elevenTurnSuccessorBatchValues(deep,ids.map(id=>v1.leaves.get(id).card),{cap:config.cap});
+        assert.equal(ref.denominator,D**30n);
+        assert.deepEqual(ref.numerators,ids.map(id=>q.stopValues[id]));
+      }
       parity=ids.length;
     }
     out.push({seed,pre,exactMs,parity,baseline:String(baseline),v1First:String(v1First),best:String(best)});
@@ -92,26 +105,38 @@ function summary(rows){
   const f=fit.map(r=>frac(BigInt(r.best)-BigInt(r.v1First)));
   return {
     exact:fit.length,rejected:rows.length-fit.length,
-    countFits:[100000,150000,250000,500000].map(cap=>({cap,fit:rows.filter(r=>(r.expanded??r.pre).states<=cap).length})),
+    countFits:[100000,150000,250000,500000,...(wide?[750000]:[])].map(cap=>({cap,fit:rows.filter(r=>(r.expanded??r.pre).states<=cap).length})),
     strict:g.filter(x=>x>0).length,capAudits:rows.filter(r=>r.capAudit).length,
     coldSuccessorChecks:fit.reduce((n,r)=>n+r.parity,0),
     gainOnSolved:summarize(g),firstChoiceOnSolved:summarize(f),
     mathematicalIncrementWithCommonExactTen:summarize(rows.map(r=>r.best===undefined?0:frac(BigInt(r.best)-BigInt(r.baseline)))),
     preMedianMs:pct(rows.map(r=>r.pre.ms),.5),preP95Ms:pct(rows.map(r=>r.pre.ms),.95),
-    solvedMillisMedian:pct(fit.map(r=>r.exactMs),.5)
+    solvedMillisMedian:pct(fit.map(r=>r.exactMs),.5),
+    ...(wide?{solvedP95Ms:pct(fit.map(r=>r.exactMs),.95),
+      budgetTiers:[250000,500000].map((cap,i)=>{
+        const rs=fit.filter(r=>r.pre.states<=cap&&(!i||r.pre.states>250000));
+        return {
+          cap,solved:rs.length,
+          strict:rs.filter(r=>BigInt(r.best)>BigInt(r.baseline)).length,
+          solvedMedianMs:pct(rs.map(r=>r.exactMs),.5),
+          gainOnSolved:summarize(rs.map(r=>frac(BigInt(r.best)-BigInt(r.baseline))))
+        };
+      })
+    }:{})
   };
 }
-if(!isMainThread)parentPort.postMessage(block(...workerData));
-else if(process.argv[2]==='--frozen'){
-  const f=JSON.parse(readFileSync(new URL('./eleven-turn-preflight-results.json',import.meta.url)));
+if(!isMainThread)parentPort.postMessage(block(...workerData.slice(1)));
+else if(process.argv[wide?3:2]==='--frozen'){
+  const name=wide?'eleven-turn-preflight-wide':'eleven-turn-preflight';
+  const f=JSON.parse(readFileSync(new URL('./'+name+'-results.json',import.meta.url)));
   assert.deepEqual(f.config,config);
   assert.deepEqual(f.summary,summary(f.rows));
   console.log('PASS: frozen eleven-turn cap and expectation accounting');
 }else{
-  const args=process.argv.slice(2);
+  const args=process.argv.slice(wide?3:2);
   assert.equal(args.length,3);
   const chunks=await Promise.all(Array.from({length:config.workers},(_,i)=>new Promise((res,rej)=>{
-    const w=new Worker(new URL(import.meta.url),{workerData:[...args,i]});
+    const w=new Worker(new URL(import.meta.url),{workerData:[wide,...args,i]});
     w.once('message',res);w.once('error',rej);w.once('exit',c=>{if(c)rej(Error('worker '+c));});
   })));
   const rows=chunks.flat().sort((a,b)=>a.seed-b.seed);
