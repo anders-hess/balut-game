@@ -351,15 +351,45 @@ struct HoldMaxLattice {
   for(size_t i=0;i<dice.size();++i)fill(rollParents[i],dice[i]);
  }
 };
-Values holdMaxLattice(array<Wide,210> const& holdQ,Values const& stop,unsigned stopScale){
+#ifdef ORACLE_HOLD_FIXED_COMPARE
+#ifndef ORACLE_DEPTH_LIMBS
+#error "fixed-width hold comparisons require per-depth active limbs"
+#endif
+template<int N> bool fixedLess(Wide const& a,Wide const& b){
+ static_assert(N>=0&&N<=LIMBS);
+ if constexpr(N==0)return false;
+ else if(a.w[N-1]!=b.w[N-1])return a.w[N-1]<b.w[N-1];
+ else return fixedLess<N-1>(a,b);
+}
+template<int N> bool holdLess(Wide const& a,Wide const& b){
+ if constexpr(N==0)return a<b;
+ else{
+  const bool less=fixedLess<N>(a,b);
+#ifdef ORACLE_CHECK_HOLD_FIXED_COMPARE
+  if(less!=(a<b))throw logic_error("fixed-width hold comparison mismatch");
+#endif
+  return less;
+ }
+}
+#else
+template<int N> bool holdLess(Wide const& a,Wide const& b){return a<b;}
+#endif
+
+HoldMaxLattice const& holdMaxTopology(){
  static const HoldMaxLattice lattice;
+ return lattice;
+}
+
+template<int N=0>
+Values holdMaxImplementation(array<Wide,210> const& holdQ,Values const& stop,unsigned stopScale){
+ auto const& lattice=holdMaxTopology();
  array<int,210> argmax;
  for(int h:lattice.order){
   int best=h;
   const auto& p=lattice.holdParents[h];
   for(unsigned j=0;j<p.size;++j){
    const int alt=argmax[p.ids[j]];
-   if(holdQ[best]<holdQ[alt])best=alt;
+   if(holdLess<N>(holdQ[best],holdQ[alt]))best=alt;
   }
   argmax[h]=best;
  }
@@ -369,10 +399,10 @@ Values holdMaxLattice(array<Wide,210> const& holdQ,Values const& stop,unsigned s
   int best=argmax[p.ids[0]];
   for(unsigned j=1;j<p.size;++j){
    const int alt=argmax[p.ids[j]];
-   if(holdQ[best]<holdQ[alt])best=alt;
+   if(holdLess<N>(holdQ[best],holdQ[alt]))best=alt;
   }
   out[i]=stop[i].scaled(stopScale);
-  if(out[i]<holdQ[best])out[i]=holdQ[best];
+  if(holdLess<N>(out[i],holdQ[best]))out[i]=holdQ[best];
 #ifdef ORACLE_CHECK_HOLD_MAX_LATTICE
   Wide ref=stop[i].scaled(stopScale);
   for(int hi:holdIds[i])if(ref<holdQ[hi])ref=holdQ[hi];
@@ -381,6 +411,20 @@ Values holdMaxLattice(array<Wide,210> const& holdQ,Values const& stop,unsigned s
  }
  return out;
 }
+Values holdMaxLattice(array<Wide,210> const& holdQ,Values const& stop,unsigned stopScale){
+#ifdef ORACLE_HOLD_FIXED_COMPARE
+ // Dispatch once per whole histogram table, not once per comparison.
+ switch(activeLimbs){
+  case 1:return holdMaxImplementation<1>(holdQ,stop,stopScale);
+  case 2:return holdMaxImplementation<2>(holdQ,stop,stopScale);
+  case 3:return holdMaxImplementation<3>(holdQ,stop,stopScale);
+  case 4:return holdMaxImplementation<4>(holdQ,stop,stopScale);
+  default:break;
+ }
+#endif
+ return holdMaxImplementation(holdQ,stop,stopScale);
+}
+
 #endif
 
 Values reroll(Values const& previous,Values const& stop,unsigned stopScale){
