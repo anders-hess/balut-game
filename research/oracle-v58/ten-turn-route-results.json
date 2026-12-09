@@ -1,0 +1,109 @@
+{
+  "config": {
+    "seedBase": 812250200,
+    "boards": 32,
+    "workers": 8,
+    "preflightTimeoutMs": 2000,
+    "steps": [
+      {
+        "turns": 10,
+        "cap": 250000,
+        "timeout": 16000
+      },
+      {
+        "turns": 9,
+        "cap": 150000,
+        "timeout": 12000
+      },
+      {
+        "turns": 8,
+        "cap": 100000,
+        "timeout": 12000
+      }
+    ]
+  },
+  "summary": {
+    "exactByTurn": {
+      "8": 4,
+      "9": 6,
+      "10": 22
+    },
+    "unresolved": 0,
+    "matchingExactNumeratorDigests": 32,
+    "preflightTimeouts": 0,
+    "directFirst": {
+      "meanMs": 4785.84497671875,
+      "medianMs": 4724.937785000002,
+      "p95Ms": 7361.227175
+    },
+    "gatedFirst": {
+      "meanMs": 2913.8027729375003,
+      "medianMs": 2622.9458350000004,
+      "p95Ms": 6634.734842999998
+    },
+    "directRejected": {
+      "meanMs": 6893.1638723,
+      "medianMs": 6847.847376999998,
+      "p95Ms": 7799.4809940000005
+    },
+    "gatedRejected": {
+      "meanMs": 418.8286536000007,
+      "medianMs": 407.849635999999,
+      "p95Ms": 511.16124799999994
+    },
+    "directAccepted": {
+      "meanMs": 3827.9727514545466,
+      "medianMs": 3834.543144000001,
+      "p95Ms": 6424.255170999999
+    },
+    "gatedAccepted": {
+      "meanMs": 4047.881918090909,
+      "medianMs": 3838.2367310000004,
+      "p95Ms": 6634.734842999998
+    },
+    "directAcrossTurns": {
+      "meanMs": 6033.450587156251,
+      "medianMs": 4724.937785000002,
+      "p95Ms": 12614.811876
+    },
+    "gatedAcrossTurns": {
+      "meanMs": 4161.118848093751,
+      "medianMs": 4025.5831860000035,
+      "p95Ms": 6634.734842999998
+    }
+  },
+  "rows": [
+    {"seed":812250200,"direct":[{"turns":10,"ms":2655.1525170000004,"status":"SOLVED_INTEGER","qhash":"41d1506ce6af6bbd5eb6787397d0bf2303c08ea1c9463a1fbc292fb632ec7d56","states":100939}],"gated":[{"turns":10,"ms":2604.9480780000013,"status":"SOLVED_INTEGER","qhash":"41d1506ce6af6bbd5eb6787397d0bf2303c08ea1c9463a1fbc292fb632ec7d56","states":100939,"pre":{"status":"FITS_COUNT","states":100939}}]},
+    {"seed":812250201,"direct":[{"turns":10,"ms":5751.173923000001,"status":"SOLVED_INTEGER","qhash":"360eaa2ed1768cc3a7e57b54a5ddfce048c4b9d0a138ae34d5cc1f771660687d","states":199341}],"gated":[{"turns":10,"ms":6189.024447,"status":"SOLVED_INTEGER","qhash":"360eaa2ed1768cc3a7e57b54a5ddfce048c4b9d0a138ae34d5cc1f771660687d","states":199341,"pre":{"status":"FITS_COUNT","states":199341}}]},
+    {"seed":812250202,"direct":[{"turns":10,"ms":1064.031343,"status":"SOLVED_INTEGER","qhash":"9a902884dd07509060ce7cf82a566e3add2e521a5b5626d08018b8691c6d7d14","states":30014}],"gated":[{"turns":10,"ms":900.7460500000002,"status":"SOLVED_INTEGER","qhash":"9a902884dd07509060ce7cf82a566e3add2e521a5b5626d08018b8691c6d7d14","states":30014,"pre":{"status":"FITS_COUNT","states":30014}}]},
+    {"seed":812250203,"direct":[{"turns":10,"ms":2676.7831160000005,"status":"SOLVED_INTEGER","qhash":"fc9bafd088df149d0051a9934ca4524bed5e963a59a78713181902056ac3b6dd","states":119014}],"gated":[{"turns":10,"ms":3838.2367310000004,"status":"SOLVED_INTEGER","qhash":"fc9bafd088df149d0051a9934ca4524bed5e963a59a78713181902056ac3b6dd","states":119014,"pre":{"status":"FITS_COUNT","states":119014}}]},
+    {"seed":812250204,"direct":[{"turns":10,"ms":6892.45918,"status":"STATE_LIMIT","v1":"hold:000001"},{"turns":9,"ms":3429.154412000001,"status":"SOLVED_INTEGER","qhash":"eb9ac0c4d15f5c2d93231991d0c934a85c368244484a38f515fc351d71e04a05","states":134762}],"gated":[{"turns":10,"ms":309.20329200000015,"status":"STATE_LIMIT","v1":"hold:000001","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":9,"ms":3109.4364490000007,"status":"SOLVED_INTEGER","qhash":"eb9ac0c4d15f5c2d93231991d0c934a85c368244484a38f515fc351d71e04a05","states":134762}]},
+    {"seed":812250205,"direct":[{"turns":10,"ms":7129.098738,"status":"STATE_LIMIT","v1":"hold:001100"},{"turns":9,"ms":3682.7447429999975,"status":"STATE_LIMIT","v1":"hold:000202"},{"turns":8,"ms":1282.698006999999,"status":"SOLVED_INTEGER","qhash":"24c755fbae51bdb5890bd79536136bde6079d4428d0659d23a83a04a2602342c","states":57991}],"gated":[{"turns":10,"ms":511.16124799999994,"status":"STATE_LIMIT","v1":"hold:001100","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":9,"ms":4284.077652,"status":"STATE_LIMIT","v1":"hold:000202"},{"turns":8,"ms":1440.2825520000006,"status":"SOLVED_INTEGER","qhash":"24c755fbae51bdb5890bd79536136bde6079d4428d0659d23a83a04a2602342c","states":57991}]},
+    {"seed":812250206,"direct":[{"turns":10,"ms":7799.4809940000005,"status":"STATE_LIMIT","v1":"hold:000003"},{"turns":9,"ms":2348.829060000001,"status":"SOLVED_INTEGER","qhash":"f05ed7dcbb30aec897bf530f970e70e0baa61c1e3d95c3a5ce2a31151c9de4d9","states":81703}],"gated":[{"turns":10,"ms":409.91031099999964,"status":"STATE_LIMIT","v1":"hold:000003","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":9,"ms":2034.4844090000006,"status":"SOLVED_INTEGER","qhash":"f05ed7dcbb30aec897bf530f970e70e0baa61c1e3d95c3a5ce2a31151c9de4d9","states":81703}]},
+    {"seed":812250207,"direct":[{"turns":10,"ms":5573.384506,"status":"SOLVED_INTEGER","qhash":"e263223ef4b45d90278ba817bc3001f02e64153a377e1ecf803f42dc0dd899d3","states":193708}],"gated":[{"turns":10,"ms":5828.022847,"status":"SOLVED_INTEGER","qhash":"e263223ef4b45d90278ba817bc3001f02e64153a377e1ecf803f42dc0dd899d3","states":193708,"pre":{"status":"FITS_COUNT","states":193708}}]},
+    {"seed":812250208,"direct":[{"turns":10,"ms":3854.0553900000014,"status":"SOLVED_INTEGER","qhash":"ccd91b6b21f984105f93bc934394df8f15a6edacca4ac9a63709ace47a9a5d51","states":151606}],"gated":[{"turns":10,"ms":4815.549261,"status":"SOLVED_INTEGER","qhash":"ccd91b6b21f984105f93bc934394df8f15a6edacca4ac9a63709ace47a9a5d51","states":151606,"pre":{"status":"FITS_COUNT","states":151606}}]},
+    {"seed":812250209,"direct":[{"turns":10,"ms":3834.543144000001,"status":"SOLVED_INTEGER","qhash":"72b6b97be00d09ffd98557559cffb2adcfcb8db1f3365594f6be152717a97723","states":139252}],"gated":[{"turns":10,"ms":3780.063757,"status":"SOLVED_INTEGER","qhash":"72b6b97be00d09ffd98557559cffb2adcfcb8db1f3365594f6be152717a97723","states":139252,"pre":{"status":"FITS_COUNT","states":139252}}]},
+    {"seed":812250210,"direct":[{"turns":10,"ms":2713.649903,"status":"SOLVED_INTEGER","qhash":"43ffa021a7f2e64003bfe8d27c73f9cae52e7cec47ef181b85b5b04b746a5687","states":104662}],"gated":[{"turns":10,"ms":2622.9458350000004,"status":"SOLVED_INTEGER","qhash":"43ffa021a7f2e64003bfe8d27c73f9cae52e7cec47ef181b85b5b04b746a5687","states":104662,"pre":{"status":"FITS_COUNT","states":104662}}]},
+    {"seed":812250211,"direct":[{"turns":10,"ms":6424.255170999999,"status":"SOLVED_INTEGER","qhash":"78251326245a1963f2bac25d37872d3d190734564d20742dba32856aa2d91ff5","states":236249}],"gated":[{"turns":10,"ms":6875.157131,"status":"SOLVED_INTEGER","qhash":"78251326245a1963f2bac25d37872d3d190734564d20742dba32856aa2d91ff5","states":236249,"pre":{"status":"FITS_COUNT","states":236249}}]},
+    {"seed":812250212,"direct":[{"turns":10,"ms":2295.939106,"status":"SOLVED_INTEGER","qhash":"a1b730826a143de0f221489d9a65c4f66344b44dd40c4853486c01a52236a831","states":102420}],"gated":[{"turns":10,"ms":2813.426729999999,"status":"SOLVED_INTEGER","qhash":"a1b730826a143de0f221489d9a65c4f66344b44dd40c4853486c01a52236a831","states":102420,"pre":{"status":"FITS_COUNT","states":102420}}]},
+    {"seed":812250213,"direct":[{"turns":10,"ms":4100.7900359999985,"status":"SOLVED_INTEGER","qhash":"b6ea8a79e7ab6a80d5a82552baedcc83109cb26c28717b7e635e96e8cb4ed069","states":160852}],"gated":[{"turns":10,"ms":4403.976008999998,"status":"SOLVED_INTEGER","qhash":"b6ea8a79e7ab6a80d5a82552baedcc83109cb26c28717b7e635e96e8cb4ed069","states":160852,"pre":{"status":"FITS_COUNT","states":160852}}]},
+    {"seed":812250214,"direct":[{"turns":10,"ms":6682.820288000001,"status":"STATE_LIMIT","v1":"hold:000200"},{"turns":9,"ms":4138.543184999999,"status":"STATE_LIMIT","v1":"hold:020002"},{"turns":8,"ms":1081.3220679999977,"status":"SOLVED_INTEGER","qhash":"bc2c2241abc1d72f8f79021b19c2aec7a32af0f25a141c097950aa40d107a09d","states":42520}],"gated":[{"turns":10,"ms":406.9884469999997,"status":"STATE_LIMIT","v1":"hold:000200","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":9,"ms":4394.7107719999985,"status":"STATE_LIMIT","v1":"hold:020002"},{"turns":8,"ms":1044.1318920000012,"status":"SOLVED_INTEGER","qhash":"bc2c2241abc1d72f8f79021b19c2aec7a32af0f25a141c097950aa40d107a09d","states":42520}]},
+    {"seed":812250215,"direct":[{"turns":10,"ms":649.6987070000014,"status":"SOLVED_INTEGER","qhash":"93a8c9ad94f9a818cb7f0006dcb71aabaed07f526e66b4e9c0651f3e0d90b39e","states":29609}],"gated":[{"turns":10,"ms":715.5603969999993,"status":"SOLVED_INTEGER","qhash":"93a8c9ad94f9a818cb7f0006dcb71aabaed07f526e66b4e9c0651f3e0d90b39e","states":29609,"pre":{"status":"FITS_COUNT","states":29609}}]},
+    {"seed":812250216,"direct":[{"turns":10,"ms":6223.3565089999975,"status":"STATE_LIMIT","v1":"score:straight:20"},{"turns":9,"ms":2830.247921000002,"status":"SOLVED_INTEGER","qhash":"d30451cecc0295bc308eaddd351fbed3c504e942be75d000a3e82a6c188ba14e","states":121512}],"gated":[{"turns":10,"ms":419.3801880000028,"status":"STATE_LIMIT","v1":"score:straight:20","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":9,"ms":2687.99222,"status":"SOLVED_INTEGER","qhash":"d30451cecc0295bc308eaddd351fbed3c504e942be75d000a3e82a6c188ba14e","states":121512}]},
+    {"seed":812250217,"direct":[{"turns":10,"ms":5599.4462459999995,"status":"SOLVED_INTEGER","qhash":"6ae8b39d6527674446ab8af3e9e87e0520ed1b87ec842246fbf1ac2f7de63290","states":192985}],"gated":[{"turns":10,"ms":5780.173770999998,"status":"SOLVED_INTEGER","qhash":"6ae8b39d6527674446ab8af3e9e87e0520ed1b87ec842246fbf1ac2f7de63290","states":192985,"pre":{"status":"FITS_COUNT","states":192985}}]},
+    {"seed":812250218,"direct":[{"turns":10,"ms":4321.740508,"status":"SOLVED_INTEGER","qhash":"ccd8ec740bf63508bf43fa1524456e6d9844202ea26c597781a640dd760418d7","states":166308}],"gated":[{"turns":10,"ms":4463.371167000001,"status":"SOLVED_INTEGER","qhash":"ccd8ec740bf63508bf43fa1524456e6d9844202ea26c597781a640dd760418d7","states":166308,"pre":{"status":"FITS_COUNT","states":166308}}]},
+    {"seed":812250219,"direct":[{"turns":10,"ms":7361.227175,"status":"STATE_LIMIT","v1":"hold:000001"},{"turns":9,"ms":3468.180410000001,"status":"SOLVED_INTEGER","qhash":"3c2dc92cc3f2c22fd14ca39311a9972e2a90b4997fcc4ee5df863eaa8ef44358","states":137837}],"gated":[{"turns":10,"ms":449.7977570000003,"status":"STATE_LIMIT","v1":"hold:000001","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":9,"ms":3684.4285789999994,"status":"SOLVED_INTEGER","qhash":"3c2dc92cc3f2c22fd14ca39311a9972e2a90b4997fcc4ee5df863eaa8ef44358","states":137837}]},
+    {"seed":812250220,"direct":[{"turns":10,"ms":3420.841443000001,"status":"SOLVED_INTEGER","qhash":"9a539f5a51e3b0686f18710bef11b9801c6fab2b7a277264286f29aa6b02bc27","states":143487}],"gated":[{"turns":10,"ms":3764.2679830000015,"status":"SOLVED_INTEGER","qhash":"9a539f5a51e3b0686f18710bef11b9801c6fab2b7a277264286f29aa6b02bc27","states":143487,"pre":{"status":"FITS_COUNT","states":143487}}]},
+    {"seed":812250221,"direct":[{"turns":10,"ms":6227.755956999998,"status":"STATE_LIMIT","v1":"hold:000200"},{"turns":9,"ms":2169.640133000001,"status":"SOLVED_INTEGER","qhash":"8a1febf1c7f6616df9c3e860eab685fd0440dae7257a87d031f4a43a494c0dd1","states":92409}],"gated":[{"turns":10,"ms":407.849635999999,"status":"STATE_LIMIT","v1":"hold:000200","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":9,"ms":2683.169483999998,"status":"SOLVED_INTEGER","qhash":"8a1febf1c7f6616df9c3e860eab685fd0440dae7257a87d031f4a43a494c0dd1","states":92409}]},
+    {"seed":812250222,"direct":[{"turns":10,"ms":3763.776534000004,"status":"SOLVED_INTEGER","qhash":"2650799e70a13c9671d3dbaaf10c000a29e2296c7010012e97e59653217a3549","states":150797}],"gated":[{"turns":10,"ms":3796.7433569999994,"status":"SOLVED_INTEGER","qhash":"2650799e70a13c9671d3dbaaf10c000a29e2296c7010012e97e59653217a3549","states":150797,"pre":{"status":"FITS_COUNT","states":150797}}]},
+    {"seed":812250223,"direct":[{"turns":10,"ms":6675.857048000002,"status":"STATE_LIMIT","v1":"hold:001111"},{"turns":9,"ms":4321.081188,"status":"STATE_LIMIT","v1":"hold:001111"},{"turns":8,"ms":1731.6481559999993,"status":"SOLVED_INTEGER","qhash":"ff584100a76d4eddde4685e4c0a3f2b59e59da80b7ca417af74a75bc617f67ea","states":66124}],"gated":[{"turns":10,"ms":392.4289120000012,"status":"STATE_LIMIT","v1":"hold:001111","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":9,"ms":3691.938641999999,"status":"STATE_LIMIT","v1":"hold:001111"},{"turns":8,"ms":1477.937431000002,"status":"SOLVED_INTEGER","qhash":"ff584100a76d4eddde4685e4c0a3f2b59e59da80b7ca417af74a75bc617f67ea","states":66124}]},
+    {"seed":812250224,"direct":[{"turns":10,"ms":4724.937785000002,"status":"SOLVED_INTEGER","qhash":"3c946708a5859accc24cbb3b26d67a11cbb13b7b0b8669125515404ef01953d4","states":192334}],"gated":[{"turns":10,"ms":4929.765653000002,"status":"SOLVED_INTEGER","qhash":"3c946708a5859accc24cbb3b26d67a11cbb13b7b0b8669125515404ef01953d4","states":192334,"pre":{"status":"FITS_COUNT","states":192334}}]},
+    {"seed":812250225,"direct":[{"turns":10,"ms":6838.614581000002,"status":"SOLVED_INTEGER","qhash":"1d1209c76bcc710d8e1d96bccf8be3269dff020227b615078330bb5ab23345a5","states":239927}],"gated":[{"turns":10,"ms":6634.734842999998,"status":"SOLVED_INTEGER","qhash":"1d1209c76bcc710d8e1d96bccf8be3269dff020227b615078330bb5ab23345a5","states":239927,"pre":{"status":"FITS_COUNT","states":239927}}]},
+    {"seed":812250226,"direct":[{"turns":10,"ms":7091.735456999999,"status":"STATE_LIMIT","v1":"hold:000200"},{"turns":9,"ms":3672.325751999997,"status":"SOLVED_INTEGER","qhash":"83f9912b790c3bcf82dcbaebdc6961af22f673e6e7b84aded31548be61d9234b","states":125955}],"gated":[{"turns":10,"ms":403.5935630000022,"status":"STATE_LIMIT","v1":"hold:000200","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":9,"ms":3621.9896230000013,"status":"SOLVED_INTEGER","qhash":"83f9912b790c3bcf82dcbaebdc6961af22f673e6e7b84aded31548be61d9234b","states":125955}]},
+    {"seed":812250227,"direct":[{"turns":10,"ms":4002.5116439999983,"status":"SOLVED_INTEGER","qhash":"86a1b53fd6ee8a6275a1ebb499dbcf064bacb5843cf4ae0fa5d33911de3ff13d","states":157490}],"gated":[{"turns":10,"ms":4108.178345,"status":"SOLVED_INTEGER","qhash":"86a1b53fd6ee8a6275a1ebb499dbcf064bacb5843cf4ae0fa5d33911de3ff13d","states":157490,"pre":{"status":"FITS_COUNT","states":157490}}]},
+    {"seed":812250228,"direct":[{"turns":10,"ms":1977.3607520000005,"status":"SOLVED_INTEGER","qhash":"55a7cacb6594b4f8947128fc04b38967bb5b51f4844e9c5bc3a64f4c19f10b56","states":76706}],"gated":[{"turns":10,"ms":2210.237354000001,"status":"SOLVED_INTEGER","qhash":"55a7cacb6594b4f8947128fc04b38967bb5b51f4844e9c5bc3a64f4c19f10b56","states":76706,"pre":{"status":"FITS_COUNT","states":76706}}]},
+    {"seed":812250229,"direct":[{"turns":10,"ms":1987.139323000003,"status":"SOLVED_INTEGER","qhash":"0d288f4692ad28311a74a4c5ba1349aacf67c44f1772c83aca45a2479d8c5f9d","states":81238}],"gated":[{"turns":10,"ms":2068.1835129999963,"status":"SOLVED_INTEGER","qhash":"0d288f4692ad28311a74a4c5ba1349aacf67c44f1772c83aca45a2479d8c5f9d","states":81238,"pre":{"status":"FITS_COUNT","states":81238}}]},
+    {"seed":812250230,"direct":[{"turns":10,"ms":5985.574854000006,"status":"SOLVED_INTEGER","qhash":"d9ae0081246c89b8cc6620ebb24173a3a8e17dc2e8914c93cd3ffefbe9a1ea42","states":211644}],"gated":[{"turns":10,"ms":5910.088938999994,"status":"SOLVED_INTEGER","qhash":"d9ae0081246c89b8cc6620ebb24173a3a8e17dc2e8914c93cd3ffefbe9a1ea42","states":211644,"pre":{"status":"FITS_COUNT","states":211644}}]},
+    {"seed":812250231,"direct":[{"turns":10,"ms":6847.847376999998,"status":"STATE_LIMIT","v1":"hold:200200"},{"turns":9,"ms":3975.765806999996,"status":"STATE_LIMIT","v1":"hold:000022"},{"turns":8,"ms":1791.1986920000054,"status":"SOLVED_INTEGER","qhash":"f2d68683474510771dfe273fc56ce2104c8393622b41498ccdbf6edb686e450a","states":74289}],"gated":[{"turns":10,"ms":477.97318200000154,"status":"STATE_LIMIT","v1":"hold:200200","pre":{"status":"EXCEEDS_COUNT","states":250001}},{"turns":9,"ms":3985.1038850000004,"status":"STATE_LIMIT","v1":"hold:000022"},{"turns":8,"ms":1774.430815000007,"status":"SOLVED_INTEGER","qhash":"f2d68683474510771dfe273fc56ce2104c8393622b41498ccdbf6edb686e450a","states":74289}]}
+  ]
+}
