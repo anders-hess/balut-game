@@ -30,6 +30,12 @@ export function elevenTurnSuccessorBatchValues(binary,cards,opts={}){
   return query(binary,cards,10,{...opts,mode:'cold',deep:true});
 }
 
+// Compare two scored successors without enumerating the original turn.
+export function tenTurnScorePairValues(binary,cards,opts={}){
+  assert.equal(cards.length,2);
+  return query(binary,cards,10,{...opts,deep:true});
+}
+
 function query(binary, cards, tail, {mode='shared',cap=100000,deep=false,timeout=120000}={}){
   assert(['shared','cold'].includes(mode));
   assert(Number.isSafeInteger(cap)&&cap>=1&&cap<=(deep?250000:100000));
