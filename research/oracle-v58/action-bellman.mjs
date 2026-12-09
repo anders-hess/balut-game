@@ -365,3 +365,41 @@ export function evaluateFeasibleSchedule({
     ...(withStopValues ? { stopValues: Object.fromEntries(byCategory.flatMap((values,c)=>
       values ? [...values].map(([score,q])=>['score:'+CATEGORIES[c]+':'+score,q]) : [])) } : {}) };
 }
+
+/**
+ * Research-only opt-in: estimate selected scores with two fully adaptive
+ * turns after this score, followed by the same feasible fixed schedule.
+ * Values are lower bounds on the optimal game, not exact score gaps.
+ */
+export function evaluateThreeAdaptiveStopTable({scorecard, scoreIds}) {
+  const remaining=validatePosition(scorecard,[1,2,3,4,5],0);
+  if(remaining<3)throw new RangeError('Need at least three remaining turns');
+  const scheduledValue=newScheduleEvaluator();
+  const memo=[new Map(),new Map(),new Map()];
+  function value(card,left,depth){
+    if(left===0)return total(card);
+    const key=boardKey(card),table=memo[depth];
+    if(table.has(key))return table.get(key);
+    let q;
+    if(depth===0)q=scheduledValue(card,left,openCounts(card));
+    else{
+      const byCat=categoryScoreValues(card,next=>value(next,left-1,depth-1));
+      const stop=histogramStopValues(byCat);
+      const once=advance(stop.map(n=>n*D),stop);
+      const twice=advance(stop.map(n=>n*D**2n),once);
+      q=twice.reduce((s,n,j)=>s+n*FIRST[j],0n);
+    }
+    table.set(key,q);
+    return q;
+  }
+  const scores=Object.fromEntries([...new Set(scoreIds)].map(id=>{
+    const [,cat,scoreText]=id.split(':'),c=CATEGORIES.indexOf(cat),score=Number(scoreText);
+    if(c<0||id!=='score:'+cat+':'+score||!SPAN[c].scores.has(score)||!scorecard[cat].includes(null))
+      throw new RangeError('Illegal stop '+id);
+    const row=scorecard[cat].slice();
+    row[getTargetColumn(scorecard,cat,score)]=score;
+    return [id,value({...scorecard,[cat]:row},remaining-1,2)];
+  }));
+  return {denominator:FOCUS_TURN_DENOMINATOR**BigInt(remaining-1),scores,
+    states:memo.map(x=>x.size)};
+}
