@@ -154,8 +154,50 @@ struct PackedHash {
   return x^(x>>31);
  }
 };
-unordered_map<uint64_t,Wide,PackedHash> memo;
+#ifdef ORACLE_FLAT_VALUE_MEMO
+// Keep the probes compact, and store expensive wide values only for
+// occupied entries. Zero index denotes empty, independently of key bits.
+class FlatValueMemo {
+ struct Slot { uint64_t key=0; uint32_t index=0; };
+ vector<Slot> slots;
+ vector<Wide> values;
+ size_t position(uint64_t key) const {
+  const size_t mask=slots.size()-1;
+  size_t i=PackedHash{}(key)&mask;
+  while(slots[i].index&&slots[i].key!=key)i=(i+1)&mask;
+  return i;
+ }
+ void grow(){
+  vector<Slot> old;
+  slots.swap(old);
+  slots.resize(old.empty()?1024:old.size()*2);
+  for(auto const& s:old)if(s.index)slots[position(s.key)]=s;
+ }
+public:
+ size_t size() const { return values.size(); }
+ void clear(){ slots.clear(); values.clear(); }
+ const Wide* lookup(uint64_t key) const {
+  if(slots.empty())return nullptr;
+  const auto i=slots[position(key)].index;
+  return i?&values[i-1]:nullptr;
+ }
+ void emplace(uint64_t key,Wide const& q){
+  if(slots.empty()||values.size()*2>=slots.size())grow();
+  auto& slot=slots[position(key)];
+  if(slot.index||values.size()>=numeric_limits<uint32_t>::max())
+   throw logic_error("flat Bellman memo insertion");
+  values.push_back(q);
+  slot={key,static_cast<uint32_t>(values.size())};
+ }
+};
+FlatValueMemo memo;
 #else
+unordered_map<uint64_t,Wide,PackedHash> memo;
+#endif
+#else
+#ifdef ORACLE_FLAT_VALUE_MEMO
+#error "flat Bellman memo requires packed keys"
+#endif
 State const& memoKey(State const& s){return s;}
 unordered_map<State,Wide,Hash> memo;
 #endif
@@ -459,7 +501,11 @@ Values reroll(Values const& previous,Values const& stop,unsigned stopScale){
 Wide value(State const& s){
  if(!remaining(s))return Wide();
  const auto& key=memoKey(s);
+#ifdef ORACLE_FLAT_VALUE_MEMO
+ if(const auto* q=memo.lookup(key))return *q;
+#else
  auto it=memo.find(key);if(it!=memo.end())return it->second;
+#endif
  if(memo.size()+active>=static_cast<size_t>(limitStates))
   throw runtime_error("EXACT_RESOURCE_LIMIT_NO_FALLBACK");
  ++active;
