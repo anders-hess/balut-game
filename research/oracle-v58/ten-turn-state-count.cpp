@@ -4,6 +4,26 @@
 #include "../oracle-v47/exact_reachable.cpp"
 #undef main
 
+#if defined(ORACLE_FLAT_COUNT_KEYS) && !defined(ORACLE_PACKED_STATE_KEY)
+#error "flat preflight requires exact packed keys"
+#endif
+#ifdef ORACLE_FLAT_COUNT_KEYS
+struct FlatKeys {
+ vector<uint64_t> slots;size_t used=0;
+ explicit FlatKeys(size_t cap):slots(bit_ceil(2*(cap+1)),0){}
+ bool insert(uint64_t key){
+  if(!key)throw logic_error("terminal key reached nonterminal count");
+  const size_t mask=slots.size()-1;
+  for(size_t i=integer_tail::PackedHash{}(key)&mask;;i=(i+1)&mask){
+   auto& cell=slots[i];
+   if(cell==key)return false;
+   if(!cell){cell=key;++used;return true;}
+  }
+ }
+ size_t size()const{return used;}
+};
+#endif
+
 int main(int argc,char** argv){
  try{
   if(argc!=23)throw runtime_error("expected native probe arguments");
@@ -29,12 +49,21 @@ int main(int argc,char** argv){
    for(auto const& h:rolls)seen[score(c,h)]=true;
    for(int s=0;s<(int)seen.size();s++)if(seen[s])scores[c].push_back(s);
   }
+#ifdef ORACLE_FLAT_COUNT_KEYS
+  FlatKeys seen(cap);
+  auto insert=[&](State const& s){return seen.insert(integer_tail::memoKey(s));};
+#elif defined(ORACLE_PACKED_STATE_KEY)
+  unordered_set<uint64_t,integer_tail::PackedHash> seen;seen.reserve(cap+1);
+  auto insert=[&](State const& s){return seen.insert(integer_tail::memoKey(s)).second;};
+#else
   unordered_set<State,Hash> seen;seen.reserve(cap+1);
+  auto insert=[&](State const& s){return seen.insert(s).second;};
+#endif
   auto visit=[&](auto&& self,State const& s,int depth)->bool{
    if(depth<=1)return true;
    for(int c=0;c<7;c++)if(s.k[c])for(const int score:scores[c]){
     auto next=advance(s,c,score).first;
-    if(!seen.insert(next).second)continue;
+    if(!insert(next))continue;
     if(seen.size()>(size_t)cap||!self(self,next,depth-1))return false;
    }
    return true;
