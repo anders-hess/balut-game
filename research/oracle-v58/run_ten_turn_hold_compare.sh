@@ -8,4 +8,4 @@ src=../oracle-v47/exact_reachable.cpp
 g++ "${base[@]}" "$src" -o "$tmp/ref"
 g++ "${base[@]}" -DORACLE_HOLD_FIXED_COMPARE "$src" -o "$tmp/fast"
 g++ "${base[@]}" -DORACLE_HOLD_FIXED_COMPARE -DORACLE_CHECK_HOLD_FIXED_COMPARE "$src" -o "$tmp/check"
-node ten-turn-hold-compare.mjs "$tmp/ref" "$tmp/fast" "$tmp/check"
+node ten-turn-hold-compare.mjs "$@" "$tmp/ref" "$tmp/fast" "$tmp/check"

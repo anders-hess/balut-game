@@ -5,7 +5,10 @@ import { cachedV1Guide } from './fast-v1-guide.mjs';
 import { reachFirstRoll } from './eight-turn-expectation.mjs';
 import { nativeProbe } from './native-tail-probe.mjs';
 
-const config={seedBase:812270400,boards:24,workers:8,cap:250000,timeout:22000};
+const sequential=isMainThread?process.argv[2]==='--sequential':workerData[0];
+const config=sequential?
+  {seedBase:812280500,boards:24,workers:1,cap:250000,timeout:22000}:
+  {seedBase:812270400,boards:24,workers:8,cap:250000,timeout:22000};
 function block(ref,fast,checked,worker){
   const rows=[];
   const {guide}=cachedV1Guide();
@@ -53,17 +56,18 @@ function summarize(rows){
     refAllP95Ms:p(rows.map(r=>r.refMs),.95),fastAllP95Ms:p(rows.map(r=>r.fastMs),.95)
   };
 }
-if(!isMainThread)parentPort.postMessage(block(...workerData));
-else if(process.argv[2]==='--frozen'){
-  const f=JSON.parse(readFileSync(new URL('./ten-turn-hold-compare-results.json',import.meta.url)));
+if(!isMainThread)parentPort.postMessage(block(...workerData.slice(1)));
+else if(process.argv[sequential?3:2]==='--frozen'){
+  const name=sequential?'ten-turn-hold-compare-sequential':'ten-turn-hold-compare';
+  const f=JSON.parse(readFileSync(new URL('./'+name+'-results.json',import.meta.url)));
   assert.deepEqual(f.config,config);
   assert.deepEqual(f.summary,summarize(f.rows));
   console.log('PASS: frozen hold comparison checks');
 }else{
-  const args=process.argv.slice(2);
+  const args=process.argv.slice(sequential?3:2);
   assert.equal(args.length,3);
   const chunks=await Promise.all(Array.from({length:config.workers},(_,i)=>new Promise((res,rej)=>{
-    const w=new Worker(new URL(import.meta.url),{workerData:[...args,i]});
+    const w=new Worker(new URL(import.meta.url),{workerData:[sequential,...args,i]});
     w.once('message',res);w.once('error',rej);w.once('exit',c=>{if(c)rej(Error('worker '+c));});
   })));
   const rows=chunks.flat().sort((a,b)=>a.seed-b.seed);
