@@ -37,7 +37,8 @@ int main(int argc,char** argv){
   if(cap<1||cap>1000000||x.st<0||x.st>4-x.k[3]||x.fh<0||x.fh>4-x.k[4]||
      x.ba<0||x.ba>4-x.k[6]||x.total<0||x.total>820)throw runtime_error("invalid input");
   const auto root=shape(x);
-  if(remaining(root)!=10)throw runtime_error("expected ten turns");
+  const int turns=remaining(root);
+  if(turns!=10&&turns!=11)throw runtime_error("expected ten or eleven turns");
   // Only scoring edges change the scorecard. Every native score value is
   // considered from every open category by stops(). Traverse those edges
   // once per canonical card. Exclude the root and terminal cards, neither
@@ -68,7 +69,7 @@ int main(int argc,char** argv){
    }
    return true;
   };
-  const bool fits=visit(visit,root,10);
+  const bool fits=visit(visit,root,turns);
   cout<<"{\"status\":\""<<(fits?"FITS_COUNT":"EXCEEDS_COUNT")<<"\",\"states\":"<<seen.size()<<"}\n";
   return 0;
  }catch(exception const& e){cerr<<e.what()<<'\n';return 2;}

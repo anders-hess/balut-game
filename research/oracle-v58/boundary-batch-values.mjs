@@ -25,6 +25,11 @@ export function extendedBoundaryBatchValues(binary,cards,tail,opts={}){
   return query(binary,cards,tail,{...opts,deep:true});
 }
 
+// Separate opt-in adapter for the eleven-turn cold successor check.
+export function elevenTurnSuccessorBatchValues(binary,cards,opts={}){
+  return query(binary,cards,10,{...opts,mode:'cold',deep:true});
+}
+
 function query(binary, cards, tail, {mode='shared',cap=100000,deep=false,timeout=120000}={}){
   assert(['shared','cold'].includes(mode));
   assert(Number.isSafeInteger(cap)&&cap>=1&&cap<=(deep?250000:100000));
