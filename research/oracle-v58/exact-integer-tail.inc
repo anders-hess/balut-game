@@ -180,8 +180,56 @@ uint64_t* profileStopChildren=nullptr;
 PhaseTotals* profileReroll=nullptr;
 #endif
 
-Wide scored(State const& s,int cat,int points){
+#ifdef ORACLE_LOCAL_SCORE_CANON
+#if !defined(ORACLE_COMPACT_REWARD_STATE) || defined(ORACLE_NEUTRAL_SLOTS) || defined(ORACLE_BONUS_SCORE_LATTICE) || defined(ORACLE_BONUS_ATTAINABLE_SUM)
+#error "local score normalization requires the plain compact score quotient"
+#endif
+// The canonical parent already encodes every other category. An edge
+// changes one row, one survival flag at most, and the shared bonus phase.
+pair<State,int> localScoreAdvance(State s,int c,int score,int parentMax){
+#ifdef ORACLE_CHECK_LOCAL_SCORE_CANON
+ const auto ref=advance(s,c,score);
+#endif
+ int reward=0;
+ if(s.total!=BONUS_LOCKED){
+  reward=bonus(s.total+score)-bonus(s.total);
+  s.total=phase(s.total+score);
+  const int next=s.total<300?300:s.total<350?350:s.total<400?400:s.total<450?450:500;
+  if(s.total+parentMax-M[c]<next)s.total=BONUS_LOCKED;
+ }
+ --s.k[c];
+ const int j=pi(c);
+ if(j>=0&&s.p[j]!=DEAD){
+  const int points=s.p[j]+score;
+  if(points>=T[j]){s.p[j]=DEAD;reward+=2;}
+  else s.p[j]=points+s.k[c]*M[c]<T[j]?DEAD:points;
+ }
+ if(c==3||c==4){
+  const unsigned bit=1u<<(c-3);
+  if(!score)s.alive&=~bit;
+  if(!s.k[c]){
+   if(s.alive&bit)reward+=c==3?4:3;
+   s.alive&=~bit;
+  }
+ }
+ if(c==6&&score>0)reward+=2;
+#ifdef ORACLE_CHECK_LOCAL_SCORE_CANON
+ if(!(s==ref.first)||reward!=ref.second)throw logic_error("local score state or reward mismatch");
+#endif
+ return {s,reward};
+}
+#endif
+
+Wide scored(State const& s,int cat,int points
+#ifdef ORACLE_LOCAL_SCORE_CANON
+ ,int parentMax=-1
+#endif
+){
+#ifdef ORACLE_LOCAL_SCORE_CANON
+ auto [next,inc]=parentMax>=0?localScoreAdvance(s,cat,points,parentMax):advance(s,cat,points);
+#else
  auto [next,inc]=advance(s,cat,points);
+#endif
  if(inc<0)throw logic_error("negative incremental reward");
 #ifdef ORACLE_PROFILE_PHASES
  auto* const parent=profileStopChildren;
@@ -197,6 +245,10 @@ Wide scored(State const& s,int cat,int points){
 
 Values stops(State const& s){
  Values out;
+#ifdef ORACLE_LOCAL_SCORE_CANON
+ int parentMax=0;
+ for(int c=0;c<7;c++)parentMax+=s.k[c]*M[c];
+#endif
 #ifdef ORACLE_NEUTRAL_SLOTS
  if(s.neutral)out.fill(scored(s,-1,0));
 #endif
@@ -205,7 +257,14 @@ Values stops(State const& s){
   array<bool,51> seen{};
   for(int i=0;i<252;i++){
    int sc=tableScore[c][i];
-   if(!seen[sc]){v[sc]=scored(s,c,sc);seen[sc]=true;}
+   if(!seen[sc]){
+    v[sc]=scored(s,c,sc
+#ifdef ORACLE_LOCAL_SCORE_CANON
+     ,parentMax
+#endif
+    );
+    seen[sc]=true;
+   }
    if(out[i]<v[sc])out[i]=v[sc];
   }
  }
