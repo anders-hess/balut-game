@@ -1,0 +1,97 @@
+{
+  "design": {
+    "base": 812384000,
+    "boards": 24,
+    "workers": 6,
+    "cap": 250000,
+    "timeout": 24000,
+    "windows": [
+      1000,
+      2500,
+      5000
+    ]
+  },
+  "summary": {
+    "roots": 24,
+    "solved": 22,
+    "capped": 2,
+    "exactActionChecks": 907,
+    "reportsRendered": 16632,
+    "medianReportMs": 0.4430932354497354,
+    "medianSerializedBytes": 5731,
+    "byTurn": [
+      {
+        "turns": 9,
+        "solved": 12,
+        "medianPrepMs": 2236.5896969999994,
+        "medianColdMs": 2284.2326859999994,
+        "ready": [
+          {
+            "ms": 1000,
+            "count": 2,
+            "from": 12
+          },
+          {
+            "ms": 2500,
+            "count": 6,
+            "from": 12
+          },
+          {
+            "ms": 5000,
+            "count": 11,
+            "from": 12
+          }
+        ]
+      },
+      {
+        "turns": 10,
+        "solved": 10,
+        "medianPrepMs": 2533.758267,
+        "medianColdMs": 2768.957182,
+        "ready": [
+          {
+            "ms": 1000,
+            "count": 0,
+            "from": 12
+          },
+          {
+            "ms": 2500,
+            "count": 3,
+            "from": 12
+          },
+          {
+            "ms": 5000,
+            "count": 8,
+            "from": 12
+          }
+        ]
+      }
+    ]
+  },
+  "rows": [
+    {"seed":812384000,"turns":9,"status":"SOLVED_INTEGER","coldMs":3842.790198999999,"prepMs":3672.309888,"parity":101,"plays":756,"lookupMs":0.5613557632275111,"bytes":8039},
+    {"seed":812384001,"turns":9,"status":"SOLVED_INTEGER","coldMs":2284.2326859999994,"prepMs":2236.5896969999994,"parity":19,"plays":756,"lookupMs":0.2791850687830707,"bytes":5191},
+    {"seed":812384002,"turns":10,"status":"SOLVED_INTEGER","coldMs":4880.5097670000005,"prepMs":5584.011795,"parity":27,"plays":756,"lookupMs":0.4177990357142859,"bytes":5732},
+    {"seed":812384003,"turns":10,"status":"SOLVED_INTEGER","coldMs":2768.957182,"prepMs":2525.756373,"parity":65,"plays":756,"lookupMs":0.4138719497354484,"bytes":8044},
+    {"seed":812384004,"turns":9,"status":"SOLVED_INTEGER","coldMs":4731.43966,"prepMs":5261.798027,"parity":20,"plays":756,"lookupMs":0.5316855198412697,"bytes":7686},
+    {"seed":812384005,"turns":9,"status":"SOLVED_INTEGER","coldMs":392.73098599999867,"prepMs":450.28988299999946,"parity":20,"plays":756,"lookupMs":0.42050636375661365,"bytes":4053},
+    {"seed":812384006,"turns":10,"status":"SOLVED_INTEGER","coldMs":3412.344041,"prepMs":3358.56018,"parity":89,"plays":756,"lookupMs":0.458326193121694,"bytes":6073},
+    {"seed":812384007,"turns":10,"status":"SOLVED_INTEGER","coldMs":4732.477143,"prepMs":4505.198604000001,"parity":27,"plays":756,"lookupMs":0.371269133597885,"bytes":5732},
+    {"seed":812384008,"turns":9,"status":"SOLVED_INTEGER","coldMs":1674.4123449999997,"prepMs":1549.280979,"parity":19,"plays":756,"lookupMs":0.5212947473544974,"bytes":4857},
+    {"seed":812384009,"turns":9,"status":"SOLVED_INTEGER","coldMs":3001.1771940000003,"prepMs":2885.736889999999,"parity":101,"plays":756,"lookupMs":0.39387070370370536,"bytes":6548},
+    {"seed":812384010,"turns":10,"status":"SOLVED_INTEGER","coldMs":1842.351761,"prepMs":1600.718553,"parity":21,"plays":756,"lookupMs":0.5505005343915347,"bytes":5340},
+    {"seed":812384011,"turns":10,"status":"SOLVED_INTEGER","coldMs":2836.192849,"prepMs":2533.758267,"parity":27,"plays":756,"lookupMs":0.44379476587301536,"bytes":5360},
+    {"seed":812384012,"turns":9,"status":"SOLVED_INTEGER","coldMs":2666.186523000004,"prepMs":2839.441874,"parity":61,"plays":756,"lookupMs":0.33033780952380903,"bytes":5544},
+    {"seed":812384013,"turns":9,"status":"SOLVED_INTEGER","coldMs":1376.0431009999957,"prepMs":1362.7372539999997,"parity":21,"plays":756,"lookupMs":0.30952336640212036,"bytes":4857},
+    {"seed":812384014,"turns":10,"status":"SOLVED_INTEGER","coldMs":1703.3160199999984,"prepMs":1726.4688160000005,"parity":27,"plays":756,"lookupMs":0.34164181084656176,"bytes":5327},
+    {"seed":812384015,"turns":10,"status":"SOLVED_INTEGER","coldMs":2289.094971999999,"prepMs":2631.339269,"parity":71,"plays":756,"lookupMs":0.5155761931216951,"bytes":7329},
+    {"seed":812384016,"turns":9,"status":"SOLVED_INTEGER","coldMs":1528.0451549999998,"prepMs":1551.7868550000003,"parity":22,"plays":756,"lookupMs":0.4972124060846553,"bytes":5544},
+    {"seed":812384017,"turns":9,"status":"SOLVED_INTEGER","coldMs":2917.9090209999995,"prepMs":3441.550557999999,"parity":20,"plays":756,"lookupMs":0.5628701388888908,"bytes":7687},
+    {"seed":812384018,"turns":10,"status":"STATE_LIMIT","coldMs":6345.7606849999975,"prepMs":6568.606251000001},
+    {"seed":812384019,"turns":10,"status":"STATE_LIMIT","coldMs":6111.918249000002,"prepMs":6041.767463999997},
+    {"seed":812384020,"turns":9,"status":"SOLVED_INTEGER","coldMs":427.9821669999983,"prepMs":465.3483399999968,"parity":21,"plays":756,"lookupMs":0.4545492923280445,"bytes":4338},
+    {"seed":812384021,"turns":9,"status":"SOLVED_INTEGER","coldMs":3977.5685090000006,"prepMs":3749.7064119999995,"parity":85,"plays":756,"lookupMs":0.4627596997354515,"bytes":8374},
+    {"seed":812384022,"turns":10,"status":"SOLVED_INTEGER","coldMs":2006.8498369999998,"prepMs":2028.6584930000008,"parity":27,"plays":756,"lookupMs":0.4430932354497354,"bytes":5731},
+    {"seed":812384023,"turns":10,"status":"SOLVED_INTEGER","coldMs":4843.049186999999,"prepMs":5289.492996000001,"parity":16,"plays":756,"lookupMs":0.4088670171957674,"bytes":6077}
+  ]
+}
