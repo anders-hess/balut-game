@@ -1,0 +1,176 @@
+{
+  "development": {
+    "first": 3900000000,
+    "n": 16,
+    "eligible": 16,
+    "panelDisagreements": 4,
+    "consensus": {
+      "switches": 0,
+      "wins": 0,
+      "losses": 0,
+      "positiveSum": 0,
+      "negativeSum": 0,
+      "switchedMean": null,
+      "mean": 0,
+      "min": 0,
+      "max": 0,
+      "approx95": null
+    },
+    "pool": {
+      "switches": 2,
+      "wins": 1,
+      "losses": 1,
+      "positiveSum": 0.2663557428338212,
+      "negativeSum": -0.28653033822062557,
+      "switchedMean": -0.010087297693402192,
+      "mean": -0.001260912211675274,
+      "min": -0.28653033822062557,
+      "max": 0.2663557428338212,
+      "approx95": [
+        -0.05075165255371859,
+        0.04822982813036804
+      ]
+    },
+    "v1": {
+      "switches": 0,
+      "wins": 0,
+      "losses": 0,
+      "positiveSum": 0,
+      "negativeSum": 0,
+      "switchedMean": null,
+      "mean": 0,
+      "min": 0,
+      "max": 0,
+      "approx95": null
+    },
+    "paired": {
+      "mean": 0.001260912211675274,
+      "min": -0.2663557428338212,
+      "max": 0.28653033822062557,
+      "approx95": [
+        -0.04822982813036804,
+        0.05075165255371859
+      ]
+    }
+  },
+  "blind": {
+    "first": 3901000000,
+    "n": 160,
+    "eligible": 160,
+    "panelDisagreements": 30,
+    "consensus": {
+      "switches": 14,
+      "wins": 13,
+      "losses": 1,
+      "positiveSum": 7.188767404648503,
+      "negativeSum": -0.14165411238464096,
+      "switchedMean": 0.5033652351617045,
+      "mean": 0.04404445807664914,
+      "min": -0.14165411238464096,
+      "max": 1.2323268465612887,
+      "approx95": [
+        0.01560952794781403,
+        0.07247938820548425
+      ]
+    },
+    "pool": {
+      "switches": 29,
+      "wins": 23,
+      "losses": 6,
+      "positiveSum": 11.918994610428317,
+      "negativeSum": -2.631459342225038,
+      "switchedMean": 0.32025983683459575,
+      "mean": 0.05804709542627048,
+      "min": -1.2244434662916297,
+      "max": 1.2323268465612887,
+      "approx95": [
+        0.019584521928927054,
+        0.0965096689236139
+      ]
+    },
+    "v1": {
+      "switches": 0,
+      "wins": 0,
+      "losses": 0,
+      "positiveSum": 0,
+      "negativeSum": 0,
+      "switchedMean": null,
+      "mean": 0,
+      "min": 0,
+      "max": 0,
+      "approx95": null
+    },
+    "paired": {
+      "mean": -0.014002637349621339,
+      "min": -0.9137013085747189,
+      "max": 1.2244434662916297,
+      "approx95": [
+        -0.04047198486185218,
+        0.012466710162609506
+      ]
+    }
+  },
+  "exact": {
+    "first": 3902000000,
+    "n": 256,
+    "eligible": 93,
+    "panelDisagreements": 10,
+    "consensus": {
+      "switches": 7,
+      "wins": 4,
+      "losses": 3,
+      "positiveSum": 2.4313648389221116,
+      "negativeSum": -0.46299502971684603,
+      "switchedMean": 0.2811956870293236,
+      "mean": 0.007688944567208068,
+      "min": -0.37089403211064487,
+      "max": 1.2399907685453573,
+      "approx95": [
+        -0.0038241593608448025,
+        0.01920204849526094
+      ],
+      "exactBest": 197,
+      "regret": 0.05744726583825689
+    },
+    "pool": {
+      "switches": 12,
+      "wins": 8,
+      "losses": 4,
+      "positiveSum": 3.936921632235464,
+      "negativeSum": -1.1134502375138293,
+      "switchedMean": 0.23528928289346954,
+      "mean": 0.011029185135631385,
+      "min": -0.6504552077969834,
+      "max": 1.2399907685453573,
+      "approx95": [
+        -0.0028928656186289117,
+        0.024951235889891683
+      ],
+      "exactBest": 200,
+      "regret": 0.05410702526983356
+    },
+    "v1": {
+      "switches": 0,
+      "wins": 0,
+      "losses": 0,
+      "positiveSum": 0,
+      "negativeSum": 0,
+      "switchedMean": null,
+      "mean": 0,
+      "min": 0,
+      "max": 0,
+      "approx95": null,
+      "exactBest": 194,
+      "regret": 0.06513621040546497
+    },
+    "paired": {
+      "mean": -0.0033402405684233166,
+      "min": -0.5714082801734595,
+      "max": 0.6504552077969834,
+      "approx95": [
+        -0.011217154094625455,
+        0.004536672957778822
+      ]
+    }
+  }
+}
