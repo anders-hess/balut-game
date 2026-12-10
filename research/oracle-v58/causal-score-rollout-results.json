@@ -1,0 +1,138 @@
+{
+  "development": {
+    "first": 3880000000,
+    "screened": 12,
+    "eligible": 12,
+    "strictLateUpgradesAcrossEvaluatedPaths": 156,
+    "v1Continuation": {
+      "changed": 2,
+      "wins": 2,
+      "losses": 0,
+      "mean": 0.06598276570887006,
+      "min": 0,
+      "max": 0.7301031246995277,
+      "approx95": [
+        -0.05277608283488182,
+        0.18474161425262192
+      ],
+      "meanPerScreened": 0.06598276570887006
+    },
+    "strongContinuation": {
+      "changed": 2,
+      "wins": 2,
+      "losses": 0,
+      "mean": 0.04347543339056124,
+      "min": 0,
+      "max": 0.504969837277005,
+      "approx95": [
+        -0.03879952258686981,
+        0.1257503893679923
+      ],
+      "meanPerScreened": 0.04347543339056124
+    },
+    "selectorsUnderCommonStrong": {
+      "mean": 0,
+      "min": 0,
+      "max": 0,
+      "approx95": null
+    }
+  },
+  "selection": {
+    "first": 3881000000,
+    "screened": 16,
+    "eligible": 16,
+    "strictLateUpgradesAcrossEvaluatedPaths": 185,
+    "v1Continuation": {
+      "changed": 5,
+      "wins": 4,
+      "losses": 1,
+      "mean": 0.032436744711800455,
+      "min": -0.38811948394203216,
+      "max": 0.4057523097076421,
+      "approx95": [
+        -0.05443830725414517,
+        0.11931179667774608
+      ],
+      "meanPerScreened": 0.032436744711800455
+    },
+    "strongContinuation": {
+      "changed": 5,
+      "wins": 4,
+      "losses": 1,
+      "mean": 0.027589169779328696,
+      "min": -0.4541082045428485,
+      "max": 0.3920672351935413,
+      "approx95": [
+        -0.0628295672338659,
+        0.11800790679252329
+      ],
+      "meanPerScreened": 0.027589169779328696
+    },
+    "selectorsUnderCommonStrong": {
+      "mean": 0,
+      "min": 0,
+      "max": 0,
+      "approx95": null
+    }
+  },
+  "holdout": {
+    "first": 3882000000,
+    "screened": 48,
+    "eligible": 48,
+    "strictLateUpgradesAcrossEvaluatedPaths": 590,
+    "v1Continuation": {
+      "changed": 22,
+      "wins": 14,
+      "losses": 8,
+      "mean": 0.08936838740174291,
+      "min": -1.2697396667827356,
+      "max": 1.9140470565112013,
+      "approx95": [
+        -0.045574896825425204,
+        0.22431167162891102
+      ],
+      "meanPerScreened": 0.08936838740174291
+    },
+    "strongContinuation": {
+      "changed": 22,
+      "wins": 12,
+      "losses": 10,
+      "mean": 0.0778198736635595,
+      "min": -1.2742205874710397,
+      "max": 1.8124823823090874,
+      "approx95": [
+        -0.0541868640630325,
+        0.2098266113901515
+      ],
+      "meanPerScreened": 0.0778198736635595
+    },
+    "selectorsUnderCommonStrong": {
+      "mean": -0.0015966433253589013,
+      "min": -0.07663887961722726,
+      "max": 0,
+      "approx95": [
+        -0.00472606424306235,
+        0.001532777592344547
+      ]
+    }
+  },
+  "five": {
+    "first": 3883000000,
+    "screened": 64,
+    "eligible": 27,
+    "changed": 7,
+    "exactBest": 23,
+    "exactBestPositive": 23,
+    "falsePositive": 4,
+    "meanRegret": 0.055657243846726996,
+    "gain": {
+      "mean": -0.011519859148257426,
+      "min": -0.9550513771508677,
+      "max": 0.5805189925636212,
+      "approx95": [
+        -0.10393526697371339,
+        0.08089554867719853
+      ]
+    }
+  }
+}
