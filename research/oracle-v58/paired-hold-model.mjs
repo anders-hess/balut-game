@@ -4,34 +4,15 @@ import { DIST, uniqueSubsets } from '../../src/logic/oracle/probabilities.js';
 import { features, delta, trainRidge, predict } from './afterstate-score-model.mjs';
 import { boundaryBatchValues } from './boundary-batch-values.mjs';
 import { cachedV1Guide } from './fast-v1-guide.mjs';
-import { fairRollStream, applyReroll, summarize } from './paired-benchmark.mjs';
+import { fairRollStream, summarize } from './paired-benchmark.mjs';
 import { actionId, applyScore } from './rollout-screen.mjs';
+
+import {advance} from './hold-label-prefix.mjs';
 
 const splits = {train:[3812400000,128], select:[3812410000,64], test:[3812420000,256]};
 const phases = {opening:[22,24], midgame:[15,18]};
 const holdKey = dice => [...dice].sort().join('');
 const binary = process.argv[2];
-
-// Stop at the first eligible v1 decision in the assigned window, or finish
-// the prefix at the common exact boundary. All continuations follow v1.
-function advance(card, start, stream, guide, window) {
-  for (let turn=start; turn<24; turn++) {
-    let dice = stream[turn][0];
-    for (let n=0; n<3; n++) {
-      const p = {scorecard:card,currentDice:dice,turnsRemaining:28-turn,rollsRemaining:2-n};
-      const chosen = guide(p);
-      if (chosen.type === 'SCORE_NOW') {
-        card = applyScore(card,dice,chosen);
-        break;
-      }
-      assert(n<2);
-      if (window && n===1 && p.turnsRemaining>=window[0] && p.turnsRemaining<=window[1])
-        return {p,base:chosen,turn};
-      dice = applyReroll(dice,chosen.held,stream[turn][n+1]);
-    }
-  }
-  return {card};
-}
 
 // Integrate the final roll for every hold. For each distinct scoring
 // successor, use the same subsequent innovations before solving four turns.
