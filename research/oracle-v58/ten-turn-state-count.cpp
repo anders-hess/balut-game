@@ -38,7 +38,7 @@ int main(int argc,char** argv){
      x.ba<0||x.ba>4-x.k[6]||x.total<0||x.total>820)throw runtime_error("invalid input");
   const auto root=shape(x);
   const int turns=remaining(root);
-  if(turns!=10&&turns!=11)throw runtime_error("expected ten or eleven turns");
+  if(turns<9||turns>11)throw runtime_error("expected nine through eleven turns");
   // Only scoring edges change the scorecard. Every native score value is
   // considered from every open category by stops(). Traverse those edges
   // once per canonical card. Exclude the root and terminal cards, neither
