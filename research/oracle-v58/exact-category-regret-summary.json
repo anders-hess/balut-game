@@ -1,0 +1,456 @@
+{
+  "first": 3850000000,
+  "games": 256,
+  "denominator": "48873677980689257489322752273774603865660850176",
+  "summaries": [
+    {
+      "n": 256,
+      "mean": 0.08594667767724011,
+      "nominal95": [
+        0.05497609756811268,
+        0.11691725778636754
+      ],
+      "groups": {
+        "tie": {
+          "count": 180,
+          "sumBP": 0
+        },
+        "scratch-to-positive": {
+          "count": 38,
+          "sumBP": 15.035889183387399
+        },
+        "positive-to-positive": {
+          "count": 18,
+          "sumBP": 4.970323198594591
+        },
+        "scratch-to-scratch": {
+          "count": 16,
+          "sumBP": 1.7936619589290663
+        },
+        "positive-to-scratch": {
+          "count": 4,
+          "sumBP": 0.2024751444624054
+        }
+      },
+      "swaps": {
+        "balut → choice": {
+          "count": 22,
+          "sumBP": 5.297084762868808
+        },
+        "fives → choice": {
+          "count": 8,
+          "sumBP": 2.381412946433941
+        },
+        "sixes → choice": {
+          "count": 12,
+          "sumBP": 3.702557132266776
+        },
+        "straight → balut": {
+          "count": 9,
+          "sumBP": 1.1610005976340751
+        },
+        "fours → balut": {
+          "count": 2,
+          "sumBP": 0.06869040015183132
+        },
+        "fours → choice": {
+          "count": 3,
+          "sumBP": 0.945918599872771
+        },
+        "straight → choice": {
+          "count": 9,
+          "sumBP": 6.521212426885622
+        },
+        "sixes → balut": {
+          "count": 2,
+          "sumBP": 0.0812395153686628
+        },
+        "balut → fives": {
+          "count": 1,
+          "sumBP": 0.09335683326722105
+        },
+        "balut → fullHouse": {
+          "count": 2,
+          "sumBP": 0.3123816256009072
+        },
+        "balut → sixes": {
+          "count": 3,
+          "sumBP": 0.2846780131757675
+        },
+        "fives → balut": {
+          "count": 1,
+          "sumBP": 0.08792439902640209
+        },
+        "balut → straight": {
+          "count": 1,
+          "sumBP": 0.001427559261003827
+        },
+        "fullHouse → choice": {
+          "count": 1,
+          "sumBP": 1.063464673559671
+        }
+      },
+      "mechanisms": {
+        "{\"closesThreshold\":false,\"sparesLastSlotOfV1Category\":true}": {
+          "count": 55,
+          "sumBP": 18.74715707598306
+        },
+        "{\"closesThreshold\":false,\"sparesLastSlotOfV1Category\":false}": {
+          "count": 21,
+          "sumBP": 3.255192409390405
+        }
+      },
+      "topSeeds": [
+        3850000189,
+        3850000088,
+        3850000233,
+        3850000012,
+        3850000004
+      ]
+    },
+    {
+      "n": 128,
+      "mean": 0.07810937469365722,
+      "nominal95": [
+        0.036002775065608866,
+        0.12021597432170558
+      ],
+      "groups": {
+        "tie": {
+          "count": 91,
+          "sumBP": 0
+        },
+        "scratch-to-positive": {
+          "count": 14,
+          "sumBP": 4.982555763958375
+        },
+        "positive-to-positive": {
+          "count": 14,
+          "sumBP": 4.203481489296082
+        },
+        "scratch-to-scratch": {
+          "count": 7,
+          "sumBP": 0.7512910463413293
+        },
+        "positive-to-scratch": {
+          "count": 2,
+          "sumBP": 0.06067166119233637
+        }
+      },
+      "swaps": {
+        "balut → choice": {
+          "count": 9,
+          "sumBP": 1.7499683821580654
+        },
+        "fives → choice": {
+          "count": 6,
+          "sumBP": 1.5944489298467317
+        },
+        "sixes → choice": {
+          "count": 7,
+          "sumBP": 2.4858871595211514
+        },
+        "straight → balut": {
+          "count": 4,
+          "sumBP": 0.5293049961164975
+        },
+        "fours → balut": {
+          "count": 2,
+          "sumBP": 0.06869040015183132
+        },
+        "fours → choice": {
+          "count": 3,
+          "sumBP": 0.945918599872771
+        },
+        "straight → choice": {
+          "count": 3,
+          "sumBP": 2.4098141818557366
+        },
+        "sixes → balut": {
+          "count": 1,
+          "sumBP": 0.027360431124995848
+        },
+        "balut → fives": {
+          "count": 1,
+          "sumBP": 0.09335683326722105
+        },
+        "balut → fullHouse": {
+          "count": 1,
+          "sumBP": 0.09325004687312
+        }
+      },
+      "mechanisms": {
+        "{\"closesThreshold\":false,\"sparesLastSlotOfV1Category\":true}": {
+          "count": 28,
+          "sumBP": 9.066214678738886
+        },
+        "{\"closesThreshold\":false,\"sparesLastSlotOfV1Category\":false}": {
+          "count": 9,
+          "sumBP": 0.9317852820492384
+        }
+      },
+      "topSeeds": [
+        3850000088,
+        3850000012,
+        3850000004,
+        3850000071,
+        3850000005
+      ]
+    },
+    {
+      "n": 128,
+      "mean": 0.09378398066082294,
+      "nominal95": [
+        0.04823037730978072,
+        0.13933758401186516
+      ],
+      "groups": {
+        "tie": {
+          "count": 89,
+          "sumBP": 0
+        },
+        "scratch-to-positive": {
+          "count": 24,
+          "sumBP": 10.053333419429022
+        },
+        "positive-to-positive": {
+          "count": 4,
+          "sumBP": 0.7668417092985079
+        },
+        "scratch-to-scratch": {
+          "count": 9,
+          "sumBP": 1.042370912587737
+        },
+        "positive-to-scratch": {
+          "count": 2,
+          "sumBP": 0.14180348327006903
+        }
+      },
+      "swaps": {
+        "sixes → choice": {
+          "count": 5,
+          "sumBP": 1.2166699727456245
+        },
+        "balut → choice": {
+          "count": 13,
+          "sumBP": 3.5471163807107424
+        },
+        "straight → balut": {
+          "count": 5,
+          "sumBP": 0.6316956015175776
+        },
+        "balut → sixes": {
+          "count": 3,
+          "sumBP": 0.2846780131757675
+        },
+        "fives → balut": {
+          "count": 1,
+          "sumBP": 0.08792439902640209
+        },
+        "fives → choice": {
+          "count": 2,
+          "sumBP": 0.7869640165872094
+        },
+        "balut → fullHouse": {
+          "count": 1,
+          "sumBP": 0.21913157872778719
+        },
+        "straight → choice": {
+          "count": 6,
+          "sumBP": 4.111398245029886
+        },
+        "sixes → balut": {
+          "count": 1,
+          "sumBP": 0.053879084243666955
+        },
+        "balut → straight": {
+          "count": 1,
+          "sumBP": 0.001427559261003827
+        },
+        "fullHouse → choice": {
+          "count": 1,
+          "sumBP": 1.063464673559671
+        }
+      },
+      "mechanisms": {
+        "{\"closesThreshold\":false,\"sparesLastSlotOfV1Category\":true}": {
+          "count": 27,
+          "sumBP": 9.680942397244172
+        },
+        "{\"closesThreshold\":false,\"sparesLastSlotOfV1Category\":false}": {
+          "count": 12,
+          "sumBP": 2.323407127341167
+        }
+      },
+      "topSeeds": [
+        3850000189,
+        3850000233,
+        3850000245,
+        3850000154,
+        3850000220
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "seed": 3850000189,
+      "dice": "12346",
+      "rollsRemaining": 0,
+      "card": {
+        "fours": [
+          8,
+          4,
+          4,
+          8
+        ],
+        "fives": [
+          10,
+          15,
+          20,
+          20
+        ],
+        "sixes": [
+          18,
+          18,
+          12,
+          12
+        ],
+        "straight": [
+          15,
+          null,
+          20,
+          20
+        ],
+        "fullHouse": [
+          11,
+          24,
+          26,
+          16
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "base": {
+        "category": "straight",
+        "score": 0,
+        "slots": 1,
+        "short": null
+      },
+      "best": {
+        "category": "choice",
+        "score": 16,
+        "slots": 4,
+        "short": 100
+      },
+      "gain": "115489203127117444221143176851027470043066174720",
+      "gainBP": 2.3630143647619275,
+      "kind": "scratch-to-positive",
+      "actions": [
+        {
+          "category": "straight",
+          "score": 0,
+          "slots": 1,
+          "short": null,
+          "numerator": "261962304415773803358774724943431463033539375104"
+        },
+        {
+          "category": "choice",
+          "score": 16,
+          "slots": 4,
+          "short": 100,
+          "numerator": "377451507542891247579917901794458933076605549824"
+        }
+      ]
+    },
+    {
+      "seed": 3850000088,
+      "dice": "22345",
+      "rollsRemaining": 0,
+      "card": {
+        "fours": [
+          8,
+          12,
+          4,
+          8
+        ],
+        "fives": [
+          10,
+          10,
+          5,
+          20
+        ],
+        "sixes": [
+          12,
+          0,
+          6,
+          0
+        ],
+        "straight": [
+          15,
+          null,
+          20,
+          20
+        ],
+        "fullHouse": [
+          19,
+          16,
+          22,
+          22
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "base": {
+        "category": "straight",
+        "score": 0,
+        "slots": 1,
+        "short": null
+      },
+      "best": {
+        "category": "choice",
+        "score": 16,
+        "slots": 4,
+        "short": 100
+      },
+      "gain": "113669119034960478304883091431789060537695866432",
+      "gainBP": 2.3257737852238765,
+      "kind": "scratch-to-positive",
+      "actions": [
+        {
+          "category": "straight",
+          "score": 0,
+          "slots": 1,
+          "short": null,
+          "numerator": "115329934541104794909837550781204771095037669376"
+        },
+        {
+          "category": "choice",
+          "score": 16,
+          "slots": 4,
+          "short": 100,
+          "numerator": "228999053576065273214720642212993831632733535808"
+        }
+      ]
+    }
+  ]
+}
