@@ -7,16 +7,20 @@ import { boundaryBatchValues } from './boundary-batch-values.mjs';
 import { cachedV1Guide } from './fast-v1-guide.mjs';
 import { applyReroll,fairRollStream,summarize } from './paired-benchmark.mjs';
 import { actionId,applyScore } from './rollout-screen.mjs';
+import { pickLastHold } from './afterstate-last-hold.mjs';
 import { pickScoring } from './afterstate-score-policy.mjs';
 
 const pilot={base:812400000,games:768,workers:8,tail:4,opening:[22,24],midgame:[15,18],cap:100000};
 const replication={...pilot,base:812410000,games:4096};
 const decisionTypes={...pilot,base:812420000,games:4096};
+const holdPilot={...pilot,base:812430000,games:1024};
 const suite=isMainThread?process.argv[3]:workerData[2];
 const typeAudit=suite==='--decision-types';
-const cfg=typeAudit?decisionTypes:suite==='--replication'?replication:pilot;
+const holdAudit=suite==='--last-hold';
+const cfg=holdAudit?holdPilot:typeAudit?decisionTypes:suite==='--replication'?replication:pilot;
 assert(pilot.base+pilot.games<=replication.base);
 assert(replication.base+replication.games<=decisionTypes.base);
+assert(decisionTypes.base+decisionTypes.games<=holdPilot.base);
 const phases=['opening','midgame'],types=['score-to-score','score-to-scratch','scratch-to-score','scratch-to-scratch'];
 const modes=typeAudit?['v1',...phases.flatMap(p=>['all',...types].map(type=>p+'/'+type))]:
   ['v1','opening','midgame','both'];
@@ -51,7 +55,7 @@ function replay(innovations,guide,mode){
       const p={scorecard:card,currentDice,rollsRemaining:2-n,turnsRemaining};
       const base=guide(p);
       if(base.type==='SCORE_NOW'){
-        const proposed=allowed(turnsRemaining,mode)?pickScoring(p,base).choice:base;
+        const proposed=!holdAudit&&allowed(turnsRemaining,mode)?pickScoring(p,base).choice:base;
         const from=actionId(base),to=actionId(proposed);
         const choice=from!==to&&allowsType(mode,from,to)?proposed:base;
         if(choice!==base)switches.push([turnsRemaining,from,to]);
@@ -59,7 +63,10 @@ function replay(innovations,guide,mode){
         break;
       }
       assert(n<2&&base.type==='REROLL');
-      currentDice=applyReroll(currentDice,base.held,innovations[turn][n+1]);
+      const chosen=holdAudit&&n===1&&allowed(turnsRemaining,mode)?pickLastHold(p,base,guide).choice:base;
+      const from=actionId(base),to=actionId(chosen);
+      if(from!==to)switches.push([turnsRemaining,from,to]);
+      currentDice=applyReroll(currentDice,chosen.held,innovations[turn][n+1]);
     }
   }
   return {card,switches};
@@ -92,7 +99,8 @@ function stats(rows){
   for(const row of rows){
     assert.equal(row.switches[0].length,0);
     row.switches.slice(1).forEach((xs,i)=>{
-      assert(xs.every(([t,a,b])=>allowed(t,modes[i+1])&&a!==b&&allowsType(modes[i+1],a,b)));
+      assert(xs.every(([t,a,b])=>allowed(t,modes[i+1])&&a!==b&&allowsType(modes[i+1],a,b)&&
+        (holdAudit?[a,b].every(v=>v.startsWith('hold:')):[a,b].every(v=>v.startsWith('score:')))));
       if(!xs.length)assert.equal(row.deltas[i],'0');
     });
   }
@@ -111,7 +119,7 @@ else if(process.argv[2]==='--frozen'){
   assert.deepEqual(f.cfg,cfg);assert.deepEqual(f.summary,stats(f.rows));
   console.log('PASS: frozen phase isolation and paired exact-endpoint differences');
 }else{
-  const args=process.argv.slice(2);assert(args[0]);assert(args.length<=2);assert(!suite||suite==='--replication'||typeAudit);
+  const args=process.argv.slice(2);assert(args[0]);assert(args.length<=2);assert(!suite||suite==='--replication'||typeAudit||holdAudit);
   const chunks=await Promise.all(Array.from({length:cfg.workers},(_,w)=>new Promise((res,rej)=>{
     const worker=new Worker(new URL(import.meta.url),{workerData:[args[0],w,suite]});
     worker.once('message',res);worker.once('error',rej);worker.once('exit',c=>{if(c)rej(Error('worker '+c));});
