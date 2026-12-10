@@ -1,0 +1,255 @@
+{
+  "hits": {
+    "straight": 0.030864197530864196,
+    "fullHouse": 0.038580246913580245
+  },
+  "meanChoice": 23.055555555555554,
+  "dev": {
+    "first": 3860000000,
+    "games": 256,
+    "funnel": {
+      "opening": {
+        "stops": 768,
+        "scratches": 0,
+        "firstByOpen": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "boardOpportunities": [
+          54,
+          265
+        ]
+      },
+      "midgame": {
+        "stops": 1024,
+        "scratches": 12,
+        "firstByOpen": [
+          0,
+          0,
+          0,
+          10
+        ],
+        "boardOpportunities": [
+          477,
+          473
+        ]
+      }
+    },
+    "variants": {
+      "opening/1/model": {
+        "v1Events": 0,
+        "v1Games": 0,
+        "switches": 0,
+        "changedGames": 0,
+        "wins": 0,
+        "losses": 0,
+        "min": 0,
+        "mean": 0,
+        "adjusted95": null
+      },
+      "opening/1/always": {
+        "v1Events": 0,
+        "v1Games": 0,
+        "switches": 0,
+        "changedGames": 0,
+        "wins": 0,
+        "losses": 0,
+        "min": 0,
+        "mean": 0,
+        "adjusted95": null
+      },
+      "opening/2/model": {
+        "v1Events": 0,
+        "v1Games": 0,
+        "switches": 0,
+        "changedGames": 0,
+        "wins": 0,
+        "losses": 0,
+        "min": 0,
+        "mean": 0,
+        "adjusted95": null
+      },
+      "opening/2/always": {
+        "v1Events": 0,
+        "v1Games": 0,
+        "switches": 0,
+        "changedGames": 0,
+        "wins": 0,
+        "losses": 0,
+        "min": 0,
+        "mean": 0,
+        "adjusted95": null
+      },
+      "midgame/1/model": {
+        "v1Events": 0,
+        "v1Games": 0,
+        "switches": 0,
+        "changedGames": 0,
+        "wins": 0,
+        "losses": 0,
+        "min": 0,
+        "mean": 0,
+        "adjusted95": null
+      },
+      "midgame/1/always": {
+        "v1Events": 0,
+        "v1Games": 0,
+        "switches": 0,
+        "changedGames": 0,
+        "wins": 0,
+        "losses": 0,
+        "min": 0,
+        "mean": 0,
+        "adjusted95": null
+      },
+      "midgame/2/model": {
+        "v1Events": 0,
+        "v1Games": 0,
+        "switches": 0,
+        "changedGames": 0,
+        "wins": 0,
+        "losses": 0,
+        "min": 0,
+        "mean": 0,
+        "adjusted95": null
+      },
+      "midgame/2/always": {
+        "v1Events": 0,
+        "v1Games": 0,
+        "switches": 0,
+        "changedGames": 0,
+        "wins": 0,
+        "losses": 0,
+        "min": 0,
+        "mean": 0,
+        "adjusted95": null
+      }
+    }
+  },
+  "holdout": {
+    "first": 3861000000,
+    "games": 2048,
+    "funnel": {
+      "opening": {
+        "stops": 6144,
+        "scratches": 0,
+        "firstByOpen": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "boardOpportunities": [
+          411,
+          2059
+        ]
+      },
+      "midgame": {
+        "stops": 8192,
+        "scratches": 97,
+        "firstByOpen": [
+          0,
+          0,
+          3,
+          73
+        ],
+        "boardOpportunities": [
+          3571,
+          3623
+        ]
+      }
+    },
+    "variants": {
+      "opening/1/model": {
+        "v1Events": 0,
+        "v1Games": 0,
+        "switches": 0,
+        "changedGames": 0,
+        "wins": 0,
+        "losses": 0,
+        "min": 0,
+        "mean": 0,
+        "adjusted95": null
+      },
+      "opening/1/always": {
+        "v1Events": 0,
+        "v1Games": 0,
+        "switches": 0,
+        "changedGames": 0,
+        "wins": 0,
+        "losses": 0,
+        "min": 0,
+        "mean": 0,
+        "adjusted95": null
+      },
+      "opening/2/model": {
+        "v1Events": 0,
+        "v1Games": 0,
+        "switches": 0,
+        "changedGames": 0,
+        "wins": 0,
+        "losses": 0,
+        "min": 0,
+        "mean": 0,
+        "adjusted95": null
+      },
+      "opening/2/always": {
+        "v1Events": 0,
+        "v1Games": 0,
+        "switches": 0,
+        "changedGames": 0,
+        "wins": 0,
+        "losses": 0,
+        "min": 0,
+        "mean": 0,
+        "adjusted95": null
+      },
+      "midgame/1/model": {
+        "v1Events": 0,
+        "v1Games": 0,
+        "switches": 0,
+        "changedGames": 0,
+        "wins": 0,
+        "losses": 0,
+        "min": 0,
+        "mean": 0,
+        "adjusted95": null
+      },
+      "midgame/1/always": {
+        "v1Events": 0,
+        "v1Games": 0,
+        "switches": 0,
+        "changedGames": 0,
+        "wins": 0,
+        "losses": 0,
+        "min": 0,
+        "mean": 0,
+        "adjusted95": null
+      },
+      "midgame/2/model": {
+        "v1Events": 0,
+        "v1Games": 0,
+        "switches": 0,
+        "changedGames": 0,
+        "wins": 0,
+        "losses": 0,
+        "min": 0,
+        "mean": 0,
+        "adjusted95": null
+      },
+      "midgame/2/always": {
+        "v1Events": 0,
+        "v1Games": 0,
+        "switches": 0,
+        "changedGames": 0,
+        "wins": 0,
+        "losses": 0,
+        "min": 0,
+        "mean": 0,
+        "adjusted95": null
+      }
+    }
+  }
+}
