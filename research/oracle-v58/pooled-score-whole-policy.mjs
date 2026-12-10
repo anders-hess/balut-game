@@ -4,7 +4,9 @@ import {cachedV1Guide} from './fast-v1-guide.mjs';
 import {boundaryBatchValues} from './boundary-batch-values.mjs';
 import {fairRollStream} from './paired-benchmark.mjs';
 import {applyScore} from './rollout-screen.mjs';
-import {stop,options,panel} from './causal-score-panels.mjs';
+import {stop,options} from './causal-score-panels.mjs';
+
+import {pooledPick} from './pooled-score-pick.mjs';
 
 const binary=process.argv[2], D=7776n**12n;
 const replication=process.env.ORACLE_POOLED_REPLICATION==='1';
@@ -28,17 +30,10 @@ function play(index,improve,stream) {
       if(positive.length>1) {
         eligible++;
         if(improve) {
-          const base=positive.findIndex(x=>x.category===a.category);
-          assert(base>=0);
-          const cards=positive.map(x=>applyScore(card,dice,x));
-          const s=scenarioFirst+index*64+(18-t)*16;
-          // Frozen pooled strong continuation: v1 through its stopping
-          // point at five turns, optimal category there, exact four-turn tail.
-          const q=panel(binary,{t,cards},s,16,guide).sums.map(x=>x.strong);
-          const pick=q.reduce((best,v,j)=>v>q[best]?j:best,base);
-          if(pick!==base && 4n*(q[pick]-q[base])>=16n*D) {
-            changes.push({t,from:a.category,to:positive[pick].category});
-            next=cards[pick];
+          const chosen=pooledPick(binary,positive,a,card,dice,t,scenarioFirst+index*64+(18-t)*16,guide);
+          if(chosen!==a) {
+            changes.push({t,from:a.category,to:chosen.category});
+            next=applyScore(card,dice,chosen);
           }
         }
       }
