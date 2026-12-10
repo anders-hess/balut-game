@@ -1,0 +1,169 @@
+{
+  "design": {
+    "base": 812385000,
+    "boards": 32,
+    "workers": 6,
+    "cap": 250000,
+    "maxMs": 6000,
+    "windows": [
+      1000,
+      2500,
+      5000,
+      6000
+    ]
+  },
+  "summary": {
+    "rows": 32,
+    "coldChecks": 198,
+    "attempts": {
+      "SOLVED_INTEGER": 39,
+      "STATE_LIMIT": 0,
+      "TIMEOUT": 16,
+      "DEADLINE": 0
+    },
+    "byTurn": [
+      {
+        "nextTurns": 9,
+        "boards": 16,
+        "ceilings": [
+          0.5019714327560585,
+          0.7066365169181528
+        ],
+        "availability": [
+          {
+            "ms": 1000,
+            "top": {
+              "weighted": 0.09812510716735254,
+              "realized": 0
+            },
+            "two": {
+              "weighted": 0.11352505572702332,
+              "realized": 1
+            }
+          },
+          {
+            "ms": 2500,
+            "top": {
+              "weighted": 0.2740554983996342,
+              "realized": 2
+            },
+            "two": {
+              "weighted": 0.3129045567558299,
+              "realized": 3
+            }
+          },
+          {
+            "ms": 5000,
+            "top": {
+              "weighted": 0.48731093892889804,
+              "realized": 5
+            },
+            "two": {
+              "weighted": 0.5838999807098766,
+              "realized": 8
+            }
+          },
+          {
+            "ms": 6000,
+            "top": {
+              "weighted": 0.5019714327560585,
+              "realized": 5
+            },
+            "two": {
+              "weighted": 0.6589791952446273,
+              "realized": 9
+            }
+          }
+        ]
+      },
+      {
+        "nextTurns": 10,
+        "boards": 16,
+        "ceilings": [
+          0.38888482049865364,
+          0.5792558636418483
+        ],
+        "availability": [
+          {
+            "ms": 1000,
+            "top": {
+              "weighted": 0,
+              "realized": 0
+            },
+            "two": {
+              "weighted": 0,
+              "realized": 0
+            }
+          },
+          {
+            "ms": 2500,
+            "top": {
+              "weighted": 0.018132716049382717,
+              "realized": 0
+            },
+            "two": {
+              "weighted": 0.018132716049382717,
+              "realized": 0
+            }
+          },
+          {
+            "ms": 5000,
+            "top": {
+              "weighted": 0.1648341049382716,
+              "realized": 3
+            },
+            "two": {
+              "weighted": 0.1821952160493827,
+              "realized": 3
+            }
+          },
+          {
+            "ms": 6000,
+            "top": {
+              "weighted": 0.21832574628168977,
+              "realized": 5
+            },
+            "two": {
+              "weighted": 0.2509019422693441,
+              "realized": 5
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "rows": [
+    {"seed":812385000,"nextTurns":9,"actual":"score:fives:15","planMs":118.26433700000052,"options":19,"top":[{"id":"score:straight:0","mass":27257472},{"id":"score:fives:15","mass":15503616}],"attempts":[{"id":"score:straight:0","mass":27257472,"elapsedMs":1728.0711770000007,"status":"SOLVED_INTEGER"},{"id":"score:fives:15","mass":15503616,"elapsedMs":3176.2388070000006,"status":"SOLVED_INTEGER"}],"coldChecks":21},
+    {"seed":812385001,"nextTurns":9,"actual":"score:fives:10","planMs":157.75202100000024,"options":24,"top":[{"id":"score:fives:10","mass":16936128},{"id":"score:fives:15","mass":15313536}],"attempts":[{"id":"score:fives:10","mass":16936128,"elapsedMs":4367.590774,"status":"SOLVED_INTEGER"},{"id":"score:fives:15","mass":15313536,"elapsedMs":6003.9575239999995,"status":"TIMEOUT"}],"coldChecks":0},
+    {"seed":812385002,"nextTurns":10,"actual":"score:fours:8","planMs":570.670492,"options":40,"top":[{"id":"score:sixes:12","mass":10248840},{"id":"score:fours:4","mass":9816960}],"attempts":[{"id":"score:sixes:12","mass":10248840,"elapsedMs":6004.31779,"status":"TIMEOUT"}],"coldChecks":0},
+    {"seed":812385003,"nextTurns":10,"actual":"score:choice:26","planMs":17.703621000000567,"options":18,"top":[{"id":"score:straight:0","mass":18102528},{"id":"score:choice:25","mass":6671808}],"attempts":[{"id":"score:straight:0","mass":18102528,"elapsedMs":5057.434870000001,"status":"SOLVED_INTEGER"},{"id":"score:choice:25","mass":6671808,"elapsedMs":6008.675676000001,"status":"TIMEOUT"}],"coldChecks":0},
+    {"seed":812385004,"nextTurns":9,"actual":"score:sixes:6","planMs":26.045538999999962,"options":5,"top":[{"id":"score:fives:0","mass":26873856},{"id":"score:straight:15","mass":16796160}],"attempts":[{"id":"score:fives:0","mass":26873856,"elapsedMs":2780.738489,"status":"SOLVED_INTEGER"},{"id":"score:straight:15","mass":16796160,"elapsedMs":5214.959428,"status":"SOLVED_INTEGER"}],"coldChecks":0},
+    {"seed":812385005,"nextTurns":9,"actual":"score:choice:27","planMs":32.71808400000009,"options":13,"top":[{"id":"score:straight:0","mass":34533216},{"id":"score:choice:26","mass":6780672}],"attempts":[{"id":"score:straight:0","mass":34533216,"elapsedMs":518.5336909999996,"status":"SOLVED_INTEGER"},{"id":"score:choice:26","mass":6780672,"elapsedMs":812.6271200000001,"status":"SOLVED_INTEGER"}],"coldChecks":0},
+    {"seed":812385006,"nextTurns":10,"actual":"score:fives:0","planMs":20.272410999999977,"options":4,"top":[{"id":"score:fives:0","mass":20155392},{"id":"score:fullHouse:24","mass":16796160}],"attempts":[{"id":"score:fives:0","mass":20155392,"elapsedMs":5172.376448,"status":"SOLVED_INTEGER"},{"id":"score:fullHouse:24","mass":16796160,"elapsedMs":6005.280633,"status":"TIMEOUT"}],"coldChecks":27},
+    {"seed":812385007,"nextTurns":10,"actual":"score:sixes:24","planMs":143.90961499999867,"options":36,"top":[{"id":"score:straight:0","mass":28835136},{"id":"score:fives:10","mass":7972992}],"attempts":[{"id":"score:straight:0","mass":28835136,"elapsedMs":6007.423846,"status":"TIMEOUT"}],"coldChecks":0},
+    {"seed":812385008,"nextTurns":9,"actual":"score:choice:25","planMs":134.62320999999997,"options":16,"top":[{"id":"score:straight:0","mass":29947104},{"id":"score:fives:10","mass":8066304}],"attempts":[{"id":"score:straight:0","mass":29947104,"elapsedMs":1010.3407389999999,"status":"SOLVED_INTEGER"},{"id":"score:fives:10","mass":8066304,"elapsedMs":1463.0067210000002,"status":"SOLVED_INTEGER"}],"coldChecks":0},
+    {"seed":812385009,"nextTurns":9,"actual":"score:fullHouse:18","planMs":6.340855000000147,"options":4,"top":[{"id":"score:fives:0","mass":20155392},{"id":"score:fullHouse:18","mass":16796160}],"attempts":[{"id":"score:fives:0","mass":20155392,"elapsedMs":2777.6760329999997,"status":"SOLVED_INTEGER"},{"id":"score:fullHouse:18","mass":16796160,"elapsedMs":5953.418866,"status":"SOLVED_INTEGER"}],"coldChecks":35},
+    {"seed":812385010,"nextTurns":10,"actual":"score:sixes:6","planMs":122.83649199999996,"options":34,"top":[{"id":"score:fours:12","mass":14326632},{"id":"score:sixes:6","mass":11901168}],"attempts":[{"id":"score:fours:12","mass":14326632,"elapsedMs":6007.54197,"status":"TIMEOUT"}],"coldChecks":0},
+    {"seed":812385011,"nextTurns":10,"actual":"score:sixes:6","planMs":70.16935900000044,"options":39,"top":[{"id":"score:sixes:0","mass":17542656},{"id":"score:sixes:6","mass":16101504}],"attempts":[{"id":"score:sixes:0","mass":17542656,"elapsedMs":6003.343349000001,"status":"TIMEOUT"}],"coldChecks":0},
+    {"seed":812385012,"nextTurns":9,"actual":"score:fives:10","planMs":16.61446799999976,"options":15,"top":[{"id":"score:balut:0","mass":42723936},{"id":"score:straight:20","mass":5738688}],"attempts":[{"id":"score:balut:0","mass":42723936,"elapsedMs":2639.7216609999996,"status":"SOLVED_INTEGER"},{"id":"score:straight:20","mass":5738688,"elapsedMs":5236.2509500000015,"status":"SOLVED_INTEGER"}],"coldChecks":0},
+    {"seed":812385013,"nextTurns":9,"actual":"score:fives:15","planMs":14.744644000002154,"options":17,"top":[{"id":"score:fives:10","mass":14183424},{"id":"score:fives:15","mass":13996800}],"attempts":[{"id":"score:fives:10","mass":14183424,"elapsedMs":5198.796341000001,"status":"SOLVED_INTEGER"},{"id":"score:fives:15","mass":13996800,"elapsedMs":6003.045662,"status":"TIMEOUT"}],"coldChecks":0},
+    {"seed":812385014,"nextTurns":10,"actual":"score:sixes:18","planMs":114.07798999999977,"options":35,"top":[{"id":"score:straight:0","mass":27057600},{"id":"score:sixes:18","mass":12507264}],"attempts":[{"id":"score:straight:0","mass":27057600,"elapsedMs":6004.180349,"status":"TIMEOUT"}],"coldChecks":0},
+    {"seed":812385015,"nextTurns":10,"actual":"score:fives:20","planMs":8.956002999999328,"options":14,"top":[{"id":"score:sixes:6","mass":23234688},{"id":"score:straight:20","mass":15116544}],"attempts":[{"id":"score:sixes:6","mass":23234688,"elapsedMs":4225.865652999997,"status":"SOLVED_INTEGER"},{"id":"score:straight:20","mass":15116544,"elapsedMs":6001.763540999997,"status":"TIMEOUT"}],"coldChecks":0},
+    {"seed":812385016,"nextTurns":9,"actual":"score:balut:0","planMs":17.096337999999378,"options":4,"top":[{"id":"score:balut:0","mass":33592320},{"id":"score:straight:15","mass":16796160}],"attempts":[{"id":"score:balut:0","mass":33592320,"elapsedMs":4391.289813,"status":"SOLVED_INTEGER"},{"id":"score:straight:15","mass":16796160,"elapsedMs":6006.456329,"status":"TIMEOUT"}],"coldChecks":0},
+    {"seed":812385017,"nextTurns":9,"actual":"score:balut:45","planMs":32.312448000000586,"options":12,"top":[{"id":"score:fives:15","mass":26535600},{"id":"score:fives:10","mass":15781392}],"attempts":[{"id":"score:fives:15","mass":26535600,"elapsedMs":2815.1722050000008,"status":"SOLVED_INTEGER"},{"id":"score:fives:10","mass":15781392,"elapsedMs":5476.9554560000015,"status":"SOLVED_INTEGER"}],"coldChecks":0},
+    {"seed":812385018,"nextTurns":10,"actual":"score:straight:20","planMs":0.2268819999990228,"options":1,"top":[{"id":"score:straight:20","mass":60466176}],"attempts":[{"id":"score:straight:20","mass":60466176,"elapsedMs":3504.4933579999997,"status":"SOLVED_INTEGER"}],"coldChecks":28},
+    {"seed":812385019,"nextTurns":10,"actual":"score:balut:50","planMs":4.567375999999058,"options":7,"top":[{"id":"score:sixes:18","mass":17542656},{"id":"score:choice:27","mass":10824192}],"attempts":[{"id":"score:sixes:18","mass":17542656,"elapsedMs":2247.9228699999985,"status":"SOLVED_INTEGER"},{"id":"score:choice:27","mass":10824192,"elapsedMs":6007.828334999998,"status":"TIMEOUT"}],"coldChecks":0},
+    {"seed":812385020,"nextTurns":9,"actual":"score:fives:10","planMs":97.37394500000119,"options":17,"top":[{"id":"score:fives:5","mass":16464384},{"id":"score:straight:0","mass":14619744}],"attempts":[{"id":"score:fives:5","mass":16464384,"elapsedMs":716.2672520000015,"status":"SOLVED_INTEGER"},{"id":"score:straight:0","mass":14619744,"elapsedMs":1558.748826000001,"status":"SOLVED_INTEGER"}],"coldChecks":0},
+    {"seed":812385021,"nextTurns":9,"actual":"score:straight:20","planMs":0.2324109999990469,"options":1,"top":[{"id":"score:straight:20","mass":60466176}],"attempts":[{"id":"score:straight:20","mass":60466176,"elapsedMs":1022.9939809999996,"status":"SOLVED_INTEGER"}],"coldChecks":27},
+    {"seed":812385022,"nextTurns":10,"actual":"score:straight:0","planMs":8.58036500000162,"options":7,"top":[{"id":"score:straight:0","mass":41990400},{"id":"score:balut:30","mass":5412096}],"attempts":[{"id":"score:straight:0","mass":41990400,"elapsedMs":6005.246302,"status":"TIMEOUT"}],"coldChecks":0},
+    {"seed":812385023,"nextTurns":10,"actual":"score:straight:20","planMs":8.019459999999526,"options":11,"top":[{"id":"score:balut:0","mass":15116544},{"id":"score:straight:20","mass":15116544}],"attempts":[{"id":"score:balut:0","mass":15116544,"elapsedMs":3303.2731679999997,"status":"SOLVED_INTEGER"},{"id":"score:straight:20","mass":15116544,"elapsedMs":6001.485326000002,"status":"TIMEOUT"}],"coldChecks":0},
+    {"seed":812385024,"nextTurns":9,"actual":"score:fives:15","planMs":5.220443000005616,"options":4,"top":[{"id":"score:fives:15","mass":26873856},{"id":"score:fives:20","mass":25194240}],"attempts":[{"id":"score:fives:15","mass":26873856,"elapsedMs":1645.781790000001,"status":"SOLVED_INTEGER"},{"id":"score:fives:20","mass":25194240,"elapsedMs":3604.952609,"status":"SOLVED_INTEGER"}],"coldChecks":26},
+    {"seed":812385025,"nextTurns":9,"actual":"score:balut:0","planMs":4.319392000004882,"options":8,"top":[{"id":"score:fives:20","mass":25660800},{"id":"score:balut:0","mass":15163200}],"attempts":[{"id":"score:fives:20","mass":25660800,"elapsedMs":1506.1305340000035,"status":"SOLVED_INTEGER"},{"id":"score:balut:0","mass":15163200,"elapsedMs":3906.705611000005,"status":"SOLVED_INTEGER"}],"coldChecks":0},
+    {"seed":812385026,"nextTurns":10,"actual":"score:straight:20","planMs":4.071026999998139,"options":16,"top":[{"id":"score:fives:5","mass":25007616},{"id":"score:fives:10","mass":12783744}],"attempts":[{"id":"score:fives:5","mass":25007616,"elapsedMs":6004.028062999998,"status":"TIMEOUT"}],"coldChecks":0},
+    {"seed":812385027,"nextTurns":10,"actual":"score:sixes:12","planMs":664.6006049999996,"options":20,"top":[{"id":"score:sixes:12","mass":13493040},{"id":"score:fives:10","mass":11639040}],"attempts":[{"id":"score:sixes:12","mass":13493040,"elapsedMs":5407.557877000003,"status":"SOLVED_INTEGER"},{"id":"score:fives:10","mass":11639040,"elapsedMs":6002.945069999998,"status":"TIMEOUT"}],"coldChecks":21},
+    {"seed":812385028,"nextTurns":9,"actual":"score:balut:0","planMs":122.78508499999953,"options":32,"top":[{"id":"score:balut:0","mass":39498624},{"id":"score:choice:25","mass":3340224}],"attempts":[{"id":"score:balut:0","mass":39498624,"elapsedMs":3462.6009479999993,"status":"SOLVED_INTEGER"},{"id":"score:choice:25","mass":3340224,"elapsedMs":5724.986496000001,"status":"SOLVED_INTEGER"}],"coldChecks":0},
+    {"seed":812385029,"nextTurns":9,"actual":"score:straight:20","planMs":5.556160000000091,"options":12,"top":[{"id":"score:straight:0","mass":43934400},{"id":"score:straight:20","mass":8118144}],"attempts":[{"id":"score:straight:0","mass":43934400,"elapsedMs":494.3366160000005,"status":"SOLVED_INTEGER"},{"id":"score:straight:20","mass":8118144,"elapsedMs":892.4585540000007,"status":"SOLVED_INTEGER"}],"coldChecks":0},
+    {"seed":812385030,"nextTurns":10,"actual":"score:balut:0","planMs":5.424270999999862,"options":3,"top":[{"id":"score:balut:0","mass":26873856},{"id":"score:fullHouse:14","mass":16796160}],"attempts":[{"id":"score:balut:0","mass":26873856,"elapsedMs":2849.916061,"status":"SOLVED_INTEGER"},{"id":"score:fullHouse:14","mass":16796160,"elapsedMs":3658.249448999999,"status":"SOLVED_INTEGER"}],"coldChecks":13},
+    {"seed":812385031,"nextTurns":10,"actual":"score:fives:10","planMs":46.870539999996254,"options":37,"top":[{"id":"score:fives:10","mass":16236288},{"id":"score:straight:0","mass":14719968}],"attempts":[{"id":"score:fives:10","mass":16236288,"elapsedMs":2658.6590499999947,"status":"SOLVED_INTEGER"},{"id":"score:straight:0","mass":14719968,"elapsedMs":5715.977938999997,"status":"SOLVED_INTEGER"}],"coldChecks":0}
+  ]
+}
