@@ -9,7 +9,9 @@ g++ -O3 -std=c++20 -DORACLE_EXACT_INTEGER -DORACLE_COMPACT_REWARD_STATE \
 if (( $# )); then
   node pooled-score-whole-policy.mjs "$tmp/batch" "$@"
 else
-  seq 0 32 480 | xargs -P "${JOBS:-4}" -I @ bash -c \
+  last=480
+  if [[ "${ORACLE_POOLED_REPLICATION:-0}" == 1 ]]; then last=992; fi
+  seq 0 32 "$last" | xargs -P "${JOBS:-4}" -I @ bash -c \
     'node pooled-score-whole-policy.mjs "$1/batch" "$2" "$(($2+32))" > "$1/$2.json"' -- "$tmp" @
   node pooled-score-whole-summary.mjs "$tmp"/*.json
 fi

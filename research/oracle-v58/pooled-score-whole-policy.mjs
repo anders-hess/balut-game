@@ -7,7 +7,9 @@ import {applyScore} from './rollout-screen.mjs';
 import {stop,options,panel} from './causal-score-panels.mjs';
 
 const binary=process.argv[2], D=7776n**12n;
-const first=3920000000,n=512, scenarioFirst=4000000000;
+const replication=process.env.ORACLE_POOLED_REPLICATION==='1';
+const first=replication?3930000000:3920000000, n=replication?1024:512;
+const scenarioFirst=replication?4010000000:4000000000;
 const [start,end]=process.argv.slice(3).map(Number);
 const lo=start??0, hi=end??n;
 assert(Number.isInteger(lo)&&Number.isInteger(hi)&&lo>=0&&hi<=n&&lo<hi);
