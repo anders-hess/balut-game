@@ -4,32 +4,12 @@ import {calculateScore} from '../../src/logic/scoring.js';
 import {recommend} from '../../src/logic/oracle/index.js';
 import {boundaryBatchValues} from './boundary-batch-values.mjs';
 import {cachedV1Guide} from './fast-v1-guide.mjs';
-import {fairRollStream,applyReroll} from './paired-benchmark.mjs';
+import {prefix} from './five-turn-scoring-prefix.mjs';
 import {applyScore} from './rollout-screen.mjs';
 
-const binary=process.argv[2],first=3850000000,games=256,target=23;
+const binary=process.argv[2],first=3850000000,games=256;
 const D=7776n**12n;
 const bp=n=>Number(n)/Number(D);
-
-function prefix(seed,guide) {
-  let card=Object.fromEntries(CATEGORIES.map(c=>[c,Array(4).fill(null)]));
-  for(const [turn,rolls] of fairRollStream(seed).entries()) {
-    let dice=rolls[0];
-    for(let left=2;left>=0;left--) {
-      const p={currentDice:dice,scorecard:card,rollsRemaining:left,turnsRemaining:28-turn};
-      const a=guide(p);
-      if(a.type==='SCORE_NOW') {
-        if(turn===target) return {p,a};
-        card=applyScore(card,dice,a);
-        break;
-      }
-      assert.equal(a.type,'REROLL');
-      assert(left>0);
-      dice=applyReroll(dice,a.held,rolls[3-left]);
-    }
-  }
-  throw Error('missed target turn');
-}
 
 function evaluate(seed) {
   const {p,a}=prefix(seed,cachedV1Guide(64).guide);
