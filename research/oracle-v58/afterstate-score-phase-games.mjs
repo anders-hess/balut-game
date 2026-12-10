@@ -11,12 +11,36 @@ import { pickScoring } from './afterstate-score-policy.mjs';
 
 const pilot={base:812400000,games:768,workers:8,tail:4,opening:[22,24],midgame:[15,18],cap:100000};
 const replication={...pilot,base:812410000,games:4096};
-const replicate=isMainThread?process.argv[3]==='--replication':workerData[2];
-const cfg=replicate?replication:pilot;
+const decisionTypes={...pilot,base:812420000,games:4096};
+const suite=isMainThread?process.argv[3]:workerData[2];
+const typeAudit=suite==='--decision-types';
+const cfg=typeAudit?decisionTypes:suite==='--replication'?replication:pilot;
 assert(pilot.base+pilot.games<=replication.base);
-const modes=['v1','opening','midgame','both'],D=7776n**BigInt(3*cfg.tail);
+assert(replication.base+replication.games<=decisionTypes.base);
+const phases=['opening','midgame'],types=['score-to-score','score-to-scratch','scratch-to-score','scratch-to-scratch'];
+const modes=typeAudit?['v1',...phases.flatMap(p=>['all',...types].map(type=>p+'/'+type))]:
+  ['v1','opening','midgame','both'];
+const D=7776n**BigInt(3*cfg.tail);
 const window=(t,p)=>t>=cfg[p][0]&&t<=cfg[p][1];
-function allowed(t,mode){return ['opening','midgame'].some(p=>(mode===p||mode==='both')&&window(t,p));}
+function allowed(t,mode){
+  const phase=mode.split('/')[0];
+  return phases.some(p=>(phase===p||phase==='both')&&window(t,p));
+}
+const scoreKind=id=>{
+  const m=/^score:[^:]+:(\d+)$/.exec(id);
+  assert(m,'Invalid score ID '+id);
+  return Number(m[1])===0?'scratch':'score';
+};
+function allowsType(mode,from,to){
+  const type=mode.split('/')[1];
+  return !type||type==='all'||type===scoreKind(from)+'-to-'+scoreKind(to);
+}
+for(const [a,b,t] of [
+  ['score:fours:4','score:sixes:12','score-to-score'],
+  ['score:fours:4','score:balut:0','score-to-scratch'],
+  ['score:balut:0','score:choice:24','scratch-to-score'],
+  ['score:balut:0','score:straight:0','scratch-to-scratch'],
+])assert.deepEqual(types.filter(x=>allowsType('opening/'+x,a,b)),[t]);
 function replay(innovations,guide,mode){
   let card=Object.fromEntries(CATEGORIES.map(c=>[c,Array(4).fill(null)]));
   const switches=[];
@@ -27,8 +51,10 @@ function replay(innovations,guide,mode){
       const p={scorecard:card,currentDice,rollsRemaining:2-n,turnsRemaining};
       const base=guide(p);
       if(base.type==='SCORE_NOW'){
-        const {choice}=allowed(turnsRemaining,mode)?pickScoring(p,base):{choice:base};
-        if(actionId(choice)!==actionId(base))switches.push([turnsRemaining,actionId(base),actionId(choice)]);
+        const proposed=allowed(turnsRemaining,mode)?pickScoring(p,base).choice:base;
+        const from=actionId(base),to=actionId(proposed);
+        const choice=from!==to&&allowsType(mode,from,to)?proposed:base;
+        if(choice!==base)switches.push([turnsRemaining,from,to]);
         card=applyScore(card,currentDice,choice);
         break;
       }
@@ -66,7 +92,7 @@ function stats(rows){
   for(const row of rows){
     assert.equal(row.switches[0].length,0);
     row.switches.slice(1).forEach((xs,i)=>{
-      assert(xs.every(([t,a,b])=>allowed(t,modes[i+1])&&a!==b));
+      assert(xs.every(([t,a,b])=>allowed(t,modes[i+1])&&a!==b&&allowsType(modes[i+1],a,b)));
       if(!xs.length)assert.equal(row.deltas[i],'0');
     });
   }
@@ -85,14 +111,14 @@ else if(process.argv[2]==='--frozen'){
   assert.deepEqual(f.cfg,cfg);assert.deepEqual(f.summary,stats(f.rows));
   console.log('PASS: frozen phase isolation and paired exact-endpoint differences');
 }else{
-  const args=process.argv.slice(2);assert.deepEqual(args.slice(1),replicate?['--replication']:[]);assert(args[0]);
+  const args=process.argv.slice(2);assert(args[0]);assert(args.length<=2);assert(!suite||suite==='--replication'||typeAudit);
   const chunks=await Promise.all(Array.from({length:cfg.workers},(_,w)=>new Promise((res,rej)=>{
-    const worker=new Worker(new URL(import.meta.url),{workerData:[args[0],w,replicate]});
+    const worker=new Worker(new URL(import.meta.url),{workerData:[args[0],w,suite]});
     worker.once('message',res);worker.once('error',rej);worker.once('exit',c=>{if(c)rej(Error('worker '+c));});
   })));
   const rows=chunks.flatMap(c=>c.rows).sort((a,b)=>a.seed-b.seed);
   const report={cfg,unique:chunks.reduce((s,c)=>s+c.unique,0),summary:stats(rows)};
-  if(replicate){
+  if(suite){
     const blockSize=512;
     assert.equal(rows.length%blockSize,0);
     const blocks=Array.from({length:rows.length/blockSize},(_,i)=>{
@@ -105,7 +131,7 @@ else if(process.argv[2]==='--frozen'){
       assert(Math.abs(Number(sum)/Number(D)/rows.length-report.summary[mode].gaps.mean)<1e-12);
       return [mode,String(sum)];
     }));
-    console.log(JSON.stringify({...report,denominator:String(D),combinedSums,blocks},null,2));
+    console.log(JSON.stringify({...report,denominator:String(D),...(typeAudit?{contrastOrder:modes.slice(1)}:{}),combinedSums,blocks},null,2));
   }else console.log(JSON.stringify(report,null,2).slice(0,-2)+',\n  "rows": [\n'+
     rows.map(row=>'    '+JSON.stringify(row)).join(',\n')+'\n  ]\n}');
 }
