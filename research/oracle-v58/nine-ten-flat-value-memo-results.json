@@ -1,0 +1,61 @@
+{
+  "config": {
+    "seedBase": 812381500,
+    "boards": 24,
+    "workers": 6,
+    "cap": 250000,
+    "timeout": 22000
+  },
+  "summary": {
+    "solved": 22,
+    "capped": 2,
+    "actionNumeratorChecks": 521,
+    "successorNumeratorChecks": 1028,
+    "auditRoots": 4,
+    "byTurn": [
+      {
+        "turns": 9,
+        "solved": 12,
+        "medianPairedSpeedup": 1.0621030395633764
+      },
+      {
+        "turns": 10,
+        "solved": 10,
+        "medianPairedSpeedup": 1.0802378525821963
+      }
+    ],
+    "refSolvedMedianMs": 2181.0056729999997,
+    "fastSolvedMedianMs": 2082.3760970000003,
+    "solvedMedianPairedSpeedup": 1.0678217404029513,
+    "refAllMeanMs": 2697.783475458333,
+    "fastAllMeanMs": 2530.2414381250005,
+    "refAllP95Ms": 6498.410892,
+    "fastAllP95Ms": 6328.418114000001
+  },
+  "rows": [
+    {"seed":812381500,"turns":9,"status":"SOLVED_INTEGER","states":78426,"actions":27,"successors":56,"audited":true,"refMs":2181.0056729999997,"fastMs":1984.334046},
+    {"seed":812381501,"turns":9,"status":"SOLVED_INTEGER","states":20725,"actions":20,"successors":36,"audited":false,"refMs":533.925982,"fastMs":447.935997},
+    {"seed":812381502,"turns":10,"status":"SOLVED_INTEGER","states":111265,"actions":19,"successors":42,"audited":false,"refMs":3148.999865,"fastMs":2870.239686},
+    {"seed":812381503,"turns":10,"status":"SOLVED_INTEGER","states":110902,"actions":28,"successors":48,"audited":false,"refMs":3090.4565110000003,"fastMs":2921.280087},
+    {"seed":812381504,"turns":9,"status":"SOLVED_INTEGER","states":45301,"actions":27,"successors":42,"audited":false,"refMs":1135.424557,"fastMs":991.7592560000003},
+    {"seed":812381505,"turns":9,"status":"SOLVED_INTEGER","states":81798,"actions":13,"successors":60,"audited":false,"refMs":2121.671069,"fastMs":2082.3760970000003},
+    {"seed":812381506,"turns":10,"status":"SOLVED_INTEGER","states":104721,"actions":27,"successors":42,"audited":true,"refMs":2975.418029999999,"fastMs":2485.7339939999983},
+    {"seed":812381507,"turns":10,"status":"SOLVED_INTEGER","states":92181,"actions":21,"successors":42,"audited":false,"refMs":2470.0620730000005,"fastMs":2278.186718},
+    {"seed":812381508,"turns":9,"status":"SOLVED_INTEGER","states":44086,"actions":35,"successors":42,"audited":false,"refMs":1081.1594239999995,"fastMs":1017.9421240000001},
+    {"seed":812381509,"turns":9,"status":"SOLVED_INTEGER","states":7590,"actions":20,"successors":16,"audited":false,"refMs":192.86316200000056,"fastMs":185.6439650000002},
+    {"seed":812381510,"turns":10,"status":"SOLVED_INTEGER","states":30638,"actions":18,"successors":36,"audited":false,"refMs":751.0355170000003,"fastMs":807.7743170000003},
+    {"seed":812381511,"turns":10,"status":"STATE_LIMIT","audited":false,"refMs":7021.470588999999,"fastMs":6658.361681},
+    {"seed":812381512,"turns":9,"status":"SOLVED_INTEGER","states":66390,"actions":20,"successors":48,"audited":true,"refMs":1572.0323500000013,"fastMs":1451.6578590000026},
+    {"seed":812381513,"turns":9,"status":"SOLVED_INTEGER","states":60216,"actions":35,"successors":42,"audited":false,"refMs":1393.6890160000003,"fastMs":1347.3456189999997},
+    {"seed":812381514,"turns":10,"status":"SOLVED_INTEGER","states":114614,"actions":22,"successors":48,"audited":false,"refMs":3005.7401709999995,"fastMs":2845.4408280000007},
+    {"seed":812381515,"turns":10,"status":"STATE_LIMIT","audited":false,"refMs":6498.410892,"fastMs":6328.418114000001},
+    {"seed":812381516,"turns":9,"status":"SOLVED_INTEGER","states":62547,"actions":35,"successors":42,"audited":false,"refMs":1700.3204530000003,"fastMs":1590.257114},
+    {"seed":812381517,"turns":9,"status":"SOLVED_INTEGER","states":101352,"actions":22,"successors":63,"audited":false,"refMs":2471.5083980000018,"fastMs":2610.3532339999983},
+    {"seed":812381518,"turns":10,"status":"SOLVED_INTEGER","states":122672,"actions":16,"successors":48,"audited":true,"refMs":2875.5762060000015,"fastMs":2661.9843020000044},
+    {"seed":812381519,"turns":10,"status":"SOLVED_INTEGER","states":110816,"actions":27,"successors":56,"audited":false,"refMs":2964.8595220000007,"fastMs":2704.9219429999994},
+    {"seed":812381520,"turns":9,"status":"SOLVED_INTEGER","states":101424,"actions":20,"successors":63,"audited":false,"refMs":2610.623345,"fastMs":2444.8119439999973},
+    {"seed":812381521,"turns":9,"status":"SOLVED_INTEGER","states":54628,"actions":26,"successors":39,"audited":false,"refMs":1235.8401529999974,"fastMs":1309.4558799999977},
+    {"seed":812381522,"turns":10,"status":"SOLVED_INTEGER","states":207102,"actions":20,"successors":63,"audited":false,"refMs":6047.181948,"fastMs":5276.2601559999985},
+    {"seed":812381523,"turns":10,"status":"SOLVED_INTEGER","states":226011,"actions":23,"successors":54,"audited":false,"refMs":5667.528505000002,"fastMs":5423.3195540000015}
+  ]
+}

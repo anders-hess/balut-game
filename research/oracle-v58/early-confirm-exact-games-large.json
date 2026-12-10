@@ -1,0 +1,4361 @@
+{
+  "design": {
+    "seed": 950000,
+    "games": 2400,
+    "block": 300,
+    "earlyPaths": 101000000,
+    "middlePaths": 107000000,
+    "stride": 2048,
+    "n": 256,
+    "early": [
+      18,
+      22
+    ],
+    "middle": [
+      12,
+      16
+    ],
+    "tail": 7,
+    "cap": 100000,
+    "timeoutMs": 12000
+  },
+  "rows": [
+    {
+      "seed": 950007,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:29",
+        "margin": 0.3799709902684258,
+        "selected": true
+      },
+      "first": 101014336,
+      "selection": {
+        "total": {
+          "mean": -0.015625,
+          "min": -8,
+          "max": 7,
+          "approx95": [
+            -0.31430534660574744,
+            0.28305534660574744
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950019,
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.05105313656806693,
+        "selected": true
+      },
+      "first": 101038912,
+      "selection": {
+        "total": {
+          "mean": 0.46484375,
+          "min": -6,
+          "max": 10,
+          "approx95": [
+            0.2060959022021045,
+            0.7235915977978955
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 11,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 11,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950030,
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.19769157489840672,
+        "selected": true
+      },
+      "first": 101061440,
+      "selection": {
+        "total": {
+          "mean": 0.5859375,
+          "min": -8,
+          "max": 11,
+          "approx95": [
+            0.24874193616649537,
+            0.9231330638335047
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 7,
+          "routes": {
+            "exact": 7,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 7,
+          "routes": {
+            "exact": 7,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950044,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:29",
+        "margin": 0.37479248924761877,
+        "selected": true
+      },
+      "first": 101090112,
+      "selection": {
+        "total": {
+          "mean": 0.53125,
+          "min": -9,
+          "max": 11,
+          "approx95": [
+            0.1483210226220974,
+            0.9141789773779025
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 12,
+          "routes": {
+            "exact": 7,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 9,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950046,
+      "turns": 21,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.19063049642804644,
+        "selected": true
+      },
+      "first": 101094208,
+      "selection": {
+        "total": {
+          "mean": 0.7421875,
+          "min": -8,
+          "max": 8,
+          "approx95": [
+            0.467841509221476,
+            1.016533490778524
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 4,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 10,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950083,
+      "turns": 22,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.22093425446658513,
+        "selected": true
+      },
+      "first": 101169984,
+      "selection": {
+        "total": {
+          "mean": 0.234375,
+          "min": -5,
+          "max": 6,
+          "approx95": [
+            0.009418035842321149,
+            0.45933196415767885
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 7,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 7,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950096,
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.12778366134200753,
+        "selected": true
+      },
+      "first": 101196608,
+      "selection": {
+        "total": {
+          "mean": 0.72265625,
+          "min": -5,
+          "max": 10,
+          "approx95": [
+            0.4276064065207978,
+            1.0177060934792022
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 7,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 8,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950097,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": 0.186070471181041,
+        "selected": true
+      },
+      "first": 101198656,
+      "selection": {
+        "total": {
+          "mean": -0.0390625,
+          "min": -8,
+          "max": 9,
+          "approx95": [
+            -0.37146832144682757,
+            0.29334332144682757
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950100,
+      "turns": 22,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.13229080260763415,
+        "selected": true
+      },
+      "first": 101204800,
+      "selection": {
+        "total": {
+          "mean": 0,
+          "min": -7,
+          "max": 7,
+          "approx95": [
+            -0.29531812358479975,
+            0.29531812358479975
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950102,
+      "turns": 20,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": 0.33354829144261305,
+        "selected": true
+      },
+      "first": 101208896,
+      "selection": {
+        "total": {
+          "mean": 0.5078125,
+          "min": -9,
+          "max": 8,
+          "approx95": [
+            0.24052875543772706,
+            0.7750962445622729
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 8,
+          "routes": {
+            "exact": 7,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 8,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950116,
+      "turns": 21,
+      "baseline": "score:fullHouse:17",
+      "gate": {
+        "id": "score:fives:15",
+        "margin": 0.32211883991668866,
+        "selected": true
+      },
+      "first": 101237568,
+      "selection": {
+        "total": {
+          "mean": -0.77734375,
+          "min": -10,
+          "max": 9,
+          "approx95": [
+            -1.0912382828994447,
+            -0.46344921710055537
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950173,
+      "turns": 22,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.12628630783532407,
+        "selected": true
+      },
+      "first": 101354304,
+      "selection": {
+        "total": {
+          "mean": 0.73828125,
+          "min": -6,
+          "max": 8,
+          "approx95": [
+            0.4231558824078433,
+            1.0534066175921568
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 7,
+          "routes": {
+            "exact": 7,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 7,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950187,
+      "turns": 21,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": 0.15414111386173687,
+        "selected": true
+      },
+      "first": 101382976,
+      "selection": {
+        "total": {
+          "mean": 0.35546875,
+          "min": -11,
+          "max": 8,
+          "approx95": [
+            0.07166863231566761,
+            0.6392688676843323
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 9,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 9,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950188,
+      "turns": 22,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.06545759709394965,
+        "selected": true
+      },
+      "first": 101385024,
+      "selection": {
+        "total": {
+          "mean": 0.3046875,
+          "min": -5,
+          "max": 7,
+          "approx95": [
+            0.09738853440527698,
+            0.511986465594723
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 9,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 9,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950193,
+      "turns": 21,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.05422520334430006,
+        "selected": true
+      },
+      "first": 101395264,
+      "selection": {
+        "total": {
+          "mean": 0.26171875,
+          "min": -7,
+          "max": 8,
+          "approx95": [
+            -0.04296258022285171,
+            0.5664000802228517
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950199,
+      "turns": 22,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": 0.06901155113271526,
+        "selected": true
+      },
+      "first": 101407552,
+      "selection": {
+        "total": {
+          "mean": 0.3203125,
+          "min": -9,
+          "max": 8,
+          "approx95": [
+            0.00034381915001829855,
+            0.6402811808499818
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 12,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 10,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950207,
+      "turns": 22,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": 0.11274470833515024,
+        "selected": true
+      },
+      "first": 101423936,
+      "selection": {
+        "total": {
+          "mean": 0.328125,
+          "min": -11,
+          "max": 8,
+          "approx95": [
+            0.04434715790478694,
+            0.6119028420952131
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 6,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 8,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950211,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": 0.1784780844539625,
+        "selected": true
+      },
+      "first": 101432128,
+      "selection": {
+        "total": {
+          "mean": -0.0546875,
+          "min": -8,
+          "max": 6,
+          "approx95": [
+            -0.3729503913326014,
+            0.2635753913326014
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950215,
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": 0.08069618437036145,
+        "selected": true
+      },
+      "first": 101440320,
+      "selection": {
+        "total": {
+          "mean": -0.0625,
+          "min": -9,
+          "max": 7,
+          "approx95": [
+            -0.3234352053145551,
+            0.1984352053145551
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950217,
+      "turns": 21,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.05965256821950428,
+        "selected": true
+      },
+      "first": 101444416,
+      "selection": {
+        "total": {
+          "mean": 0.640625,
+          "min": -8,
+          "max": 9,
+          "approx95": [
+            0.38864611931498205,
+            0.892603880685018
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 5,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 5,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950223,
+      "turns": 22,
+      "baseline": "score:fullHouse:28",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": 0.09243098722833824,
+        "selected": true
+      },
+      "first": 101456704,
+      "selection": {
+        "total": {
+          "mean": 0.11328125,
+          "min": -9,
+          "max": 9,
+          "approx95": [
+            -0.2052108829038765,
+            0.4317733829038765
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950235,
+      "turns": 22,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.135798320240257,
+        "selected": true
+      },
+      "first": 101481280,
+      "selection": {
+        "total": {
+          "mean": 0.59375,
+          "min": -8,
+          "max": 9,
+          "approx95": [
+            0.2759945542806328,
+            0.9115054457193672
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 9,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 12,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": {
+            "turns": 15,
+            "baseline": "score:fullHouse:27",
+            "gate": {
+              "id": "score:choice:27",
+              "margin": 0.19937042917530812,
+              "selected": true
+            },
+            "first": 107481280,
+            "selection": {
+              "total": {
+                "mean": -0.12109375,
+                "min": -6,
+                "max": 9,
+                "approx95": [
+                  -0.35594496860392544,
+                  0.11375746860392544
+                ]
+              },
+              "n": 256
+            },
+            "chosen": false
+          }
+        }
+      }
+    },
+    {
+      "seed": 950236,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": 0.19525824541124176,
+        "selected": true
+      },
+      "first": 101483328,
+      "selection": {
+        "total": {
+          "mean": -0.11328125,
+          "min": -9,
+          "max": 9,
+          "approx95": [
+            -0.4170195330728018,
+            0.19045703307280182
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950262,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": 0.06258358084928119,
+        "selected": true
+      },
+      "first": 101536576,
+      "selection": {
+        "total": {
+          "mean": -0.04296875,
+          "min": -8,
+          "max": 10,
+          "approx95": [
+            -0.37897704210209443,
+            0.29303954210209443
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950274,
+      "turns": 22,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": 0.0821985840536664,
+        "selected": true
+      },
+      "first": 101561152,
+      "selection": {
+        "total": {
+          "mean": -0.19140625,
+          "min": -9,
+          "max": 6,
+          "approx95": [
+            -0.48348048538012733,
+            0.10066798538012733
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950304,
+      "turns": 21,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": 0.10294691190399882,
+        "selected": true
+      },
+      "first": 101622592,
+      "selection": {
+        "total": {
+          "mean": 0.2734375,
+          "min": -9,
+          "max": 8,
+          "approx95": [
+            -0.012244062034797998,
+            0.559119062034798
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950314,
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.08002607906626523,
+        "selected": true
+      },
+      "first": 101643072,
+      "selection": {
+        "total": {
+          "mean": 0.58984375,
+          "min": -11,
+          "max": 8,
+          "approx95": [
+            0.31582515544552175,
+            0.8638623445544782
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 10,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 10,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950318,
+      "turns": 22,
+      "baseline": "score:fullHouse:22",
+      "gate": {
+        "id": "score:fours:12",
+        "margin": 0.26294447029406864,
+        "selected": true
+      },
+      "first": 101651264,
+      "selection": {
+        "total": {
+          "mean": -0.39453125,
+          "min": -8,
+          "max": 6,
+          "approx95": [
+            -0.6754657365252565,
+            -0.1135967634747434
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950320,
+      "turns": 22,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.0683440512853383,
+        "selected": true
+      },
+      "first": 101655360,
+      "selection": {
+        "total": {
+          "mean": 0.53125,
+          "min": -5,
+          "max": 9,
+          "approx95": [
+            0.27409151954752214,
+            0.7884084804524778
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 4,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 4,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950324,
+      "turns": 22,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.05493033398191696,
+        "selected": true
+      },
+      "first": 101663552,
+      "selection": {
+        "total": {
+          "mean": 0.45703125,
+          "min": -7,
+          "max": 6,
+          "approx95": [
+            0.20289087114357351,
+            0.7111716288564265
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 9,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 9,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950366,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": 0.1791730393466343,
+        "selected": true
+      },
+      "first": 101749568,
+      "selection": {
+        "total": {
+          "mean": -0.1015625,
+          "min": -12,
+          "max": 10,
+          "approx95": [
+            -0.4437172873610614,
+            0.24059228736106142
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950367,
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.05455129846499904,
+        "selected": true
+      },
+      "first": 101751616,
+      "selection": {
+        "total": {
+          "mean": 0.59765625,
+          "min": -10,
+          "max": 8,
+          "approx95": [
+            0.35463885251529526,
+            0.8406736474847047
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 15,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 15,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950372,
+      "turns": 21,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.1483931052540881,
+        "selected": true
+      },
+      "first": 101761856,
+      "selection": {
+        "total": {
+          "mean": 0.4296875,
+          "min": -9,
+          "max": 7,
+          "approx95": [
+            0.17540741114595199,
+            0.683967588854048
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 5,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 5,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950396,
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fours:8",
+        "margin": 0.15286841244229094,
+        "selected": true
+      },
+      "first": 101811008,
+      "selection": {
+        "total": {
+          "mean": 0.06640625,
+          "min": -7,
+          "max": 7,
+          "approx95": [
+            -0.23927839206507767,
+            0.37209089206507767
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950435,
+      "turns": 21,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": 0.20012706936414731,
+        "selected": true
+      },
+      "first": 101890880,
+      "selection": {
+        "total": {
+          "mean": 0.48046875,
+          "min": -9,
+          "max": 15,
+          "approx95": [
+            0.08587254514511772,
+            0.8750649548548823
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 9,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 9,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950456,
+      "turns": 22,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.12315408706480849,
+        "selected": true
+      },
+      "first": 101933888,
+      "selection": {
+        "total": {
+          "mean": 0.25390625,
+          "min": -9,
+          "max": 5,
+          "approx95": [
+            0.003149594999962979,
+            0.5046629050000371
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 4,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 4,
+          "routes": {
+            "exact": 7,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950481,
+      "turns": 22,
+      "baseline": "score:fullHouse:24",
+      "gate": {
+        "id": "score:sixes:18",
+        "margin": 0.36509600742731935,
+        "selected": true
+      },
+      "first": 101985088,
+      "selection": {
+        "total": {
+          "mean": -0.51171875,
+          "min": -8,
+          "max": 9,
+          "approx95": [
+            -0.7825001895160171,
+            -0.24093731048398292
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950514,
+      "turns": 22,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": 0.10701343636713802,
+        "selected": true
+      },
+      "first": 102052672,
+      "selection": {
+        "total": {
+          "mean": 0.14453125,
+          "min": -10,
+          "max": 9,
+          "approx95": [
+            -0.2365415801725015,
+            0.5256040801725015
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950521,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": 0.36152969852724126,
+        "selected": true
+      },
+      "first": 102067008,
+      "selection": {
+        "total": {
+          "mean": -0.1875,
+          "min": -11,
+          "max": 8,
+          "approx95": [
+            -0.5421241105789644,
+            0.16712411057896437
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950528,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": 0.20019449295982655,
+        "selected": true
+      },
+      "first": 102081344,
+      "selection": {
+        "total": {
+          "mean": 0.265625,
+          "min": -6,
+          "max": 7,
+          "approx95": [
+            -0.03226619680649162,
+            0.5635161968064917
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950530,
+      "turns": 22,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.0993810402913799,
+        "selected": true
+      },
+      "first": 102085440,
+      "selection": {
+        "total": {
+          "mean": 0.34375,
+          "min": -6,
+          "max": 7,
+          "approx95": [
+            0.10659179651466374,
+            0.5809082034853362
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 5,
+          "routes": {
+            "exact": 7,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 5,
+          "routes": {
+            "exact": 7,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950596,
+      "turns": 20,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.07686899777658271,
+        "selected": true
+      },
+      "first": 102220608,
+      "selection": {
+        "total": {
+          "mean": 0.72265625,
+          "min": -8,
+          "max": 8,
+          "approx95": [
+            0.4185700290939141,
+            1.026742470906086
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 14,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 14,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950608,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:29",
+        "margin": 0.19843840857314396,
+        "selected": true
+      },
+      "first": 102245184,
+      "selection": {
+        "total": {
+          "mean": -0.26171875,
+          "min": -8,
+          "max": 6,
+          "approx95": [
+            -0.5623166464319405,
+            0.03887914643194046
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950614,
+      "turns": 22,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.11611968701896609,
+        "selected": true
+      },
+      "first": 102257472,
+      "selection": {
+        "total": {
+          "mean": 0.0625,
+          "min": -7,
+          "max": 7,
+          "approx95": [
+            -0.19227320749031274,
+            0.31727320749031274
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950615,
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.05305524736227755,
+        "selected": true
+      },
+      "first": 102259520,
+      "selection": {
+        "total": {
+          "mean": 0.6328125,
+          "min": -5,
+          "max": 7,
+          "approx95": [
+            0.4081766299194667,
+            0.8574483700805333
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 10,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 6,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950636,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:29",
+        "margin": 0.34334796856040195,
+        "selected": true
+      },
+      "first": 102302528,
+      "selection": {
+        "total": {
+          "mean": 0.0859375,
+          "min": -8,
+          "max": 12,
+          "approx95": [
+            -0.2774650818624425,
+            0.4493400818624425
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950652,
+      "turns": 22,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": 0.09143939050842675,
+        "selected": true
+      },
+      "first": 102335296,
+      "selection": {
+        "total": {
+          "mean": 0.03125,
+          "min": -9,
+          "max": 9,
+          "approx95": [
+            -0.24059264795115948,
+            0.3030926479511595
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950754,
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": 0.08600614971263815,
+        "selected": true
+      },
+      "first": 102544192,
+      "selection": {
+        "total": {
+          "mean": 0.671875,
+          "min": -8,
+          "max": 9,
+          "approx95": [
+            0.3196287612921559,
+            1.0241212387078442
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 5,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 12,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950768,
+      "turns": 21,
+      "baseline": "score:fullHouse:28",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": 0.11844729969931495,
+        "selected": true
+      },
+      "first": 102572864,
+      "selection": {
+        "total": {
+          "mean": -0.2109375,
+          "min": -12,
+          "max": 7,
+          "approx95": [
+            -0.5643655686923201,
+            0.14249056869232007
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950792,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": 0.10431122127054471,
+        "selected": true
+      },
+      "first": 102622016,
+      "selection": {
+        "total": {
+          "mean": 0.28515625,
+          "min": -8,
+          "max": 11,
+          "approx95": [
+            -0.05099704750921291,
+            0.621309547509213
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950810,
+      "turns": 22,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.18941308717028352,
+        "selected": true
+      },
+      "first": 102658880,
+      "selection": {
+        "total": {
+          "mean": 0.28125,
+          "min": -6,
+          "max": 10,
+          "approx95": [
+            0.007036429752568352,
+            0.5554635702474316
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 7,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 7,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950820,
+      "turns": 22,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": 0.07332011397348716,
+        "selected": true
+      },
+      "first": 102679360,
+      "selection": {
+        "total": {
+          "mean": 0.2265625,
+          "min": -7,
+          "max": 9,
+          "approx95": [
+            -0.0501196705749995,
+            0.5032446705749996
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950827,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:29",
+        "margin": 0.3408993459304101,
+        "selected": true
+      },
+      "first": 102693696,
+      "selection": {
+        "total": {
+          "mean": -0.11328125,
+          "min": -7,
+          "max": 7,
+          "approx95": [
+            -0.41233348410244,
+            0.18577098410243997
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950833,
+      "turns": 22,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": 0.13868801002870662,
+        "selected": true
+      },
+      "first": 102705984,
+      "selection": {
+        "total": {
+          "mean": 0.10546875,
+          "min": -6,
+          "max": 6,
+          "approx95": [
+            -0.11475783659821195,
+            0.3256953365982119
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950843,
+      "turns": 21,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": 0.08358238292424258,
+        "selected": true
+      },
+      "first": 102726464,
+      "selection": {
+        "total": {
+          "mean": 0.48828125,
+          "min": -8,
+          "max": 7,
+          "approx95": [
+            0.2076808088132307,
+            0.7688816911867693
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 9,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 9,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950869,
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.12759616348273758,
+        "selected": true
+      },
+      "first": 102779712,
+      "selection": {
+        "total": {
+          "mean": 0.9921875,
+          "min": -5,
+          "max": 9,
+          "approx95": [
+            0.7128461666828784,
+            1.2715288333171215
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 9,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 9,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950872,
+      "turns": 22,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": 0.15458460370703592,
+        "selected": true
+      },
+      "first": 102785856,
+      "selection": {
+        "total": {
+          "mean": 0.01953125,
+          "min": -7,
+          "max": 9,
+          "approx95": [
+            -0.2994397720773854,
+            0.3385022720773854
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950889,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:29",
+        "margin": 0.40518018877369305,
+        "selected": true
+      },
+      "first": 102820672,
+      "selection": {
+        "total": {
+          "mean": -0.0234375,
+          "min": -7,
+          "max": 8,
+          "approx95": [
+            -0.332185857119349,
+            0.285310857119349
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950916,
+      "turns": 22,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": 0.13666103252692285,
+        "selected": true
+      },
+      "first": 102875968,
+      "selection": {
+        "total": {
+          "mean": 0.63671875,
+          "min": -8,
+          "max": 10,
+          "approx95": [
+            0.3649340330839977,
+            0.9085034669160024
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 12,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 12,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 950918,
+      "turns": 20,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": 0.0554142567815298,
+        "selected": true
+      },
+      "first": 102880064,
+      "selection": {
+        "total": {
+          "mean": -0.01171875,
+          "min": -7,
+          "max": 7,
+          "approx95": [
+            -0.2843412080863306,
+            0.2609037080863306
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950926,
+      "turns": 22,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:fullHouse:14",
+        "margin": 1.118038966006865,
+        "selected": true
+      },
+      "first": 102896448,
+      "selection": {
+        "total": {
+          "mean": -0.22265625,
+          "min": -6,
+          "max": 8,
+          "approx95": [
+            -0.5160058596306164,
+            0.0706933596306164
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950976,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": 0.1932727034241232,
+        "selected": true
+      },
+      "first": 102998848,
+      "selection": {
+        "total": {
+          "mean": -0.16015625,
+          "min": -11,
+          "max": 7,
+          "approx95": [
+            -0.48110731288880654,
+            0.16079481288880654
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 950995,
+      "turns": 22,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": 0.06946589552293479,
+        "selected": true
+      },
+      "first": 103037760,
+      "selection": {
+        "total": {
+          "mean": -0.00390625,
+          "min": -7,
+          "max": 7,
+          "approx95": [
+            -0.3245420163060232,
+            0.3167295163060232
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951005,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": 0.17663367586291231,
+        "selected": true
+      },
+      "first": 103058240,
+      "selection": {
+        "total": {
+          "mean": 0.21875,
+          "min": -8,
+          "max": 9,
+          "approx95": [
+            -0.12669046016586977,
+            0.5641904601658698
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951007,
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.14605161593184499,
+        "selected": true
+      },
+      "first": 103062336,
+      "selection": {
+        "total": {
+          "mean": 0.8515625,
+          "min": -9,
+          "max": 10,
+          "approx95": [
+            0.5249835729809459,
+            1.178141427019054
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 5,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 4,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 951077,
+      "turns": 22,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:fullHouse:21",
+        "margin": 0.8151011683968171,
+        "selected": true
+      },
+      "first": 103205696,
+      "selection": {
+        "total": {
+          "mean": 0.078125,
+          "min": -9,
+          "max": 7,
+          "approx95": [
+            -0.2160388381314326,
+            0.3722888381314326
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951111,
+      "turns": 20,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:fullHouse:14",
+        "margin": 0.9570533706749565,
+        "selected": true
+      },
+      "first": 103275328,
+      "selection": {
+        "total": {
+          "mean": 0.02734375,
+          "min": -10,
+          "max": 12,
+          "approx95": [
+            -0.3181868675813097,
+            0.3728743675813097
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951150,
+      "turns": 21,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:fullHouse:21",
+        "margin": 0.8146460318626912,
+        "selected": true
+      },
+      "first": 103355200,
+      "selection": {
+        "total": {
+          "mean": 0.1640625,
+          "min": -7,
+          "max": 8,
+          "approx95": [
+            -0.15455844116888806,
+            0.48268344116888806
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951158,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": 0.11790879774199683,
+        "selected": true
+      },
+      "first": 103371584,
+      "selection": {
+        "total": {
+          "mean": 0.09765625,
+          "min": -12,
+          "max": 10,
+          "approx95": [
+            -0.22202025558859811,
+            0.4173327555885981
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951167,
+      "turns": 22,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:fullHouse:18",
+        "margin": 1.482103842477641,
+        "selected": true
+      },
+      "first": 103390016,
+      "selection": {
+        "total": {
+          "mean": 0.109375,
+          "min": -8,
+          "max": 9,
+          "approx95": [
+            -0.1615121109881565,
+            0.3802621109881565
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951195,
+      "turns": 22,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": 0.09631307719005874,
+        "selected": true
+      },
+      "first": 103447360,
+      "selection": {
+        "total": {
+          "mean": 0.1171875,
+          "min": -10,
+          "max": 10,
+          "approx95": [
+            -0.2537777547143325,
+            0.4881527547143325
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951207,
+      "turns": 21,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": 0.15481253483302668,
+        "selected": true
+      },
+      "first": 103471936,
+      "selection": {
+        "total": {
+          "mean": 0.546875,
+          "min": -10,
+          "max": 9,
+          "approx95": [
+            0.22418640802670775,
+            0.8695635919732922
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 10,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 12,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 951265,
+      "turns": 22,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": 0.10376481731222968,
+        "selected": true
+      },
+      "first": 103590720,
+      "selection": {
+        "total": {
+          "mean": 0.49609375,
+          "min": -6,
+          "max": 12,
+          "approx95": [
+            0.20257492686149747,
+            0.7896125731385025
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 10,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 9,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 951285,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": 0.17930256360744132,
+        "selected": true
+      },
+      "first": 103631680,
+      "selection": {
+        "total": {
+          "mean": 0.09765625,
+          "min": -8,
+          "max": 11,
+          "approx95": [
+            -0.22476972507305082,
+            0.4200822250730508
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951289,
+      "turns": 20,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": 0.4166315426278514,
+        "selected": true
+      },
+      "first": 103639872,
+      "selection": {
+        "total": {
+          "mean": 0.12109375,
+          "min": -7,
+          "max": 8,
+          "approx95": [
+            -0.11871662602317423,
+            0.36090412602317423
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951310,
+      "turns": 22,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": 0.09187610746864862,
+        "selected": true
+      },
+      "first": 103682880,
+      "selection": {
+        "total": {
+          "mean": 0.546875,
+          "min": -8,
+          "max": 9,
+          "approx95": [
+            0.19672330186984477,
+            0.8970266981301552
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 9,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 10,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 951314,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": 0.14233192286479449,
+        "selected": true
+      },
+      "first": 103691072,
+      "selection": {
+        "total": {
+          "mean": -0.0078125,
+          "min": -7,
+          "max": 8,
+          "approx95": [
+            -0.31041228440011337,
+            0.29478728440011337
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951319,
+      "turns": 21,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.17000007539558123,
+        "selected": true
+      },
+      "first": 103701312,
+      "selection": {
+        "total": {
+          "mean": 0.45703125,
+          "min": -5,
+          "max": 7,
+          "approx95": [
+            0.24813550996563818,
+            0.6659269900343618
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 9,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 9,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 951367,
+      "turns": 22,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": 0.22328757355442497,
+        "selected": true
+      },
+      "first": 103799616,
+      "selection": {
+        "total": {
+          "mean": 0.35546875,
+          "min": -7,
+          "max": 11,
+          "approx95": [
+            0.040793058038630925,
+            0.6701444419613691
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 10,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 6,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 951373,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": 0.1737726952423856,
+        "selected": true
+      },
+      "first": 103811904,
+      "selection": {
+        "total": {
+          "mean": -0.671875,
+          "min": -11,
+          "max": 9,
+          "approx95": [
+            -1.0189035784376426,
+            -0.3248464215623575
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951449,
+      "turns": 21,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fours:8",
+        "margin": 0.08347626187801552,
+        "selected": true
+      },
+      "first": 103967552,
+      "selection": {
+        "total": {
+          "mean": 0.21484375,
+          "min": -12,
+          "max": 10,
+          "approx95": [
+            -0.10081513950630966,
+            0.5305026395063097
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951465,
+      "turns": 21,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:29",
+        "margin": 0.34224332445392797,
+        "selected": true
+      },
+      "first": 104000320,
+      "selection": {
+        "total": {
+          "mean": 0.41796875,
+          "min": -7,
+          "max": 10,
+          "approx95": [
+            0.08906296225173371,
+            0.7468745377482663
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 8,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 8,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 951500,
+      "turns": 21,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:29",
+        "margin": 0.5432063284691765,
+        "selected": true
+      },
+      "first": 104072000,
+      "selection": {
+        "total": {
+          "mean": 0.2265625,
+          "min": -7,
+          "max": 9,
+          "approx95": [
+            -0.1031101450979181,
+            0.5562351450979182
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951535,
+      "turns": 21,
+      "baseline": "score:sixes:6",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": 0.11400833016535988,
+        "selected": true
+      },
+      "first": 104143680,
+      "selection": {
+        "total": {
+          "mean": 0.16796875,
+          "min": -11,
+          "max": 10,
+          "approx95": [
+            -0.15547940788895537,
+            0.49141690788895537
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951537,
+      "turns": 21,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": 0.13912259635163052,
+        "selected": true
+      },
+      "first": 104147776,
+      "selection": {
+        "total": {
+          "mean": 0.2734375,
+          "min": -9,
+          "max": 7,
+          "approx95": [
+            0.021701402608745035,
+            0.525173597391255
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 5,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 7,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 951544,
+      "turns": 21,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.18770718724877036,
+        "selected": true
+      },
+      "first": 104162112,
+      "selection": {
+        "total": {
+          "mean": 0.24609375,
+          "min": -9,
+          "max": 7,
+          "approx95": [
+            -0.015347959896998664,
+            0.5075354598969987
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951549,
+      "turns": 22,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": 0.05887211869200278,
+        "selected": true
+      },
+      "first": 104172352,
+      "selection": {
+        "total": {
+          "mean": -0.14453125,
+          "min": -8,
+          "max": 5,
+          "approx95": [
+            -0.4347896405216681,
+            0.14572714052166807
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951550,
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": 0.05139831522911685,
+        "selected": true
+      },
+      "first": 104174400,
+      "selection": {
+        "total": {
+          "mean": -0.03515625,
+          "min": -9,
+          "max": 9,
+          "approx95": [
+            -0.3811867976638059,
+            0.3108742976638059
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951583,
+      "turns": 19,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": 0.09139951734565244,
+        "selected": true
+      },
+      "first": 104241984,
+      "selection": {
+        "total": {
+          "mean": 0.046875,
+          "min": -5,
+          "max": 8,
+          "approx95": [
+            -0.23679913633428057,
+            0.33054913633428057
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951592,
+      "turns": 22,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": 0.06959268523163804,
+        "selected": true
+      },
+      "first": 104260416,
+      "selection": {
+        "total": {
+          "mean": 0.2109375,
+          "min": -8,
+          "max": 10,
+          "approx95": [
+            -0.1183556046335334,
+            0.5402306046335335
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951603,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:29",
+        "margin": 0.35513958415444125,
+        "selected": true
+      },
+      "first": 104282944,
+      "selection": {
+        "total": {
+          "mean": 0.171875,
+          "min": -7,
+          "max": 8,
+          "approx95": [
+            -0.13037969868953558,
+            0.4741296986895356
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951623,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": 0.2639504582088418,
+        "selected": true
+      },
+      "first": 104323904,
+      "selection": {
+        "total": {
+          "mean": 0.01953125,
+          "min": -7,
+          "max": 7,
+          "approx95": [
+            -0.30619450554759664,
+            0.34525700554759664
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951677,
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.0799512063668939,
+        "selected": true
+      },
+      "first": 104434496,
+      "selection": {
+        "total": {
+          "mean": 0.578125,
+          "min": -7,
+          "max": 8,
+          "approx95": [
+            0.3006380970455101,
+            0.85561190295449
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 9,
+          "routes": {
+            "exact": 6,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 9,
+          "routes": {
+            "exact": 6,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 951687,
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": 0.14893351893074414,
+        "selected": true
+      },
+      "first": 104454976,
+      "selection": {
+        "total": {
+          "mean": -0.17578125,
+          "min": -13,
+          "max": 8,
+          "approx95": [
+            -0.4977077698571668,
+            0.1461452698571668
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951718,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": 0.11668246269520391,
+        "selected": true
+      },
+      "first": 104518464,
+      "selection": {
+        "total": {
+          "mean": 0.20703125,
+          "min": -9,
+          "max": 10,
+          "approx95": [
+            -0.12167319038082647,
+            0.5357356903808265
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951719,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": 0.2154414252185165,
+        "selected": true
+      },
+      "first": 104520512,
+      "selection": {
+        "total": {
+          "mean": -0.07421875,
+          "min": -8,
+          "max": 8,
+          "approx95": [
+            -0.3736520061250025,
+            0.2252145061250025
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951724,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": 0.4086567175071326,
+        "selected": true
+      },
+      "first": 104530752,
+      "selection": {
+        "total": {
+          "mean": 0.15625,
+          "min": -8,
+          "max": 11,
+          "approx95": [
+            -0.1668315834411233,
+            0.4793315834411233
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951762,
+      "turns": 22,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.053000289820836904,
+        "selected": true
+      },
+      "first": 104608576,
+      "selection": {
+        "total": {
+          "mean": 0.453125,
+          "min": -8,
+          "max": 11,
+          "approx95": [
+            0.07454776678681152,
+            0.8317022332131885
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 8,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 7,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 951787,
+      "turns": 21,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": 0.07595674015314642,
+        "selected": true
+      },
+      "first": 104659776,
+      "selection": {
+        "total": {
+          "mean": 0.45703125,
+          "min": -7,
+          "max": 7,
+          "approx95": [
+            0.21401763622699865,
+            0.7000448637730013
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 9,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 10,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": {
+            "turns": 15,
+            "baseline": "score:sixes:24",
+            "gate": {
+              "id": "score:choice:28",
+              "margin": 0.4381344334426024,
+              "selected": true
+            },
+            "first": 110659776,
+            "selection": {
+              "total": {
+                "mean": 0.078125,
+                "min": -5,
+                "max": 5,
+                "approx95": [
+                  -0.09687993252852539,
+                  0.2531299325285254
+                ]
+              },
+              "n": 256
+            },
+            "chosen": false
+          }
+        }
+      }
+    },
+    {
+      "seed": 951825,
+      "turns": 21,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": 0.09166833114963002,
+        "selected": true
+      },
+      "first": 104737600,
+      "selection": {
+        "total": {
+          "mean": 0.30078125,
+          "min": -8,
+          "max": 8,
+          "approx95": [
+            0.019984263428315163,
+            0.5815782365716848
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 12,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 12,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 951827,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": 0.17897726760791066,
+        "selected": true
+      },
+      "first": 104741696,
+      "selection": {
+        "total": {
+          "mean": -0.28515625,
+          "min": -14,
+          "max": 9,
+          "approx95": [
+            -0.6118994936477526,
+            0.041586993647752646
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951830,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": 0.07257468263348295,
+        "selected": true
+      },
+      "first": 104747840,
+      "selection": {
+        "total": {
+          "mean": -0.18359375,
+          "min": -8,
+          "max": 9,
+          "approx95": [
+            -0.46486515424407715,
+            0.09767765424407715
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951835,
+      "turns": 22,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": 0.07363421543707166,
+        "selected": true
+      },
+      "first": 104758080,
+      "selection": {
+        "total": {
+          "mean": 0.12890625,
+          "min": -7,
+          "max": 10,
+          "approx95": [
+            -0.15114641360017483,
+            0.40895891360017483
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951861,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": 0.11405872055771187,
+        "selected": true
+      },
+      "first": 104811328,
+      "selection": {
+        "total": {
+          "mean": 0.1484375,
+          "min": -10,
+          "max": 10,
+          "approx95": [
+            -0.1567161441750431,
+            0.4535911441750431
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951910,
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.05039754405717628,
+        "selected": true
+      },
+      "first": 104911680,
+      "selection": {
+        "total": {
+          "mean": 0.640625,
+          "min": -7,
+          "max": 9,
+          "approx95": [
+            0.36649862754382717,
+            0.9147513724561729
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 13,
+          "routes": {
+            "exact": 6,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 10,
+          "routes": {
+            "exact": 6,
+            "failed": null
+          },
+          "middle": {
+            "turns": 16,
+            "baseline": "score:choice:28",
+            "gate": {
+              "id": "score:fullHouse:28",
+              "margin": 1.1199764471779963,
+              "selected": true
+            },
+            "first": 110911680,
+            "selection": {
+              "total": {
+                "mean": 0,
+                "min": -7,
+                "max": 6,
+                "approx95": [
+                  -0.23368992359996368,
+                  0.23368992359996368
+                ]
+              },
+              "n": 256
+            },
+            "chosen": false
+          }
+        }
+      }
+    },
+    {
+      "seed": 951913,
+      "turns": 21,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": 0.1783478881559304,
+        "selected": true
+      },
+      "first": 104917824,
+      "selection": {
+        "total": {
+          "mean": -0.05078125,
+          "min": -7,
+          "max": 7,
+          "approx95": [
+            -0.32441367684426153,
+            0.22285117684426153
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951955,
+      "turns": 22,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:fullHouse:16",
+        "margin": 1.4250154060999247,
+        "selected": true
+      },
+      "first": 105003840,
+      "selection": {
+        "total": {
+          "mean": 0.1953125,
+          "min": -7,
+          "max": 8,
+          "approx95": [
+            -0.10260801900875521,
+            0.4932330190087552
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 951987,
+      "turns": 22,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": 0.11351747761410363,
+        "selected": true
+      },
+      "first": 105069376,
+      "selection": {
+        "total": {
+          "mean": 0.48046875,
+          "min": -11,
+          "max": 8,
+          "approx95": [
+            0.15141762133147058,
+            0.8095198786685294
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 3,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 6,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 952014,
+      "turns": 22,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.16236695801655096,
+        "selected": true
+      },
+      "first": 105124672,
+      "selection": {
+        "total": {
+          "mean": -0.11328125,
+          "min": -9,
+          "max": 11,
+          "approx95": [
+            -0.4458733918784689,
+            0.21931089187846892
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 952028,
+      "turns": 21,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:fullHouse:17",
+        "margin": 0.5126661353837216,
+        "selected": true
+      },
+      "first": 105153344,
+      "selection": {
+        "total": {
+          "mean": -0.01953125,
+          "min": -7,
+          "max": 7,
+          "approx95": [
+            -0.3050111747493523,
+            0.2659486747493523
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 952030,
+      "turns": 22,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": 0.054269441996372146,
+        "selected": true
+      },
+      "first": 105157440,
+      "selection": {
+        "total": {
+          "mean": -0.07421875,
+          "min": -8,
+          "max": 8,
+          "approx95": [
+            -0.3702921218865781,
+            0.22185462188657812
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 952043,
+      "turns": 22,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": 0.054283865901834566,
+        "selected": true
+      },
+      "first": 105184064,
+      "selection": {
+        "total": {
+          "mean": 0.06640625,
+          "min": -7,
+          "max": 12,
+          "approx95": [
+            -0.2771655485903551,
+            0.4099780485903551
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 952116,
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.07842309926478046,
+        "selected": true
+      },
+      "first": 105333568,
+      "selection": {
+        "total": {
+          "mean": 0.5859375,
+          "min": -8,
+          "max": 8,
+          "approx95": [
+            0.334991612476268,
+            0.836883387523732
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 4,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 4,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 952119,
+      "turns": 21,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.05301271940289697,
+        "selected": true
+      },
+      "first": 105339712,
+      "selection": {
+        "total": {
+          "mean": 0.51171875,
+          "min": -7,
+          "max": 8,
+          "approx95": [
+            0.24465741874249075,
+            0.7787800812575092
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 10,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 10,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 952134,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": 0.1538146992127618,
+        "selected": true
+      },
+      "first": 105370432,
+      "selection": {
+        "total": {
+          "mean": -0.2265625,
+          "min": -9,
+          "max": 8,
+          "approx95": [
+            -0.5754870156645491,
+            0.12236201566454913
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 952189,
+      "turns": 21,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": 0.11191587844733707,
+        "selected": true
+      },
+      "first": 105483072,
+      "selection": {
+        "total": {
+          "mean": -0.3515625,
+          "min": -8,
+          "max": 7,
+          "approx95": [
+            -0.6524435941681426,
+            -0.050681405831857484
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 952196,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:29",
+        "margin": 0.3427432424120884,
+        "selected": true
+      },
+      "first": 105497408,
+      "selection": {
+        "total": {
+          "mean": -0.09375,
+          "min": -8,
+          "max": 8,
+          "approx95": [
+            -0.4220713301528448,
+            0.23457133015284481
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 952198,
+      "turns": 22,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.06267602628551792,
+        "selected": true
+      },
+      "first": 105501504,
+      "selection": {
+        "total": {
+          "mean": 0.44140625,
+          "min": -5,
+          "max": 10,
+          "approx95": [
+            0.20014324638348507,
+            0.6826692536165149
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 9,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 9,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 952210,
+      "turns": 22,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:fullHouse:19",
+        "margin": 1.449526991083172,
+        "selected": true
+      },
+      "first": 105526080,
+      "selection": {
+        "total": {
+          "mean": -0.171875,
+          "min": -9,
+          "max": 7,
+          "approx95": [
+            -0.4727637341375252,
+            0.1290137341375252
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 952211,
+      "turns": 20,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:29",
+        "margin": 0.34138188024819566,
+        "selected": true
+      },
+      "first": 105528128,
+      "selection": {
+        "total": {
+          "mean": -0.09375,
+          "min": -9,
+          "max": 6,
+          "approx95": [
+            -0.37516561572611745,
+            0.18766561572611745
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 952213,
+      "turns": 22,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": 0.07837971820448095,
+        "selected": true
+      },
+      "first": 105532224,
+      "selection": {
+        "total": {
+          "mean": 0.046875,
+          "min": -11,
+          "max": 8,
+          "approx95": [
+            -0.2583825831909639,
+            0.3521325831909639
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 952218,
+      "turns": 21,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": 0.2664385527646642,
+        "selected": true
+      },
+      "first": 105542464,
+      "selection": {
+        "total": {
+          "mean": -0.45703125,
+          "min": -7,
+          "max": 10,
+          "approx95": [
+            -0.774209956985964,
+            -0.139852543014036
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 952237,
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.05804786742153648,
+        "selected": true
+      },
+      "first": 105581376,
+      "selection": {
+        "total": {
+          "mean": 0.51171875,
+          "min": -9,
+          "max": 7,
+          "approx95": [
+            0.22041683845007398,
+            0.803020661549926
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 12,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 12,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 952275,
+      "turns": 22,
+      "baseline": "score:choice:28",
+      "gate": {
+        "id": "score:fullHouse:28",
+        "margin": 1.1840100715107564,
+        "selected": true
+      },
+      "first": 105659200,
+      "selection": {
+        "total": {
+          "mean": -0.36328125,
+          "min": -7,
+          "max": 5,
+          "approx95": [
+            -0.6136525840183559,
+            -0.11290991598164413
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 952281,
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.05048599323655615,
+        "selected": true
+      },
+      "first": 105671488,
+      "selection": {
+        "total": {
+          "mean": 0.51171875,
+          "min": -5,
+          "max": 8,
+          "approx95": [
+            0.22366725040706442,
+            0.7997702495929355
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 2,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 9,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 952282,
+      "turns": 21,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.20277080166962566,
+        "selected": true
+      },
+      "first": 105673536,
+      "selection": {
+        "total": {
+          "mean": 0.7109375,
+          "min": -7,
+          "max": 11,
+          "approx95": [
+            0.39983938526047724,
+            1.0220356147395226
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 8,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 9,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 952283,
+      "turns": 22,
+      "baseline": "score:fullHouse:27",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": 0.2130464141823128,
+        "selected": true
+      },
+      "first": 105675584,
+      "selection": {
+        "total": {
+          "mean": -0.38671875,
+          "min": -9,
+          "max": 10,
+          "approx95": [
+            -0.669486683839633,
+            -0.103950816160367
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 952287,
+      "turns": 22,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.14153026103139324,
+        "selected": true
+      },
+      "first": 105683776,
+      "selection": {
+        "total": {
+          "mean": 0.1640625,
+          "min": -11,
+          "max": 7,
+          "approx95": [
+            -0.11916234699487366,
+            0.44728734699487366
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 952289,
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.05149070261717152,
+        "selected": true
+      },
+      "first": 105687872,
+      "selection": {
+        "total": {
+          "mean": 0.58203125,
+          "min": -9,
+          "max": 9,
+          "approx95": [
+            0.2959978679522395,
+            0.8680646320477605
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 9,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 10,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 952343,
+      "turns": 22,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:fullHouse:19",
+        "margin": 1.4926677662188232,
+        "selected": true
+      },
+      "first": 105798464,
+      "selection": {
+        "total": {
+          "mean": 0.35546875,
+          "min": -7,
+          "max": 10,
+          "approx95": [
+            0.06148352805983248,
+            0.6494539719401675
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 10,
+          "routes": {
+            "exact": 7,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 10,
+          "routes": {
+            "exact": 8,
+            "failed": null
+          },
+          "middle": null
+        }
+      }
+    },
+    {
+      "seed": 952354,
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:29",
+        "margin": 0.3475488048626994,
+        "selected": true
+      },
+      "first": 105820992,
+      "selection": {
+        "total": {
+          "mean": 0.109375,
+          "min": -7,
+          "max": 8,
+          "approx95": [
+            -0.20269843190266906,
+            0.42144843190266906
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 952357,
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fours:8",
+        "margin": 0.11206697260493072,
+        "selected": true
+      },
+      "first": 105827136,
+      "selection": {
+        "total": {
+          "mean": -0.0078125,
+          "min": -10,
+          "max": 7,
+          "approx95": [
+            -0.3227996023026726,
+            0.3071746023026726
+          ]
+        },
+        "n": 256
+      },
+      "chosen": false,
+      "result": null
+    },
+    {
+      "seed": 952389,
+      "turns": 22,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": 0.10486945145013848,
+        "selected": true
+      },
+      "first": 105892672,
+      "selection": {
+        "total": {
+          "mean": 0.41796875,
+          "min": -10,
+          "max": 10,
+          "approx95": [
+            0.08303489999230929,
+            0.7529026000076907
+          ]
+        },
+        "n": 256
+      },
+      "chosen": true,
+      "result": {
+        "control": {
+          "points": 9,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": null
+        },
+        "candidate": {
+          "points": 9,
+          "routes": {
+            "exact": 9,
+            "failed": null
+          },
+          "middle": {
+            "turns": 16,
+            "baseline": "score:sixes:12",
+            "gate": {
+              "id": "score:choice:24",
+              "margin": 0.16687096617195746,
+              "selected": true
+            },
+            "first": 111892672,
+            "selection": {
+              "total": {
+                "mean": 0.30078125,
+                "min": -7,
+                "max": 8,
+                "approx95": [
+                  0.031102271232081147,
+                  0.5704602287679188
+                ]
+              },
+              "n": 256
+            },
+            "chosen": true
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "games": 2400,
+    "eligible": 2395,
+    "nominations": 133,
+    "changes": 52,
+    "full": {
+      "mean": 0.0075,
+      "min": -4,
+      "max": 7,
+      "approx95": [
+        -0.004776082417757755,
+        0.019776082417757752
+      ],
+      "signs": [
+        13,
+        2379,
+        8
+      ]
+    },
+    "changedOnly": {
+      "mean": 0.34615384615384615,
+      "min": -4,
+      "max": 7,
+      "approx95": [
+        -0.21807171290420724,
+        0.9103794052118995
+      ],
+      "signs": [
+        13,
+        31,
+        8
+      ]
+    },
+    "accounting": {
+      "exact": 881,
+      "budgetFailures": 0,
+      "middleControl": 0,
+      "middleCandidate": 1
+    }
+  }
+}

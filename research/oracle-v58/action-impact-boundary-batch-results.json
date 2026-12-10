@@ -1,0 +1,478 @@
+{
+  "design": {
+    "tailTurns": [
+      4,
+      7
+    ],
+    "paths": 16,
+    "perBoard": 100000,
+    "hardCap": 200000,
+    "processTimeoutMs": 120000,
+    "fixture": "Eight frozen depth-tradeoff positions and the same paths/boards as boundary profile",
+    "timing": "One worker per fixture; same input ordering and native binary, rotate cold/shared order; measured as two separate batch processes, not the old per-board process"
+  },
+  "summary": {
+    "4": {
+      "cards": 827,
+      "actionValues": 27584,
+      "independentlyProbed": 16,
+      "cold": {
+        "elapsedMs": 6735.943591000007,
+        "nativeMs": 6568.733685000001,
+        "newMemoStates": 334120,
+        "clears": 827
+      },
+      "shared": {
+        "elapsedMs": 2362.9988969999968,
+        "nativeMs": 2206.7624819999996,
+        "newMemoStates": 92061,
+        "clears": 8
+      },
+      "elapsedSpeedup": 2.850591085570031
+    },
+    "7": {
+      "cards": 835,
+      "actionValues": 28935,
+      "independentlyProbed": 16,
+      "cold": {
+        "elapsedMs": 223435.350023,
+        "nativeMs": 222583.741297,
+        "newMemoStates": 9456417,
+        "clears": 835
+      },
+      "shared": {
+        "elapsedMs": 75533.4063,
+        "nativeMs": 74926.936109,
+        "newMemoStates": 3177638,
+        "clears": 34
+      },
+      "elapsedSpeedup": 2.95809974642968
+    }
+  },
+  "rows": [
+    {
+      "seed": 184000003,
+      "modes": [
+        {
+          "tail": 4,
+          "cards": 73,
+          "independentlyProbed": 2,
+          "order": [
+            "cold",
+            "shared"
+          ],
+          "actionValues": 2414,
+          "cold": {
+            "elapsedMs": 676.0115180000001,
+            "nativeMs": 643.222301,
+            "newMemoStates": 32523,
+            "maxMemoStates": 1513,
+            "clears": 73
+          },
+          "shared": {
+            "elapsedMs": 261.37394800000015,
+            "nativeMs": 246.85591099999994,
+            "newMemoStates": 10088,
+            "maxMemoStates": 10088,
+            "clears": 1
+          }
+        },
+        {
+          "tail": 7,
+          "cards": 72,
+          "independentlyProbed": 2,
+          "order": [
+            "cold",
+            "shared"
+          ],
+          "actionValues": 2500,
+          "cold": {
+            "elapsedMs": 27981.944438,
+            "nativeMs": 27877.195044999993,
+            "newMemoStates": 1128558,
+            "maxMemoStates": 31340,
+            "clears": 72
+          },
+          "shared": {
+            "elapsedMs": 9484.275473999998,
+            "nativeMs": 9422.106458000002,
+            "newMemoStates": 405933,
+            "maxMemoStates": 104167,
+            "clears": 4
+          }
+        }
+      ]
+    },
+    {
+      "seed": 184001005,
+      "modes": [
+        {
+          "tail": 7,
+          "cards": 107,
+          "independentlyProbed": 2,
+          "order": [
+            "shared",
+            "cold"
+          ],
+          "actionValues": 3706,
+          "cold": {
+            "elapsedMs": 18099.475327,
+            "nativeMs": 18018.397085000004,
+            "newMemoStates": 778007,
+            "maxMemoStates": 27270,
+            "clears": 107
+          },
+          "shared": {
+            "elapsedMs": 4495.380964,
+            "nativeMs": 4438.773316,
+            "newMemoStates": 169580,
+            "maxMemoStates": 101927,
+            "clears": 2
+          }
+        },
+        {
+          "tail": 4,
+          "cards": 107,
+          "independentlyProbed": 2,
+          "order": [
+            "shared",
+            "cold"
+          ],
+          "actionValues": 3595,
+          "cold": {
+            "elapsedMs": 697.4348920000011,
+            "nativeMs": 678.4914419999998,
+            "newMemoStates": 34440,
+            "maxMemoStates": 941,
+            "clears": 107
+          },
+          "shared": {
+            "elapsedMs": 206.56563800000004,
+            "nativeMs": 187.00330799999995,
+            "newMemoStates": 7798,
+            "maxMemoStates": 7798,
+            "clears": 1
+          }
+        }
+      ]
+    },
+    {
+      "seed": 232000002,
+      "modes": [
+        {
+          "tail": 4,
+          "cards": 103,
+          "independentlyProbed": 2,
+          "order": [
+            "cold",
+            "shared"
+          ],
+          "actionValues": 3476,
+          "cold": {
+            "elapsedMs": 1101.742546,
+            "nativeMs": 1081.885321,
+            "newMemoStates": 54005,
+            "maxMemoStates": 1631,
+            "clears": 103
+          },
+          "shared": {
+            "elapsedMs": 328.98709599999984,
+            "nativeMs": 309.419947,
+            "newMemoStates": 12683,
+            "maxMemoStates": 12683,
+            "clears": 1
+          }
+        },
+        {
+          "tail": 7,
+          "cards": 106,
+          "independentlyProbed": 2,
+          "order": [
+            "cold",
+            "shared"
+          ],
+          "actionValues": 3743,
+          "cold": {
+            "elapsedMs": 36767.946745,
+            "nativeMs": 36631.809561,
+            "newMemoStates": 1564826,
+            "maxMemoStates": 33607,
+            "clears": 106
+          },
+          "shared": {
+            "elapsedMs": 11099.176370000001,
+            "nativeMs": 11024.84176,
+            "newMemoStates": 489322,
+            "maxMemoStates": 103933,
+            "clears": 5
+          }
+        }
+      ]
+    },
+    {
+      "seed": 232001001,
+      "modes": [
+        {
+          "tail": 7,
+          "cards": 88,
+          "independentlyProbed": 2,
+          "order": [
+            "shared",
+            "cold"
+          ],
+          "actionValues": 3043,
+          "cold": {
+            "elapsedMs": 15586.139063000002,
+            "nativeMs": 15522.333804999998,
+            "newMemoStates": 649056,
+            "maxMemoStates": 23158,
+            "clears": 88
+          },
+          "shared": {
+            "elapsedMs": 4009.7149470000004,
+            "nativeMs": 3959.66338,
+            "newMemoStates": 145434,
+            "maxMemoStates": 100091,
+            "clears": 2
+          }
+        },
+        {
+          "tail": 4,
+          "cards": 90,
+          "independentlyProbed": 2,
+          "order": [
+            "shared",
+            "cold"
+          ],
+          "actionValues": 2993,
+          "cold": {
+            "elapsedMs": 566.8833159999995,
+            "nativeMs": 551.5347840000002,
+            "newMemoStates": 28286,
+            "maxMemoStates": 920,
+            "clears": 90
+          },
+          "shared": {
+            "elapsedMs": 228.41006900000139,
+            "nativeMs": 211.027181,
+            "newMemoStates": 8373,
+            "maxMemoStates": 8373,
+            "clears": 1
+          }
+        }
+      ]
+    },
+    {
+      "seed": 232002002,
+      "modes": [
+        {
+          "tail": 4,
+          "cards": 120,
+          "independentlyProbed": 2,
+          "order": [
+            "cold",
+            "shared"
+          ],
+          "actionValues": 4036,
+          "cold": {
+            "elapsedMs": 1333.460722,
+            "nativeMs": 1309.1639029999997,
+            "newMemoStates": 65365,
+            "maxMemoStates": 1531,
+            "clears": 120
+          },
+          "shared": {
+            "elapsedMs": 509.3271870000003,
+            "nativeMs": 485.0042049999998,
+            "newMemoStates": 18846,
+            "maxMemoStates": 18846,
+            "clears": 1
+          }
+        },
+        {
+          "tail": 7,
+          "cards": 121,
+          "independentlyProbed": 2,
+          "order": [
+            "cold",
+            "shared"
+          ],
+          "actionValues": 4245,
+          "cold": {
+            "elapsedMs": 46209.152153,
+            "nativeMs": 46041.97923799998,
+            "newMemoStates": 2009174,
+            "maxMemoStates": 33816,
+            "clears": 121
+          },
+          "shared": {
+            "elapsedMs": 19853.448694000006,
+            "nativeMs": 19700.480044,
+            "newMemoStates": 894414,
+            "maxMemoStates": 108565,
+            "clears": 9
+          }
+        }
+      ]
+    },
+    {
+      "seed": 236000001,
+      "modes": [
+        {
+          "tail": 7,
+          "cards": 78,
+          "independentlyProbed": 2,
+          "order": [
+            "shared",
+            "cold"
+          ],
+          "actionValues": 2687,
+          "cold": {
+            "elapsedMs": 22390.286024,
+            "nativeMs": 22307.388849999996,
+            "newMemoStates": 966333,
+            "maxMemoStates": 23765,
+            "clears": 78
+          },
+          "shared": {
+            "elapsedMs": 9364.653546,
+            "nativeMs": 9297.178468999999,
+            "newMemoStates": 351392,
+            "maxMemoStates": 101809,
+            "clears": 4
+          }
+        },
+        {
+          "tail": 4,
+          "cards": 77,
+          "independentlyProbed": 2,
+          "order": [
+            "shared",
+            "cold"
+          ],
+          "actionValues": 2563,
+          "cold": {
+            "elapsedMs": 601.733874000005,
+            "nativeMs": 586.6783449999999,
+            "newMemoStates": 34202,
+            "maxMemoStates": 1013,
+            "clears": 77
+          },
+          "shared": {
+            "elapsedMs": 262.9582669999945,
+            "nativeMs": 245.34032200000004,
+            "newMemoStates": 11328,
+            "maxMemoStates": 11328,
+            "clears": 1
+          }
+        }
+      ]
+    },
+    {
+      "seed": 236001001,
+      "modes": [
+        {
+          "tail": 4,
+          "cards": 96,
+          "independentlyProbed": 2,
+          "order": [
+            "cold",
+            "shared"
+          ],
+          "actionValues": 3207,
+          "cold": {
+            "elapsedMs": 1007.4433569999999,
+            "nativeMs": 989.1583870000005,
+            "newMemoStates": 47999,
+            "maxMemoStates": 1677,
+            "clears": 96
+          },
+          "shared": {
+            "elapsedMs": 301.68080800000007,
+            "nativeMs": 286.206869,
+            "newMemoStates": 13015,
+            "maxMemoStates": 13015,
+            "clears": 1
+          }
+        },
+        {
+          "tail": 7,
+          "cards": 101,
+          "independentlyProbed": 2,
+          "order": [
+            "cold",
+            "shared"
+          ],
+          "actionValues": 3504,
+          "cold": {
+            "elapsedMs": 31615.691857,
+            "nativeMs": 31494.514063000002,
+            "newMemoStates": 1332331,
+            "maxMemoStates": 29103,
+            "clears": 101
+          },
+          "shared": {
+            "elapsedMs": 10247.395161,
+            "nativeMs": 10175.951426999996,
+            "newMemoStates": 464828,
+            "maxMemoStates": 112206,
+            "clears": 5
+          }
+        }
+      ]
+    },
+    {
+      "seed": 236002005,
+      "modes": [
+        {
+          "tail": 7,
+          "cards": 162,
+          "independentlyProbed": 2,
+          "order": [
+            "shared",
+            "cold"
+          ],
+          "actionValues": 5507,
+          "cold": {
+            "elapsedMs": 24784.714416,
+            "nativeMs": 24690.123650000012,
+            "newMemoStates": 1028132,
+            "maxMemoStates": 31300,
+            "clears": 162
+          },
+          "shared": {
+            "elapsedMs": 6979.361144,
+            "nativeMs": 6907.941255,
+            "newMemoStates": 256735,
+            "maxMemoStates": 110264,
+            "clears": 3
+          }
+        },
+        {
+          "tail": 4,
+          "cards": 161,
+          "independentlyProbed": 2,
+          "order": [
+            "shared",
+            "cold"
+          ],
+          "actionValues": 5300,
+          "cold": {
+            "elapsedMs": 751.2333660000004,
+            "nativeMs": 728.599202,
+            "newMemoStates": 37300,
+            "maxMemoStates": 648,
+            "clears": 161
+          },
+          "shared": {
+            "elapsedMs": 263.69588400000066,
+            "nativeMs": 235.90473899999992,
+            "newMemoStates": 9930,
+            "maxMemoStates": 9930,
+            "clears": 1
+          }
+        }
+      ]
+    }
+  ]
+}

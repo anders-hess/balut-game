@@ -1,0 +1,154 @@
+{
+  "design": {
+    "base": 812142700,
+    "boards": 12,
+    "stride": 8,
+    "cap": 250000,
+    "timeout": 12000
+  },
+  "summary": {
+    "rootActions": 291,
+    "stageMatches": 6048,
+    "actions": 74088,
+    "directNumerators": 548,
+    "medianPreparationMs": 845.2039469999986,
+    "medianDirectMs": 674.009733750001,
+    "medianReportMs": 0.5323344999992514,
+    "medianExtraBytes": 5263
+  },
+  "rows": [
+    {
+      "seed": 812142700,
+      "rootActions": 14,
+      "stageMatches": 504,
+      "actions": 5628,
+      "matchedDirect": 44,
+      "prepareMs": 793.238757,
+      "directMs": 591.2731075000002,
+      "lookupMs": 1.3025119999999788,
+      "extraBytes": 4036,
+      "example": "## Forventede Big Points ved spillets afslutning\n\nEksakt beregnet med optimalt spil efter valget.\n\n| Valg | Forventede Big Points | Big Points bag bedste valg |\n| --- | ---: | ---: |\n| Behold 6 (optimalt) | 9,02 | 0,00 |\n| Behold 4, 6 | 8,99 | 0,03 |"
+    },
+    {
+      "seed": 812142708,
+      "rootActions": 22,
+      "stageMatches": 504,
+      "actions": 6636,
+      "matchedDirect": 52,
+      "prepareMs": 1309.1709279999995,
+      "directMs": 1083.7751022500006,
+      "lookupMs": 2.249070000000529,
+      "extraBytes": 6596
+    },
+    {
+      "seed": 812142716,
+      "rootActions": 28,
+      "stageMatches": 504,
+      "actions": 6636,
+      "matchedDirect": 52,
+      "prepareMs": 1479.1793280000002,
+      "directMs": 1283.7830734999998,
+      "lookupMs": 0.6230550000004769,
+      "extraBytes": 6491
+    },
+    {
+      "seed": 812142724,
+      "rootActions": 34,
+      "stageMatches": 504,
+      "actions": 5628,
+      "matchedDirect": 46,
+      "prepareMs": 528.9759110000014,
+      "directMs": 380.16507424999963,
+      "lookupMs": 0.46297599999979866,
+      "extraBytes": 4036
+    },
+    {
+      "seed": 812142732,
+      "rootActions": 26,
+      "stageMatches": 504,
+      "actions": 5628,
+      "matchedDirect": 32,
+      "prepareMs": 459.3943799999979,
+      "directMs": 402.37999124999897,
+      "lookupMs": 0.39836600000035105,
+      "extraBytes": 3931
+    },
+    {
+      "seed": 812142740,
+      "rootActions": 28,
+      "stageMatches": 504,
+      "actions": 6636,
+      "matchedDirect": 46,
+      "prepareMs": 1186.789265000003,
+      "directMs": 951.9219282499989,
+      "lookupMs": 0.5039779999997336,
+      "extraBytes": 6596
+    },
+    {
+      "seed": 812142748,
+      "rootActions": 36,
+      "stageMatches": 504,
+      "actions": 6636,
+      "matchedDirect": 54,
+      "prepareMs": 1760.6001230000002,
+      "directMs": 1537.1381509999992,
+      "lookupMs": 0.6693022500003281,
+      "extraBytes": 6596
+    },
+    {
+      "seed": 812142756,
+      "rootActions": 21,
+      "stageMatches": 504,
+      "actions": 6132,
+      "matchedDirect": 50,
+      "prepareMs": 990.3544269999984,
+      "directMs": 774.5526244999965,
+      "lookupMs": 0.6350824999990436,
+      "extraBytes": 4651
+    },
+    {
+      "seed": 812142764,
+      "rootActions": 27,
+      "stageMatches": 504,
+      "actions": 6132,
+      "matchedDirect": 38,
+      "prepareMs": 654.3412090000056,
+      "directMs": 617.1621479999994,
+      "lookupMs": 0.4255417500007752,
+      "extraBytes": 5875
+    },
+    {
+      "seed": 812142772,
+      "rootActions": 15,
+      "stageMatches": 504,
+      "actions": 6132,
+      "matchedDirect": 42,
+      "prepareMs": 897.1691369999971,
+      "directMs": 730.8573195000026,
+      "lookupMs": 0.47734774999844376,
+      "extraBytes": 5876
+    },
+    {
+      "seed": 812142780,
+      "rootActions": 13,
+      "stageMatches": 504,
+      "actions": 6132,
+      "matchedDirect": 36,
+      "prepareMs": 275.56754800000635,
+      "directMs": 251.64367074999973,
+      "lookupMs": 0.42549699999835866,
+      "extraBytes": 4353
+    },
+    {
+      "seed": 812142788,
+      "rootActions": 27,
+      "stageMatches": 504,
+      "actions": 6132,
+      "matchedDirect": 56,
+      "prepareMs": 398.2333389999985,
+      "directMs": 352.22109425000235,
+      "lookupMs": 0.5606909999987693,
+      "extraBytes": 4353
+    }
+  ]
+}

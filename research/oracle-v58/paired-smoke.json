@@ -1,0 +1,130 @@
+{
+  "experiment": "Exact 1\u20132 turn tail only; v1 fallback elsewhere",
+  "games": 8,
+  "seedBase": 580200,
+  "deltaBigPoints": {
+    "mean": 0,
+    "min": 0,
+    "max": 0,
+    "approx95": null
+  },
+  "wins": 0,
+  "ties": 8,
+  "losses": 0,
+  "metrics": {
+    "v1": {
+      "early": {
+        "decisions": 198,
+        "exact": 0,
+        "v1Fallback": 0,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 7,
+        "scored": 72,
+        "rerolls": 126
+      },
+      "middle": {
+        "decisions": 197,
+        "exact": 0,
+        "v1Fallback": 0,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 9,
+        "scored": 72,
+        "rerolls": 125
+      },
+      "late": {
+        "decisions": 217,
+        "exact": 0,
+        "v1Fallback": 0,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 27,
+        "scored": 80,
+        "rerolls": 137
+      }
+    },
+    "exactTailHybrid": {
+      "early": {
+        "decisions": 198,
+        "exact": 0,
+        "v1Fallback": 198,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 7,
+        "scored": 72,
+        "rerolls": 126
+      },
+      "middle": {
+        "decisions": 197,
+        "exact": 0,
+        "v1Fallback": 197,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 9,
+        "scored": 72,
+        "rerolls": 125
+      },
+      "late": {
+        "decisions": 217,
+        "exact": 42,
+        "v1Fallback": 175,
+        "strictOverrides": 1,
+        "exactAdvantageSum": 0.005365092075344012,
+        "scratches": 27,
+        "scored": 80,
+        "rerolls": 137
+      }
+    }
+  },
+  "pairs": [
+    {
+      "seed": 580200,
+      "v1": 9,
+      "hybrid": 9,
+      "delta": 0
+    },
+    {
+      "seed": 580201,
+      "v1": 10,
+      "hybrid": 10,
+      "delta": 0
+    },
+    {
+      "seed": 580202,
+      "v1": 7,
+      "hybrid": 7,
+      "delta": 0
+    },
+    {
+      "seed": 580203,
+      "v1": 14,
+      "hybrid": 14,
+      "delta": 0
+    },
+    {
+      "seed": 580204,
+      "v1": 11,
+      "hybrid": 11,
+      "delta": 0
+    },
+    {
+      "seed": 580205,
+      "v1": 3,
+      "hybrid": 3,
+      "delta": 0
+    },
+    {
+      "seed": 580206,
+      "v1": 7,
+      "hybrid": 7,
+      "delta": 0
+    },
+    {
+      "seed": 580207,
+      "v1": 9,
+      "hybrid": 9,
+      "delta": 0
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "games": 8,
+  "seedBase": 585000,
+  "delta": {
+    "mean": -0.75,
+    "min": -5,
+    "max": 4,
+    "approx95": [
+      -2.7703217565526534,
+      1.2703217565526534
+    ]
+  },
+  "wins": 2,
+  "ties": 0,
+  "losses": 6,
+  "comparisons": {
+    "19:reroll": {
+      "decisions": 15,
+      "overrides": 9
+    },
+    "19:scratch": {
+      "decisions": 1,
+      "overrides": 1
+    },
+    "18:reroll": {
+      "decisions": 14,
+      "overrides": 8
+    },
+    "18:score": {
+      "decisions": 7,
+      "overrides": 1
+    },
+    "17:reroll": {
+      "decisions": 13,
+      "overrides": 8
+    },
+    "17:score": {
+      "decisions": 7,
+      "overrides": 2
+    },
+    "16:reroll": {
+      "decisions": 15,
+      "overrides": 8
+    },
+    "16:score": {
+      "decisions": 7,
+      "overrides": 5
+    },
+    "15:reroll": {
+      "decisions": 14,
+      "overrides": 7
+    },
+    "15:score": {
+      "decisions": 6,
+      "overrides": 1
+    },
+    "14:reroll": {
+      "decisions": 14,
+      "overrides": 5
+    },
+    "14:score": {
+      "decisions": 5,
+      "overrides": 0
+    },
+    "13:reroll": {
+      "decisions": 15,
+      "overrides": 5
+    },
+    "13:score": {
+      "decisions": 7,
+      "overrides": 0
+    },
+    "12:reroll": {
+      "decisions": 16,
+      "overrides": 6
+    },
+    "12:score": {
+      "decisions": 8,
+      "overrides": 1
+    },
+    "11:reroll": {
+      "decisions": 16,
+      "overrides": 3
+    },
+    "11:score": {
+      "decisions": 3,
+      "overrides": 0
+    },
+    "19:score": {
+      "decisions": 6,
+      "overrides": 0
+    },
+    "14:scratch": {
+      "decisions": 3,
+      "overrides": 0
+    },
+    "11:scratch": {
+      "decisions": 5,
+      "overrides": 1
+    },
+    "16:scratch": {
+      "decisions": 2,
+      "overrides": 0
+    },
+    "15:scratch": {
+      "decisions": 2,
+      "overrides": 0
+    },
+    "13:scratch": {
+      "decisions": 1,
+      "overrides": 0
+    },
+    "17:scratch": {
+      "decisions": 2,
+      "overrides": 0
+    },
+    "18:scratch": {
+      "decisions": 1,
+      "overrides": 1
+    }
+  },
+  "pairs": [
+    {
+      "seed": 585000,
+      "v1": 9,
+      "candidate": 7,
+      "delta": -2
+    },
+    {
+      "seed": 585001,
+      "v1": 4,
+      "candidate": 7,
+      "delta": 3
+    },
+    {
+      "seed": 585002,
+      "v1": 4,
+      "candidate": 2,
+      "delta": -2
+    },
+    {
+      "seed": 585003,
+      "v1": 7,
+      "candidate": 2,
+      "delta": -5
+    },
+    {
+      "seed": 585004,
+      "v1": 8,
+      "candidate": 12,
+      "delta": 4
+    },
+    {
+      "seed": 585005,
+      "v1": 9,
+      "candidate": 7,
+      "delta": -2
+    },
+    {
+      "seed": 585006,
+      "v1": 8,
+      "candidate": 7,
+      "delta": -1
+    },
+    {
+      "seed": 585007,
+      "v1": 12,
+      "candidate": 11,
+      "delta": -1
+    }
+  ]
+}

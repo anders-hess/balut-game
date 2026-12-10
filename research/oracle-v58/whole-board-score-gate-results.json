@@ -1,0 +1,3357 @@
+{
+  "design": {
+    "phases": {
+      "early": {
+        "seed": 820000,
+        "min": 18,
+        "max": 22,
+        "paths": 41000000
+      },
+      "middle": {
+        "seed": 830000,
+        "min": 12,
+        "max": 16,
+        "paths": 42000000
+      }
+    },
+    "games": 120,
+    "pairs": 128,
+    "stride": 2048,
+    "adaptiveTurns": 2,
+    "minMargin": [
+      1,
+      20
+    ]
+  },
+  "rows": [
+    {
+      "seed": 820000,
+      "phase": "early",
+      "turns": 21,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:choice:17",
+        "margin": -0.530205823636376,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820001,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.05899278376825487,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820002,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": -0.14658805988540402,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820003,
+      "phase": "early",
+      "turns": 21,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -0.4364170021353172,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820004,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fours:16",
+      "gate": {
+        "id": "score:choice:21",
+        "margin": -0.6327659121919778,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820005,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:choice:12",
+        "margin": -0.4491678960137527,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820006,
+      "phase": "early",
+      "turns": 21,
+      "baseline": "score:fours:16",
+      "gate": {
+        "id": "score:choice:17",
+        "margin": -1.2778357571408878,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820007,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:26",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": -1.1892775482502047,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820008,
+      "phase": "early",
+      "turns": 21,
+      "baseline": "score:fours:16",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.28252647798018415,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820009,
+      "phase": "early",
+      "turns": 20,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -0.4431588096144221,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820010,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:choice:25",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -0.16891533771249342,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820011,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:19",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -0.6391285555048892,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820012,
+      "phase": "early",
+      "turns": 20,
+      "baseline": "score:straight:15",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.4936291542573905,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820013,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.090103567623772,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820014,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:18",
+      "gate": {
+        "id": "score:fours:12",
+        "margin": -1.1341819252592875,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820015,
+      "phase": "early",
+      "turns": 21,
+      "baseline": "score:fullHouse:21",
+      "gate": {
+        "id": "score:sixes:12",
+        "margin": -1.3821890536897357,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820016,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": 0.3612652805080639,
+        "selected": true
+      },
+      "label": {
+        "first": 41032768,
+        "total": {
+          "mean": -0.2265625,
+          "min": -7,
+          "max": 10,
+          "approx95": [
+            -0.6984882832023294,
+            0.2453632832023293
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": -110,
+          "straight": 44,
+          "fullHouse": -3,
+          "choice": 42,
+          "balut": 0,
+          "bonus": -2,
+          "small": -272
+        },
+        "n": 128
+      }
+    },
+    {
+      "seed": 820017,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:choice:25",
+      "gate": {
+        "id": "score:sixes:12",
+        "margin": -0.15090453732151293,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820018,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.03841460632243182,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820019,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.14225738398130278,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820020,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.014660524646363336,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820021,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.2402620239791118,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820022,
+      "phase": "early",
+      "turns": 21,
+      "baseline": "score:fullHouse:27",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": -0.04287945909293283,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820023,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.1359792325190846,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820024,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:22",
+      "gate": {
+        "id": "score:fours:12",
+        "margin": -1.6122432539767113,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820025,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": 0.0056536480237380695,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820026,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": 0.2975385738000805,
+        "selected": true
+      },
+      "label": {
+        "first": 41053248,
+        "total": {
+          "mean": -0.0234375,
+          "min": -7,
+          "max": 11,
+          "approx95": [
+            -0.50096354122496,
+            0.45408854122496006
+          ]
+        },
+        "sums": {
+          "fours": 2,
+          "fives": 10,
+          "sixes": -74,
+          "straight": 28,
+          "fullHouse": -6,
+          "choice": 48,
+          "balut": 2,
+          "bonus": -13,
+          "small": -594
+        },
+        "n": 128
+      }
+    },
+    {
+      "seed": 820027,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.08280976331640182,
+        "selected": true
+      },
+      "label": {
+        "first": 41055296,
+        "total": {
+          "mean": 0.546875,
+          "min": -8,
+          "max": 8,
+          "approx95": [
+            0.10889728345276617,
+            0.9848527165472338
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": 4,
+          "sixes": 40,
+          "straight": -8,
+          "fullHouse": -15,
+          "choice": 26,
+          "balut": 4,
+          "bonus": 19,
+          "small": 814
+        },
+        "n": 128
+      }
+    },
+    {
+      "seed": 820028,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.03571181969833716,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820029,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -0.5375051441832119,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820030,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -0.40532665043154487,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820031,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.6156801466795103,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820032,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.15389013307729835,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820033,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:29",
+        "margin": -0.393148064227053,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820034,
+      "phase": "early",
+      "turns": 21,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.03481329882934138,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820035,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -0.5808338804298541,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820036,
+      "phase": "early",
+      "turns": 21,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.04873221769381739,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820037,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:26",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": -0.1479705868728143,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820038,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.138760996711516,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820039,
+      "phase": "early",
+      "turns": 21,
+      "baseline": "score:fullHouse:24",
+      "gate": {
+        "id": "score:fours:12",
+        "margin": -1.3107756419972136,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820040,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -0.0333445729947689,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820041,
+      "phase": "early",
+      "turns": 20,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.1125910030848644,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820042,
+      "phase": "early",
+      "turns": 20,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.1133468951057606,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820043,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:choice:25",
+      "gate": {
+        "id": "score:sixes:12",
+        "margin": -0.21830604860380032,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820044,
+      "phase": "early",
+      "turns": 21,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": -0.19467843663836987,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820045,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:16",
+        "margin": -0.39436008122382826,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820046,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.038747468794270344,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820047,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.12642301431719166,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820048,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": -0.5173901375439744,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820049,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": -0.29836480573016244,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820050,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:22",
+      "gate": {
+        "id": "score:sixes:18",
+        "margin": -0.24430734994975312,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820051,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:22",
+      "gate": {
+        "id": "score:fours:12",
+        "margin": -0.5846841103760273,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820052,
+      "phase": "early",
+      "turns": 21,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.06559155164611005,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820053,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.29602177211256575,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820054,
+      "phase": "early",
+      "turns": 21,
+      "baseline": "score:straight:15",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.5909087015972463,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820055,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:choice:29",
+      "gate": {
+        "id": "score:sixes:24",
+        "margin": -0.4489785576895669,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820056,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.23478113755185978,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820057,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.05210020881623393,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820058,
+      "phase": "early",
+      "turns": 21,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.6511030295708562,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820059,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.46419621852148557,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820060,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.02524125708429458,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820061,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -0.36645563989816227,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820062,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:26",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": -0.25391648542096223,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820063,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": 0.06856728824025876,
+        "selected": true
+      },
+      "label": {
+        "first": 41129024,
+        "total": {
+          "mean": 0.2265625,
+          "min": -10,
+          "max": 6,
+          "approx95": [
+            -0.2206816510829443,
+            0.6738066510829444
+          ]
+        },
+        "sums": {
+          "fours": 100,
+          "fives": -60,
+          "sixes": 6,
+          "straight": -4,
+          "fullHouse": 0,
+          "choice": 0,
+          "balut": -10,
+          "bonus": -3,
+          "small": -346
+        },
+        "n": 128
+      }
+    },
+    {
+      "seed": 820064,
+      "phase": "early",
+      "turns": 21,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.15928126833070716,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820065,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": 0.23628484949987172,
+        "selected": true
+      },
+      "label": {
+        "first": 41133120,
+        "total": {
+          "mean": -0.015625,
+          "min": -9,
+          "max": 7,
+          "approx95": [
+            -0.43379792988238414,
+            0.40254792988238414
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": 10,
+          "sixes": 0,
+          "straight": -20,
+          "fullHouse": -15,
+          "choice": 50,
+          "balut": -4,
+          "bonus": -23,
+          "small": -1138
+        },
+        "n": 128
+      }
+    },
+    {
+      "seed": 820066,
+      "phase": "early",
+      "turns": 21,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.060608628651992506,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820067,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:26",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": -0.19011508386710727,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820068,
+      "phase": "early",
+      "turns": 21,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.7125235656037876,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820069,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.47585119972006956,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820070,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": 0.11712780999973058,
+        "selected": true
+      },
+      "label": {
+        "first": 41143360,
+        "total": {
+          "mean": 0.3125,
+          "min": -6,
+          "max": 8,
+          "approx95": [
+            -0.15617730407427527,
+            0.7811773040742753
+          ]
+        },
+        "sums": {
+          "fours": 84,
+          "fives": -14,
+          "sixes": 2,
+          "straight": -40,
+          "fullHouse": 9,
+          "choice": 4,
+          "balut": -4,
+          "bonus": -1,
+          "small": -113
+        },
+        "n": 128
+      }
+    },
+    {
+      "seed": 820071,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.1751713283143925,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820072,
+      "phase": "early",
+      "turns": 21,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.10705172628639255,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820073,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:straight:15",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.35998242777592665,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820074,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:18",
+      "gate": {
+        "id": "score:fours:12",
+        "margin": -0.42978023823596784,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820075,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:24",
+      "gate": {
+        "id": "score:fours:12",
+        "margin": -0.5775985235241956,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820076,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:straight:15",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -1.5417213043819389,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820077,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:14",
+        "margin": -0.3591164938633219,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820078,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:15",
+      "gate": {
+        "id": "score:sixes:12",
+        "margin": -0.5310807909583473,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820079,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -0.3738436978584879,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820080,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.038331609444015625,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820081,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.07311103142143728,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820082,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -0.46229646212577247,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820083,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:17",
+      "gate": {
+        "id": "score:fives:15",
+        "margin": -1.1970434330232558,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820084,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:16",
+      "gate": {
+        "id": "score:fours:12",
+        "margin": 0.059922590111372416,
+        "selected": true
+      },
+      "label": {
+        "first": 41172032,
+        "total": {
+          "mean": -0.28125,
+          "min": -8,
+          "max": 7,
+          "approx95": [
+            -0.7061242142482536,
+            0.14362421424825356
+          ]
+        },
+        "sums": {
+          "fours": 30,
+          "fives": 0,
+          "sixes": -4,
+          "straight": -12,
+          "fullHouse": -27,
+          "choice": 0,
+          "balut": -12,
+          "bonus": -11,
+          "small": -561
+        },
+        "n": 128
+      }
+    },
+    {
+      "seed": 820085,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:22",
+      "gate": {
+        "id": "score:fours:12",
+        "margin": -0.5517614529633847,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820086,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:straight:20",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.46646190348951055,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820087,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": 0.11473197968544542,
+        "selected": true
+      },
+      "label": {
+        "first": 41178176,
+        "total": {
+          "mean": 0.1484375,
+          "min": -6,
+          "max": 11,
+          "approx95": [
+            -0.2583372434371706,
+            0.5552122434371707
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": 38,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": -3,
+          "choice": -10,
+          "balut": 0,
+          "bonus": -8,
+          "small": -330
+        },
+        "n": 128
+      }
+    },
+    {
+      "seed": 820088,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:27",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": -0.30821272571916514,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820089,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.8404939775525057,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820090,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fours:8",
+        "margin": 0.019130206676261134,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820091,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.03105902528169474,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820092,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.050029284607422196,
+        "selected": true
+      },
+      "label": {
+        "first": 41188416,
+        "total": {
+          "mean": 0.6171875,
+          "min": -7,
+          "max": 8,
+          "approx95": [
+            0.10220494045780737,
+            1.1321700595421926
+          ]
+        },
+        "sums": {
+          "fours": 6,
+          "fives": 10,
+          "sixes": 20,
+          "straight": -44,
+          "fullHouse": 6,
+          "choice": 52,
+          "balut": 6,
+          "bonus": 23,
+          "small": 827
+        },
+        "n": 128
+      }
+    },
+    {
+      "seed": 820093,
+      "phase": "early",
+      "turns": 20,
+      "baseline": "score:fullHouse:28",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": -1.0512258412011457,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820094,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.10435127355842475,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820095,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:24",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": -0.2814697612704468,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820096,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:13",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -0.46597146601483586,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820097,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:14",
+      "gate": {
+        "id": "score:fours:12",
+        "margin": -1.162604302358538,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820098,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:choice:14",
+        "margin": -0.3923449904427268,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820099,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:balut:30",
+      "gate": {
+        "id": "score:choice:10",
+        "margin": -3.090777911249986,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820100,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.4400317833766747,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820101,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": -0.05859527407123697,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820102,
+      "phase": "early",
+      "turns": 21,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -0.3838915869415116,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820103,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.5295335887886252,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820104,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:17",
+      "gate": {
+        "id": "score:fives:15",
+        "margin": -0.3506406774180702,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820105,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.03590532768820676,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820106,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:balut:45",
+      "gate": {
+        "id": "score:fives:25",
+        "margin": -1.0124897975080576,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820107,
+      "phase": "early",
+      "turns": 21,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.25196982329949896,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820108,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": 0.07158849728140274,
+        "selected": true
+      },
+      "label": {
+        "first": 41221184,
+        "total": {
+          "mean": 0.1875,
+          "min": -8,
+          "max": 9,
+          "approx95": [
+            -0.2096685588931082,
+            0.5846685588931082
+          ]
+        },
+        "sums": {
+          "fours": 68,
+          "fives": -34,
+          "sixes": 2,
+          "straight": 4,
+          "fullHouse": 9,
+          "choice": -12,
+          "balut": -2,
+          "bonus": -11,
+          "small": -175
+        },
+        "n": 128
+      }
+    },
+    {
+      "seed": 820109,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": -0.26661567785197743,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820110,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:17",
+        "margin": -0.3985332683560466,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820111,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:16",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -1.309809850279327,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820112,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:choice:16",
+        "margin": -0.4907947960449658,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820113,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -0.019600601537586464,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820114,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -0.24403480349103956,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820115,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.019998421518214998,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820116,
+      "phase": "early",
+      "turns": 21,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:21",
+        "margin": -0.807225128723623,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820117,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fullHouse:26",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": -0.3099464922887657,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820118,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:choice:25",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.3093714613589702,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 820119,
+      "phase": "early",
+      "turns": 22,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.12479676127081488,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830000,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:21",
+        "margin": -0.26787120910275236,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830001,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:16",
+      "gate": {
+        "id": "score:choice:17",
+        "margin": -2.3425842671232093,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830002,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -0.1716028241122258,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830003,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.056902208977578736,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830004,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:choice:21",
+        "margin": -0.259738887898288,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830005,
+      "phase": "middle",
+      "turns": 15,
+      "baseline": "score:straight:20",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -1.431785714462783,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830006,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.2937591996005512,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830007,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.3682739897680622,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830008,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:choice:17",
+        "margin": -0.6194286067253292,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830009,
+      "phase": "middle",
+      "turns": 15,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.43065717858459224,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830010,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.19941069425370833,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830011,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.14368873338376376,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830012,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:16",
+        "margin": -0.3778361179805412,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830013,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:choice:18",
+        "margin": -0.2836289876883515,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830014,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:5",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.045193180916009115,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830015,
+      "phase": "middle",
+      "turns": 15,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:fullHouse:23",
+        "margin": 1.4370187521966802,
+        "selected": true
+      },
+      "label": {
+        "first": 42030720,
+        "total": {
+          "mean": 0.0078125,
+          "min": -5,
+          "max": 6,
+          "approx95": [
+            -0.33420505523557686,
+            0.34983005523557686
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": -48,
+          "sixes": 0,
+          "straight": 16,
+          "fullHouse": 3,
+          "choice": 14,
+          "balut": 4,
+          "bonus": 12,
+          "small": 927
+        },
+        "n": 128
+      }
+    },
+    {
+      "seed": 830016,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:26",
+        "margin": 0.06227347799949221,
+        "selected": true
+      },
+      "label": {
+        "first": 42032768,
+        "total": {
+          "mean": 0.2890625,
+          "min": -4,
+          "max": 5,
+          "approx95": [
+            0.0458512177296809,
+            0.5322737822703191
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": 10,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 0,
+          "choice": 32,
+          "balut": 4,
+          "bonus": -9,
+          "small": -643
+        },
+        "n": 128
+      }
+    },
+    {
+      "seed": 830017,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fullHouse:28",
+      "gate": {
+        "id": "score:choice:28",
+        "margin": -0.7422007062299685,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830018,
+      "phase": "middle",
+      "turns": 15,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -0.5604271537442065,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830019,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -0.16572865809429205,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830020,
+      "phase": "middle",
+      "turns": 15,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -1.0930083987586166,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830021,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -0.31326959141954014,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830022,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.09486317557716549,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830023,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:29",
+        "margin": -1.2087085839908485,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830024,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fullHouse:9",
+      "gate": {
+        "id": "score:choice:9",
+        "margin": -2.1283849197358045,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830025,
+      "phase": "middle",
+      "turns": 15,
+      "baseline": "score:fullHouse:24",
+      "gate": {
+        "id": "score:sixes:18",
+        "margin": -1.3311334536325699,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830026,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -0.7628724744716712,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830027,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fullHouse:23",
+      "gate": {
+        "id": "score:fives:15",
+        "margin": -1.2855338752685324,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830028,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:balut:40",
+      "gate": {
+        "id": "score:fours:20",
+        "margin": -1.6759412112794039,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830029,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:balut:50",
+      "gate": {
+        "id": "score:choice:30",
+        "margin": -1.7501027396934181,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830030,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -0.349915083192557,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830031,
+      "phase": "middle",
+      "turns": 14,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:21",
+        "margin": -0.2360728275556452,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830032,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.47014075322212995,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830033,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.04191848082456739,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830034,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": 0.003689062268136653,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830035,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -0.586434965315037,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830036,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:choice:17",
+        "margin": -0.3693897193526279,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830037,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.05116717490133267,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830038,
+      "phase": "middle",
+      "turns": 15,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.08332743313307966,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830039,
+      "phase": "middle",
+      "turns": 15,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -0.26444352425255113,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830040,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -0.005890641354470203,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830041,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.07776070498966406,
+        "selected": true
+      },
+      "label": {
+        "first": 42083968,
+        "total": {
+          "mean": 0.4921875,
+          "min": -6,
+          "max": 6,
+          "approx95": [
+            0.1402936862993086,
+            0.8440813137006914
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": 40,
+          "sixes": 0,
+          "straight": -4,
+          "fullHouse": 12,
+          "choice": 4,
+          "balut": 0,
+          "bonus": 11,
+          "small": 608
+        },
+        "n": 128
+      }
+    },
+    {
+      "seed": 830042,
+      "phase": "middle",
+      "turns": 13,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.03169220883146613,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830043,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.4679435052867582,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830044,
+      "phase": "middle",
+      "turns": 15,
+      "baseline": "score:balut:45",
+      "gate": {
+        "id": "score:fives:25",
+        "margin": -1.4084997865693907,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830045,
+      "phase": "middle",
+      "turns": 15,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:16",
+        "margin": -0.4559226212651888,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830046,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.2645509925350509,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830047,
+      "phase": "middle",
+      "turns": 15,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -0.7571896679507857,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830048,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -0.18994116558770263,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830049,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.08916908519117465,
+        "selected": true
+      },
+      "label": {
+        "first": 42100352,
+        "total": {
+          "mean": 0.3984375,
+          "min": -6,
+          "max": 7,
+          "approx95": [
+            0.06421729910577284,
+            0.7326577008942272
+          ]
+        },
+        "sums": {
+          "fours": 6,
+          "fives": 28,
+          "sixes": 0,
+          "straight": -12,
+          "fullHouse": 0,
+          "choice": 22,
+          "balut": 12,
+          "bonus": -5,
+          "small": -225
+        },
+        "n": 128
+      }
+    },
+    {
+      "seed": 830050,
+      "phase": "middle",
+      "turns": 14,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:15",
+        "margin": -0.5023557020658493,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830051,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.02265160505614326,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830052,
+      "phase": "middle",
+      "turns": 14,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.056775336539687145,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830053,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -0.38491620493999185,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830054,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fullHouse:22",
+      "gate": {
+        "id": "score:fours:12",
+        "margin": -1.6797421700628883,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830055,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:16",
+        "margin": -0.8134145102454106,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830056,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.07722985232420469,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830057,
+      "phase": "middle",
+      "turns": 14,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": 0.03918249106363704,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830058,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:choice:26",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -0.3695249061312743,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830059,
+      "phase": "middle",
+      "turns": 15,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": -0.7120428596171423,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830060,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": -0.18164445841817434,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830061,
+      "phase": "middle",
+      "turns": 13,
+      "baseline": "score:straight:15",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -1.4318436747116279,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830062,
+      "phase": "middle",
+      "turns": 15,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:21",
+        "margin": -0.23980119315505727,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830063,
+      "phase": "middle",
+      "turns": 15,
+      "baseline": "score:fives:5",
+      "gate": {
+        "id": "score:choice:17",
+        "margin": -0.3159422112433674,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830064,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.0994144334539127,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830065,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": -0.5165085968996276,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830066,
+      "phase": "middle",
+      "turns": 15,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:17",
+        "margin": -0.44946323812722017,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830067,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:sixes:6",
+      "gate": {
+        "id": "score:choice:14",
+        "margin": -0.343849335876027,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830068,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:12",
+        "margin": -0.47343858642849845,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830069,
+      "phase": "middle",
+      "turns": 14,
+      "baseline": "score:straight:20",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -1.4469610516434546,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830070,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:balut:50",
+      "gate": {
+        "id": "score:choice:30",
+        "margin": -1.653216269965365,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830071,
+      "phase": "middle",
+      "turns": 15,
+      "baseline": "score:fullHouse:22",
+      "gate": {
+        "id": "score:sixes:18",
+        "margin": -0.8188654007858304,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830072,
+      "phase": "middle",
+      "turns": 12,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:12",
+        "margin": -0.42465772816732955,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830073,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:choice:26",
+      "gate": {
+        "id": "score:sixes:18",
+        "margin": -0.18245568852921873,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830074,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:15",
+        "margin": -0.4687774933864605,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830075,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:straight:15",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -1.316295526559866,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830076,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:balut:45",
+      "gate": {
+        "id": "score:fives:25",
+        "margin": -2.0578520766839152,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830077,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.059707021810814706,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830078,
+      "phase": "middle",
+      "turns": 13,
+      "baseline": "score:straight:20",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -1.678064666201298,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830079,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -0.3462408771590544,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830080,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:27",
+        "margin": -1.5262202746240592,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830081,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.10765186022309325,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830082,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:19",
+        "margin": -0.3752102760843865,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830083,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.029655259822779174,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830084,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:balut:45",
+      "gate": {
+        "id": "score:fives:25",
+        "margin": -1.9886279865764136,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830085,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fullHouse:16",
+      "gate": {
+        "id": "score:fours:12",
+        "margin": -1.1949460914941488,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830086,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -0.2792291054245804,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830087,
+      "phase": "middle",
+      "turns": 15,
+      "baseline": "score:fullHouse:24",
+      "gate": {
+        "id": "score:sixes:18",
+        "margin": -1.627663348283572,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830088,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:choice:16",
+        "margin": -0.5344035038855468,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830089,
+      "phase": "middle",
+      "turns": 15,
+      "baseline": "score:fullHouse:13",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -1.5638524561244225,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830090,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.0760842176657875,
+        "selected": true
+      },
+      "label": {
+        "first": 42184320,
+        "total": {
+          "mean": 0.7734375,
+          "min": -5,
+          "max": 8,
+          "approx95": [
+            0.34069495505501474,
+            1.2061800449449853
+          ]
+        },
+        "sums": {
+          "fours": 20,
+          "fives": 36,
+          "sixes": 0,
+          "straight": -12,
+          "fullHouse": 6,
+          "choice": 14,
+          "balut": 14,
+          "bonus": 21,
+          "small": 1060
+        },
+        "n": 128
+      }
+    },
+    {
+      "seed": 830091,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:straight:15",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -1.3188079123078753,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830092,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.08806102352064205,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830093,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.4670509288765045,
+        "selected": true
+      },
+      "label": {
+        "first": 42190464,
+        "total": {
+          "mean": 0.0390625,
+          "min": -8,
+          "max": 6,
+          "approx95": [
+            -0.2836920163488387,
+            0.3618170163488387
+          ]
+        },
+        "sums": {
+          "fours": 0,
+          "fives": -8,
+          "sixes": 0,
+          "straight": -8,
+          "fullHouse": -3,
+          "choice": 30,
+          "balut": 0,
+          "bonus": -6,
+          "small": -76
+        },
+        "n": 128
+      }
+    },
+    {
+      "seed": 830094,
+      "phase": "middle",
+      "turns": 14,
+      "baseline": "score:fives:20",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.31682649933101165,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830095,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:sixes:24",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.0014441366007881546,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830096,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:choice:13",
+        "margin": -0.9603121650824977,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830097,
+      "phase": "middle",
+      "turns": 15,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": -0.10953314805276443,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830098,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:choice:26",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -0.34640906328432197,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830099,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:fives:5",
+        "margin": -0.3094909087493168,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830100,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:8",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -0.10955510764285985,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830101,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:21",
+        "margin": -0.2961589221870866,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830102,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fullHouse:20",
+      "gate": {
+        "id": "score:sixes:18",
+        "margin": -1.5570963141642207,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830103,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -0.24550527305498954,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830104,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fullHouse:22",
+      "gate": {
+        "id": "score:fives:10",
+        "margin": -1.33391002822438,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830105,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.14529741035154667,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830106,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:choice:17",
+        "margin": -0.4000406676860568,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830107,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fours:12",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -0.2854110298080377,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830108,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:25",
+        "margin": 0.06466227831152872,
+        "selected": true
+      },
+      "label": {
+        "first": 42221184,
+        "total": {
+          "mean": 0.234375,
+          "min": -5,
+          "max": 5,
+          "approx95": [
+            -0.037581669333698664,
+            0.5063316693336987
+          ]
+        },
+        "sums": {
+          "fours": 8,
+          "fives": 0,
+          "sixes": 0,
+          "straight": -4,
+          "fullHouse": 12,
+          "choice": 30,
+          "balut": -6,
+          "bonus": -10,
+          "small": -85
+        },
+        "n": 128
+      }
+    },
+    {
+      "seed": 830109,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:straight:15",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -1.5481754545227762,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830110,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:choice:22",
+        "margin": -0.3945798317884407,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830111,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:choice:21",
+        "margin": -0.21218662644133546,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830112,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": -0.5558306254270245,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830113,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:24",
+        "margin": 0.01879170119678005,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830114,
+      "phase": "middle",
+      "turns": 13,
+      "baseline": "score:fours:4",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": 0.003971794204128389,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830115,
+      "phase": "middle",
+      "turns": 15,
+      "baseline": "score:sixes:18",
+      "gate": {
+        "id": "score:choice:20",
+        "margin": -0.4649282891823316,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830116,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:15",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.20261239762811756,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830117,
+      "phase": "middle",
+      "turns": 15,
+      "baseline": "score:sixes:12",
+      "gate": {
+        "id": "score:choice:23",
+        "margin": -0.09875375559786269,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830118,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:straight:20",
+      "gate": {
+        "id": "score:fours:4",
+        "margin": -0.6160238548055247,
+        "selected": false
+      },
+      "label": null
+    },
+    {
+      "seed": 830119,
+      "phase": "middle",
+      "turns": 16,
+      "baseline": "score:fives:10",
+      "gate": {
+        "id": "score:sixes:6",
+        "margin": -0.10805872357915529,
+        "selected": false
+      },
+      "label": null
+    }
+  ],
+  "summary": {
+    "early": {
+      "games": 120,
+      "eligible": 120,
+      "selected": 10,
+      "signs": [
+        6,
+        0,
+        4
+      ],
+      "conditional": {
+        "mean": 0.14921875,
+        "min": -0.28125,
+        "max": 0.6171875,
+        "approx95": [
+          -0.034962471438910986,
+          0.333399971438911
+        ]
+      },
+      "prefix": {
+        "mean": 0.012434895833333333,
+        "min": -0.28125,
+        "max": 0.6171875,
+        "approx95": [
+          -0.0039574041148285315,
+          0.028827195781495195
+        ]
+      }
+    },
+    "middle": {
+      "games": 120,
+      "eligible": 120,
+      "selected": 7,
+      "signs": [
+        7,
+        0,
+        0
+      ],
+      "conditional": {
+        "mean": 0.31919642857142855,
+        "min": 0.0078125,
+        "max": 0.7734375,
+        "approx95": [
+          0.12178339062285906,
+          0.5166094665199981
+        ]
+      },
+      "prefix": {
+        "mean": 0.018619791666666666,
+        "min": 0,
+        "max": 0.7734375,
+        "approx95": [
+          0.0014355816335783096,
+          0.03580400169975502
+        ]
+      }
+    }
+  }
+}

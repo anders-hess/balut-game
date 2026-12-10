@@ -1,0 +1,43 @@
+{
+  "incidence": {
+    "seed": 180000000,
+    "games": 256,
+    "horizons": [
+      7,
+      9,
+      12
+    ],
+    "exactPerHorizon": 4
+  },
+  "rows": {
+    "7": [],
+    "9": [],
+    "12": []
+  },
+  "summary": {
+    "7": {
+      "total": 256,
+      "multiNeutral": 0,
+      "paired": 0,
+      "actions": 0,
+      "statesBefore": 0,
+      "statesAfter": 0
+    },
+    "9": {
+      "total": 256,
+      "multiNeutral": 0,
+      "paired": 0,
+      "actions": 0,
+      "statesBefore": 0,
+      "statesAfter": 0
+    },
+    "12": {
+      "total": 256,
+      "multiNeutral": 0,
+      "paired": 0,
+      "actions": 0,
+      "statesBefore": 0,
+      "statesAfter": 0
+    }
+  }
+}

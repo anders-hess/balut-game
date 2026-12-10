@@ -1,0 +1,361 @@
+{
+  "design": {
+    "samples": 32,
+    "baselineTail": 7,
+    "targetTail": 8,
+    "eightCap": 250000,
+    "timeout": 120000,
+    "scope": "All 127 legal actions on eight cross-checked 12–14-turn fixtures; same archived seeds and paths at both horizons.",
+    "timing": "End-to-end offline rendering, baseline build vs extended build, alternating order. Repeat the entire report at seven if any eight-turn endpoint caps."
+  },
+  "summary": {
+    "7": {
+      "boards": 8,
+      "exactRequestedTail": 8,
+      "fallbacks": 0,
+      "actions": 127,
+      "boundaries": 1641,
+      "optimalLeaders": 3,
+      "meanRegret": 0.045614028277817874,
+      "absoluteError": 0.28433337719720797,
+      "gapError": 0.1165496971719093,
+      "medianMs": 18797.834685499998,
+      "maxMs": 38271.788342
+    },
+    "8": {
+      "boards": 8,
+      "exactRequestedTail": 8,
+      "fallbacks": 0,
+      "actions": 127,
+      "boundaries": 1609,
+      "optimalLeaders": 3,
+      "meanRegret": 0.046474604816762716,
+      "absoluteError": 0.28127367370122136,
+      "gapError": 0.1060302310080558,
+      "medianMs": 36171.468192,
+      "maxMs": 73117.904695
+    }
+  },
+  "rows": [
+    {
+      "seed": 184000003,
+      "rolloutSeed": 294000000,
+      "order": [
+        7,
+        8
+      ],
+      "modes": [
+        {
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 23130.853604,
+          "actions": 5,
+          "leading": "score:choice:18",
+          "optimal": false,
+          "regret": 0.15351015784147334,
+          "boundaries": 145,
+          "digest": "bed4729c824bf843275bfd7bc3ca74e44874ae8f933ce52d4670d7295fc73ae1",
+          "absoluteErrorSum": 1.7695270895286352,
+          "pairs": 10,
+          "pairErrorSum": 2.3117887210201253
+        },
+        {
+          "target": 8,
+          "tail": 8,
+          "fallback": null,
+          "elapsedMs": 49740.43694099999,
+          "actions": 5,
+          "leading": "score:balut:0",
+          "optimal": false,
+          "regret": 0.03506569962863639,
+          "boundaries": 135,
+          "digest": "df34e0790409e4da9aaf245e603a48e2cacac31372a953b96dd8ba347e00f263",
+          "absoluteErrorSum": 1.1068445241869007,
+          "pairs": 10,
+          "pairErrorSum": 1.8226503149313764
+        }
+      ]
+    },
+    {
+      "seed": 184001005,
+      "rolloutSeed": 294000256,
+      "order": [
+        8,
+        7
+      ],
+      "modes": [
+        {
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 10336.114720000005,
+          "actions": 28,
+          "leading": "hold:000020",
+          "optimal": false,
+          "regret": 0.008752260866818138,
+          "boundaries": 211,
+          "digest": "ee79f305a6a296445b00423b9cb4f289315a48478caf4d2edec5ed2118f5219e",
+          "absoluteErrorSum": 0.8017530511778101,
+          "pairs": 378,
+          "pairErrorSum": 14.11946901866997
+        },
+        {
+          "target": 8,
+          "tail": 8,
+          "fallback": null,
+          "elapsedMs": 25580.754702,
+          "actions": 28,
+          "leading": "hold:001021",
+          "optimal": false,
+          "regret": 0.0748670223937451,
+          "boundaries": 205,
+          "digest": "cbe4e9d41fad3eaa0ee779816d7236c5914d48310cfb13d9ab02434f04fb5b0b",
+          "absoluteErrorSum": 2.600657863741249,
+          "pairs": 378,
+          "pairErrorSum": 16.03241632849059
+        }
+      ]
+    },
+    {
+      "seed": 232000002,
+      "rolloutSeed": 294000512,
+      "order": [
+        7,
+        8
+      ],
+      "modes": [
+        {
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 25606.743657,
+          "actions": 7,
+          "leading": "score:balut:0",
+          "optimal": false,
+          "regret": 0.026469130407218558,
+          "boundaries": 207,
+          "digest": "428f2b26fb7182ddac702985a774d19d11419cecf914ef1a9125e99a71c379b7",
+          "absoluteErrorSum": 2.6590360742102703,
+          "pairs": 21,
+          "pairErrorSum": 4.195956045520518
+        },
+        {
+          "target": 8,
+          "tail": 8,
+          "fallback": null,
+          "elapsedMs": 39833.56796,
+          "actions": 7,
+          "leading": "score:balut:0",
+          "optimal": false,
+          "regret": 0.026469130407218558,
+          "boundaries": 192,
+          "digest": "d8286d8b584739b446e46b1d388633cf2fe92a3fd3e619c7584b42f3172fa289",
+          "absoluteErrorSum": 1.7644895600716093,
+          "pairs": 21,
+          "pairErrorSum": 3.486630586207018
+        }
+      ]
+    },
+    {
+      "seed": 232001001,
+      "rolloutSeed": 294000768,
+      "order": [
+        8,
+        7
+      ],
+      "modes": [
+        {
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 7326.900011,
+          "actions": 10,
+          "leading": "score:balut:35",
+          "optimal": true,
+          "regret": 0,
+          "boundaries": 172,
+          "digest": "9968ee254207593792bad493800264d2df6b95da41bf451550f9601d58bb0909",
+          "absoluteErrorSum": 3.8821134079611364,
+          "pairs": 45,
+          "pairErrorSum": 5.071520342192973
+        },
+        {
+          "target": 8,
+          "tail": 8,
+          "fallback": null,
+          "elapsedMs": 15141.638329,
+          "actions": 10,
+          "leading": "score:balut:35",
+          "optimal": true,
+          "regret": 0,
+          "boundaries": 170,
+          "digest": "933f6e020d2d79a321f0afd59512793cd080e1d589ebc08a30f7006fc4369f5c",
+          "absoluteErrorSum": 3.7735638913075507,
+          "pairs": 45,
+          "pairErrorSum": 3.7522303032391315
+        }
+      ]
+    },
+    {
+      "seed": 232002002,
+      "rolloutSeed": 294001024,
+      "order": [
+        7,
+        8
+      ],
+      "modes": [
+        {
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 38271.788342,
+          "actions": 22,
+          "leading": "hold:020200",
+          "optimal": true,
+          "regret": 0,
+          "boundaries": 237,
+          "digest": "116732507ce7053d043b1f015b4159e6a5cf2a9e01de922cd895d7b50694d1fa",
+          "absoluteErrorSum": 17.66051260702349,
+          "pairs": 231,
+          "pairErrorSum": 26.526173356625137
+        },
+        {
+          "target": 8,
+          "tail": 8,
+          "fallback": null,
+          "elapsedMs": 73117.904695,
+          "actions": 22,
+          "leading": "hold:020200",
+          "optimal": true,
+          "regret": 0,
+          "boundaries": 231,
+          "digest": "18dd09320e40a4451c306cefe48c0620780a1b760193355699d08684757d1430",
+          "absoluteErrorSum": 14.75346179766606,
+          "pairs": 231,
+          "pairErrorSum": 24.93832175274082
+        }
+      ]
+    },
+    {
+      "seed": 236000001,
+      "rolloutSeed": 294001280,
+      "order": [
+        8,
+        7
+      ],
+      "modes": [
+        {
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 14518.449596999999,
+          "actions": 5,
+          "leading": "score:straight:15",
+          "optimal": true,
+          "regret": 0,
+          "boundaries": 155,
+          "digest": "32738794c397295b699a35c0bba96d31e77950a71bb28b5c1ff71452f604a2fc",
+          "absoluteErrorSum": 1.4834840722353597,
+          "pairs": 10,
+          "pairErrorSum": 1.5816175934213774
+        },
+        {
+          "target": 8,
+          "tail": 8,
+          "fallback": null,
+          "elapsedMs": 32509.368424,
+          "actions": 5,
+          "leading": "score:straight:15",
+          "optimal": true,
+          "regret": 0,
+          "boundaries": 155,
+          "digest": "2332c7ec6838adf50f2dc56da854dcb3884aeba76f7656de08690cb33f8ab65d",
+          "absoluteErrorSum": 0.7737547932103777,
+          "pairs": 10,
+          "pairErrorSum": 0.8233589262665681
+        }
+      ]
+    },
+    {
+      "seed": 236001001,
+      "rolloutSeed": 294001536,
+      "order": [
+        7,
+        8
+      ],
+      "modes": [
+        {
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 23077.219774,
+          "actions": 28,
+          "leading": "hold:001010",
+          "optimal": false,
+          "regret": 0.04419889786499726,
+          "boundaries": 199,
+          "digest": "fa81d4db8737bfb4aec29863837ae53593dd3ebc0adb33850bc5997c0b00a6e2",
+          "absoluteErrorSum": 2.1551563608004454,
+          "pairs": 378,
+          "pairErrorSum": 44.22224878868106
+        },
+        {
+          "target": 8,
+          "tail": 8,
+          "fallback": null,
+          "elapsedMs": 47968.97137,
+          "actions": 28,
+          "leading": "hold:001010",
+          "optimal": false,
+          "regret": 0.04419889786499726,
+          "boundaries": 203,
+          "digest": "8f5f3092c47479b10c1cd08406ffaa27b76834e402a27cad784f5b26f45eb818",
+          "absoluteErrorSum": 2.1415905995256175,
+          "pairs": 378,
+          "pairErrorSum": 36.25810151558569
+        }
+      ]
+    },
+    {
+      "seed": 236002005,
+      "rolloutSeed": 294001792,
+      "order": [
+        8,
+        7
+      ],
+      "modes": [
+        {
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 9425.927502999999,
+          "actions": 22,
+          "leading": "hold:001000",
+          "optimal": false,
+          "regret": 0.1319817792420357,
+          "boundaries": 315,
+          "digest": "f29dc947edaa5aad0707f4dadb6d72b928fbb21d8c65615b5ef337e6f3ddaa3a",
+          "absoluteErrorSum": 5.698756241108261,
+          "pairs": 231,
+          "pairErrorSum": 53.95203124603856
+        },
+        {
+          "target": 8,
+          "tail": 8,
+          "fallback": null,
+          "elapsedMs": 19130.091749,
+          "actions": 22,
+          "leading": "hold:101000",
+          "optimal": false,
+          "regret": 0.19119608823950443,
+          "boundaries": 318,
+          "digest": "8a6e7f14044718cd0fe2406a87e0965f86ca078652360e6f28048c6ebe7b9810",
+          "absoluteErrorSum": 8.807393530345745,
+          "pairs": 231,
+          "pairErrorSum": 51.14971150704356
+        }
+      ]
+    }
+  ]
+}

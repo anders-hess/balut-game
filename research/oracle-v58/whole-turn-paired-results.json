@@ -1,0 +1,1736 @@
+{
+  "stateCap": 100000,
+  "timeoutMs": 12000,
+  "games": 12,
+  "seedBase": 601000,
+  "pairs": [
+    {
+      "seed": 601000,
+      "scores": {
+        "v1": 7,
+        "tail7": 11,
+        "firstRoll": 11,
+        "wholeTurn": 11
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        },
+        "firstRoll": {
+          "fours": 2,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        },
+        "wholeTurn": {
+          "fours": 2,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        }
+      },
+      "overridesAfterFirst": 0,
+      "plansUsed": 2
+    },
+    {
+      "seed": 601001,
+      "scores": {
+        "v1": 6,
+        "tail7": 6,
+        "firstRoll": 7,
+        "wholeTurn": 7
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": -1
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": -1
+        },
+        "firstRoll": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "wholeTurn": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        }
+      },
+      "overridesAfterFirst": 0,
+      "plansUsed": 4
+    },
+    {
+      "seed": 601002,
+      "scores": {
+        "v1": 12,
+        "tail7": 12,
+        "firstRoll": 12,
+        "wholeTurn": 12
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 1
+        },
+        "firstRoll": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 1
+        },
+        "wholeTurn": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 1
+        }
+      },
+      "overridesAfterFirst": 1,
+      "plansUsed": 4
+    },
+    {
+      "seed": 601003,
+      "scores": {
+        "v1": 3,
+        "tail7": 2,
+        "firstRoll": 2,
+        "wholeTurn": 2
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": -1
+        },
+        "firstRoll": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": -1
+        },
+        "wholeTurn": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 0,
+          "bonus": -1
+        }
+      },
+      "overridesAfterFirst": 0,
+      "plansUsed": 2
+    },
+    {
+      "seed": 601004,
+      "scores": {
+        "v1": 5,
+        "tail7": 5,
+        "firstRoll": 5,
+        "wholeTurn": 5
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "firstRoll": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "wholeTurn": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        }
+      },
+      "overridesAfterFirst": 1,
+      "plansUsed": 3
+    },
+    {
+      "seed": 601005,
+      "scores": {
+        "v1": 8,
+        "tail7": 12,
+        "firstRoll": 12,
+        "wholeTurn": 12
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 1
+        },
+        "firstRoll": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 1
+        },
+        "wholeTurn": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 2,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 1
+        }
+      },
+      "overridesAfterFirst": 0,
+      "plansUsed": 2
+    },
+    {
+      "seed": 601006,
+      "scores": {
+        "v1": 6,
+        "tail7": 10,
+        "firstRoll": 10,
+        "wholeTurn": 10
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 2,
+          "bonus": 1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 2,
+          "bonus": 1
+        },
+        "firstRoll": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 2,
+          "bonus": 1
+        },
+        "wholeTurn": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 0,
+          "balut": 2,
+          "bonus": 1
+        }
+      },
+      "overridesAfterFirst": 0,
+      "plansUsed": 4
+    },
+    {
+      "seed": 601007,
+      "scores": {
+        "v1": 6,
+        "tail7": 7,
+        "firstRoll": 7,
+        "wholeTurn": 7
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": -1
+        },
+        "tail7": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "firstRoll": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "wholeTurn": {
+          "fours": 2,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        }
+      },
+      "overridesAfterFirst": 4,
+      "plansUsed": 5
+    },
+    {
+      "seed": 601008,
+      "scores": {
+        "v1": 9,
+        "tail7": 10,
+        "firstRoll": 10,
+        "wholeTurn": 9
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 1
+        },
+        "firstRoll": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 1
+        },
+        "wholeTurn": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 2,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 0,
+          "bonus": 0
+        }
+      },
+      "overridesAfterFirst": 2,
+      "plansUsed": 6
+    },
+    {
+      "seed": 601009,
+      "scores": {
+        "v1": 9,
+        "tail7": 9,
+        "firstRoll": 9,
+        "wholeTurn": 9
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        },
+        "firstRoll": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        },
+        "wholeTurn": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 2,
+          "bonus": 0
+        }
+      },
+      "overridesAfterFirst": 1,
+      "plansUsed": 4
+    },
+    {
+      "seed": 601010,
+      "scores": {
+        "v1": 10,
+        "tail7": 15,
+        "firstRoll": 15,
+        "wholeTurn": 15
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 0,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 1
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 2
+        },
+        "firstRoll": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 2
+        },
+        "wholeTurn": {
+          "fours": 0,
+          "fives": 0,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 3,
+          "choice": 2,
+          "balut": 4,
+          "bonus": 2
+        }
+      },
+      "overridesAfterFirst": 0,
+      "plansUsed": 1
+    },
+    {
+      "seed": 601011,
+      "scores": {
+        "v1": 4,
+        "tail7": 6,
+        "firstRoll": 9,
+        "wholeTurn": 9
+      },
+      "byCategory": {
+        "v1": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 0,
+          "choice": 0,
+          "balut": 0,
+          "bonus": -2
+        },
+        "tail7": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 0,
+          "choice": 2,
+          "balut": 0,
+          "bonus": -2
+        },
+        "firstRoll": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 0,
+          "choice": 2,
+          "balut": 2,
+          "bonus": -1
+        },
+        "wholeTurn": {
+          "fours": 0,
+          "fives": 2,
+          "sixes": 0,
+          "straight": 4,
+          "fullHouse": 0,
+          "choice": 2,
+          "balut": 2,
+          "bonus": -1
+        }
+      },
+      "overridesAfterFirst": 0,
+      "plansUsed": 3
+    }
+  ],
+  "comparisons": {
+    "wholeTurn_vs_firstRoll": {
+      "mean": -0.08333333333333333,
+      "min": -1,
+      "max": 0,
+      "approx95": [
+        -0.24666666666666665,
+        0.08
+      ],
+      "wins": 0,
+      "ties": 11,
+      "losses": 1,
+      "realizedMeanDeltas": {
+        "fours": 0,
+        "fives": 0,
+        "sixes": 0,
+        "straight": 0,
+        "fullHouse": 0,
+        "choice": 0,
+        "balut": 0,
+        "bonus": -0.08333333333333333
+      }
+    },
+    "wholeTurn_vs_tail7": {
+      "mean": 0.25,
+      "min": -1,
+      "max": 3,
+      "approx95": [
+        -0.2961740204422585,
+        0.7961740204422585
+      ],
+      "wins": 2,
+      "ties": 9,
+      "losses": 1,
+      "realizedMeanDeltas": {
+        "fours": 0,
+        "fives": 0,
+        "sixes": 0,
+        "straight": 0,
+        "fullHouse": 0,
+        "choice": 0,
+        "balut": 0.16666666666666666,
+        "bonus": 0.08333333333333333
+      }
+    },
+    "wholeTurn_vs_v1": {
+      "mean": 1.9166666666666667,
+      "min": -1,
+      "max": 5,
+      "approx95": [
+        0.6296361795578824,
+        3.203697153775451
+      ],
+      "wins": 7,
+      "ties": 4,
+      "losses": 1,
+      "realizedMeanDeltas": {
+        "fours": 0,
+        "fives": 0.16666666666666666,
+        "sixes": 0,
+        "straight": 1,
+        "fullHouse": 0,
+        "choice": 0.16666666666666666,
+        "balut": 0.3333333333333333,
+        "bonus": 0.25
+      }
+    },
+    "firstRoll_vs_tail7": {
+      "mean": 0.3333333333333333,
+      "min": 0,
+      "max": 3,
+      "approx95": [
+        -0.16888799499339407,
+        0.8355546616600606
+      ],
+      "wins": 2,
+      "ties": 10,
+      "losses": 0,
+      "realizedMeanDeltas": {
+        "fours": 0,
+        "fives": 0,
+        "sixes": 0,
+        "straight": 0,
+        "fullHouse": 0,
+        "choice": 0,
+        "balut": 0.16666666666666666,
+        "bonus": 0.16666666666666666
+      }
+    },
+    "tail7_vs_v1": {
+      "mean": 1.6666666666666667,
+      "min": -1,
+      "max": 5,
+      "approx95": [
+        0.5012734222459629,
+        2.8320599110873705
+      ],
+      "wins": 7,
+      "ties": 4,
+      "losses": 1,
+      "realizedMeanDeltas": {
+        "fours": 0,
+        "fives": 0.16666666666666666,
+        "sixes": 0,
+        "straight": 1,
+        "fullHouse": 0,
+        "choice": 0.16666666666666666,
+        "balut": 0.16666666666666666,
+        "bonus": 0.16666666666666666
+      }
+    }
+  },
+  "deepRoutes": {
+    "v1": {},
+    "tail7": {
+      "7:2": {
+        "exact": 12,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 4060.493353,
+        "maxStates": 61681
+      },
+      "7:1": {
+        "exact": 11,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 4039.8951309999998,
+        "maxStates": 61681
+      },
+      "7:0": {
+        "exact": 9,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 3041.613364,
+        "maxStates": 45536
+      },
+      "6:2": {
+        "exact": 12,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 954.9415759999999,
+        "maxStates": 13530
+      },
+      "6:1": {
+        "exact": 12,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 831.8255009999999,
+        "maxStates": 13530
+      },
+      "6:0": {
+        "exact": 12,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 684.712807,
+        "maxStates": 9901
+      },
+      "5:2": {
+        "exact": 12,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 384.479613,
+        "maxStates": 5560
+      },
+      "5:1": {
+        "exact": 12,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 359.201165,
+        "maxStates": 5560
+      },
+      "5:0": {
+        "exact": 10,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 214.138002,
+        "maxStates": 3401
+      }
+    },
+    "firstRoll": {
+      "10:2": {
+        "exact": 2,
+        "stateLimit": 10,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 5371.93016,
+        "maxStates": 61628
+      },
+      "10:1": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 11,
+        "maxSolverMs": 0,
+        "maxStates": 0
+      },
+      "10:0": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 10,
+        "maxSolverMs": 0,
+        "maxStates": 0
+      },
+      "9:2": {
+        "exact": 8,
+        "stateLimit": 4,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 7874.803564999999,
+        "maxStates": 89593
+      },
+      "9:1": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 12,
+        "maxSolverMs": 0,
+        "maxStates": 0
+      },
+      "9:0": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 10,
+        "maxSolverMs": 0,
+        "maxStates": 0
+      },
+      "8:2": {
+        "exact": 12,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 7082.324911,
+        "maxStates": 73801
+      },
+      "8:1": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 12,
+        "maxSolverMs": 0,
+        "maxStates": 0
+      },
+      "8:0": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 10,
+        "maxSolverMs": 0,
+        "maxStates": 0
+      },
+      "7:2": {
+        "exact": 12,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 4060.493353,
+        "maxStates": 61681
+      },
+      "7:1": {
+        "exact": 11,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 4039.8951309999998,
+        "maxStates": 61681
+      },
+      "7:0": {
+        "exact": 9,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 3041.613364,
+        "maxStates": 45536
+      },
+      "6:2": {
+        "exact": 12,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 877.694937,
+        "maxStates": 12882
+      },
+      "6:1": {
+        "exact": 12,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 814.546014,
+        "maxStates": 12882
+      },
+      "6:0": {
+        "exact": 11,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 621.541411,
+        "maxStates": 8902
+      },
+      "5:2": {
+        "exact": 12,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 315.98019999999997,
+        "maxStates": 5185
+      },
+      "5:1": {
+        "exact": 12,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 349.913413,
+        "maxStates": 5185
+      },
+      "5:0": {
+        "exact": 10,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 214.138002,
+        "maxStates": 3045
+      }
+    },
+    "wholeTurn": {
+      "10:2": {
+        "exact": 2,
+        "stateLimit": 10,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 5371.93016,
+        "maxStates": 61628
+      },
+      "10:1": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 9,
+        "maxSolverMs": 0,
+        "maxStates": 0,
+        "plan": 2
+      },
+      "10:0": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 8,
+        "maxSolverMs": 0,
+        "maxStates": 0,
+        "plan": 2
+      },
+      "9:2": {
+        "exact": 8,
+        "stateLimit": 4,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 7874.803564999999,
+        "maxStates": 89593
+      },
+      "9:1": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 4,
+        "maxSolverMs": 0,
+        "maxStates": 0,
+        "plan": 8
+      },
+      "9:0": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 3,
+        "maxSolverMs": 0,
+        "maxStates": 0,
+        "plan": 6
+      },
+      "8:2": {
+        "exact": 12,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 7082.324911,
+        "maxStates": 73801
+      },
+      "8:1": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 0,
+        "maxStates": 0,
+        "plan": 12
+      },
+      "8:0": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 0,
+        "maxStates": 0,
+        "plan": 10
+      },
+      "7:2": {
+        "exact": 12,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 4060.493353,
+        "maxStates": 61681
+      },
+      "7:1": {
+        "exact": 11,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 4039.8951309999998,
+        "maxStates": 61681
+      },
+      "7:0": {
+        "exact": 9,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 3041.613364,
+        "maxStates": 45536
+      },
+      "6:2": {
+        "exact": 12,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 877.694937,
+        "maxStates": 12882
+      },
+      "6:1": {
+        "exact": 12,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 814.546014,
+        "maxStates": 12882
+      },
+      "6:0": {
+        "exact": 11,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 621.541411,
+        "maxStates": 8902
+      },
+      "5:2": {
+        "exact": 12,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 315.98019999999997,
+        "maxStates": 5185
+      },
+      "5:1": {
+        "exact": 12,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 349.913413,
+        "maxStates": 5185
+      },
+      "5:0": {
+        "exact": 9,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 214.138002,
+        "maxStates": 3045
+      }
+    }
+  },
+  "phaseMetrics": {
+    "v1": {
+      "early": {
+        "decisions": 297,
+        "exact": 0,
+        "v1Fallback": 0,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 14,
+        "scored": 108,
+        "rerolls": 189
+      },
+      "middle": {
+        "decisions": 295,
+        "exact": 0,
+        "v1Fallback": 0,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 20,
+        "scored": 108,
+        "rerolls": 187
+      },
+      "late": {
+        "decisions": 342,
+        "exact": 0,
+        "v1Fallback": 0,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 42,
+        "scored": 120,
+        "rerolls": 222
+      }
+    },
+    "tail7": {
+      "early": {
+        "decisions": 297,
+        "exact": 0,
+        "v1Fallback": 297,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 14,
+        "scored": 108,
+        "rerolls": 189
+      },
+      "middle": {
+        "decisions": 295,
+        "exact": 0,
+        "v1Fallback": 295,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 20,
+        "scored": 108,
+        "rerolls": 187
+      },
+      "late": {
+        "decisions": 340,
+        "exact": 239,
+        "v1Fallback": 101,
+        "strictOverrides": 51,
+        "exactAdvantageSum": 6.4831968947529415,
+        "scratches": 37,
+        "scored": 120,
+        "rerolls": 220
+      }
+    },
+    "firstRoll": {
+      "early": {
+        "decisions": 297,
+        "exact": 0,
+        "v1Fallback": 297,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 14,
+        "scored": 108,
+        "rerolls": 189
+      },
+      "middle": {
+        "decisions": 295,
+        "exact": 0,
+        "v1Fallback": 295,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 20,
+        "scored": 108,
+        "rerolls": 187
+      },
+      "late": {
+        "decisions": 339,
+        "exact": 260,
+        "v1Fallback": 79,
+        "strictOverrides": 61,
+        "exactAdvantageSum": 7.148689690627,
+        "scratches": 35,
+        "scored": 120,
+        "rerolls": 219
+      }
+    },
+    "wholeTurn": {
+      "early": {
+        "decisions": 297,
+        "exact": 0,
+        "v1Fallback": 297,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 14,
+        "scored": 108,
+        "rerolls": 189
+      },
+      "middle": {
+        "decisions": 295,
+        "exact": 0,
+        "v1Fallback": 295,
+        "strictOverrides": 0,
+        "exactAdvantageSum": 0,
+        "scratches": 20,
+        "scored": 108,
+        "rerolls": 187
+      },
+      "late": {
+        "decisions": 336,
+        "exact": 298,
+        "v1Fallback": 38,
+        "strictOverrides": 70,
+        "exactAdvantageSum": 6.688436625964699,
+        "scratches": 36,
+        "scored": 120,
+        "rerolls": 216
+      }
+    }
+  },
+  "exactComparisons": {
+    "v1": {},
+    "tail7": {
+      "7:reroll": {
+        "decisions": 21,
+        "overrides": 9,
+        "regretSum": 0.7773639490590432,
+        "maxRegret": 0.2921803689994232
+      },
+      "7:score": {
+        "decisions": 8,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "6:reroll": {
+        "decisions": 24,
+        "overrides": 7,
+        "regretSum": 0.5948345067026011,
+        "maxRegret": 0.17333464359947037
+      },
+      "6:score": {
+        "decisions": 9,
+        "overrides": 3,
+        "regretSum": 0.5428895580094136,
+        "maxRegret": 0.353307759307649
+      },
+      "5:reroll": {
+        "decisions": 22,
+        "overrides": 5,
+        "regretSum": 0.36666666886739707,
+        "maxRegret": 0.2072224979165449
+      },
+      "5:score": {
+        "decisions": 11,
+        "overrides": 1,
+        "regretSum": 0.3153993916779456,
+        "maxRegret": 0.3153993916779456
+      },
+      "4:reroll": {
+        "decisions": 23,
+        "overrides": 3,
+        "regretSum": 0.11313955783296348,
+        "maxRegret": 0.057827453662594556
+      },
+      "4:score": {
+        "decisions": 7,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "3:reroll": {
+        "decisions": 23,
+        "overrides": 5,
+        "regretSum": 0.3304568968137516,
+        "maxRegret": 0.24022893709852944
+      },
+      "3:score": {
+        "decisions": 8,
+        "overrides": 1,
+        "regretSum": 0.08104090059331959,
+        "maxRegret": 0.08104090059331959
+      },
+      "2:reroll": {
+        "decisions": 22,
+        "overrides": 3,
+        "regretSum": 0.1084363392370294,
+        "maxRegret": 0.04984101464102805
+      },
+      "2:scratch": {
+        "decisions": 4,
+        "overrides": 2,
+        "regretSum": 0.19790910915182344,
+        "maxRegret": 0.12300908915701733
+      },
+      "1:reroll": {
+        "decisions": 20,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "1:score": {
+        "decisions": 5,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "7:scratch": {
+        "decisions": 3,
+        "overrides": 2,
+        "regretSum": 0.17688207819307541,
+        "maxRegret": 0.164355182629484
+      },
+      "6:scratch": {
+        "decisions": 3,
+        "overrides": 1,
+        "regretSum": 0.3340552099199528,
+        "maxRegret": 0.3340552099199528
+      },
+      "3:scratch": {
+        "decisions": 5,
+        "overrides": 5,
+        "regretSum": 1.5552176995830442,
+        "maxRegret": 1.104235033769479
+      },
+      "1:scratch": {
+        "decisions": 7,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "2:score": {
+        "decisions": 8,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "4:scratch": {
+        "decisions": 5,
+        "overrides": 3,
+        "regretSum": 0.7529265620336237,
+        "maxRegret": 0.5025899030177391
+      },
+      "5:scratch": {
+        "decisions": 1,
+        "overrides": 1,
+        "regretSum": 0.23597846707795656,
+        "maxRegret": 0.23597846707795656
+      }
+    },
+    "firstRoll": {
+      "8:reroll": {
+        "decisions": 12,
+        "overrides": 3,
+        "regretSum": 0.13344847352194458,
+        "maxRegret": 0.07680137375333934
+      },
+      "7:reroll": {
+        "decisions": 20,
+        "overrides": 9,
+        "regretSum": 0.7635089621713741,
+        "maxRegret": 0.28690307763886597
+      },
+      "7:score": {
+        "decisions": 10,
+        "overrides": 1,
+        "regretSum": 0.010168283616630386,
+        "maxRegret": 0.010168283616630386
+      },
+      "6:reroll": {
+        "decisions": 24,
+        "overrides": 7,
+        "regretSum": 0.6275853195621981,
+        "maxRegret": 0.15937087148784967
+      },
+      "6:score": {
+        "decisions": 8,
+        "overrides": 3,
+        "regretSum": 0.5428895580094136,
+        "maxRegret": 0.353307759307649
+      },
+      "5:reroll": {
+        "decisions": 22,
+        "overrides": 7,
+        "regretSum": 0.4480298575771024,
+        "maxRegret": 0.2072224979165449
+      },
+      "5:score": {
+        "decisions": 11,
+        "overrides": 1,
+        "regretSum": 0.3153993916779456,
+        "maxRegret": 0.3153993916779456
+      },
+      "4:reroll": {
+        "decisions": 23,
+        "overrides": 2,
+        "regretSum": 0.0527009254631355,
+        "maxRegret": 0.03179372606105702
+      },
+      "4:score": {
+        "decisions": 7,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "3:reroll": {
+        "decisions": 23,
+        "overrides": 7,
+        "regretSum": 0.3460006890298433,
+        "maxRegret": 0.24022893709852944
+      },
+      "3:score": {
+        "decisions": 8,
+        "overrides": 2,
+        "regretSum": 0.4017603521333095,
+        "maxRegret": 0.32071945153998993
+      },
+      "2:reroll": {
+        "decisions": 22,
+        "overrides": 1,
+        "regretSum": 0.022363389936841917,
+        "maxRegret": 0.022363389936841917
+      },
+      "2:scratch": {
+        "decisions": 5,
+        "overrides": 2,
+        "regretSum": 0.18471916913365688,
+        "maxRegret": 0.10981914913885078
+      },
+      "1:reroll": {
+        "decisions": 20,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "1:score": {
+        "decisions": 6,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "9:reroll": {
+        "decisions": 8,
+        "overrides": 4,
+        "regretSum": 0.4136379436589543,
+        "maxRegret": 0.2625047358876194
+      },
+      "6:scratch": {
+        "decisions": 3,
+        "overrides": 2,
+        "regretSum": 0.3387036796954805,
+        "maxRegret": 0.3340552099199528
+      },
+      "3:scratch": {
+        "decisions": 5,
+        "overrides": 4,
+        "regretSum": 1.3278824860211407,
+        "maxRegret": 1.104235033769479
+      },
+      "1:scratch": {
+        "decisions": 6,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "2:score": {
+        "decisions": 7,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "7:scratch": {
+        "decisions": 2,
+        "overrides": 1,
+        "regretSum": 0.164355182629484,
+        "maxRegret": 0.164355182629484
+      },
+      "4:scratch": {
+        "decisions": 5,
+        "overrides": 3,
+        "regretSum": 0.8107722986387366,
+        "maxRegret": 0.5025899030177391
+      },
+      "10:reroll": {
+        "decisions": 2,
+        "overrides": 1,
+        "regretSum": 0.00878526107185146,
+        "maxRegret": 0.00878526107185146
+      },
+      "5:scratch": {
+        "decisions": 1,
+        "overrides": 1,
+        "regretSum": 0.23597846707795656,
+        "maxRegret": 0.23597846707795656
+      }
+    },
+    "wholeTurn": {
+      "8:reroll": {
+        "decisions": 12,
+        "overrides": 2,
+        "regretSum": 0.08712255882148229,
+        "maxRegret": 0.07680137375333934
+      },
+      "7:reroll": {
+        "decisions": 20,
+        "overrides": 9,
+        "regretSum": 0.7339553930308477,
+        "maxRegret": 0.28690307763886597
+      },
+      "7:score": {
+        "decisions": 10,
+        "overrides": 1,
+        "regretSum": 0.010168283616630386,
+        "maxRegret": 0.010168283616630386
+      },
+      "6:reroll": {
+        "decisions": 24,
+        "overrides": 8,
+        "regretSum": 0.7103163918372841,
+        "maxRegret": 0.15937087148784967
+      },
+      "6:score": {
+        "decisions": 7,
+        "overrides": 3,
+        "regretSum": 0.5428895580094136,
+        "maxRegret": 0.353307759307649
+      },
+      "5:reroll": {
+        "decisions": 22,
+        "overrides": 9,
+        "regretSum": 0.4876141000924102,
+        "maxRegret": 0.2072224979165449
+      },
+      "5:score": {
+        "decisions": 10,
+        "overrides": 1,
+        "regretSum": 0.3153993916779456,
+        "maxRegret": 0.3153993916779456
+      },
+      "4:reroll": {
+        "decisions": 22,
+        "overrides": 2,
+        "regretSum": 0.0368378945689068,
+        "maxRegret": 0.03179372606105702
+      },
+      "4:score": {
+        "decisions": 8,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "3:reroll": {
+        "decisions": 23,
+        "overrides": 5,
+        "regretSum": 0.35505482716958037,
+        "maxRegret": 0.24022893709852944
+      },
+      "3:score": {
+        "decisions": 7,
+        "overrides": 2,
+        "regretSum": 0.4017603521333095,
+        "maxRegret": 0.32071945153998993
+      },
+      "2:reroll": {
+        "decisions": 22,
+        "overrides": 2,
+        "regretSum": 0.035612992123984985,
+        "maxRegret": 0.022363389936841917
+      },
+      "2:scratch": {
+        "decisions": 6,
+        "overrides": 3,
+        "regretSum": 0.3682761928162149,
+        "maxRegret": 0.183557023682558
+      },
+      "1:reroll": {
+        "decisions": 20,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "1:score": {
+        "decisions": 6,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "9:reroll": {
+        "decisions": 8,
+        "overrides": 4,
+        "regretSum": 0.4136379436589543,
+        "maxRegret": 0.2625047358876194
+      },
+      "6:scratch": {
+        "decisions": 4,
+        "overrides": 1,
+        "regretSum": 0.0046484697755276635,
+        "maxRegret": 0.0046484697755276635
+      },
+      "3:scratch": {
+        "decisions": 6,
+        "overrides": 4,
+        "regretSum": 1.2916467084048717,
+        "maxRegret": 1.104235033769479
+      },
+      "1:scratch": {
+        "decisions": 6,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "2:score": {
+        "decisions": 6,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "7:scratch": {
+        "decisions": 2,
+        "overrides": 1,
+        "regretSum": 0.164355182629484,
+        "maxRegret": 0.164355182629484
+      },
+      "4:scratch": {
+        "decisions": 4,
+        "overrides": 2,
+        "regretSum": 0.5042423894538732,
+        "maxRegret": 0.5025899030177391
+      },
+      "10:reroll": {
+        "decisions": 2,
+        "overrides": 1,
+        "regretSum": 0.00878526107185146,
+        "maxRegret": 0.00878526107185146
+      },
+      "5:scratch": {
+        "decisions": 1,
+        "overrides": 1,
+        "regretSum": 0.2161127350721255,
+        "maxRegret": 0.2161127350721255
+      }
+    }
+  },
+  "planComparisons": {
+    "v1": {},
+    "tail7": {},
+    "firstRoll": {},
+    "wholeTurn": {
+      "8:1:reroll": {
+        "decisions": 10,
+        "overrides": 0
+      },
+      "8:0:scratch": {
+        "decisions": 5,
+        "overrides": 2
+      },
+      "9:1:reroll": {
+        "decisions": 7,
+        "overrides": 3
+      },
+      "9:0:score": {
+        "decisions": 5,
+        "overrides": 1
+      },
+      "8:0:score": {
+        "decisions": 5,
+        "overrides": 0
+      },
+      "8:1:score": {
+        "decisions": 2,
+        "overrides": 0
+      },
+      "10:1:reroll": {
+        "decisions": 2,
+        "overrides": 1
+      },
+      "10:0:score": {
+        "decisions": 1,
+        "overrides": 1
+      },
+      "10:0:scratch": {
+        "decisions": 1,
+        "overrides": 1
+      },
+      "9:0:scratch": {
+        "decisions": 1,
+        "overrides": 0
+      },
+      "9:1:score": {
+        "decisions": 1,
+        "overrides": 0
+      }
+    }
+  },
+  "elapsedMs": 650812
+}

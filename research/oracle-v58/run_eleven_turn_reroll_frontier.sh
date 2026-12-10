@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+base=(-O3 -std=c++20 -DORACLE_EXACT_INTEGER -DORACLE_COMPACT_REWARD_STATE -DORACLE_ELEVEN_INTEGER)
+source=../oracle-v47/exact_reachable.cpp
+g++ "${base[@]}" "$source" -o "$tmp/base"
+g++ "${base[@]}" -DORACLE_HOLD_LATTICE "$source" -o "$tmp/lattice"
+node eleven-turn-reroll-frontier.mjs "$tmp/base" "$tmp/lattice" 0 4 > "$tmp/a.json" &
+a=$!
+node eleven-turn-reroll-frontier.mjs "$tmp/base" "$tmp/lattice" 4 4 > "$tmp/b.json" &
+b=$!
+failed=0
+wait "$a" || failed=1
+wait "$b" || failed=1
+((failed == 0))
+node eleven-turn-reroll-frontier.mjs --merge "$tmp/a.json" "$tmp/b.json"

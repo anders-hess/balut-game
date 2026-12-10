@@ -1,0 +1,41 @@
+{
+  "design": {
+    "cap": 125000,
+    "workers": 7,
+    "timeout": 85000
+  },
+  "summary": {
+    "pairs": 19,
+    "denied": 7,
+    "admitted": 12,
+    "cappedSuccessors": 10,
+    "firstCapShortCircuits": 3,
+    "deniedMedianWithout": 7300.087199,
+    "deniedMedianPreflight": 288.3561249999984,
+    "admittedMedianAttempt": 5346.3035599999985,
+    "admittedMedianPreflightOverhead": 246.85606499999994,
+    "actualMeanAttemptMs": 5959.676765789474,
+    "projectedMeanWithPreflightMs": 3648.2931467894737
+  },
+  "rows": [
+    {"seed":812364003,"from":"score:sixes:12","to":"score:choice:24","counts":[{"status":"FITS_COUNT","states":94582,"ms":123.13324199999988},{"status":"FITS_COUNT","states":83437,"ms":111.17080100000021}],"actualCapped":0,"attemptMs":5562.71202},
+    {"seed":812364009,"from":"score:sixes:12","to":"score:choice:23","counts":[{"status":"FITS_COUNT","states":56497,"ms":84.60888399999999},{"status":"EXCEEDS_COUNT","states":125001,"ms":210.72377899999992}],"actualCapped":1,"attemptMs":5895.793766},
+    {"seed":812364010,"from":"score:sixes:24","to":"score:choice:26","counts":[{"status":"FITS_COUNT","states":40203,"ms":64.388574},{"status":"FITS_COUNT","states":115657,"ms":185.317067}],"actualCapped":0,"attemptMs":4801.063426000001},
+    {"seed":812364017,"from":"score:sixes:12","to":"score:choice:24","counts":[{"status":"FITS_COUNT","states":81609,"ms":141.18662900000004},{"status":"FITS_COUNT","states":85617,"ms":117.03896399999996}],"actualCapped":0,"attemptMs":5170.44414},
+    {"seed":812364021,"from":"score:sixes:12","to":"score:choice:24","counts":[{"status":"FITS_COUNT","states":102712,"ms":150.359393},{"status":"EXCEEDS_COUNT","states":125001,"ms":183.407374}],"actualCapped":1,"attemptMs":7035.3469239999995},
+    {"seed":812364023,"from":"score:sixes:12","to":"score:choice:24","counts":[{"status":"EXCEEDS_COUNT","states":125001,"ms":193.114196},{"status":"EXCEEDS_COUNT","states":125001,"ms":180.81789300000003}],"actualCapped":2,"attemptMs":8036.119900000001},
+    {"seed":812364026,"from":"score:sixes:12","to":"score:choice:24","counts":[{"status":"FITS_COUNT","states":109371,"ms":176.63835099999994},{"status":"FITS_COUNT","states":108128,"ms":146.74195500000008}],"actualCapped":0,"attemptMs":6987.418707},
+    {"seed":812364028,"from":"score:sixes:12","to":"score:choice:24","counts":[{"status":"FITS_COUNT","states":79611,"ms":101.85746400000062},{"status":"FITS_COUNT","states":59454,"ms":74.40763800000059}],"actualCapped":0,"attemptMs":4059.0408709999992},
+    {"seed":812364029,"from":"score:sixes:12","to":"score:choice:24","counts":[{"status":"FITS_COUNT","states":82738,"ms":121.73650099999941},{"status":"FITS_COUNT","states":110254,"ms":130.33852300000035}],"actualCapped":0,"attemptMs":5855.647435000003},
+    {"seed":812364030,"from":"score:sixes:18","to":"score:choice:25","counts":[{"status":"FITS_COUNT","states":93234,"ms":124.15435799999977},{"status":"FITS_COUNT","states":90206,"ms":117.22026199999982}],"actualCapped":0,"attemptMs":5706.6480360000005},
+    {"seed":812364036,"from":"score:sixes:12","to":"score:choice:24","counts":[{"status":"EXCEEDS_COUNT","states":125001,"ms":194.86296500000026},{"status":"EXCEEDS_COUNT","states":125001,"ms":189.34736500000054}],"actualCapped":2,"attemptMs":7713.2352710000005},
+    {"seed":812364039,"from":"score:sixes:12","to":"score:choice:24","counts":[{"status":"FITS_COUNT","states":112799,"ms":166.373697},{"status":"EXCEEDS_COUNT","states":125001,"ms":183.92819899999995}],"actualCapped":1,"attemptMs":7300.087199},
+    {"seed":812364044,"from":"score:sixes:12","to":"score:choice:24","counts":[{"status":"EXCEEDS_COUNT","states":125001,"ms":281.4478589999999},{"status":"EXCEEDS_COUNT","states":125001,"ms":216.57448300000033}],"actualCapped":2,"attemptMs":7678.372663},
+    {"seed":812364046,"from":"score:sixes:12","to":"score:choice:24","counts":[{"status":"FITS_COUNT","states":111594,"ms":159.0708770000001},{"status":"FITS_COUNT","states":67067,"ms":79.6948339999999}],"actualCapped":0,"attemptMs":5801.336912},
+    {"seed":812364003,"from":"score:sixes:24","to":"score:choice:26","counts":[{"status":"FITS_COUNT","states":101778,"ms":181.4281289999999},{"status":"FITS_COUNT","states":90297,"ms":121.30251599999974}],"actualCapped":0,"attemptMs":5758.607216000002},
+    {"seed":812364009,"from":"score:sixes:18","to":"score:choice:24","counts":[{"status":"FITS_COUNT","states":56497,"ms":90.34818399999858},{"status":"EXCEEDS_COUNT","states":125001,"ms":198.00794099999985}],"actualCapped":1,"attemptMs":5172.217152000001},
+    {"seed":812364017,"from":"score:sixes:24","to":"score:choice:26","counts":[{"status":"FITS_COUNT","states":85384,"ms":123.37137900000016},{"status":"FITS_COUNT","states":89598,"ms":123.48468599999978}],"actualCapped":0,"attemptMs":4843.939688999999},
+    {"seed":812364028,"from":"score:sixes:24","to":"score:choice:28","counts":[{"status":"FITS_COUNT","states":93231,"ms":119.21656799999982},{"status":"FITS_COUNT","states":59634,"ms":76.17987500000163}],"actualCapped":0,"attemptMs":4509.523663},
+    {"seed":812364030,"from":"score:sixes:24","to":"score:choice:26","counts":[{"status":"FITS_COUNT","states":89860,"ms":121.80811100000028},{"status":"FITS_COUNT","states":97381,"ms":136.81433899999865}],"actualCapped":0,"attemptMs":5346.3035599999985}
+  ]
+}

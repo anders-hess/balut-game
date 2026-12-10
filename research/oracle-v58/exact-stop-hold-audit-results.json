@@ -1,0 +1,581 @@
+{"sources":["twelve-turn-holdout","thirteen-turn-holdout","fourteen-turn-holdout"],"rows":[
+{"seed":184000000,"turns":12,"stage":0,"v1":"score:fives:5","dice":[3,4,2,5,3],"referenceChecked":false,"solved":false},
+{"seed":184000001,"turns":12,"stage":0,"v1":"score:straight:0","dice":[2,6,3,3,5],"referenceChecked":true,"solved":true,"family":"scratch","best":["score:balut:0"],"candidates":{"hold":null,"positive":{"ids":["score:fives:5"],"deltaVsV1":-0.0008407631551618198},"scratch":{"ids":["score:balut:0"],"deltaVsV1":0.11610877403620033}},"holdVsStop":null,"components":{"within":0.11610877403620033,"stopType":0,"when":0},"regret":0.11610877403620033},
+{"seed":184000002,"turns":12,"stage":0,"v1":"score:choice:29","dice":[6,5,6,6,6],"referenceChecked":false,"solved":true,"family":"positive","best":["score:choice:29"],"candidates":{"hold":null,"positive":{"ids":["score:choice:29"],"deltaVsV1":0},"scratch":{"ids":["score:straight:0"],"deltaVsV1":-0.7254100351659867}},"holdVsStop":null,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":184000003,"turns":12,"stage":0,"v1":"score:balut:0","dice":[2,3,5,2,6],"referenceChecked":true,"solved":true,"family":"scratch","best":["score:sixes:6"],"candidates":{"hold":null,"positive":{"ids":["score:sixes:6"],"deltaVsV1":0.03506569962863639},"scratch":{"ids":["score:balut:0"],"deltaVsV1":0}},"holdVsStop":null,"components":{"within":0,"stopType":0.03506569962863639,"when":0},"regret":0.03506569962863639},
+{"seed":184000004,"turns":12,"stage":0,"v1":"score:fives:15","dice":[5,5,5,3,2],"referenceChecked":false,"solved":true,"family":"positive","best":["score:fives:15"],"candidates":{"hold":null,"positive":{"ids":["score:fives:15"],"deltaVsV1":0},"scratch":{"ids":["score:sixes:0"],"deltaVsV1":-0.2788670722937964}},"holdVsStop":null,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":184000005,"turns":12,"stage":0,"v1":"score:balut:0","dice":[1,2,4,1,1],"referenceChecked":false,"solved":true,"family":"scratch","best":["score:balut:0"],"candidates":{"hold":null,"positive":{"ids":["score:choice:9"],"deltaVsV1":-0.7275740229865847},"scratch":{"ids":["score:balut:0"],"deltaVsV1":0}},"holdVsStop":null,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":184000007,"turns":12,"stage":0,"v1":"score:fours:8","dice":[3,5,5,4,4],"referenceChecked":false,"solved":true,"family":"positive","best":["score:fours:8"],"candidates":{"hold":null,"positive":{"ids":["score:fours:8"],"deltaVsV1":0},"scratch":{"ids":["score:fullHouse:0"],"deltaVsV1":-0.21564720892694758}},"holdVsStop":null,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":184000008,"turns":12,"stage":0,"v1":"score:sixes:18","dice":[2,6,4,6,6],"referenceChecked":true,"solved":true,"family":"positive","best":["score:choice:24"],"candidates":{"hold":null,"positive":{"ids":["score:choice:24"],"deltaVsV1":0.052259647076632734},"scratch":{"ids":["score:balut:0"],"deltaVsV1":-0.19930289207713878}},"holdVsStop":null,"components":{"within":0.052259647076632734,"stopType":0,"when":0},"regret":0.052259647076632734},
+{"seed":184001000,"turns":12,"stage":1,"v1":"hold:000220","dice":[5,2,5,4,4],"referenceChecked":false,"solved":true,"family":"hold","best":["hold:000220"],"candidates":{"hold":{"ids":["hold:000220"],"deltaVsV1":0},"positive":{"ids":["score:fives:10"],"deltaVsV1":-0.42030433059775385},"scratch":{"ids":["score:balut:0"],"deltaVsV1":-0.4381147670082624}},"holdVsStop":0.42030433059775385,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":184001001,"turns":12,"stage":1,"v1":"hold:000022","dice":[5,6,1,5,6],"referenceChecked":false,"solved":true,"family":"hold","best":["hold:000022"],"candidates":{"hold":{"ids":["hold:000022"],"deltaVsV1":0},"positive":{"ids":["score:choice:23"],"deltaVsV1":-0.3611048422923275},"scratch":{"ids":["score:balut:0"],"deltaVsV1":-0.37460984415045656}},"holdVsStop":0.3611048422923275,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":184001002,"turns":12,"stage":1,"v1":"hold:200020","dice":[5,1,5,1,2],"referenceChecked":false,"solved":true,"family":"hold","best":["hold:200020"],"candidates":{"hold":{"ids":["hold:200020"],"deltaVsV1":0},"positive":{"ids":["score:fives:10"],"deltaVsV1":-0.24426570076114282},"scratch":{"ids":["score:straight:0"],"deltaVsV1":-0.3082433887694528}},"holdVsStop":0.24426570076114282,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":184001003,"turns":12,"stage":1,"v1":"score:fullHouse:26","dice":[6,6,4,6,4],"referenceChecked":false,"solved":true,"family":"positive","best":["score:fullHouse:26"],"candidates":{"hold":{"ids":["hold:000003"],"deltaVsV1":-0.408131214391571},"positive":{"ids":["score:fullHouse:26"],"deltaVsV1":0},"scratch":{"ids":["score:straight:0"],"deltaVsV1":-1.130946699953883}},"holdVsStop":-0.408131214391571,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":184001004,"turns":12,"stage":1,"v1":"hold:000010","dice":[4,1,3,6,5],"referenceChecked":true,"solved":true,"family":"hold","best":["hold:001111"],"candidates":{"hold":{"ids":["hold:001111"],"deltaVsV1":0.0842243662146408},"positive":{"ids":["score:fives:5"],"deltaVsV1":-0.1667367891915567},"scratch":{"ids":["score:straight:0"],"deltaVsV1":-0.10595261955123902}},"holdVsStop":0.19017698576587982,"components":{"within":0.0842243662146408,"stopType":0,"when":0},"regret":0.0842243662146408},
+{"seed":184001005,"turns":12,"stage":1,"v1":"hold:000020","dice":[5,6,2,3,5],"referenceChecked":true,"solved":true,"family":"hold","best":["hold:000021"],"candidates":{"hold":{"ids":["hold:000021"],"deltaVsV1":0.008752260866818138},"positive":{"ids":["score:sixes:6"],"deltaVsV1":-0.21341940559251896},"scratch":{"ids":["score:balut:0"],"deltaVsV1":-0.1436424907951776}},"holdVsStop":0.15239475166199573,"components":{"within":0.008752260866818138,"stopType":0,"when":0},"regret":0.008752260866818138},
+{"seed":184001006,"turns":12,"stage":1,"v1":"hold:000020","dice":[5,4,1,3,5],"referenceChecked":true,"solved":true,"family":"hold","best":["hold:101110"],"candidates":{"hold":{"ids":["hold:101110"],"deltaVsV1":0.08376542446769307},"positive":{"ids":["score:fives:10"],"deltaVsV1":-0.09266742248230515},"scratch":{"ids":["score:balut:0"],"deltaVsV1":-0.12955807907053546}},"holdVsStop":0.17643284694999822,"components":{"within":0.08376542446769307,"stopType":0,"when":0},"regret":0.08376542446769307},
+{"seed":184001007,"turns":12,"stage":1,"v1":"score:fullHouse:11","dice":[3,1,1,3,3],"referenceChecked":false,"solved":true,"family":"positive","best":["score:fullHouse:11"],"candidates":{"hold":{"ids":["hold:202000"],"deltaVsV1":-0.6426113879045852},"positive":{"ids":["score:fullHouse:11"],"deltaVsV1":0},"scratch":{"ids":["score:balut:0"],"deltaVsV1":-0.9553194293675803}},"holdVsStop":-0.6426113879045852,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":184002000,"turns":12,"stage":2,"v1":"hold:000001","dice":[5,4,1,5,6],"referenceChecked":true,"solved":true,"family":"hold","best":["hold:000021"],"candidates":{"hold":{"ids":["hold:000021"],"deltaVsV1":0.018699009833546203},"positive":{"ids":["score:fours:4"],"deltaVsV1":-0.3399368875001525},"scratch":{"ids":["score:straight:0"],"deltaVsV1":-0.3336276330529964}},"holdVsStop":0.35232664288654264,"components":{"within":0.018699009833546203,"stopType":0,"when":0},"regret":0.018699009833546203},
+{"seed":184002001,"turns":12,"stage":2,"v1":"hold:002002","dice":[3,6,6,5,3],"referenceChecked":false,"solved":false},
+{"seed":184002002,"turns":12,"stage":2,"v1":"hold:000200","dice":[2,4,3,3,4],"referenceChecked":false,"solved":false},
+{"seed":184002003,"turns":12,"stage":2,"v1":"score:fullHouse:27","dice":[6,5,5,6,5],"referenceChecked":false,"solved":true,"family":"positive","best":["score:fullHouse:27"],"candidates":{"hold":{"ids":["hold:000030"],"deltaVsV1":-0.2824568111406565},"positive":{"ids":["score:fullHouse:27"],"deltaVsV1":0},"scratch":{"ids":["score:balut:0"],"deltaVsV1":-1.4390316075665865}},"holdVsStop":-0.2824568111406565,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":184002004,"turns":12,"stage":2,"v1":"score:fullHouse:24","dice":[6,3,3,6,6],"referenceChecked":false,"solved":false},
+{"seed":184002005,"turns":12,"stage":2,"v1":"hold:030000","dice":[2,2,2,3,3],"referenceChecked":false,"solved":true,"family":"hold","best":["hold:030000"],"candidates":{"hold":{"ids":["hold:030000"],"deltaVsV1":0},"positive":{"ids":["score:choice:12"],"deltaVsV1":-1.8681936405360882},"scratch":{"ids":["score:straight:0"],"deltaVsV1":-0.2677062686020317}},"holdVsStop":0.2677062686020317,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":184002006,"turns":12,"stage":2,"v1":"hold:000000","dice":[3,4,1,2,3],"referenceChecked":false,"solved":false},
+{"seed":184002007,"turns":12,"stage":2,"v1":"hold:011101","dice":[6,3,2,2,4],"referenceChecked":false,"solved":true,"family":"hold","best":["hold:011101"],"candidates":{"hold":{"ids":["hold:011101"],"deltaVsV1":0},"positive":{"ids":["score:sixes:6"],"deltaVsV1":-0.528499350381925},"scratch":{"ids":["score:balut:0"],"deltaVsV1":-0.7305459935143027}},"holdVsStop":0.528499350381925,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":232000000,"turns":13,"stage":0,"v1":"score:balut:0","dice":[6,1,3,5,2],"referenceChecked":false,"solved":false},
+{"seed":232000001,"turns":13,"stage":0,"v1":"score:straight:0","dice":[5,5,2,5,5],"referenceChecked":true,"solved":true,"family":"scratch","best":["score:straight:0"],"candidates":{"hold":null,"positive":{"ids":["score:choice:22"],"deltaVsV1":-0.0750285400619719},"scratch":{"ids":["score:straight:0"],"deltaVsV1":0}},"holdVsStop":null,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":232000002,"turns":13,"stage":0,"v1":"score:straight:0","dice":[5,5,3,2,5],"referenceChecked":true,"solved":true,"family":"scratch","best":["score:straight:0"],"candidates":{"hold":null,"positive":{"ids":["score:choice:20"],"deltaVsV1":-0.34141020591466725},"scratch":{"ids":["score:straight:0"],"deltaVsV1":0}},"holdVsStop":null,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":232000005,"turns":13,"stage":0,"v1":"score:balut:0","dice":[1,1,5,1,1],"referenceChecked":true,"solved":true,"family":"scratch","best":["score:balut:0"],"candidates":{"hold":null,"positive":{"ids":["score:fives:5"],"deltaVsV1":-0.04444333743556149},"scratch":{"ids":["score:balut:0"],"deltaVsV1":0}},"holdVsStop":null,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":232000006,"turns":13,"stage":0,"v1":"score:balut:0","dice":[3,2,2,4,6],"referenceChecked":false,"solved":false},
+{"seed":232000007,"turns":13,"stage":0,"v1":"score:sixes:24","dice":[6,6,6,6,1],"referenceChecked":true,"solved":true,"family":"positive","best":["score:choice:25"],"candidates":{"hold":null,"positive":{"ids":["score:choice:25"],"deltaVsV1":0.24833613944097793},"scratch":{"ids":["score:balut:0"],"deltaVsV1":-0.2807296529034907}},"holdVsStop":null,"components":{"within":0.24833613944097793,"stopType":0,"when":0},"regret":0.24833613944097793},
+{"seed":232001000,"turns":13,"stage":1,"v1":"hold:000040","dice":[5,5,5,5,1],"referenceChecked":true,"solved":true,"family":"hold","best":["hold:000040"],"candidates":{"hold":{"ids":["hold:000040"],"deltaVsV1":0},"positive":{"ids":["score:fives:20"],"deltaVsV1":-0.23118373987165786},"scratch":{"ids":["score:straight:0"],"deltaVsV1":-1.4248672379898626}},"holdVsStop":0.23118373987165786,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":232001001,"turns":13,"stage":1,"v1":"score:balut:35","dice":[3,3,3,3,3],"referenceChecked":true,"solved":true,"family":"positive","best":["score:balut:35"],"candidates":{"hold":{"ids":["hold:004000"],"deltaVsV1":-2.0050855342424585},"positive":{"ids":["score:balut:35"],"deltaVsV1":0},"scratch":{"ids":["score:straight:0"],"deltaVsV1":-2.4061026410909503}},"holdVsStop":-2.0050855342424585,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":232001002,"turns":13,"stage":1,"v1":"hold:000002","dice":[6,5,4,1,6],"referenceChecked":true,"solved":true,"family":"hold","best":["hold:000112"],"candidates":{"hold":{"ids":["hold:000112"],"deltaVsV1":0.037359160323848485},"positive":{"ids":["score:sixes:12"],"deltaVsV1":-0.1683576686080756},"scratch":{"ids":["score:balut:0"],"deltaVsV1":-0.2543426850602007}},"holdVsStop":0.20571682893192408,"components":{"within":0.037359160323848485,"stopType":0,"when":0},"regret":0.037359160323848485},
+{"seed":232001003,"turns":13,"stage":1,"v1":"hold:011101","dice":[2,4,4,3,6],"referenceChecked":false,"solved":false},
+{"seed":232001004,"turns":13,"stage":1,"v1":"hold:000200","dice":[4,6,4,6,5],"referenceChecked":true,"solved":true,"family":"hold","best":["score:choice:25"],"candidates":{"hold":{"ids":["hold:000112"],"deltaVsV1":0.15801217864768138},"positive":{"ids":["score:choice:25"],"deltaVsV1":0.23865696204738182},"scratch":{"ids":["score:straight:0"],"deltaVsV1":-0.18344724866643583}},"holdVsStop":-0.08064478339970041,"components":{"within":0.15801217864768138,"stopType":0,"when":0.08064478339970041},"regret":0.23865696204738182},
+{"seed":232001005,"turns":13,"stage":1,"v1":"hold:020200","dice":[2,2,4,4,3],"referenceChecked":true,"solved":true,"family":"hold","best":["hold:020200"],"candidates":{"hold":{"ids":["hold:020200"],"deltaVsV1":0},"positive":{"ids":["score:choice:15"],"deltaVsV1":-0.38032688502362705},"scratch":{"ids":["score:balut:0"],"deltaVsV1":-0.4868895941205393}},"holdVsStop":0.38032688502362705,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":232002000,"turns":13,"stage":2,"v1":"hold:000010","dice":[4,2,6,2,5],"referenceChecked":false,"solved":false},
+{"seed":232002001,"turns":13,"stage":2,"v1":"hold:001110","dice":[5,1,4,1,3],"referenceChecked":true,"solved":true,"family":"hold","best":["hold:101110"],"candidates":{"hold":{"ids":["hold:101110"],"deltaVsV1":0.013983190059273638},"positive":{"ids":["score:fives:5"],"deltaVsV1":-0.5293414408990552},"scratch":{"ids":["score:sixes:0"],"deltaVsV1":-0.6021337691752346}},"holdVsStop":0.5433246309583288,"components":{"within":0.013983190059273638,"stopType":0,"when":0},"regret":0.013983190059273638},
+{"seed":232002002,"turns":13,"stage":2,"v1":"hold:020200","dice":[4,2,2,4,1],"referenceChecked":true,"solved":true,"family":"hold","best":["hold:020200"],"candidates":{"hold":{"ids":["hold:020200"],"deltaVsV1":0},"positive":{"ids":["score:choice:13"],"deltaVsV1":-1.513264961011235},"scratch":{"ids":["score:balut:0"],"deltaVsV1":-0.5420899118854225}},"holdVsStop":0.5420899118854225,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":232002003,"turns":13,"stage":2,"v1":"hold:010100","dice":[1,2,4,6,2],"referenceChecked":false,"solved":false},
+{"seed":232002004,"turns":13,"stage":2,"v1":"hold:000001","dice":[4,2,2,5,6],"referenceChecked":true,"solved":true,"family":"hold","best":["hold:000011"],"candidates":{"hold":{"ids":["hold:000011"],"deltaVsV1":0.021752281938963884},"positive":{"ids":["score:fours:4"],"deltaVsV1":-0.4158167323544125},"scratch":{"ids":["score:straight:0"],"deltaVsV1":-0.33866271836671374}},"holdVsStop":0.36041500030567764,"components":{"within":0.021752281938963884,"stopType":0,"when":0},"regret":0.021752281938963884},
+{"seed":232002005,"turns":13,"stage":2,"v1":"hold:000000","dice":[3,2,2,3,1],"referenceChecked":true,"solved":true,"family":"hold","best":["hold:000000"],"candidates":{"hold":{"ids":["hold:000000"],"deltaVsV1":0},"positive":{"ids":["score:choice:11"],"deltaVsV1":-1.275397327469345},"scratch":{"ids":["score:straight:0"],"deltaVsV1":-0.2618289744616761}},"holdVsStop":0.2618289744616761,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":236000000,"turns":14,"stage":0,"v1":"score:fullHouse:22","dice":[5,5,4,4,4],"referenceChecked":false,"solved":false},
+{"seed":236000001,"turns":14,"stage":0,"v1":"score:straight:15","dice":[4,3,1,2,5],"referenceChecked":true,"solved":true,"family":"positive","best":["score:straight:15"],"candidates":{"hold":null,"positive":{"ids":["score:straight:15"],"deltaVsV1":0},"scratch":{"ids":["score:balut:0"],"deltaVsV1":-0.8752208039964945}},"holdVsStop":null,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":236000003,"turns":14,"stage":0,"v1":"score:fours:8","dice":[3,4,2,4,2],"referenceChecked":false,"solved":false},
+{"seed":236000004,"turns":14,"stage":0,"v1":"score:fives:10","dice":[4,5,3,1,5],"referenceChecked":true,"solved":true,"family":"positive","best":["score:straight:0"],"candidates":{"hold":null,"positive":{"ids":["score:fives:10"],"deltaVsV1":0},"scratch":{"ids":["score:straight:0"],"deltaVsV1":0.5455168530532077}},"holdVsStop":null,"components":{"within":0,"stopType":0.5455168530532077,"when":0},"regret":0.5455168530532077},
+{"seed":236000005,"turns":14,"stage":0,"v1":"score:straight:20","dice":[3,5,6,2,4],"referenceChecked":false,"solved":false},
+{"seed":236000007,"turns":14,"stage":0,"v1":"score:sixes:12","dice":[6,6,2,2,3],"referenceChecked":false,"solved":false},
+{"seed":236001000,"turns":14,"stage":1,"v1":"hold:000300","dice":[4,2,5,4,4],"referenceChecked":false,"solved":false},
+{"seed":236001001,"turns":14,"stage":1,"v1":"hold:020000","dice":[2,2,5,1,3],"referenceChecked":true,"solved":true,"family":"hold","best":["hold:111010"],"candidates":{"hold":{"ids":["hold:111010"],"deltaVsV1":0.06066478180061437},"positive":{"ids":["score:choice:13"],"deltaVsV1":-0.9761617240334025},"scratch":{"ids":["score:straight:0"],"deltaVsV1":-0.08123715341269654}},"holdVsStop":0.14190193521331093,"components":{"within":0.06066478180061437,"stopType":0,"when":0},"regret":0.06066478180061437},
+{"seed":236001002,"turns":14,"stage":1,"v1":"hold:000202","dice":[6,6,4,4,5],"referenceChecked":true,"solved":true,"family":"hold","best":["score:choice:25"],"candidates":{"hold":{"ids":["hold:000202"],"deltaVsV1":0},"positive":{"ids":["score:choice:25"],"deltaVsV1":0.047430682798667155},"scratch":{"ids":["score:straight:0"],"deltaVsV1":-0.42854413243055967}},"holdVsStop":-0.047430682798667155,"components":{"within":0,"stopType":0,"when":0.047430682798667155},"regret":0.047430682798667155},
+{"seed":236001003,"turns":14,"stage":1,"v1":"hold:000030","dice":[5,2,2,5,5],"referenceChecked":true,"solved":true,"family":"hold","best":["hold:000030"],"candidates":{"hold":{"ids":["hold:000030"],"deltaVsV1":0},"positive":{"ids":["score:fives:15"],"deltaVsV1":-0.2687213588318065},"scratch":{"ids":["score:balut:0"],"deltaVsV1":-0.47492146723268164}},"holdVsStop":0.2687213588318065,"components":{"within":0,"stopType":0,"when":0},"regret":0},
+{"seed":236001004,"turns":14,"stage":1,"v1":"score:choice:27","dice":[4,5,6,6,6],"referenceChecked":false,"solved":false},
+{"seed":236001005,"turns":14,"stage":1,"v1":"hold:000100","dice":[2,6,4,3,6],"referenceChecked":true,"solved":true,"family":"hold","best":["hold:011101"],"candidates":{"hold":{"ids":["hold:011101"],"deltaVsV1":0.05578732890200093},"positive":{"ids":["score:choice:21"],"deltaVsV1":-0.6997073044015207},"scratch":{"ids":["score:balut:0"],"deltaVsV1":-0.12827981781023806}},"holdVsStop":0.184067146712239,"components":{"within":0.05578732890200093,"stopType":0,"when":0},"regret":0.05578732890200093},
+{"seed":236002000,"turns":14,"stage":2,"v1":"hold:000100","dice":[3,6,3,4,3],"referenceChecked":false,"solved":false},
+{"seed":236002001,"turns":14,"stage":2,"v1":"hold:002002","dice":[3,3,6,6,4],"referenceChecked":false,"solved":false},
+{"seed":236002002,"turns":14,"stage":2,"v1":"hold:001100","dice":[4,6,3,1,3],"referenceChecked":false,"solved":false},
+{"seed":236002003,"turns":14,"stage":2,"v1":"hold:000020","dice":[2,5,6,5,4],"referenceChecked":false,"solved":false},
+{"seed":236002004,"turns":14,"stage":2,"v1":"hold:011110","dice":[5,3,2,4,4],"referenceChecked":false,"solved":false},
+{"seed":236002005,"turns":14,"stage":2,"v1":"hold:000002","dice":[3,1,1,6,6],"referenceChecked":true,"solved":true,"family":"hold","best":["hold:000002"],"candidates":{"hold":{"ids":["hold:000002"],"deltaVsV1":0},"positive":{"ids":["score:choice:17"],"deltaVsV1":-1.6133389404192502},"scratch":{"ids":["score:balut:0"],"deltaVsV1":-0.40692802359747454}},"holdVsStop":0.40692802359747454,"components":{"within":0,"stopType":0,"when":0},"regret":0}
+],"summary":{
+  "all": {
+    "roots": 60,
+    "solved": 39,
+    "referenceChecked": 27,
+    "strict": 16,
+    "canReroll": 26,
+    "forcedDirection": {
+      "stopInsteadOfHold": 2,
+      "holdInsteadOfStop": 0
+    },
+    "components": {
+      "holdChoice": {
+        "eligible": 22,
+        "nonzero": 10,
+        "sumBP": 0.5429999830550808,
+        "avg": {
+          "mean": 0.024681817411594583,
+          "min": 0,
+          "max": 0.15801217864768138,
+          "approx95": [
+            0.007632175910273504,
+            0.04173145891291566
+          ]
+        }
+      },
+      "scoreCategory": {
+        "eligible": 11,
+        "nonzero": 2,
+        "sumBP": 0.30059578651761065,
+        "avg": {
+          "mean": 0.02732688968341915,
+          "min": 0,
+          "max": 0.24833613944097793,
+          "approx95": [
+            -0.01697067173242588,
+            0.07162445109926419
+          ]
+        }
+      },
+      "scratchCategory": {
+        "eligible": 6,
+        "nonzero": 1,
+        "sumBP": 0.11610877403620033,
+        "avg": {
+          "mean": 0.019351462339366722,
+          "min": 0,
+          "max": 0.11610877403620033,
+          "approx95": [
+            -0.018577403845792054,
+            0.0572803285245255
+          ]
+        }
+      },
+      "positiveVsScratch": {
+        "eligible": 17,
+        "nonzero": 2,
+        "sumBP": 0.5805825526818441,
+        "avg": {
+          "mean": 0.03415191486363789,
+          "min": 0,
+          "max": 0.5455168530532077,
+          "approx95": [
+            -0.028620107410357504,
+            0.09692393713763328
+          ]
+        }
+      },
+      "whenToStop": {
+        "eligible": 26,
+        "nonzero": 2,
+        "sumBP": 0.12807546619836757,
+        "avg": {
+          "mean": 0.004925979469167984,
+          "min": 0,
+          "max": 0.08064478339970041,
+          "approx95": [
+            -0.0020025383827956414,
+            0.01185449732113161
+          ]
+        }
+      }
+    }
+  },
+  "byTurn": {
+    "12": {
+      "roots": 24,
+      "solved": 19,
+      "referenceChecked": 7,
+      "strict": 7,
+      "canReroll": 12,
+      "forcedDirection": {
+        "stopInsteadOfHold": 0,
+        "holdInsteadOfStop": 0
+      },
+      "components": {
+        "holdChoice": {
+          "eligible": 9,
+          "nonzero": 4,
+          "sumBP": 0.1954410613826982,
+          "avg": {
+            "mean": 0.02171567348696647,
+            "min": 0,
+            "max": 0.0842243662146408,
+            "approx95": [
+              -0.0017185459491191844,
+              0.04514989292305212
+            ]
+          }
+        },
+        "scoreCategory": {
+          "eligible": 7,
+          "nonzero": 1,
+          "sumBP": 0.052259647076632734,
+          "avg": {
+            "mean": 0.00746566386809039,
+            "min": 0,
+            "max": 0.052259647076632734,
+            "approx95": [
+              -0.007167037313366775,
+              0.022098365049547555
+            ]
+          }
+        },
+        "scratchCategory": {
+          "eligible": 3,
+          "nonzero": 1,
+          "sumBP": 0.11610877403620033,
+          "avg": {
+            "mean": 0.038702924678733444,
+            "min": 0,
+            "max": 0.11610877403620033,
+            "approx95": [
+              -0.03715480769158411,
+              0.114560657049051
+            ]
+          }
+        },
+        "positiveVsScratch": {
+          "eligible": 10,
+          "nonzero": 1,
+          "sumBP": 0.03506569962863639,
+          "avg": {
+            "mean": 0.0035065699628636393,
+            "min": 0,
+            "max": 0.03506569962863639,
+            "approx95": [
+              -0.0033663071643490945,
+              0.010379447090076373
+            ]
+          }
+        },
+        "whenToStop": {
+          "eligible": 12,
+          "nonzero": 0,
+          "sumBP": 0,
+          "avg": {
+            "mean": 0,
+            "min": 0,
+            "max": 0,
+            "approx95": null
+          }
+        }
+      }
+    },
+    "13": {
+      "roots": 18,
+      "solved": 13,
+      "referenceChecked": 13,
+      "strict": 5,
+      "canReroll": 9,
+      "forcedDirection": {
+        "stopInsteadOfHold": 1,
+        "holdInsteadOfStop": 0
+      },
+      "components": {
+        "holdChoice": {
+          "eligible": 8,
+          "nonzero": 4,
+          "sumBP": 0.2311068109697674,
+          "avg": {
+            "mean": 0.028888351371220925,
+            "min": 0,
+            "max": 0.15801217864768138,
+            "approx95": [
+              -0.008480329530912819,
+              0.06625703227335467
+            ]
+          }
+        },
+        "scoreCategory": {
+          "eligible": 2,
+          "nonzero": 1,
+          "sumBP": 0.24833613944097793,
+          "avg": {
+            "mean": 0.12416806972048897,
+            "min": 0,
+            "max": 0.24833613944097793,
+            "approx95": [
+              -0.1192013469316694,
+              0.3675374863726473
+            ]
+          }
+        },
+        "scratchCategory": {
+          "eligible": 3,
+          "nonzero": 0,
+          "sumBP": 0,
+          "avg": {
+            "mean": 0,
+            "min": 0,
+            "max": 0,
+            "approx95": null
+          }
+        },
+        "positiveVsScratch": {
+          "eligible": 5,
+          "nonzero": 0,
+          "sumBP": 0,
+          "avg": {
+            "mean": 0,
+            "min": 0,
+            "max": 0,
+            "approx95": null
+          }
+        },
+        "whenToStop": {
+          "eligible": 9,
+          "nonzero": 1,
+          "sumBP": 0.08064478339970041,
+          "avg": {
+            "mean": 0.0089605314888556,
+            "min": 0,
+            "max": 0.08064478339970041,
+            "approx95": [
+              -0.008602110229301378,
+              0.026523173207012578
+            ]
+          }
+        }
+      }
+    },
+    "14": {
+      "roots": 18,
+      "solved": 7,
+      "referenceChecked": 7,
+      "strict": 4,
+      "canReroll": 5,
+      "forcedDirection": {
+        "stopInsteadOfHold": 1,
+        "holdInsteadOfStop": 0
+      },
+      "components": {
+        "holdChoice": {
+          "eligible": 5,
+          "nonzero": 2,
+          "sumBP": 0.1164521107026153,
+          "avg": {
+            "mean": 0.02329042214052306,
+            "min": 0,
+            "max": 0.06066478180061437,
+            "approx95": [
+              -0.004704742330279607,
+              0.05128558661132573
+            ]
+          }
+        },
+        "scoreCategory": {
+          "eligible": 2,
+          "nonzero": 0,
+          "sumBP": 0,
+          "avg": {
+            "mean": 0,
+            "min": 0,
+            "max": 0,
+            "approx95": null
+          }
+        },
+        "scratchCategory": {
+          "eligible": 0,
+          "nonzero": 0,
+          "sumBP": 0,
+          "avg": null
+        },
+        "positiveVsScratch": {
+          "eligible": 2,
+          "nonzero": 1,
+          "sumBP": 0.5455168530532077,
+          "avg": {
+            "mean": 0.27275842652660387,
+            "min": 0,
+            "max": 0.5455168530532077,
+            "approx95": [
+              -0.2618480894655397,
+              0.8073649425187475
+            ]
+          }
+        },
+        "whenToStop": {
+          "eligible": 5,
+          "nonzero": 1,
+          "sumBP": 0.047430682798667155,
+          "avg": {
+            "mean": 0.00948613655973343,
+            "min": 0,
+            "max": 0.047430682798667155,
+            "approx95": [
+              -0.009106691097344093,
+              0.028078964216810956
+            ]
+          }
+        }
+      }
+    }
+  },
+  "byStage": {
+    "0": {
+      "roots": 20,
+      "solved": 13,
+      "referenceChecked": 9,
+      "strict": 5,
+      "canReroll": 0,
+      "forcedDirection": {
+        "stopInsteadOfHold": 0,
+        "holdInsteadOfStop": 0
+      },
+      "components": {
+        "holdChoice": {
+          "eligible": 0,
+          "nonzero": 0,
+          "sumBP": 0,
+          "avg": null
+        },
+        "scoreCategory": {
+          "eligible": 7,
+          "nonzero": 2,
+          "sumBP": 0.30059578651761065,
+          "avg": {
+            "mean": 0.04294225521680152,
+            "min": 0,
+            "max": 0.24833613944097793,
+            "approx95": [
+              -0.025686837203188026,
+              0.11157134763679107
+            ]
+          }
+        },
+        "scratchCategory": {
+          "eligible": 6,
+          "nonzero": 1,
+          "sumBP": 0.11610877403620033,
+          "avg": {
+            "mean": 0.019351462339366722,
+            "min": 0,
+            "max": 0.11610877403620033,
+            "approx95": [
+              -0.018577403845792054,
+              0.0572803285245255
+            ]
+          }
+        },
+        "positiveVsScratch": {
+          "eligible": 13,
+          "nonzero": 2,
+          "sumBP": 0.5805825526818441,
+          "avg": {
+            "mean": 0.04466019636014185,
+            "min": 0,
+            "max": 0.5455168530532077,
+            "approx95": [
+              -0.0373158621828126,
+              0.1266362549030963
+            ]
+          }
+        },
+        "whenToStop": {
+          "eligible": 0,
+          "nonzero": 0,
+          "sumBP": 0,
+          "avg": null
+        }
+      }
+    },
+    "1": {
+      "roots": 20,
+      "solved": 17,
+      "referenceChecked": 12,
+      "strict": 8,
+      "canReroll": 17,
+      "forcedDirection": {
+        "stopInsteadOfHold": 2,
+        "holdInsteadOfStop": 0
+      },
+      "components": {
+        "holdChoice": {
+          "eligible": 14,
+          "nonzero": 7,
+          "sumBP": 0.48856550122329717,
+          "avg": {
+            "mean": 0.03489753580166408,
+            "min": 0,
+            "max": 0.15801217864768138,
+            "approx95": [
+              0.009610765390000612,
+              0.06018430621332756
+            ]
+          }
+        },
+        "scoreCategory": {
+          "eligible": 3,
+          "nonzero": 0,
+          "sumBP": 0,
+          "avg": {
+            "mean": 0,
+            "min": 0,
+            "max": 0,
+            "approx95": null
+          }
+        },
+        "scratchCategory": {
+          "eligible": 0,
+          "nonzero": 0,
+          "sumBP": 0,
+          "avg": null
+        },
+        "positiveVsScratch": {
+          "eligible": 3,
+          "nonzero": 0,
+          "sumBP": 0,
+          "avg": {
+            "mean": 0,
+            "min": 0,
+            "max": 0,
+            "approx95": null
+          }
+        },
+        "whenToStop": {
+          "eligible": 17,
+          "nonzero": 2,
+          "sumBP": 0.12807546619836757,
+          "avg": {
+            "mean": 0.007533850952845152,
+            "min": 0,
+            "max": 0.08064478339970041,
+            "approx95": [
+              -0.002954188913019372,
+              0.018021890818709675
+            ]
+          }
+        }
+      }
+    },
+    "2": {
+      "roots": 20,
+      "solved": 9,
+      "referenceChecked": 6,
+      "strict": 3,
+      "canReroll": 9,
+      "forcedDirection": {
+        "stopInsteadOfHold": 0,
+        "holdInsteadOfStop": 0
+      },
+      "components": {
+        "holdChoice": {
+          "eligible": 8,
+          "nonzero": 3,
+          "sumBP": 0.054434481831783725,
+          "avg": {
+            "mean": 0.006804310228972966,
+            "min": 0,
+            "max": 0.021752281938963884,
+            "approx95": [
+              0.00013724719245645015,
+              0.013471373265489481
+            ]
+          }
+        },
+        "scoreCategory": {
+          "eligible": 1,
+          "nonzero": 0,
+          "sumBP": 0,
+          "avg": {
+            "mean": 0,
+            "min": 0,
+            "max": 0,
+            "approx95": null
+          }
+        },
+        "scratchCategory": {
+          "eligible": 0,
+          "nonzero": 0,
+          "sumBP": 0,
+          "avg": null
+        },
+        "positiveVsScratch": {
+          "eligible": 1,
+          "nonzero": 0,
+          "sumBP": 0,
+          "avg": {
+            "mean": 0,
+            "min": 0,
+            "max": 0,
+            "approx95": null
+          }
+        },
+        "whenToStop": {
+          "eligible": 9,
+          "nonzero": 0,
+          "sumBP": 0,
+          "avg": {
+            "mean": 0,
+            "min": 0,
+            "max": 0,
+            "approx95": null
+          }
+        }
+      }
+    }
+  }
+}}

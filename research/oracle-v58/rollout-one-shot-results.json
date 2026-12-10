@@ -1,0 +1,710 @@
+{
+  "games": 16,
+  "seedBase": 589500,
+  "trials": 64,
+  "checkedReferenceDecisions": 226,
+  "checkpoints": {
+    "early": [
+      24,
+      20
+    ],
+    "middle": [
+      16,
+      12
+    ]
+  },
+  "summary": {
+    "early": {
+      "mean": 0,
+      "min": 0,
+      "max": 0,
+      "approx95": null,
+      "wins": 0,
+      "ties": 16,
+      "losses": 0,
+      "checked": 27,
+      "screened": 7,
+      "overrides": 0,
+      "routes": {
+        "score": 1,
+        "scratch": 0,
+        "reroll": 6
+      },
+      "screenP95Ms": 40856.80836899998,
+      "screenMaxMs": 40856.80836899998
+    },
+    "middle": {
+      "mean": 0,
+      "min": 0,
+      "max": 0,
+      "approx95": null,
+      "wins": 0,
+      "ties": 16,
+      "losses": 0,
+      "checked": 27,
+      "screened": 7,
+      "overrides": 0,
+      "routes": {
+        "score": 0,
+        "scratch": 0,
+        "reroll": 7
+      },
+      "screenP95Ms": 27588.581842999993,
+      "screenMaxMs": 27588.581842999993
+    }
+  },
+  "pairs": [
+    {
+      "seed": 589500,
+      "v1": 15,
+      "early": 15,
+      "middle": 15
+    },
+    {
+      "seed": 589501,
+      "v1": 10,
+      "early": 10,
+      "middle": 10
+    },
+    {
+      "seed": 589502,
+      "v1": 10,
+      "early": 10,
+      "middle": 10
+    },
+    {
+      "seed": 589503,
+      "v1": 7,
+      "early": 7,
+      "middle": 7
+    },
+    {
+      "seed": 589504,
+      "v1": 6,
+      "early": 6,
+      "middle": 6
+    },
+    {
+      "seed": 589505,
+      "v1": 6,
+      "early": 6,
+      "middle": 6
+    },
+    {
+      "seed": 589506,
+      "v1": 7,
+      "early": 7,
+      "middle": 7
+    },
+    {
+      "seed": 589507,
+      "v1": 12,
+      "early": 12,
+      "middle": 12
+    },
+    {
+      "seed": 589508,
+      "v1": 10,
+      "early": 10,
+      "middle": 10
+    },
+    {
+      "seed": 589509,
+      "v1": 12,
+      "early": 12,
+      "middle": 12
+    },
+    {
+      "seed": 589510,
+      "v1": 4,
+      "early": 4,
+      "middle": 4
+    },
+    {
+      "seed": 589511,
+      "v1": 11,
+      "early": 11,
+      "middle": 11
+    },
+    {
+      "seed": 589512,
+      "v1": 4,
+      "early": 4,
+      "middle": 4
+    },
+    {
+      "seed": 589513,
+      "v1": 6,
+      "early": 6,
+      "middle": 6
+    },
+    {
+      "seed": 589514,
+      "v1": 6,
+      "early": 6,
+      "middle": 6
+    },
+    {
+      "seed": 589515,
+      "v1": 3,
+      "early": 3,
+      "middle": 3
+    }
+  ],
+  "rows": {
+    "early": [
+      {
+        "seed": 589500,
+        "checked": 2,
+        "status": "NO_CHALLENGER",
+        "tried": false,
+        "realized": 15,
+        "ms": 1567.6480470000006
+      },
+      {
+        "seed": 589501,
+        "checked": 2,
+        "status": "NO_CHALLENGER",
+        "tried": false,
+        "realized": 10,
+        "ms": 13902.997956
+      },
+      {
+        "seed": 589502,
+        "checked": 2,
+        "status": "NO_CHALLENGER",
+        "tried": false,
+        "realized": 10,
+        "ms": 8100.625284999973
+      },
+      {
+        "seed": 589503,
+        "checked": 2,
+        "status": "NO_CHALLENGER",
+        "tried": false,
+        "realized": 7,
+        "ms": 11142.133399000013
+      },
+      {
+        "seed": 589504,
+        "checked": 1,
+        "status": "KEEP_V1",
+        "tried": true,
+        "realized": 6,
+        "ms": 11081.113933999994,
+        "turnsRemaining": 24,
+        "dice": [
+          1,
+          3,
+          2,
+          5,
+          3
+        ],
+        "baseline": "hold:000010",
+        "challenger": "hold:002000",
+        "calibration": {
+          "n": 64,
+          "seedBase": 1424296192,
+          "mean": -0.28125,
+          "min": -7,
+          "max": 7,
+          "approx95": [
+            -0.8899954368982526,
+            0.32749543689825256
+          ]
+        }
+      },
+      {
+        "seed": 589505,
+        "checked": 1,
+        "status": "KEEP_V1",
+        "tried": true,
+        "realized": 6,
+        "ms": 6445.850275999983,
+        "turnsRemaining": 24,
+        "dice": [
+          6,
+          5,
+          2,
+          2,
+          6
+        ],
+        "baseline": "hold:000002",
+        "challenger": "hold:020002",
+        "calibration": {
+          "n": 64,
+          "seedBase": 1424298240,
+          "mean": -0.703125,
+          "min": -8,
+          "max": 5,
+          "approx95": [
+            -1.2190391445181445,
+            -0.18721085548185545
+          ]
+        }
+      },
+      {
+        "seed": 589506,
+        "checked": 1,
+        "status": "KEEP_V1",
+        "tried": true,
+        "realized": 7,
+        "ms": 28069.56830100002,
+        "turnsRemaining": 24,
+        "dice": [
+          5,
+          1,
+          1,
+          1,
+          6
+        ],
+        "baseline": "hold:000010",
+        "challenger": "hold:300000",
+        "calibration": {
+          "n": 64,
+          "seedBase": 1424300288,
+          "mean": -0.671875,
+          "min": -8,
+          "max": 7,
+          "approx95": [
+            -1.2830976263468439,
+            -0.06065237365315623
+          ]
+        }
+      },
+      {
+        "seed": 589507,
+        "checked": 2,
+        "status": "NO_CHALLENGER",
+        "tried": false,
+        "realized": 12,
+        "ms": 13365.978700000036
+      },
+      {
+        "seed": 589508,
+        "checked": 2,
+        "status": "NO_CHALLENGER",
+        "tried": false,
+        "realized": 10,
+        "ms": 9420.20384099998
+      },
+      {
+        "seed": 589509,
+        "checked": 2,
+        "status": "NO_CHALLENGER",
+        "tried": false,
+        "realized": 12,
+        "ms": 2833.9006270000245
+      },
+      {
+        "seed": 589510,
+        "checked": 2,
+        "status": "NO_CHALLENGER",
+        "tried": false,
+        "realized": 4,
+        "ms": 10771.234634999943
+      },
+      {
+        "seed": 589511,
+        "checked": 2,
+        "status": "KEEP_V1",
+        "tried": true,
+        "realized": 11,
+        "ms": 9168.966638999933,
+        "turnsRemaining": 20,
+        "dice": [
+          2,
+          2,
+          6,
+          4,
+          5
+        ],
+        "baseline": "hold:000001",
+        "challenger": "hold:010111",
+        "calibration": {
+          "n": 64,
+          "seedBase": 1424311040,
+          "mean": -0.09375,
+          "min": -6,
+          "max": 4,
+          "approx95": [
+            -0.5404572820464575,
+            0.3529572820464575
+          ]
+        }
+      },
+      {
+        "seed": 589512,
+        "checked": 2,
+        "status": "NO_CHALLENGER",
+        "tried": false,
+        "realized": 4,
+        "ms": 12283.71290600003
+      },
+      {
+        "seed": 589513,
+        "checked": 2,
+        "status": "KEEP_V1",
+        "tried": true,
+        "realized": 6,
+        "ms": 33195.27718999999,
+        "turnsRemaining": 20,
+        "dice": [
+          4,
+          5,
+          3,
+          5,
+          2
+        ],
+        "baseline": "hold:011110",
+        "challenger": "hold:000020",
+        "calibration": {
+          "n": 64,
+          "seedBase": 1424315136,
+          "mean": -0.0625,
+          "min": -7,
+          "max": 7,
+          "approx95": [
+            -0.6127228084048214,
+            0.4877228084048214
+          ]
+        }
+      },
+      {
+        "seed": 589514,
+        "checked": 1,
+        "status": "KEEP_V1",
+        "tried": true,
+        "realized": 6,
+        "ms": 18681.09726000001,
+        "turnsRemaining": 24,
+        "dice": [
+          3,
+          1,
+          3,
+          1,
+          1
+        ],
+        "baseline": "score:fullHouse:9",
+        "challenger": "hold:300000",
+        "calibration": {
+          "n": 64,
+          "seedBase": 1424316672,
+          "mean": -0.640625,
+          "min": -9,
+          "max": 5,
+          "approx95": [
+            -1.2268840691669984,
+            -0.05436593083300145
+          ]
+        }
+      },
+      {
+        "seed": 589515,
+        "checked": 1,
+        "status": "KEEP_V1",
+        "tried": true,
+        "realized": 3,
+        "ms": 40856.80836899998,
+        "turnsRemaining": 24,
+        "dice": [
+          3,
+          3,
+          4,
+          2,
+          3
+        ],
+        "baseline": "hold:000100",
+        "challenger": "hold:003000",
+        "calibration": {
+          "n": 64,
+          "seedBase": 1424318720,
+          "mean": -0.859375,
+          "min": -7,
+          "max": 7,
+          "approx95": [
+            -1.503702579352218,
+            -0.21504742064778193
+          ]
+        }
+      }
+    ],
+    "middle": [
+      {
+        "seed": 589500,
+        "checked": 2,
+        "status": "NO_CHALLENGER",
+        "tried": false,
+        "realized": 15,
+        "ms": 1009.6899559999983
+      },
+      {
+        "seed": 589501,
+        "checked": 1,
+        "status": "KEEP_V1",
+        "tried": true,
+        "realized": 10,
+        "ms": 2723.3108920000013,
+        "turnsRemaining": 16,
+        "dice": [
+          5,
+          2,
+          6,
+          1,
+          3
+        ],
+        "baseline": "hold:000010",
+        "challenger": "hold:000001",
+        "calibration": {
+          "n": 64,
+          "seedBase": 1424291072,
+          "mean": -0.046875,
+          "min": -5,
+          "max": 4,
+          "approx95": [
+            -0.41581027595937775,
+            0.32206027595937775
+          ]
+        }
+      },
+      {
+        "seed": 589502,
+        "checked": 2,
+        "status": "NO_CHALLENGER",
+        "tried": false,
+        "realized": 10,
+        "ms": 27588.581842999993
+      },
+      {
+        "seed": 589503,
+        "checked": 2,
+        "status": "NO_CHALLENGER",
+        "tried": false,
+        "realized": 7,
+        "ms": 2912.8071559999953
+      },
+      {
+        "seed": 589504,
+        "checked": 2,
+        "status": "KEEP_V1",
+        "tried": true,
+        "realized": 6,
+        "ms": 18483.969429999997,
+        "turnsRemaining": 12,
+        "dice": [
+          1,
+          6,
+          5,
+          5,
+          6
+        ],
+        "baseline": "hold:000002",
+        "challenger": "hold:000022",
+        "calibration": {
+          "n": 64,
+          "seedBase": 1424297728,
+          "mean": 0.203125,
+          "min": -2,
+          "max": 5,
+          "approx95": [
+            -0.02860320300827529,
+            0.4348532030082753
+          ]
+        }
+      },
+      {
+        "seed": 589505,
+        "checked": 2,
+        "status": "NO_CHALLENGER",
+        "tried": false,
+        "realized": 6,
+        "ms": 8754.043322000012
+      },
+      {
+        "seed": 589506,
+        "checked": 1,
+        "status": "KEEP_V1",
+        "tried": true,
+        "realized": 7,
+        "ms": 16675.816326,
+        "turnsRemaining": 16,
+        "dice": [
+          6,
+          4,
+          5,
+          4,
+          2
+        ],
+        "baseline": "hold:000200",
+        "challenger": "hold:000001",
+        "calibration": {
+          "n": 64,
+          "seedBase": 1424301312,
+          "mean": -0.25,
+          "min": -6,
+          "max": 9,
+          "approx95": [
+            -0.7281910357447813,
+            0.22819103574478128
+          ]
+        }
+      },
+      {
+        "seed": 589507,
+        "checked": 1,
+        "status": "KEEP_V1",
+        "tried": true,
+        "realized": 12,
+        "ms": 16283.577187000017,
+        "turnsRemaining": 16,
+        "dice": [
+          5,
+          1,
+          1,
+          6,
+          5
+        ],
+        "baseline": "hold:000020",
+        "challenger": "hold:200020",
+        "calibration": {
+          "n": 64,
+          "seedBase": 1424303360,
+          "mean": -0.25,
+          "min": -3,
+          "max": 5,
+          "approx95": [
+            -0.5853025168079979,
+            0.085302516807998
+          ]
+        }
+      },
+      {
+        "seed": 589508,
+        "checked": 2,
+        "status": "NO_CHALLENGER",
+        "tried": false,
+        "realized": 10,
+        "ms": 5008.403380999982
+      },
+      {
+        "seed": 589509,
+        "checked": 2,
+        "status": "NO_CHALLENGER",
+        "tried": false,
+        "realized": 12,
+        "ms": 1205.6982530000387
+      },
+      {
+        "seed": 589510,
+        "checked": 1,
+        "status": "KEEP_V1",
+        "tried": true,
+        "realized": 4,
+        "ms": 5581.676980999997,
+        "turnsRemaining": 16,
+        "dice": [
+          1,
+          5,
+          4,
+          4,
+          6
+        ],
+        "baseline": "hold:000010",
+        "challenger": "hold:000200",
+        "calibration": {
+          "n": 64,
+          "seedBase": 1424309504,
+          "mean": 0.0625,
+          "min": -5,
+          "max": 8,
+          "approx95": [
+            -0.3971503804221445,
+            0.5221503804221446
+          ]
+        }
+      },
+      {
+        "seed": 589511,
+        "checked": 2,
+        "status": "KEEP_V1",
+        "tried": true,
+        "realized": 11,
+        "ms": 13134.35048100003,
+        "turnsRemaining": 12,
+        "dice": [
+          2,
+          1,
+          5,
+          1,
+          6
+        ],
+        "baseline": "hold:000010",
+        "challenger": "hold:200000",
+        "calibration": {
+          "n": 64,
+          "seedBase": 1424312064,
+          "mean": 0.109375,
+          "min": -3,
+          "max": 4,
+          "approx95": [
+            -0.1341317340216465,
+            0.35288173402164646
+          ]
+        }
+      },
+      {
+        "seed": 589512,
+        "checked": 2,
+        "status": "NO_CHALLENGER",
+        "tried": false,
+        "realized": 4,
+        "ms": 12745.369722000032
+      },
+      {
+        "seed": 589513,
+        "checked": 1,
+        "status": "KEEP_V1",
+        "tried": true,
+        "realized": 6,
+        "ms": 13942.27278499998,
+        "turnsRemaining": 16,
+        "dice": [
+          4,
+          3,
+          4,
+          4,
+          3
+        ],
+        "baseline": "hold:000300",
+        "challenger": "score:fullHouse:18",
+        "calibration": {
+          "n": 64,
+          "seedBase": 1424315648,
+          "mean": -0.234375,
+          "min": -8,
+          "max": 10,
+          "approx95": [
+            -0.9256080782035664,
+            0.4568580782035664
+          ]
+        }
+      },
+      {
+        "seed": 589514,
+        "checked": 2,
+        "status": "NO_CHALLENGER",
+        "tried": false,
+        "realized": 6,
+        "ms": 8955.496244999988
+      },
+      {
+        "seed": 589515,
+        "checked": 2,
+        "status": "NO_CHALLENGER",
+        "tried": false,
+        "realized": 3,
+        "ms": 19697.53296199994
+      }
+    ]
+  }
+}

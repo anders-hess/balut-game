@@ -1,0 +1,1126 @@
+{
+  "design": {
+    "trainingSeed": 525100000,
+    "games": 4096,
+    "conditionalPrior": 32,
+    "materialBP": 0.05,
+    "origin": "Category score sequences from disjoint V1 games, conditioning on filled slots, Small Points and positive cells; category futures are independent in the approximation.",
+    "validation": "27 previously cross-checked standard 12–14 turn exact boards, never used to fit the score distributions."
+  },
+  "checkedExactActions": 350,
+  "summary": {
+    "roots": 27,
+    "actions": 482,
+    "v1": {
+      "exactBest": 11,
+      "meanRegret": 0.06179120601811495
+    },
+    "ordinal": {
+      "exactBest": 7,
+      "meanRegret": 0.07642999158369246,
+      "wins": 4,
+      "losses": 6,
+      "materialPairs": 3726,
+      "wrongOrTied": 348,
+      "exactBestInTopThree": 14,
+      "exactBestInTopThreeOrV1": 17,
+      "exactTopThreeOrV1Regret": 0.030994942353207513,
+      "meanGapAbsError": 0.22037829716900023
+    },
+    "conditioned": {
+      "exactBest": 11,
+      "meanRegret": 0.0801869512948065,
+      "wins": 8,
+      "losses": 9,
+      "materialPairs": 3726,
+      "wrongOrTied": 210,
+      "exactBestInTopThree": 18,
+      "exactBestInTopThreeOrV1": 21,
+      "exactTopThreeOrV1Regret": 0.019679753224429275,
+      "meanGapAbsError": 0.20470129053977615
+    }
+  },
+  "rows": [
+    {
+      "seed": 184000001,
+      "ref": "twelve-turn-holdout-reference",
+      "turns": 12,
+      "rolls": 0,
+      "actions": 5,
+      "baseline": "score:straight:0",
+      "baselineRegret": 0.11610877403620033,
+      "truth": [
+        "score:balut:0"
+      ],
+      "ordinal": {
+        "leader": "score:fives:5",
+        "regret": 0.11694953719136214,
+        "material": 9,
+        "wrongOrTied": 4,
+        "short": [
+          "score:fives:5",
+          "score:balut:0",
+          "score:fours:0"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.9670222533320516
+      },
+      "conditioned": {
+        "leader": "score:fives:5",
+        "regret": 0.11694953719136214,
+        "material": 9,
+        "wrongOrTied": 4,
+        "short": [
+          "score:fives:5",
+          "score:balut:0",
+          "score:fours:0"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 1.0791785870090205
+      }
+    },
+    {
+      "seed": 184000003,
+      "ref": "twelve-turn-holdout-reference",
+      "turns": 12,
+      "rolls": 0,
+      "actions": 5,
+      "baseline": "score:balut:0",
+      "baselineRegret": 0.03506569962863639,
+      "truth": [
+        "score:sixes:6"
+      ],
+      "ordinal": {
+        "leader": "score:balut:0",
+        "regret": 0.03506569962863639,
+        "material": 9,
+        "wrongOrTied": 1,
+        "short": [
+          "score:balut:0",
+          "score:sixes:6",
+          "score:choice:18"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.6656570109006098
+      },
+      "conditioned": {
+        "leader": "score:balut:0",
+        "regret": 0.03506569962863639,
+        "material": 9,
+        "wrongOrTied": 0,
+        "short": [
+          "score:balut:0",
+          "score:sixes:6",
+          "score:choice:18"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.7105644472732625
+      }
+    },
+    {
+      "seed": 184000008,
+      "ref": "twelve-turn-holdout-reference",
+      "turns": 12,
+      "rolls": 0,
+      "actions": 5,
+      "baseline": "score:sixes:18",
+      "baselineRegret": 0.052259647076632734,
+      "truth": [
+        "score:choice:24"
+      ],
+      "ordinal": {
+        "leader": "score:sixes:18",
+        "regret": 0.052259647076632734,
+        "material": 10,
+        "wrongOrTied": 4,
+        "short": [
+          "score:sixes:18",
+          "score:fives:0",
+          "score:balut:0"
+        ],
+        "exactShortlistRegret": 0.052259647076632734,
+        "exactShortlistWithV1Regret": 0.052259647076632734,
+        "gapAbsError": 0.4194988826022426
+      },
+      "conditioned": {
+        "leader": "score:sixes:18",
+        "regret": 0.052259647076632734,
+        "material": 10,
+        "wrongOrTied": 4,
+        "short": [
+          "score:sixes:18",
+          "score:fives:0",
+          "score:balut:0"
+        ],
+        "exactShortlistRegret": 0.052259647076632734,
+        "exactShortlistWithV1Regret": 0.052259647076632734,
+        "gapAbsError": 0.3005164649866247
+      }
+    },
+    {
+      "seed": 184001004,
+      "ref": "twelve-turn-holdout-reference",
+      "turns": 12,
+      "rolls": 1,
+      "actions": 36,
+      "baseline": "hold:000010",
+      "baselineRegret": 0.0842243662146408,
+      "truth": [
+        "hold:001111"
+      ],
+      "ordinal": {
+        "leader": "hold:000010",
+        "regret": 0.0842243662146408,
+        "material": 367,
+        "wrongOrTied": 54,
+        "short": [
+          "hold:000010",
+          "hold:000011",
+          "hold:000110"
+        ],
+        "exactShortlistRegret": 0.03738281971987688,
+        "exactShortlistWithV1Regret": 0.03738281971987688,
+        "gapAbsError": 0.105275106208756
+      },
+      "conditioned": {
+        "leader": "hold:001111",
+        "regret": 0,
+        "material": 367,
+        "wrongOrTied": 22,
+        "short": [
+          "hold:001111",
+          "hold:101110",
+          "hold:001110"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.1244089662328111
+      }
+    },
+    {
+      "seed": 184001005,
+      "ref": "twelve-turn-holdout-reference",
+      "turns": 12,
+      "rolls": 1,
+      "actions": 28,
+      "baseline": "hold:000020",
+      "baselineRegret": 0.008752260866818138,
+      "truth": [
+        "hold:000021"
+      ],
+      "ordinal": {
+        "leader": "hold:000020",
+        "regret": 0.008752260866818138,
+        "material": 190,
+        "wrongOrTied": 6,
+        "short": [
+          "hold:000020",
+          "hold:000021",
+          "hold:000011"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.07605662400542175
+      },
+      "conditioned": {
+        "leader": "hold:000021",
+        "regret": 0,
+        "material": 190,
+        "wrongOrTied": 3,
+        "short": [
+          "hold:000021",
+          "hold:000020",
+          "hold:000001"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.04825481050277782
+      }
+    },
+    {
+      "seed": 184001006,
+      "ref": "twelve-turn-holdout-reference",
+      "turns": 12,
+      "rolls": 1,
+      "actions": 28,
+      "baseline": "hold:000020",
+      "baselineRegret": 0.08376542446769307,
+      "truth": [
+        "hold:101110"
+      ],
+      "ordinal": {
+        "leader": "hold:000020",
+        "regret": 0.08376542446769307,
+        "material": 180,
+        "wrongOrTied": 33,
+        "short": [
+          "hold:000020",
+          "hold:000120",
+          "hold:001020"
+        ],
+        "exactShortlistRegret": 0.08376542446769307,
+        "exactShortlistWithV1Regret": 0.08376542446769307,
+        "gapAbsError": 0.13835312741012903
+      },
+      "conditioned": {
+        "leader": "hold:101110",
+        "regret": 0,
+        "material": 180,
+        "wrongOrTied": 2,
+        "short": [
+          "hold:101110",
+          "hold:000020",
+          "hold:001110"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.11157466929802909
+      }
+    },
+    {
+      "seed": 184002000,
+      "ref": "twelve-turn-holdout-reference",
+      "turns": 12,
+      "rolls": 2,
+      "actions": 28,
+      "baseline": "hold:000001",
+      "baselineRegret": 0.018699009833546203,
+      "truth": [
+        "hold:000021"
+      ],
+      "ordinal": {
+        "leader": "hold:000001",
+        "regret": 0.018699009833546203,
+        "material": 261,
+        "wrongOrTied": 21,
+        "short": [
+          "hold:000001",
+          "hold:000101",
+          "hold:000100"
+        ],
+        "exactShortlistRegret": 0.018699009833546203,
+        "exactShortlistWithV1Regret": 0.018699009833546203,
+        "gapAbsError": 0.0997548692595981
+      },
+      "conditioned": {
+        "leader": "hold:000110",
+        "regret": 0.07134495775546038,
+        "material": 261,
+        "wrongOrTied": 32,
+        "short": [
+          "hold:000110",
+          "hold:000100",
+          "hold:000111"
+        ],
+        "exactShortlistRegret": 0.021710090010356387,
+        "exactShortlistWithV1Regret": 0.018699009833546203,
+        "gapAbsError": 0.130355301449313
+      }
+    },
+    {
+      "seed": 232000001,
+      "ref": "thirteen-turn-holdout-reference",
+      "turns": 13,
+      "rolls": 0,
+      "actions": 5,
+      "baseline": "score:straight:0",
+      "baselineRegret": 0,
+      "truth": [
+        "score:straight:0"
+      ],
+      "ordinal": {
+        "leader": "score:balut:0",
+        "regret": 0.290660890933869,
+        "material": 10,
+        "wrongOrTied": 5,
+        "short": [
+          "score:balut:0",
+          "score:sixes:0",
+          "score:choice:22"
+        ],
+        "exactShortlistRegret": 0.0750285400619719,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.9043233013131984
+      },
+      "conditioned": {
+        "leader": "score:balut:0",
+        "regret": 0.290660890933869,
+        "material": 10,
+        "wrongOrTied": 4,
+        "short": [
+          "score:balut:0",
+          "score:choice:22",
+          "score:sixes:0"
+        ],
+        "exactShortlistRegret": 0.0750285400619719,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.9543668012131897
+      }
+    },
+    {
+      "seed": 232000002,
+      "ref": "thirteen-turn-holdout-retry-reference",
+      "turns": 13,
+      "rolls": 0,
+      "actions": 7,
+      "baseline": "score:straight:0",
+      "baselineRegret": 0,
+      "truth": [
+        "score:straight:0"
+      ],
+      "ordinal": {
+        "leader": "score:sixes:0",
+        "regret": 0.13974575362879357,
+        "material": 20,
+        "wrongOrTied": 7,
+        "short": [
+          "score:sixes:0",
+          "score:balut:0",
+          "score:fives:15"
+        ],
+        "exactShortlistRegret": 0.026469130407218558,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 1.1915546613401635
+      },
+      "conditioned": {
+        "leader": "score:sixes:0",
+        "regret": 0.13974575362879357,
+        "material": 20,
+        "wrongOrTied": 6,
+        "short": [
+          "score:sixes:0",
+          "score:balut:0",
+          "score:fives:15"
+        ],
+        "exactShortlistRegret": 0.026469130407218558,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 1.2764796802462204
+      }
+    },
+    {
+      "seed": 232000005,
+      "ref": "thirteen-turn-holdout-reference",
+      "turns": 13,
+      "rolls": 0,
+      "actions": 5,
+      "baseline": "score:balut:0",
+      "baselineRegret": 0,
+      "truth": [
+        "score:balut:0"
+      ],
+      "ordinal": {
+        "leader": "score:fives:5",
+        "regret": 0.04444333743556149,
+        "material": 9,
+        "wrongOrTied": 1,
+        "short": [
+          "score:fives:5",
+          "score:sixes:0",
+          "score:balut:0"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.19925792648429605
+      },
+      "conditioned": {
+        "leader": "score:fives:5",
+        "regret": 0.04444333743556149,
+        "material": 9,
+        "wrongOrTied": 1,
+        "short": [
+          "score:fives:5",
+          "score:sixes:0",
+          "score:balut:0"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.4409655062199649
+      }
+    },
+    {
+      "seed": 232000007,
+      "ref": "thirteen-turn-budget-reference",
+      "turns": 13,
+      "rolls": 0,
+      "actions": 6,
+      "baseline": "score:sixes:24",
+      "baselineRegret": 0.24833613944097793,
+      "truth": [
+        "score:choice:25"
+      ],
+      "ordinal": {
+        "leader": "score:sixes:24",
+        "regret": 0.24833613944097793,
+        "material": 15,
+        "wrongOrTied": 3,
+        "short": [
+          "score:sixes:24",
+          "score:choice:25",
+          "score:fives:0"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.6093565203488917
+      },
+      "conditioned": {
+        "leader": "score:sixes:24",
+        "regret": 0.24833613944097793,
+        "material": 15,
+        "wrongOrTied": 2,
+        "short": [
+          "score:sixes:24",
+          "score:choice:25",
+          "score:fives:0"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.4744860484803696
+      }
+    },
+    {
+      "seed": 232001000,
+      "ref": "thirteen-turn-holdout-reference",
+      "turns": 13,
+      "rolls": 1,
+      "actions": 14,
+      "baseline": "hold:000040",
+      "baselineRegret": 0,
+      "truth": [
+        "hold:000040"
+      ],
+      "ordinal": {
+        "leader": "hold:000040",
+        "regret": 0,
+        "material": 87,
+        "wrongOrTied": 2,
+        "short": [
+          "hold:000040",
+          "score:fives:20",
+          "hold:000030"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.15262939034604203
+      },
+      "conditioned": {
+        "leader": "hold:000040",
+        "regret": 0,
+        "material": 87,
+        "wrongOrTied": 2,
+        "short": [
+          "hold:000040",
+          "score:fives:20",
+          "hold:000030"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.19466077496063866
+      }
+    },
+    {
+      "seed": 232001001,
+      "ref": "thirteen-turn-holdout-reference",
+      "turns": 13,
+      "rolls": 1,
+      "actions": 10,
+      "baseline": "score:balut:35",
+      "baselineRegret": 0,
+      "truth": [
+        "score:balut:35"
+      ],
+      "ordinal": {
+        "leader": "score:balut:35",
+        "regret": 0,
+        "material": 38,
+        "wrongOrTied": 3,
+        "short": [
+          "score:balut:35",
+          "hold:004000",
+          "hold:003000"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.2775584165641398
+      },
+      "conditioned": {
+        "leader": "score:balut:35",
+        "regret": 0,
+        "material": 38,
+        "wrongOrTied": 3,
+        "short": [
+          "score:balut:35",
+          "hold:004000",
+          "hold:000000"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.35453454728302847
+      }
+    },
+    {
+      "seed": 232001002,
+      "ref": "thirteen-turn-holdout-reference",
+      "turns": 13,
+      "rolls": 1,
+      "actions": 29,
+      "baseline": "hold:000002",
+      "baselineRegret": 0.037359160323848485,
+      "truth": [
+        "hold:000112"
+      ],
+      "ordinal": {
+        "leader": "hold:000012",
+        "regret": 0.011726226801603734,
+        "material": 297,
+        "wrongOrTied": 6,
+        "short": [
+          "hold:000012",
+          "hold:000112",
+          "hold:000002"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.08803734839666848
+      },
+      "conditioned": {
+        "leader": "hold:000112",
+        "regret": 0,
+        "material": 297,
+        "wrongOrTied": 2,
+        "short": [
+          "hold:000112",
+          "hold:000012",
+          "hold:000002"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.11578299801165101
+      }
+    },
+    {
+      "seed": 232001004,
+      "ref": "thirteen-turn-holdout-retry-reference",
+      "turns": 13,
+      "rolls": 1,
+      "actions": 23,
+      "baseline": "hold:000200",
+      "baselineRegret": 0.23865696204738182,
+      "truth": [
+        "score:choice:25"
+      ],
+      "ordinal": {
+        "leader": "hold:000200",
+        "regret": 0.23865696204738182,
+        "material": 207,
+        "wrongOrTied": 58,
+        "short": [
+          "hold:000200",
+          "hold:000201",
+          "hold:000210"
+        ],
+        "exactShortlistRegret": 0.23865696204738182,
+        "exactShortlistWithV1Regret": 0.23865696204738182,
+        "gapAbsError": 0.42894676677879057
+      },
+      "conditioned": {
+        "leader": "hold:000002",
+        "regret": 0.17326195979390707,
+        "material": 207,
+        "wrongOrTied": 18,
+        "short": [
+          "hold:000002",
+          "hold:000012",
+          "hold:000200"
+        ],
+        "exactShortlistRegret": 0.10843150613220916,
+        "exactShortlistWithV1Regret": 0.10843150613220916,
+        "gapAbsError": 0.07745147735703067
+      }
+    },
+    {
+      "seed": 232001005,
+      "ref": "thirteen-turn-budget-reference",
+      "turns": 13,
+      "rolls": 1,
+      "actions": 22,
+      "baseline": "hold:020200",
+      "baselineRegret": 0,
+      "truth": [
+        "hold:020200"
+      ],
+      "ordinal": {
+        "leader": "hold:020200",
+        "regret": 0,
+        "material": 170,
+        "wrongOrTied": 5,
+        "short": [
+          "hold:020200",
+          "hold:000000",
+          "hold:011100"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.24780597463216092
+      },
+      "conditioned": {
+        "leader": "hold:011100",
+        "regret": 0.17631814903241477,
+        "material": 170,
+        "wrongOrTied": 8,
+        "short": [
+          "hold:011100",
+          "hold:020200",
+          "hold:001100"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.34304558741561064
+      }
+    },
+    {
+      "seed": 232002001,
+      "ref": "thirteen-turn-holdout-reference",
+      "turns": 13,
+      "rolls": 2,
+      "actions": 28,
+      "baseline": "hold:001110",
+      "baselineRegret": 0.013983190059273638,
+      "truth": [
+        "hold:101110"
+      ],
+      "ordinal": {
+        "leader": "hold:000010",
+        "regret": 0.12110789764330283,
+        "material": 318,
+        "wrongOrTied": 17,
+        "short": [
+          "hold:000010",
+          "hold:000110",
+          "hold:001010"
+        ],
+        "exactShortlistRegret": 0.11023502960523732,
+        "exactShortlistWithV1Regret": 0.013983190059273638,
+        "gapAbsError": 0.18054139098911368
+      },
+      "conditioned": {
+        "leader": "hold:001110",
+        "regret": 0.013983190059273638,
+        "material": 318,
+        "wrongOrTied": 0,
+        "short": [
+          "hold:001110",
+          "hold:101110",
+          "hold:000110"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.144299112363707
+      }
+    },
+    {
+      "seed": 232002002,
+      "ref": "thirteen-turn-budget-reference",
+      "turns": 13,
+      "rolls": 2,
+      "actions": 22,
+      "baseline": "hold:020200",
+      "baselineRegret": 0,
+      "truth": [
+        "hold:020200"
+      ],
+      "ordinal": {
+        "leader": "hold:000000",
+        "regret": 0.12559470239879583,
+        "material": 174,
+        "wrongOrTied": 10,
+        "short": [
+          "hold:000000",
+          "hold:000200",
+          "hold:000100"
+        ],
+        "exactShortlistRegret": 0.12559470239879583,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.2338376399184826
+      },
+      "conditioned": {
+        "leader": "hold:000000",
+        "regret": 0.12559470239879583,
+        "material": 174,
+        "wrongOrTied": 11,
+        "short": [
+          "hold:000000",
+          "hold:000100",
+          "hold:010100"
+        ],
+        "exactShortlistRegret": 0.12559470239879583,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.27730874903747577
+      }
+    },
+    {
+      "seed": 232002004,
+      "ref": "thirteen-turn-holdout-reference",
+      "turns": 13,
+      "rolls": 2,
+      "actions": 28,
+      "baseline": "hold:000001",
+      "baselineRegret": 0.021752281938963884,
+      "truth": [
+        "hold:000011"
+      ],
+      "ordinal": {
+        "leader": "hold:000001",
+        "regret": 0.021752281938963884,
+        "material": 281,
+        "wrongOrTied": 5,
+        "short": [
+          "hold:000001",
+          "hold:000011",
+          "hold:000010"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.07354011387484737
+      },
+      "conditioned": {
+        "leader": "hold:000100",
+        "regret": 0.07504675246990862,
+        "material": 281,
+        "wrongOrTied": 7,
+        "short": [
+          "hold:000100",
+          "hold:000110",
+          "hold:000101"
+        ],
+        "exactShortlistRegret": 0.04162192096670903,
+        "exactShortlistWithV1Regret": 0.021752281938963884,
+        "gapAbsError": 0.09344361700139234
+      }
+    },
+    {
+      "seed": 232002005,
+      "ref": "thirteen-turn-holdout-reference",
+      "turns": 13,
+      "rolls": 2,
+      "actions": 22,
+      "baseline": "hold:000000",
+      "baselineRegret": 0,
+      "truth": [
+        "hold:000000"
+      ],
+      "ordinal": {
+        "leader": "hold:000000",
+        "regret": 0,
+        "material": 161,
+        "wrongOrTied": 4,
+        "short": [
+          "hold:000000",
+          "hold:001000",
+          "hold:010000"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.11874874993568628
+      },
+      "conditioned": {
+        "leader": "hold:000000",
+        "regret": 0,
+        "material": 161,
+        "wrongOrTied": 5,
+        "short": [
+          "hold:000000",
+          "hold:011000",
+          "hold:001000"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.10692825718658713
+      }
+    },
+    {
+      "seed": 236000001,
+      "ref": "fourteen-turn-holdout-reference",
+      "turns": 14,
+      "rolls": 0,
+      "actions": 5,
+      "baseline": "score:straight:15",
+      "baselineRegret": 0,
+      "truth": [
+        "score:straight:15"
+      ],
+      "ordinal": {
+        "leader": "score:straight:15",
+        "regret": 0,
+        "material": 9,
+        "wrongOrTied": 0,
+        "short": [
+          "score:straight:15",
+          "score:fives:5",
+          "score:balut:0"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 1.6226537021543657
+      },
+      "conditioned": {
+        "leader": "score:straight:15",
+        "regret": 0,
+        "material": 9,
+        "wrongOrTied": 0,
+        "short": [
+          "score:straight:15",
+          "score:fives:5",
+          "score:balut:0"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.2583083768333509
+      }
+    },
+    {
+      "seed": 236000004,
+      "ref": "fourteen-turn-holdout-reference",
+      "turns": 14,
+      "rolls": 0,
+      "actions": 5,
+      "baseline": "score:fives:10",
+      "baselineRegret": 0.5455168530532077,
+      "truth": [
+        "score:straight:0"
+      ],
+      "ordinal": {
+        "leader": "score:balut:0",
+        "regret": 0.2970234428149484,
+        "material": 9,
+        "wrongOrTied": 5,
+        "short": [
+          "score:balut:0",
+          "score:fives:10",
+          "score:sixes:0"
+        ],
+        "exactShortlistRegret": 0.2827802092795713,
+        "exactShortlistWithV1Regret": 0.2827802092795713,
+        "gapAbsError": 0.5243763061350885
+      },
+      "conditioned": {
+        "leader": "score:balut:0",
+        "regret": 0.2970234428149484,
+        "material": 9,
+        "wrongOrTied": 4,
+        "short": [
+          "score:balut:0",
+          "score:sixes:0",
+          "score:fives:10"
+        ],
+        "exactShortlistRegret": 0.2827802092795713,
+        "exactShortlistWithV1Regret": 0.2827802092795713,
+        "gapAbsError": 0.44094922623473176
+      }
+    },
+    {
+      "seed": 236001001,
+      "ref": "fourteen-turn-holdout-reference",
+      "turns": 14,
+      "rolls": 1,
+      "actions": 28,
+      "baseline": "hold:020000",
+      "baselineRegret": 0.06066478180061437,
+      "truth": [
+        "hold:111010"
+      ],
+      "ordinal": {
+        "leader": "hold:000000",
+        "regret": 0.040824805008308825,
+        "material": 205,
+        "wrongOrTied": 9,
+        "short": [
+          "hold:000000",
+          "hold:000010",
+          "hold:001000"
+        ],
+        "exactShortlistRegret": 0.0253147936647677,
+        "exactShortlistWithV1Regret": 0.0253147936647677,
+        "gapAbsError": 0.09709680078090951
+      },
+      "conditioned": {
+        "leader": "hold:111010",
+        "regret": 0,
+        "material": 205,
+        "wrongOrTied": 3,
+        "short": [
+          "hold:111010",
+          "hold:011010",
+          "hold:000000"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.1358025102868127
+      }
+    },
+    {
+      "seed": 236001002,
+      "ref": "fourteen-turn-holdout-reference",
+      "turns": 14,
+      "rolls": 1,
+      "actions": 22,
+      "baseline": "hold:000202",
+      "baselineRegret": 0.047430682798667155,
+      "truth": [
+        "score:choice:25"
+      ],
+      "ordinal": {
+        "leader": "hold:000202",
+        "regret": 0.047430682798667155,
+        "material": 187,
+        "wrongOrTied": 65,
+        "short": [
+          "hold:000202",
+          "hold:000200",
+          "hold:000201"
+        ],
+        "exactShortlistRegret": 0.047430682798667155,
+        "exactShortlistWithV1Regret": 0.047430682798667155,
+        "gapAbsError": 0.2156178423541345
+      },
+      "conditioned": {
+        "leader": "hold:000200",
+        "regret": 0.2684228207100408,
+        "material": 187,
+        "wrongOrTied": 51,
+        "short": [
+          "hold:000200",
+          "hold:000202",
+          "hold:000210"
+        ],
+        "exactShortlistRegret": 0.047430682798667155,
+        "exactShortlistWithV1Regret": 0.047430682798667155,
+        "gapAbsError": 0.2440128386833953
+      }
+    },
+    {
+      "seed": 236001003,
+      "ref": "fourteen-turn-holdout-reference",
+      "turns": 14,
+      "rolls": 1,
+      "actions": 16,
+      "baseline": "hold:000030",
+      "baselineRegret": 0,
+      "truth": [
+        "hold:000030"
+      ],
+      "ordinal": {
+        "leader": "hold:000030",
+        "regret": 0,
+        "material": 102,
+        "wrongOrTied": 2,
+        "short": [
+          "hold:000030",
+          "hold:010030",
+          "score:fives:15"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.14023728881542064
+      },
+      "conditioned": {
+        "leader": "hold:000030",
+        "regret": 0,
+        "material": 102,
+        "wrongOrTied": 2,
+        "short": [
+          "hold:000030",
+          "hold:010030",
+          "score:fives:15"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.16665039703168852
+      }
+    },
+    {
+      "seed": 236001005,
+      "ref": "fourteen-turn-holdout-reference",
+      "turns": 14,
+      "rolls": 1,
+      "actions": 28,
+      "baseline": "hold:000100",
+      "baselineRegret": 0.05578732890200093,
+      "truth": [
+        "hold:011101"
+      ],
+      "ordinal": {
+        "leader": "hold:000102",
+        "regret": 0.03659070458919225,
+        "material": 216,
+        "wrongOrTied": 16,
+        "short": [
+          "hold:000102",
+          "hold:000100",
+          "hold:000002"
+        ],
+        "exactShortlistRegret": 0.03659070458919225,
+        "exactShortlistWithV1Regret": 0.03659070458919225,
+        "gapAbsError": 0.20031429005195525
+      },
+      "conditioned": {
+        "leader": "hold:000102",
+        "regret": 0.03659070458919225,
+        "material": 216,
+        "wrongOrTied": 4,
+        "short": [
+          "hold:000102",
+          "hold:000002",
+          "hold:011101"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.1392352374561582
+      }
+    },
+    {
+      "seed": 236002005,
+      "ref": "fourteen-turn-holdout-reference",
+      "turns": 14,
+      "rolls": 2,
+      "actions": 22,
+      "baseline": "hold:000002",
+      "baselineRegret": 0,
+      "truth": [
+        "hold:000002"
+      ],
+      "ordinal": {
+        "leader": "hold:000002",
+        "regret": 0,
+        "material": 185,
+        "wrongOrTied": 2,
+        "short": [
+          "hold:000002",
+          "hold:001002",
+          "hold:100002"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.09799041572751593
+      },
+      "conditioned": {
+        "leader": "hold:000002",
+        "regret": 0,
+        "material": 185,
+        "wrongOrTied": 10,
+        "short": [
+          "hold:000002",
+          "hold:001000",
+          "hold:000000"
+        ],
+        "exactShortlistRegret": 0,
+        "exactShortlistWithV1Regret": 0,
+        "gapAbsError": 0.16150717331189718
+      }
+    }
+  ],
+  "elapsedMs": 24433
+}

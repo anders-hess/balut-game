@@ -1,0 +1,564 @@
+{
+  "design": {
+    "samples": 32,
+    "baselineTail": 7,
+    "targetTail": 8,
+    "eightCap": 250000,
+    "timeout": 120000,
+    "scope": "Same eight archive fixtures. 7x32 vs 8x16 for roughly matched compute; 7x16 isolates the depth change.",
+    "timing": "End-to-end offline rendering, cycling arm order. Compare measured time, not an enforced shared deadline.",
+    "arms": {
+      "7x32": [
+        7,
+        32
+      ],
+      "7x16": [
+        7,
+        16
+      ],
+      "8x16": [
+        8,
+        16
+      ]
+    }
+  },
+  "summary": {
+    "7x32": {
+      "boards": 8,
+      "exactRequestedTail": 8,
+      "fallbacks": 0,
+      "actions": 127,
+      "boundaries": 1641,
+      "optimalLeaders": 3,
+      "meanRegret": 0.045614028277817874,
+      "absoluteError": 0.28433337719720797,
+      "gapError": 0.1165496971719093,
+      "medianMs": 20072.2687965,
+      "maxMs": 33905.86332
+    },
+    "7x16": {
+      "boards": 8,
+      "exactRequestedTail": 8,
+      "fallbacks": 0,
+      "actions": 127,
+      "boundaries": 835,
+      "optimalLeaders": 3,
+      "meanRegret": 0.08628259892356732,
+      "absoluteError": 0.3876116611789197,
+      "gapError": 0.14793673556940456,
+      "medianMs": 8727.128929999999,
+      "maxMs": 23411.104422
+    },
+    "8x16": {
+      "boards": 8,
+      "exactRequestedTail": 8,
+      "fallbacks": 0,
+      "actions": 127,
+      "boundaries": 821,
+      "optimalLeaders": 4,
+      "meanRegret": 0.03490161832499453,
+      "absoluteError": 0.3907559142353454,
+      "gapError": 0.13978554549418937,
+      "medianMs": 20677.7255935,
+      "maxMs": 42936.476094000005
+    }
+  },
+  "rows": [
+    {
+      "seed": 184000003,
+      "rolloutSeed": 294000000,
+      "order": [
+        "7x32",
+        "7x16",
+        "8x16"
+      ],
+      "modes": [
+        {
+          "arm": "7x32",
+          "samples": 32,
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 23090.171903,
+          "actions": 5,
+          "leading": "score:choice:18",
+          "optimal": false,
+          "regret": 0.15351015784147334,
+          "boundaries": 145,
+          "digest": "bed4729c824bf843275bfd7bc3ca74e44874ae8f933ce52d4670d7295fc73ae1",
+          "absoluteErrorSum": 1.7695270895286352,
+          "pairs": 10,
+          "pairErrorSum": 2.3117887210201253
+        },
+        {
+          "arm": "7x16",
+          "samples": 16,
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 9594.624391999998,
+          "actions": 5,
+          "leading": "score:sixes:6",
+          "optimal": true,
+          "regret": 0,
+          "boundaries": 72,
+          "digest": "c5bc4f289fb6352025c2e84bde99f7af172f92e7a62f84628bbd6c2613820be2",
+          "absoluteErrorSum": 0.9788420081668789,
+          "pairs": 10,
+          "pairErrorSum": 3.438224488429494
+        },
+        {
+          "arm": "8x16",
+          "samples": 16,
+          "target": 8,
+          "tail": 8,
+          "fallback": null,
+          "elapsedMs": 25659.845878,
+          "actions": 5,
+          "leading": "score:balut:0",
+          "optimal": false,
+          "regret": 0.03506569962863639,
+          "boundaries": 68,
+          "digest": "41eecb27f1e70b6ca226995ee4d36e3c2b3cc93d8213b63cb5be54d90ef328a3",
+          "absoluteErrorSum": 0.938287907806389,
+          "pairs": 10,
+          "pairErrorSum": 2.8687239146489887
+        }
+      ]
+    },
+    {
+      "seed": 184001005,
+      "rolloutSeed": 294000256,
+      "order": [
+        "7x16",
+        "8x16",
+        "7x32"
+      ],
+      "modes": [
+        {
+          "arm": "7x32",
+          "samples": 32,
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 10824.735057000002,
+          "actions": 28,
+          "leading": "hold:000020",
+          "optimal": false,
+          "regret": 0.008752260866818138,
+          "boundaries": 211,
+          "digest": "ee79f305a6a296445b00423b9cb4f289315a48478caf4d2edec5ed2118f5219e",
+          "absoluteErrorSum": 0.8017530511778101,
+          "pairs": 378,
+          "pairErrorSum": 14.11946901866997
+        },
+        {
+          "arm": "7x16",
+          "samples": 16,
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 4920.901605,
+          "actions": 28,
+          "leading": "hold:000020",
+          "optimal": false,
+          "regret": 0.008752260866818138,
+          "boundaries": 107,
+          "digest": "df48b2de84ebe44d5ff048e45090ea03d830a5903b02183ca21a5274c0d082c8",
+          "absoluteErrorSum": 2.8592285486747713,
+          "pairs": 378,
+          "pairErrorSum": 20.881663947110063
+        },
+        {
+          "arm": "8x16",
+          "samples": 16,
+          "target": 8,
+          "tail": 8,
+          "fallback": null,
+          "elapsedMs": 13161.419028999999,
+          "actions": 28,
+          "leading": "hold:000020",
+          "optimal": false,
+          "regret": 0.008752260866818138,
+          "boundaries": 104,
+          "digest": "083e2c778d30ba47bc6ec4172b3d26713342b73f117d10a737f9083b162553b7",
+          "absoluteErrorSum": 4.590569129714947,
+          "pairs": 378,
+          "pairErrorSum": 30.87913985911954
+        }
+      ]
+    },
+    {
+      "seed": 232000002,
+      "rolloutSeed": 294000512,
+      "order": [
+        "8x16",
+        "7x32",
+        "7x16"
+      ],
+      "modes": [
+        {
+          "arm": "7x32",
+          "samples": 32,
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 22655.636489999997,
+          "actions": 7,
+          "leading": "score:balut:0",
+          "optimal": false,
+          "regret": 0.026469130407218558,
+          "boundaries": 207,
+          "digest": "428f2b26fb7182ddac702985a774d19d11419cecf914ef1a9125e99a71c379b7",
+          "absoluteErrorSum": 2.6590360742102703,
+          "pairs": 21,
+          "pairErrorSum": 4.195956045520518
+        },
+        {
+          "arm": "7x16",
+          "samples": 16,
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 10993.34315,
+          "actions": 7,
+          "leading": "score:balut:0",
+          "optimal": false,
+          "regret": 0.026469130407218558,
+          "boundaries": 106,
+          "digest": "289c865f020c83fefd3359b5b256c5527f7e5e973c4c80449224c7bf2b65bafb",
+          "absoluteErrorSum": 2.178948771310268,
+          "pairs": 21,
+          "pairErrorSum": 2.866705208990739
+        },
+        {
+          "arm": "8x16",
+          "samples": 16,
+          "target": 8,
+          "tail": 8,
+          "fallback": null,
+          "elapsedMs": 29631.845663,
+          "actions": 7,
+          "leading": "score:straight:0",
+          "optimal": true,
+          "regret": 0,
+          "boundaries": 97,
+          "digest": "3df9653a56713806ed0caac3df1faf8ed1677144d70e15ffee78ab5b9e157aa9",
+          "absoluteErrorSum": 1.179886400715839,
+          "pairs": 21,
+          "pairErrorSum": 2.175473925820718
+        }
+      ]
+    },
+    {
+      "seed": 232001001,
+      "rolloutSeed": 294000768,
+      "order": [
+        "8x16",
+        "7x16",
+        "7x32"
+      ],
+      "modes": [
+        {
+          "arm": "7x32",
+          "samples": 32,
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 7395.806218,
+          "actions": 10,
+          "leading": "score:balut:35",
+          "optimal": true,
+          "regret": 0,
+          "boundaries": 172,
+          "digest": "9968ee254207593792bad493800264d2df6b95da41bf451550f9601d58bb0909",
+          "absoluteErrorSum": 3.8821134079611364,
+          "pairs": 45,
+          "pairErrorSum": 5.071520342192973
+        },
+        {
+          "arm": "7x16",
+          "samples": 16,
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 3869.914739,
+          "actions": 10,
+          "leading": "score:balut:35",
+          "optimal": true,
+          "regret": 0,
+          "boundaries": 88,
+          "digest": "9e27425abf85a12f4e5faebb7a02230789391f702f05a42a664593ced16f314d",
+          "absoluteErrorSum": 1.6858396494857946,
+          "pairs": 45,
+          "pairErrorSum": 6.796264056519524
+        },
+        {
+          "arm": "8x16",
+          "samples": 16,
+          "target": 8,
+          "tail": 8,
+          "fallback": null,
+          "elapsedMs": 8080.12724,
+          "actions": 10,
+          "leading": "score:balut:35",
+          "optimal": true,
+          "regret": 0,
+          "boundaries": 88,
+          "digest": "40427972c86fea82da4b55abc3fce63c7987ba1b455de734fdd8117995231eec",
+          "absoluteErrorSum": 2.009140530695535,
+          "pairs": 45,
+          "pairErrorSum": 5.560519739823952
+        }
+      ]
+    },
+    {
+      "seed": 232002002,
+      "rolloutSeed": 294001024,
+      "order": [
+        "7x16",
+        "7x32",
+        "8x16"
+      ],
+      "modes": [
+        {
+          "arm": "7x32",
+          "samples": 32,
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 33905.86332,
+          "actions": 22,
+          "leading": "hold:020200",
+          "optimal": true,
+          "regret": 0,
+          "boundaries": 237,
+          "digest": "116732507ce7053d043b1f015b4159e6a5cf2a9e01de922cd895d7b50694d1fa",
+          "absoluteErrorSum": 17.66051260702349,
+          "pairs": 231,
+          "pairErrorSum": 26.526173356625137
+        },
+        {
+          "arm": "7x16",
+          "samples": 16,
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 23411.104422,
+          "actions": 22,
+          "leading": "hold:100200",
+          "optimal": false,
+          "regret": 0.20391247865203,
+          "boundaries": 121,
+          "digest": "182b797a7efc0ef490e0a761ac02b93e0a529bc94e6de6fcbd8336ad7ac634be",
+          "absoluteErrorSum": 22.35406862021997,
+          "pairs": 231,
+          "pairErrorSum": 42.890697243955984
+        },
+        {
+          "arm": "8x16",
+          "samples": 16,
+          "target": 8,
+          "tail": 8,
+          "fallback": null,
+          "elapsedMs": 42936.476094000005,
+          "actions": 22,
+          "leading": "hold:020200",
+          "optimal": true,
+          "regret": 0,
+          "boundaries": 120,
+          "digest": "ff1d02be109adf4c8d8cdb63766c965ec9a9c27a10a1d1079116a4b58c225efd",
+          "absoluteErrorSum": 18.323933445340657,
+          "pairs": 231,
+          "pairErrorSum": 33.95148427090097
+        }
+      ]
+    },
+    {
+      "seed": 236000001,
+      "rolloutSeed": 294001280,
+      "order": [
+        "7x32",
+        "8x16",
+        "7x16"
+      ],
+      "modes": [
+        {
+          "arm": "7x32",
+          "samples": 32,
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 17488.901103,
+          "actions": 5,
+          "leading": "score:straight:15",
+          "optimal": true,
+          "regret": 0,
+          "boundaries": 155,
+          "digest": "32738794c397295b699a35c0bba96d31e77950a71bb28b5c1ff71452f604a2fc",
+          "absoluteErrorSum": 1.4834840722353597,
+          "pairs": 10,
+          "pairErrorSum": 1.5816175934213774
+        },
+        {
+          "arm": "7x16",
+          "samples": 16,
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 7859.633468,
+          "actions": 5,
+          "leading": "score:straight:15",
+          "optimal": true,
+          "regret": 0,
+          "boundaries": 78,
+          "digest": "31a7c33af50f3446a85e18ab149d3830b13146aa155d8e93b8a788e2feed25e6",
+          "absoluteErrorSum": 2.044444697931187,
+          "pairs": 10,
+          "pairErrorSum": 2.311155449186302
+        },
+        {
+          "arm": "8x16",
+          "samples": 16,
+          "target": 8,
+          "tail": 8,
+          "fallback": null,
+          "elapsedMs": 15695.605308999995,
+          "actions": 5,
+          "leading": "score:straight:15",
+          "optimal": true,
+          "regret": 0,
+          "boundaries": 77,
+          "digest": "35206698de20b48d2609d138dbcfd33e168f180d782f4a9ae578805aa14c81dd",
+          "absoluteErrorSum": 1.7720891780611119,
+          "pairs": 10,
+          "pairErrorSum": 1.4298181260673921
+        }
+      ]
+    },
+    {
+      "seed": 236001001,
+      "rolloutSeed": 294001536,
+      "order": [
+        "7x32",
+        "7x16",
+        "8x16"
+      ],
+      "modes": [
+        {
+          "arm": "7x32",
+          "samples": 32,
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 23546.491377,
+          "actions": 28,
+          "leading": "hold:001010",
+          "optimal": false,
+          "regret": 0.04419889786499726,
+          "boundaries": 199,
+          "digest": "fa81d4db8737bfb4aec29863837ae53593dd3ebc0adb33850bc5997c0b00a6e2",
+          "absoluteErrorSum": 2.1551563608004454,
+          "pairs": 378,
+          "pairErrorSum": 44.22224878868106
+        },
+        {
+          "arm": "7x16",
+          "samples": 16,
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 10836.526952999997,
+          "actions": 28,
+          "leading": "hold:001010",
+          "optimal": false,
+          "regret": 0.04419889786499726,
+          "boundaries": 101,
+          "digest": "c94b2a4557caac4cb7870cf6a2f77eb0a89633236c6771ca2932477c2233a51b",
+          "absoluteErrorSum": 12.991762926910098,
+          "pairs": 378,
+          "pairErrorSum": 53.4695382262165
+        },
+        {
+          "arm": "8x16",
+          "samples": 16,
+          "target": 8,
+          "tail": 8,
+          "fallback": null,
+          "elapsedMs": 26362.450711000005,
+          "actions": 28,
+          "leading": "hold:001010",
+          "optimal": false,
+          "regret": 0.04419889786499726,
+          "boundaries": 103,
+          "digest": "5fdaa492024616d5ed28ebdae7a25bedabea408489027d8ab15c060bfd2a967c",
+          "absoluteErrorSum": 11.831848627415845,
+          "pairs": 378,
+          "pairErrorSum": 44.1997729343295
+        }
+      ]
+    },
+    {
+      "seed": 236002005,
+      "rolloutSeed": 294001792,
+      "order": [
+        "7x16",
+        "8x16",
+        "7x32"
+      ],
+      "modes": [
+        {
+          "arm": "7x32",
+          "samples": 32,
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 10043.791717,
+          "actions": 22,
+          "leading": "hold:001000",
+          "optimal": false,
+          "regret": 0.1319817792420357,
+          "boundaries": 315,
+          "digest": "f29dc947edaa5aad0707f4dadb6d72b928fbb21d8c65615b5ef337e6f3ddaa3a",
+          "absoluteErrorSum": 5.698756241108261,
+          "pairs": 231,
+          "pairErrorSum": 53.95203124603856
+        },
+        {
+          "arm": "7x16",
+          "samples": 16,
+          "target": 7,
+          "tail": 7,
+          "fallback": null,
+          "elapsedMs": 7511.3227099999995,
+          "actions": 22,
+          "leading": "score:balut:0",
+          "optimal": false,
+          "regret": 0.40692802359747454,
+          "boundaries": 162,
+          "digest": "dc3a128511d0d18e2e9c09feaccd5c11a7dbd7c37560fdd96c33163be5339407",
+          "absoluteErrorSum": 4.133545747023832,
+          "pairs": 231,
+          "pairErrorSum": 60.25525456209493
+        },
+        {
+          "arm": "8x16",
+          "samples": 16,
+          "target": 8,
+          "tail": 8,
+          "fallback": null,
+          "elapsedMs": 11510.699689000001,
+          "actions": 22,
+          "leading": "hold:101000",
+          "optimal": false,
+          "regret": 0.19119608823950443,
+          "boundaries": 164,
+          "digest": "3759a4e59c3fe6f9186a8f8b00f5de2c8ea4ccd0c885385a0a9f835b1858ace3",
+          "absoluteErrorSum": 8.980245888138537,
+          "pairs": 231,
+          "pairErrorSum": 61.215418553711885
+        }
+      ]
+    }
+  ]
+}

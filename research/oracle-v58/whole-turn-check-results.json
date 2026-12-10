@@ -1,0 +1,40 @@
+{
+  "rootValues": 79,
+  "nativePositions": 504,
+  "independentPositions": 22,
+  "constantPositions": 504,
+  "compactNineTurnStates": 95971,
+  "compactNineTurnTableBytes": 12123,
+  "worstFixtureTableBytes": 81583,
+  "played": [
+    {
+      "seed": 590010,
+      "ids": [
+        "hold:011011",
+        "score:straight:20"
+      ]
+    },
+    {
+      "seed": 590011,
+      "ids": [
+        "hold:001111",
+        "hold:001111",
+        "score:straight:20"
+      ]
+    },
+    {
+      "seed": 590012,
+      "ids": [
+        "score:straight:15"
+      ]
+    },
+    {
+      "seed": 590013,
+      "ids": [
+        "hold:010000",
+        "score:straight:20"
+      ]
+    }
+  ],
+  "next": "paired full games with exact continuation for the whole turn"
+}

@@ -1,0 +1,651 @@
+{
+  "stateCap": 100000,
+  "timeoutMs": 12000,
+  "games": 8,
+  "seedBase": 594000,
+  "comparisons": {
+    "sparse10_vs_tail7": {
+      "mean": 1,
+      "min": 0,
+      "max": 6,
+      "approx95": [
+        -0.4816207341961707,
+        2.481620734196171
+      ],
+      "wins": 2,
+      "ties": 6,
+      "losses": 0
+    },
+    "sparse10_vs_v1": {
+      "mean": 1.5,
+      "min": -2,
+      "max": 4,
+      "approx95": [
+        0.21687880541236493,
+        2.7831211945876353
+      ],
+      "wins": 6,
+      "ties": 1,
+      "losses": 1
+    },
+    "tail7_vs_v1": {
+      "mean": 0.5,
+      "min": -2,
+      "max": 3,
+      "approx95": [
+        -0.7831211945876351,
+        1.783121194587635
+      ],
+      "wins": 4,
+      "ties": 2,
+      "losses": 2
+    }
+  },
+  "deepRoutes": {
+    "tail7": {
+      "7:2": {
+        "exact": 8,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 3471.984171,
+        "maxStates": 50315
+      },
+      "7:1": {
+        "exact": 8,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 3931.511531,
+        "maxStates": 50315
+      },
+      "7:0": {
+        "exact": 8,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 2817.2672900000002,
+        "maxStates": 39938
+      },
+      "6:2": {
+        "exact": 8,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 1394.4215310000002,
+        "maxStates": 19763
+      },
+      "6:1": {
+        "exact": 7,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 1356.796971,
+        "maxStates": 19763
+      },
+      "6:0": {
+        "exact": 7,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 876.9271749999999,
+        "maxStates": 13564
+      },
+      "5:2": {
+        "exact": 8,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 330.00921999999997,
+        "maxStates": 5096
+      },
+      "5:1": {
+        "exact": 8,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 338.707954,
+        "maxStates": 5096
+      },
+      "5:0": {
+        "exact": 5,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 163.546082,
+        "maxStates": 2611
+      }
+    },
+    "sparse10": {
+      "10:2": {
+        "exact": 1,
+        "stateLimit": 7,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 8350.877389000001,
+        "maxStates": 93912
+      },
+      "10:1": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 7,
+        "maxSolverMs": 0,
+        "maxStates": 0
+      },
+      "10:0": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 7,
+        "maxSolverMs": 0,
+        "maxStates": 0
+      },
+      "9:2": {
+        "exact": 4,
+        "stateLimit": 4,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 6340.94668,
+        "maxStates": 72204
+      },
+      "9:1": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 8,
+        "maxSolverMs": 0,
+        "maxStates": 0
+      },
+      "9:0": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 8,
+        "maxSolverMs": 0,
+        "maxStates": 0
+      },
+      "8:2": {
+        "exact": 8,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 8505.518511,
+        "maxStates": 89507
+      },
+      "8:1": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 8,
+        "maxSolverMs": 0,
+        "maxStates": 0
+      },
+      "8:0": {
+        "exact": 0,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 6,
+        "maxSolverMs": 0,
+        "maxStates": 0
+      },
+      "7:2": {
+        "exact": 8,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 3471.984171,
+        "maxStates": 50315
+      },
+      "7:1": {
+        "exact": 8,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 3931.511531,
+        "maxStates": 50315
+      },
+      "7:0": {
+        "exact": 8,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 2817.2672900000002,
+        "maxStates": 39938
+      },
+      "6:2": {
+        "exact": 8,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 1394.4215310000002,
+        "maxStates": 19763
+      },
+      "6:1": {
+        "exact": 7,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 1356.796971,
+        "maxStates": 19763
+      },
+      "6:0": {
+        "exact": 7,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 876.9271749999999,
+        "maxStates": 13564
+      },
+      "5:2": {
+        "exact": 8,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 330.00921999999997,
+        "maxStates": 5096
+      },
+      "5:1": {
+        "exact": 8,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 338.707954,
+        "maxStates": 5096
+      },
+      "5:0": {
+        "exact": 6,
+        "stateLimit": 0,
+        "timeout": 0,
+        "skipped": 0,
+        "maxSolverMs": 182.682226,
+        "maxStates": 2781
+      }
+    }
+  },
+  "exactComparisons": {
+    "tail7": {
+      "7:reroll": {
+        "decisions": 16,
+        "overrides": 4,
+        "regretSum": 0.143010178135431,
+        "maxRegret": 0.0816964923474429
+      },
+      "7:scratch": {
+        "decisions": 4,
+        "overrides": 1,
+        "regretSum": 0.1784527000558711,
+        "maxRegret": 0.1784527000558711
+      },
+      "6:reroll": {
+        "decisions": 13,
+        "overrides": 4,
+        "regretSum": 0.3455967912518634,
+        "maxRegret": 0.19889476404039508
+      },
+      "6:scratch": {
+        "decisions": 3,
+        "overrides": 2,
+        "regretSum": 0.5676444324045276,
+        "maxRegret": 0.4655233187718683
+      },
+      "5:reroll": {
+        "decisions": 13,
+        "overrides": 5,
+        "regretSum": 0.5550163582094852,
+        "maxRegret": 0.26862434432101456
+      },
+      "5:score": {
+        "decisions": 6,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "4:reroll": {
+        "decisions": 16,
+        "overrides": 2,
+        "regretSum": 0.0842167256496691,
+        "maxRegret": 0.06465984874659828
+      },
+      "4:scratch": {
+        "decisions": 4,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "3:reroll": {
+        "decisions": 14,
+        "overrides": 3,
+        "regretSum": 0.038086752413447104,
+        "maxRegret": 0.02639434767388496
+      },
+      "3:score": {
+        "decisions": 4,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "2:reroll": {
+        "decisions": 14,
+        "overrides": 2,
+        "regretSum": 0.018550419838851993,
+        "maxRegret": 0.011113182792751218
+      },
+      "2:scratch": {
+        "decisions": 4,
+        "overrides": 1,
+        "regretSum": 0.124901167885993,
+        "maxRegret": 0.124901167885993
+      },
+      "1:reroll": {
+        "decisions": 11,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "1:score": {
+        "decisions": 6,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "7:score": {
+        "decisions": 4,
+        "overrides": 1,
+        "regretSum": 0.09712732172689562,
+        "maxRegret": 0.09712732172689562
+      },
+      "6:score": {
+        "decisions": 6,
+        "overrides": 2,
+        "regretSum": 0.15406766917538742,
+        "maxRegret": 0.13238642959892513
+      },
+      "4:score": {
+        "decisions": 4,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "2:score": {
+        "decisions": 4,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "3:scratch": {
+        "decisions": 4,
+        "overrides": 2,
+        "regretSum": 0.06048128963654607,
+        "maxRegret": 0.05104122058084151
+      },
+      "1:scratch": {
+        "decisions": 2,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "5:scratch": {
+        "decisions": 2,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      }
+    },
+    "sparse10": {
+      "8:reroll": {
+        "decisions": 8,
+        "overrides": 3,
+        "regretSum": 0.110884625314043,
+        "maxRegret": 0.05261650547911818
+      },
+      "7:reroll": {
+        "decisions": 16,
+        "overrides": 4,
+        "regretSum": 0.24261731999691735,
+        "maxRegret": 0.16220926307719233
+      },
+      "7:scratch": {
+        "decisions": 5,
+        "overrides": 2,
+        "regretSum": 0.635945018168818,
+        "maxRegret": 0.4574923181129468
+      },
+      "6:reroll": {
+        "decisions": 13,
+        "overrides": 3,
+        "regretSum": 0.17385073960693692,
+        "maxRegret": 0.07732277588672057
+      },
+      "6:scratch": {
+        "decisions": 2,
+        "overrides": 1,
+        "regretSum": 0.10212111363265922,
+        "maxRegret": 0.10212111363265922
+      },
+      "5:reroll": {
+        "decisions": 14,
+        "overrides": 5,
+        "regretSum": 0.5550163582094852,
+        "maxRegret": 0.26862434432101456
+      },
+      "5:score": {
+        "decisions": 6,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "4:reroll": {
+        "decisions": 16,
+        "overrides": 1,
+        "regretSum": 0.06465984874659828,
+        "maxRegret": 0.06465984874659828
+      },
+      "4:scratch": {
+        "decisions": 3,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "3:reroll": {
+        "decisions": 13,
+        "overrides": 1,
+        "regretSum": 0.04548042405156993,
+        "maxRegret": 0.04548042405156993
+      },
+      "3:score": {
+        "decisions": 6,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "2:reroll": {
+        "decisions": 16,
+        "overrides": 1,
+        "regretSum": 0.011113182792751218,
+        "maxRegret": 0.011113182792751218
+      },
+      "2:scratch": {
+        "decisions": 2,
+        "overrides": 1,
+        "regretSum": 0.124901167885993,
+        "maxRegret": 0.124901167885993
+      },
+      "1:reroll": {
+        "decisions": 11,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "1:score": {
+        "decisions": 6,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "7:score": {
+        "decisions": 3,
+        "overrides": 1,
+        "regretSum": 0.09712732172689562,
+        "maxRegret": 0.09712732172689562
+      },
+      "6:score": {
+        "decisions": 7,
+        "overrides": 3,
+        "regretSum": 0.4089623576892788,
+        "maxRegret": 0.25489468851389135
+      },
+      "4:score": {
+        "decisions": 5,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "2:score": {
+        "decisions": 6,
+        "overrides": 1,
+        "regretSum": 0.05218384384206984,
+        "maxRegret": 0.05218384384206984
+      },
+      "10:score": {
+        "decisions": 1,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "9:reroll": {
+        "decisions": 4,
+        "overrides": 2,
+        "regretSum": 0.07401630402408763,
+        "maxRegret": 0.06885545091290281
+      },
+      "3:scratch": {
+        "decisions": 2,
+        "overrides": 2,
+        "regretSum": 0.07008899177701872,
+        "maxRegret": 0.05104122058084151
+      },
+      "1:scratch": {
+        "decisions": 2,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      },
+      "5:scratch": {
+        "decisions": 2,
+        "overrides": 0,
+        "regretSum": 0,
+        "maxRegret": 0
+      }
+    }
+  },
+  "pairs": [
+    {
+      "seed": 594000,
+      "v1": 1,
+      "tail7": 1,
+      "sparse10": 1,
+      "divergencesFromV1Trace": [],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "STATE_LIMIT",
+        "10": "STATE_LIMIT"
+      }
+    },
+    {
+      "seed": 594001,
+      "v1": 17,
+      "tail7": 15,
+      "sparse10": 15,
+      "divergencesFromV1Trace": [],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "STATE_LIMIT",
+        "10": "STATE_LIMIT"
+      }
+    },
+    {
+      "seed": 594002,
+      "v1": 12,
+      "tail7": 13,
+      "sparse10": 13,
+      "divergencesFromV1Trace": [],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "EXACT",
+        "10": "EXACT"
+      }
+    },
+    {
+      "seed": 594003,
+      "v1": 10,
+      "tail7": 12,
+      "sparse10": 12,
+      "divergencesFromV1Trace": [
+        9,
+        8
+      ],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "EXACT",
+        "10": "STATE_LIMIT"
+      }
+    },
+    {
+      "seed": 594004,
+      "v1": 2,
+      "tail7": 2,
+      "sparse10": 4,
+      "divergencesFromV1Trace": [
+        8
+      ],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "STATE_LIMIT",
+        "10": "STATE_LIMIT"
+      }
+    },
+    {
+      "seed": 594005,
+      "v1": 5,
+      "tail7": 3,
+      "sparse10": 9,
+      "divergencesFromV1Trace": [
+        9,
+        8
+      ],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "EXACT",
+        "10": "STATE_LIMIT"
+      }
+    },
+    {
+      "seed": 594006,
+      "v1": 18,
+      "tail7": 21,
+      "sparse10": 21,
+      "divergencesFromV1Trace": [],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "STATE_LIMIT",
+        "10": "STATE_LIMIT"
+      }
+    },
+    {
+      "seed": 594007,
+      "v1": 10,
+      "tail7": 12,
+      "sparse10": 12,
+      "divergencesFromV1Trace": [
+        8
+      ],
+      "extraRoutes": {
+        "8": "EXACT",
+        "9": "EXACT",
+        "10": "STATE_LIMIT"
+      }
+    }
+  ],
+  "elapsedMs": 340849
+}

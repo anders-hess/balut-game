@@ -1,0 +1,789 @@
+{
+  "games": 8,
+  "seedBase": 582000,
+  "stateCap": 50000,
+  "timeoutMs": 12000,
+  "retryCap": 200000,
+  "summary": {
+    "4": {
+      "positions": 8,
+      "solved": 8,
+      "timeout": 0,
+      "stateLimit": 0,
+      "strictNumericalImprovements": 2,
+      "maxImprovement": 0.11481567810707105,
+      "maxSolvedStates": 1120,
+      "maxSolverMs": 11
+    },
+    "5": {
+      "positions": 8,
+      "solved": 8,
+      "timeout": 0,
+      "stateLimit": 0,
+      "strictNumericalImprovements": 3,
+      "maxImprovement": 0.12984355563422678,
+      "maxSolvedStates": 6258,
+      "maxSolverMs": 62
+    },
+    "6": {
+      "positions": 8,
+      "solved": 8,
+      "timeout": 0,
+      "stateLimit": 0,
+      "strictNumericalImprovements": 2,
+      "maxImprovement": 0.20031444060137993,
+      "maxSolvedStates": 26127,
+      "maxSolverMs": 339
+    },
+    "7": {
+      "positions": 8,
+      "solved": 6,
+      "timeout": 0,
+      "stateLimit": 2,
+      "strictNumericalImprovements": 3,
+      "maxImprovement": 0.1496553099898481,
+      "maxSolvedStates": 19171,
+      "maxSolverMs": 225
+    }
+  },
+  "retries": [
+    {
+      "seed": 582003,
+      "remaining": 7,
+      "status": "SOLVED_FLOAT64",
+      "states": 56009,
+      "solverMs": 804.379419,
+      "v1Regret": 0
+    },
+    {
+      "seed": 582004,
+      "remaining": 7,
+      "status": "SOLVED_FLOAT64",
+      "states": 70641,
+      "solverMs": 999.391146,
+      "v1Regret": 0.10040377810970647
+    }
+  ],
+  "rows": [
+    {
+      "seed": 582000,
+      "remaining": 7,
+      "dice": [
+        1,
+        3,
+        5,
+        1,
+        6
+      ],
+      "v1Action": "hold:001011",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 7808,
+        "solverMs": 88.787538
+      },
+      "v1Regret": 0.014208127598486442,
+      "numericalTop": [
+        "hold:000011"
+      ]
+    },
+    {
+      "seed": 582000,
+      "remaining": 6,
+      "dice": [
+        6,
+        5,
+        2,
+        2,
+        4
+      ],
+      "v1Action": "hold:000011",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 2078,
+        "solverMs": 26.439453
+      },
+      "v1Regret": 0,
+      "numericalTop": [
+        "hold:000011"
+      ]
+    },
+    {
+      "seed": 582000,
+      "remaining": 5,
+      "dice": [
+        5,
+        1,
+        5,
+        3,
+        6
+      ],
+      "v1Action": "hold:000021",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 1197,
+        "solverMs": 12.330871
+      },
+      "v1Regret": 0,
+      "numericalTop": [
+        "hold:000021"
+      ]
+    },
+    {
+      "seed": 582000,
+      "remaining": 4,
+      "dice": [
+        3,
+        2,
+        6,
+        3,
+        1
+      ],
+      "v1Action": "hold:000001",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 406,
+        "solverMs": 4.045452
+      },
+      "v1Regret": 0,
+      "numericalTop": [
+        "hold:000001"
+      ],
+      "original": {
+        "status": "SOLVED_FLOAT64",
+        "solverMs": 169.183947
+      },
+      "bitIdenticalActions": 25,
+      "bigIntMaxError": 5.329070518200751e-15
+    },
+    {
+      "seed": 582001,
+      "remaining": 7,
+      "dice": [
+        5,
+        3,
+        1,
+        5,
+        4
+      ],
+      "v1Action": "hold:101110",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 11376,
+        "solverMs": 124.68616899999999
+      },
+      "v1Regret": 0.043275972523693085,
+      "numericalTop": [
+        "hold:000020"
+      ]
+    },
+    {
+      "seed": 582001,
+      "remaining": 6,
+      "dice": [
+        3,
+        5,
+        3,
+        4,
+        4
+      ],
+      "v1Action": "hold:000010",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 3464,
+        "solverMs": 36.467111
+      },
+      "v1Regret": 0,
+      "numericalTop": [
+        "hold:000010"
+      ]
+    },
+    {
+      "seed": 582001,
+      "remaining": 5,
+      "dice": [
+        6,
+        6,
+        5,
+        2,
+        5
+      ],
+      "v1Action": "hold:000022",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 662,
+        "solverMs": 7.0638760000000005
+      },
+      "v1Regret": 0,
+      "numericalTop": [
+        "hold:000022"
+      ]
+    },
+    {
+      "seed": 582001,
+      "remaining": 4,
+      "dice": [
+        3,
+        5,
+        6,
+        5,
+        1
+      ],
+      "v1Action": "hold:000020",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 377,
+        "solverMs": 4.330282
+      },
+      "v1Regret": 0.07340805174138954,
+      "numericalTop": [
+        "hold:000021"
+      ],
+      "original": {
+        "status": "SOLVED_FLOAT64",
+        "solverMs": 156.978602
+      },
+      "bitIdenticalActions": 25,
+      "bigIntMaxError": 3.1086244689504383e-15
+    },
+    {
+      "seed": 582002,
+      "remaining": 7,
+      "dice": [
+        2,
+        2,
+        4,
+        1,
+        2
+      ],
+      "v1Action": "hold:030000",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 11059,
+        "solverMs": 132.515981
+      },
+      "v1Regret": 0,
+      "numericalTop": [
+        "hold:030000"
+      ]
+    },
+    {
+      "seed": 582002,
+      "remaining": 6,
+      "dice": [
+        6,
+        4,
+        5,
+        6,
+        5
+      ],
+      "v1Action": "hold:000020",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 6029,
+        "solverMs": 73.448117
+      },
+      "v1Regret": 0.20031444060137993,
+      "numericalTop": [
+        "score:choice:26"
+      ]
+    },
+    {
+      "seed": 582002,
+      "remaining": 5,
+      "dice": [
+        2,
+        4,
+        5,
+        4,
+        6
+      ],
+      "v1Action": "hold:000010",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 2320,
+        "solverMs": 23.923879
+      },
+      "v1Regret": 0.100155989526999,
+      "numericalTop": [
+        "hold:000011"
+      ]
+    },
+    {
+      "seed": 582002,
+      "remaining": 4,
+      "dice": [
+        4,
+        1,
+        4,
+        3,
+        6
+      ],
+      "v1Action": "hold:000001",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 692,
+        "solverMs": 6.711725
+      },
+      "v1Regret": 0,
+      "numericalTop": [
+        "hold:000001"
+      ],
+      "original": {
+        "status": "SOLVED_FLOAT64",
+        "solverMs": 272.387722
+      },
+      "bitIdenticalActions": 26,
+      "bigIntMaxError": 1.1546319456101628e-14
+    },
+    {
+      "seed": 582003,
+      "remaining": 7,
+      "dice": [
+        3,
+        1,
+        6,
+        4,
+        3
+      ],
+      "v1Action": "hold:000001",
+      "optimized": {
+        "status": "STATE_LIMIT"
+      },
+      "retry": {
+        "status": "SOLVED_FLOAT64",
+        "states": 56009,
+        "solverMs": 804.379419
+      },
+      "retryV1Regret": 0
+    },
+    {
+      "seed": 582003,
+      "remaining": 6,
+      "dice": [
+        5,
+        3,
+        2,
+        4,
+        2
+      ],
+      "v1Action": "hold:000010",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 26127,
+        "solverMs": 338.76856399999997
+      },
+      "v1Regret": 0,
+      "numericalTop": [
+        "hold:000010"
+      ]
+    },
+    {
+      "seed": 582003,
+      "remaining": 5,
+      "dice": [
+        2,
+        1,
+        2,
+        1,
+        6
+      ],
+      "v1Action": "hold:000001",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 6258,
+        "solverMs": 62.468843
+      },
+      "v1Regret": 0,
+      "numericalTop": [
+        "hold:000001"
+      ]
+    },
+    {
+      "seed": 582003,
+      "remaining": 4,
+      "dice": [
+        4,
+        5,
+        5,
+        1,
+        4
+      ],
+      "v1Action": "hold:000200",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 1120,
+        "solverMs": 11.451013
+      },
+      "v1Regret": 0,
+      "numericalTop": [
+        "hold:000200"
+      ],
+      "original": {
+        "status": "SOLVED_FLOAT64",
+        "solverMs": 492.23164
+      },
+      "bitIdenticalActions": 20,
+      "bigIntMaxError": 7.105427357601002e-15
+    },
+    {
+      "seed": 582004,
+      "remaining": 7,
+      "dice": [
+        1,
+        4,
+        1,
+        5,
+        6
+      ],
+      "v1Action": "hold:000010",
+      "optimized": {
+        "status": "STATE_LIMIT"
+      },
+      "retry": {
+        "status": "SOLVED_FLOAT64",
+        "states": 70641,
+        "solverMs": 999.391146
+      },
+      "retryV1Regret": 0.10040377810970647
+    },
+    {
+      "seed": 582004,
+      "remaining": 6,
+      "dice": [
+        5,
+        3,
+        4,
+        6,
+        4
+      ],
+      "v1Action": "hold:000200",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 18574,
+        "solverMs": 246.337584
+      },
+      "v1Regret": 0,
+      "numericalTop": [
+        "hold:000200"
+      ]
+    },
+    {
+      "seed": 582004,
+      "remaining": 5,
+      "dice": [
+        4,
+        2,
+        3,
+        5,
+        3
+      ],
+      "v1Action": "hold:002000",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 4477,
+        "solverMs": 55.226193
+      },
+      "v1Regret": 0.12984355563422678,
+      "numericalTop": [
+        "hold:000010"
+      ]
+    },
+    {
+      "seed": 582004,
+      "remaining": 4,
+      "dice": [
+        3,
+        1,
+        2,
+        6,
+        6
+      ],
+      "v1Action": "hold:000002",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 966,
+        "solverMs": 10.065117
+      },
+      "v1Regret": 0,
+      "numericalTop": [
+        "hold:000002"
+      ],
+      "original": {
+        "status": "SOLVED_FLOAT64",
+        "solverMs": 423.11561800000004
+      },
+      "bitIdenticalActions": 25,
+      "bigIntMaxError": 3.9968028886505635e-15
+    },
+    {
+      "seed": 582005,
+      "remaining": 7,
+      "dice": [
+        2,
+        6,
+        1,
+        5,
+        5
+      ],
+      "v1Action": "hold:000021",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 6699,
+        "solverMs": 83.89380100000001
+      },
+      "v1Regret": 0,
+      "numericalTop": [
+        "hold:000021"
+      ]
+    },
+    {
+      "seed": 582005,
+      "remaining": 6,
+      "dice": [
+        5,
+        4,
+        6,
+        1,
+        5
+      ],
+      "v1Action": "hold:000021",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 3673,
+        "solverMs": 44.313525
+      },
+      "v1Regret": 0,
+      "numericalTop": [
+        "hold:000021"
+      ]
+    },
+    {
+      "seed": 582005,
+      "remaining": 5,
+      "dice": [
+        5,
+        5,
+        4,
+        4,
+        4
+      ],
+      "v1Action": "hold:000300",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 1811,
+        "solverMs": 20.503408
+      },
+      "v1Regret": 0,
+      "numericalTop": [
+        "hold:000300"
+      ]
+    },
+    {
+      "seed": 582005,
+      "remaining": 4,
+      "dice": [
+        3,
+        2,
+        6,
+        4,
+        2
+      ],
+      "v1Action": "hold:011101",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 637,
+        "solverMs": 7.355385
+      },
+      "v1Regret": 0.11481567810707105,
+      "numericalTop": [
+        "hold:000001"
+      ],
+      "original": {
+        "status": "SOLVED_FLOAT64",
+        "solverMs": 271.86616000000004
+      },
+      "bitIdenticalActions": 26,
+      "bigIntMaxError": 3.552713678800501e-15
+    },
+    {
+      "seed": 582006,
+      "remaining": 7,
+      "dice": [
+        2,
+        3,
+        6,
+        2,
+        6
+      ],
+      "v1Action": "hold:000002",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 1800,
+        "solverMs": 17.949135000000002
+      },
+      "v1Regret": 0,
+      "numericalTop": [
+        "hold:000002"
+      ]
+    },
+    {
+      "seed": 582006,
+      "remaining": 6,
+      "dice": [
+        5,
+        5,
+        1,
+        6,
+        4
+      ],
+      "v1Action": "hold:000001",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 1008,
+        "solverMs": 10.409953
+      },
+      "v1Regret": 0,
+      "numericalTop": [
+        "hold:000001"
+      ]
+    },
+    {
+      "seed": 582006,
+      "remaining": 5,
+      "dice": [
+        4,
+        5,
+        3,
+        2,
+        4
+      ],
+      "v1Action": "hold:000200",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 386,
+        "solverMs": 4.17591
+      },
+      "v1Regret": 0,
+      "numericalTop": [
+        "hold:000200"
+      ]
+    },
+    {
+      "seed": 582006,
+      "remaining": 4,
+      "dice": [
+        5,
+        3,
+        1,
+        2,
+        6
+      ],
+      "v1Action": "hold:000001",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 191,
+        "solverMs": 3.2683999999999997
+      },
+      "v1Regret": 0,
+      "numericalTop": [
+        "hold:000001"
+      ],
+      "original": {
+        "status": "SOLVED_FLOAT64",
+        "solverMs": 86.791435
+      },
+      "bitIdenticalActions": 33,
+      "bigIntMaxError": 8.881784197001252e-16
+    },
+    {
+      "seed": 582007,
+      "remaining": 7,
+      "dice": [
+        5,
+        5,
+        1,
+        6,
+        3
+      ],
+      "v1Action": "hold:000001",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 19171,
+        "solverMs": 224.58519800000002
+      },
+      "v1Regret": 0.1496553099898481,
+      "numericalTop": [
+        "hold:000021"
+      ]
+    },
+    {
+      "seed": 582007,
+      "remaining": 6,
+      "dice": [
+        4,
+        6,
+        3,
+        1,
+        5
+      ],
+      "v1Action": "hold:000001",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 4260,
+        "solverMs": 48.517876
+      },
+      "v1Regret": 0.06021089747704167,
+      "numericalTop": [
+        "hold:000011"
+      ]
+    },
+    {
+      "seed": 582007,
+      "remaining": 5,
+      "dice": [
+        5,
+        3,
+        4,
+        2,
+        2
+      ],
+      "v1Action": "hold:020000",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 821,
+        "solverMs": 8.584639999999998
+      },
+      "v1Regret": 0.10411006014637536,
+      "numericalTop": [
+        "hold:000010"
+      ]
+    },
+    {
+      "seed": 582007,
+      "remaining": 4,
+      "dice": [
+        3,
+        4,
+        2,
+        3,
+        4
+      ],
+      "v1Action": "hold:000000",
+      "optimized": {
+        "status": "SOLVED_FLOAT64",
+        "states": 131,
+        "solverMs": 1.3796609999999998
+      },
+      "v1Regret": 0,
+      "numericalTop": [
+        "hold:000000"
+      ],
+      "original": {
+        "status": "SOLVED_FLOAT64",
+        "solverMs": 49.550954000000004
+      },
+      "bitIdenticalActions": 18,
+      "bigIntMaxError": 3.552713678800501e-15
+    }
+  ]
+}

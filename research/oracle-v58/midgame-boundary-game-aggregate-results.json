@@ -1,0 +1,73 @@
+{
+  "games": 3360,
+  "effects": {
+    "v1": {
+      "mean": 0.007738095238095238,
+      "min": -5,
+      "max": 5,
+      "approx95": [
+        -0.0007925930296121386,
+        0.016268783505802617
+      ],
+      "signs": [
+        23,
+        3326,
+        11
+      ],
+      "rawTotalDifferenceBP": 26,
+      "withoutHighestGameBP": 0.006251860672819291,
+      "withoutLowestGameBP": 0.00922893718368562
+    },
+    "four": {
+      "mean": 0.01011904761904762,
+      "min": -4,
+      "max": 6,
+      "approx95": [
+        0.0012009985970194547,
+        0.019037096641075786
+      ],
+      "signs": [
+        24,
+        3323,
+        13
+      ],
+      "rawTotalDifferenceBP": 34,
+      "withoutHighestGameBP": 0.008335814230425722,
+      "withoutLowestGameBP": 0.011312890741292051
+    },
+    "union": {
+      "mean": 0.009821428571428571,
+      "min": -5,
+      "max": 6,
+      "approx95": [
+        0.0003298461325717903,
+        0.019313011010285354
+      ],
+      "signs": [
+        27,
+        3319,
+        14
+      ],
+      "rawTotalDifferenceBP": 33,
+      "withoutHighestGameBP": 0.008038106579339089,
+      "withoutLowestGameBP": 0.011312890741292051
+    },
+    "unionMinusV1": {
+      "mean": 0.0020833333333333333,
+      "min": -2,
+      "max": 6,
+      "approx95": [
+        -0.0020825242342343976,
+        0.006249190900901064
+      ],
+      "signs": [
+        4,
+        3353,
+        3
+      ],
+      "rawTotalDifferenceBP": 7,
+      "withoutHighestGameBP": 0.00029770765108663293,
+      "withoutLowestGameBP": 0.0026793688597796963
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "budget": {
+    "cap": 500000,
+    "timeoutMs": 60000
+  },
+  "parity": [
+    {
+      "seed": 751000,
+      "actionCount": 28,
+      "states": 485987,
+      "solverMs": 44067.533179,
+      "peakRssKiB": 53312
+    },
+    {
+      "seed": 751002,
+      "actionCount": 28,
+      "states": 307633,
+      "solverMs": 27076.15063,
+      "peakRssKiB": 33648
+    }
+  ]
+}

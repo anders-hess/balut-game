@@ -1,0 +1,219 @@
+{
+  "design": {
+    "turns": [
+      8,
+      9,
+      10
+    ],
+    "seed": 527100000,
+    "warmSeed": 527200000,
+    "coldBoards": 12,
+    "groups": 3,
+    "warmPaths": 6,
+    "perBoard": 100000,
+    "hardCap": 500000,
+    "probeCap": 500000,
+    "timeoutMs": 180000,
+    "ordering": "Independent board rows or neighboring continuation boards grouped by origin, with alternating cold/shared order."
+  },
+  "summary": {
+    "boards": 115,
+    "pairedActionValues": 3121,
+    "directProbes": 15,
+    "recoveryChecks": 6,
+    "coldSolved": 89,
+    "sharedSolved": 92,
+    "coldCommonStates": 3765841,
+    "sharedCommonStates": 2305890,
+    "coldMs": 163612.129598,
+    "sharedMs": 128671.84272700001
+  },
+  "rows": [
+    {
+      "t": 8,
+      "kind": "independent",
+      "boards": 12,
+      "order": [
+        "cold",
+        "shared"
+      ],
+      "comparisons": 425,
+      "probes": 2,
+      "recoveryChecks": 1,
+      "sharedOnly": 0,
+      "cold": {
+        "elapsedMs": 14428.137874999999,
+        "solved": 12,
+        "capped": 0,
+        "solvedMemoStates": 510818,
+        "commonNewStates": 510818,
+        "peakMemoStates": 98922,
+        "clears": 12
+      },
+      "shared": {
+        "elapsedMs": 10049.919969,
+        "solved": 12,
+        "capped": 0,
+        "solvedMemoStates": 366593,
+        "commonNewStates": 366593,
+        "peakMemoStates": 366593,
+        "clears": 1
+      }
+    },
+    {
+      "t": 8,
+      "kind": "nearby",
+      "boards": 22,
+      "order": [
+        "shared",
+        "cold"
+      ],
+      "comparisons": 760,
+      "probes": 2,
+      "recoveryChecks": 1,
+      "sharedOnly": 0,
+      "cold": {
+        "elapsedMs": 11006.819169,
+        "solved": 22,
+        "capped": 0,
+        "solvedMemoStates": 422139,
+        "commonNewStates": 422139,
+        "peakMemoStates": 44274,
+        "clears": 22
+      },
+      "shared": {
+        "elapsedMs": 4428.102147,
+        "solved": 22,
+        "capped": 0,
+        "solvedMemoStates": 167887,
+        "commonNewStates": 167887,
+        "peakMemoStates": 167887,
+        "clears": 1
+      }
+    },
+    {
+      "t": 9,
+      "kind": "independent",
+      "boards": 12,
+      "order": [
+        "cold",
+        "shared"
+      ],
+      "comparisons": 315,
+      "probes": 2,
+      "recoveryChecks": 1,
+      "sharedOnly": 0,
+      "cold": {
+        "elapsedMs": 22491.692921,
+        "solved": 9,
+        "capped": 3,
+        "solvedMemoStates": 508985,
+        "commonNewStates": 508985,
+        "peakMemoStates": 93994,
+        "clears": 9
+      },
+      "shared": {
+        "elapsedMs": 18804.842350000003,
+        "solved": 9,
+        "capped": 3,
+        "solvedMemoStates": 463113,
+        "commonNewStates": 463113,
+        "peakMemoStates": 173475,
+        "clears": 4
+      }
+    },
+    {
+      "t": 9,
+      "kind": "nearby",
+      "boards": 25,
+      "order": [
+        "shared",
+        "cold"
+      ],
+      "comparisons": 778,
+      "probes": 3,
+      "recoveryChecks": 1,
+      "sharedOnly": 1,
+      "cold": {
+        "elapsedMs": 24102.376297000003,
+        "solved": 22,
+        "capped": 3,
+        "solvedMemoStates": 666785,
+        "commonNewStates": 666785,
+        "peakMemoStates": 94084,
+        "clears": 22
+      },
+      "shared": {
+        "elapsedMs": 17003.711597,
+        "solved": 23,
+        "capped": 2,
+        "solvedMemoStates": 359279,
+        "commonNewStates": 314591,
+        "peakMemoStates": 311491,
+        "clears": 2
+      }
+    },
+    {
+      "t": 10,
+      "kind": "independent",
+      "boards": 12,
+      "order": [
+        "cold",
+        "shared"
+      ],
+      "comparisons": 70,
+      "probes": 2,
+      "recoveryChecks": 1,
+      "sharedOnly": 0,
+      "cold": {
+        "elapsedMs": 32325.457984,
+        "solved": 2,
+        "capped": 10,
+        "solvedMemoStates": 165278,
+        "commonNewStates": 165278,
+        "peakMemoStates": 88015,
+        "clears": 2
+      },
+      "shared": {
+        "elapsedMs": 29608.147895,
+        "solved": 2,
+        "capped": 10,
+        "solvedMemoStates": 165278,
+        "commonNewStates": 165278,
+        "peakMemoStates": 88015,
+        "clears": 2
+      }
+    },
+    {
+      "t": 10,
+      "kind": "nearby",
+      "boards": 32,
+      "order": [
+        "shared",
+        "cold"
+      ],
+      "comparisons": 773,
+      "probes": 4,
+      "recoveryChecks": 1,
+      "sharedOnly": 2,
+      "cold": {
+        "elapsedMs": 59257.64535199999,
+        "solved": 22,
+        "capped": 10,
+        "solvedMemoStates": 1491836,
+        "commonNewStates": 1491836,
+        "peakMemoStates": 93216,
+        "clears": 22
+      },
+      "shared": {
+        "elapsedMs": 48777.118769,
+        "solved": 24,
+        "capped": 8,
+        "solvedMemoStates": 980972,
+        "commonNewStates": 828428,
+        "peakMemoStates": 326763,
+        "clears": 8
+      }
+    }
+  ]
+}

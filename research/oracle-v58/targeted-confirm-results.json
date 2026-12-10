@@ -1,0 +1,1464 @@
+{
+  "boundary": [
+    {
+      "seed": 604000,
+      "remaining": 8,
+      "rollsRemaining": 2,
+      "baseline": "hold:000001",
+      "comparison": {
+        "baseline": "hold:000001",
+        "nominee": "hold:000101",
+        "screenSeed": 15300000,
+        "confirmSeed": 15300256,
+        "extraSeed": 15300512,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "hold:000101",
+              "mean": 0,
+              "min": -2,
+              "max": 2,
+              "approx95": [
+                -0.1760131959862394,
+                0.1760131959862394
+              ]
+            }
+          ],
+          "leader": "hold:000101",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "hold:000001"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "hold:000001"
+        },
+        "baseMs": 122,
+        "extraMs": 0,
+        "trajectories": 64
+      },
+      "exactNomineeDirection": -1,
+      "exactNomineeGain": -0.03842304025801253
+    },
+    {
+      "seed": 604001,
+      "remaining": 8,
+      "rollsRemaining": 1,
+      "baseline": "hold:000003",
+      "comparison": {
+        "baseline": "hold:000003",
+        "nominee": "hold:000013",
+        "screenSeed": 15302048,
+        "confirmSeed": 15302304,
+        "extraSeed": 15302560,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "hold:000013",
+              "mean": 0.34375,
+              "min": -5,
+              "max": 6,
+              "approx95": [
+                -0.25708036459231076,
+                0.9445803645923108
+              ]
+            }
+          ],
+          "leader": "hold:000013",
+          "trajectories": 128,
+          "confirmed": {
+            "n": 32,
+            "mean": -0.125,
+            "min": -5,
+            "max": 4,
+            "approx95": [
+              -0.6437912439880897,
+              0.39379124398808973
+            ]
+          },
+          "chosen": "hold:000003"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "hold:000003"
+        },
+        "baseMs": 311,
+        "extraMs": 0,
+        "trajectories": 128
+      },
+      "exactNomineeDirection": 1,
+      "exactNomineeGain": 0.004861259629510889
+    },
+    {
+      "seed": 604002,
+      "remaining": 8,
+      "rollsRemaining": 0,
+      "baseline": "score:fives:15",
+      "comparison": {
+        "baseline": "score:fives:15",
+        "nominee": "score:straight:0",
+        "screenSeed": 15304096,
+        "confirmSeed": 15304352,
+        "extraSeed": 15304608,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "score:straight:0",
+              "mean": 0,
+              "min": -2,
+              "max": 2,
+              "approx95": [
+                -0.24892024892037337,
+                0.24892024892037337
+              ]
+            }
+          ],
+          "leader": "score:straight:0",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "score:fives:15"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "score:fives:15"
+        },
+        "baseMs": 127,
+        "extraMs": 0,
+        "trajectories": 64
+      },
+      "exactNomineeDirection": -1,
+      "exactNomineeGain": -0.059074232056422156
+    },
+    {
+      "seed": 604002,
+      "remaining": 9,
+      "rollsRemaining": 2,
+      "baseline": "hold:000004",
+      "comparison": {
+        "baseline": "hold:000004",
+        "nominee": "score:sixes:24",
+        "screenSeed": 15306144,
+        "confirmSeed": 15306400,
+        "extraSeed": 15306656,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "score:sixes:24",
+              "mean": -0.15625,
+              "min": -2,
+              "max": 4,
+              "approx95": [
+                -0.4983385066338355,
+                0.1858385066338355
+              ]
+            }
+          ],
+          "leader": "score:sixes:24",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "hold:000004"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "hold:000004"
+        },
+        "baseMs": 141,
+        "extraMs": 0,
+        "trajectories": 64
+      },
+      "exactNomineeDirection": -1,
+      "exactNomineeGain": -0.3285884039640604
+    },
+    {
+      "seed": 604003,
+      "remaining": 8,
+      "rollsRemaining": 2,
+      "baseline": "score:straight:20",
+      "comparison": {
+        "baseline": "score:straight:20",
+        "nominee": "hold:000011",
+        "screenSeed": 15308192,
+        "confirmSeed": 15308448,
+        "extraSeed": 15308704,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "hold:000011",
+              "mean": -0.25,
+              "min": -5,
+              "max": 3,
+              "approx95": [
+                -0.7706540551664708,
+                0.2706540551664708
+              ]
+            }
+          ],
+          "leader": "hold:000011",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "score:straight:20"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "score:straight:20"
+        },
+        "baseMs": 112,
+        "extraMs": 0,
+        "trajectories": 64
+      },
+      "exactNomineeDirection": 1,
+      "exactNomineeGain": 0.0037963312038635467
+    },
+    {
+      "seed": 604003,
+      "remaining": 9,
+      "rollsRemaining": 1,
+      "baseline": "hold:000300",
+      "comparison": {
+        "baseline": "hold:000300",
+        "nominee": "hold:010300",
+        "screenSeed": 15310240,
+        "confirmSeed": 15310496,
+        "extraSeed": 15310752,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "hold:010300",
+              "mean": -0.1875,
+              "min": -5,
+              "max": 0,
+              "approx95": [
+                -0.4978714605893833,
+                0.12287146058938331
+              ]
+            }
+          ],
+          "leader": "hold:010300",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "hold:000300"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "hold:000300"
+        },
+        "baseMs": 138,
+        "extraMs": 0,
+        "trajectories": 64
+      },
+      "exactNomineeDirection": -1,
+      "exactNomineeGain": -0.08015764709736779
+    },
+    {
+      "seed": 604003,
+      "remaining": 10,
+      "rollsRemaining": 0,
+      "baseline": "score:straight:0",
+      "comparison": {
+        "baseline": "score:straight:0",
+        "nominee": "score:fours:0",
+        "screenSeed": 15312288,
+        "confirmSeed": 15312544,
+        "extraSeed": 15312800,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "score:fours:0",
+              "mean": 0,
+              "min": -2,
+              "max": 3,
+              "approx95": [
+                -0.27830129878106175,
+                0.27830129878106175
+              ]
+            }
+          ],
+          "leader": "score:fours:0",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "score:straight:0"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "score:straight:0"
+        },
+        "baseMs": 145,
+        "extraMs": 0,
+        "trajectories": 64
+      },
+      "exactNomineeDirection": -1,
+      "exactNomineeGain": -0.04798135763894605
+    },
+    {
+      "seed": 604004,
+      "remaining": 8,
+      "rollsRemaining": 1,
+      "baseline": "hold:011011",
+      "comparison": {
+        "baseline": "hold:011011",
+        "nominee": "hold:000012",
+        "screenSeed": 15314336,
+        "confirmSeed": 15314592,
+        "extraSeed": 15314848,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "hold:000012",
+              "mean": 0.375,
+              "min": -4,
+              "max": 7,
+              "approx95": [
+                -0.2202655953708882,
+                0.9702655953708882
+              ]
+            }
+          ],
+          "leader": "hold:000012",
+          "trajectories": 128,
+          "confirmed": {
+            "n": 32,
+            "mean": -0.125,
+            "min": -5,
+            "max": 7,
+            "approx95": [
+              -0.8547121615470564,
+              0.6047121615470564
+            ]
+          },
+          "chosen": "hold:011011"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "hold:011011"
+        },
+        "baseMs": 172,
+        "extraMs": 0,
+        "trajectories": 128
+      },
+      "exactNomineeDirection": 1,
+      "exactNomineeGain": 0.04614841506298967
+    },
+    {
+      "seed": 604004,
+      "remaining": 9,
+      "rollsRemaining": 0,
+      "baseline": "score:fours:16",
+      "comparison": {
+        "baseline": "score:fours:16",
+        "nominee": "score:balut:0",
+        "screenSeed": 15316384,
+        "confirmSeed": 15316640,
+        "extraSeed": 15316896,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "score:balut:0",
+              "mean": -0.15625,
+              "min": -7,
+              "max": 4,
+              "approx95": [
+                -0.8154739067829637,
+                0.5029739067829637
+              ]
+            }
+          ],
+          "leader": "score:balut:0",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "score:fours:16"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "score:fours:16"
+        },
+        "baseMs": 118,
+        "extraMs": 0,
+        "trajectories": 64
+      },
+      "exactNomineeDirection": -1,
+      "exactNomineeGain": -0.39577746135691083
+    },
+    {
+      "seed": 604005,
+      "remaining": 8,
+      "rollsRemaining": 1,
+      "baseline": "score:straight:20",
+      "comparison": {
+        "baseline": "score:straight:20",
+        "nominee": "hold:011110",
+        "screenSeed": 15318432,
+        "confirmSeed": 15318688,
+        "extraSeed": 15318944,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "hold:011110",
+              "mean": -0.6875,
+              "min": -5,
+              "max": 2,
+              "approx95": [
+                -1.342765121177877,
+                -0.03223487882212284
+              ]
+            }
+          ],
+          "leader": "hold:011110",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "score:straight:20"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "score:straight:20"
+        },
+        "baseMs": 103,
+        "extraMs": 0,
+        "trajectories": 64
+      },
+      "exactNomineeDirection": -1,
+      "exactNomineeGain": -0.975816997709942
+    },
+    {
+      "seed": 604005,
+      "remaining": 9,
+      "rollsRemaining": 2,
+      "baseline": "hold:000010",
+      "comparison": {
+        "baseline": "hold:000010",
+        "nominee": "hold:001010",
+        "screenSeed": 15320480,
+        "confirmSeed": 15320736,
+        "extraSeed": 15320992,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "hold:001010",
+              "mean": 0.03125,
+              "min": -2,
+              "max": 5,
+              "approx95": [
+                -0.33674362010160425,
+                0.39924362010160425
+              ]
+            }
+          ],
+          "leader": "hold:001010",
+          "trajectories": 128,
+          "confirmed": {
+            "n": 32,
+            "mean": 0.09375,
+            "min": -3,
+            "max": 5,
+            "approx95": [
+              -0.47903284849693084,
+              0.6665328484969308
+            ]
+          },
+          "chosen": "hold:000010"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "hold:000010"
+        },
+        "baseMs": 251,
+        "extraMs": 0,
+        "trajectories": 128
+      },
+      "exactNomineeDirection": -1,
+      "exactNomineeGain": -0.012565085815245722
+    },
+    {
+      "seed": 604006,
+      "remaining": 8,
+      "rollsRemaining": 2,
+      "baseline": "hold:000000",
+      "comparison": {
+        "baseline": "hold:000000",
+        "nominee": "hold:000010",
+        "screenSeed": 15322528,
+        "confirmSeed": 15322784,
+        "extraSeed": 15323040,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "hold:000010",
+              "mean": 0.1875,
+              "min": 0,
+              "max": 1,
+              "approx95": [
+                0.05009974292177874,
+                0.32490025707822123
+              ]
+            }
+          ],
+          "leader": "hold:000010",
+          "trajectories": 128,
+          "confirmed": {
+            "n": 32,
+            "mean": -0.03125,
+            "min": -1,
+            "max": 0,
+            "approx95": [
+              -0.0925,
+              0.03
+            ]
+          },
+          "chosen": "hold:000000"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "hold:000000"
+        },
+        "baseMs": 216,
+        "extraMs": 0,
+        "trajectories": 128
+      },
+      "exactNomineeDirection": 1,
+      "exactNomineeGain": 0.01170583598325341
+    },
+    {
+      "seed": 604006,
+      "remaining": 9,
+      "rollsRemaining": 1,
+      "baseline": "hold:003000",
+      "comparison": {
+        "baseline": "hold:003000",
+        "nominee": "hold:000000",
+        "screenSeed": 15324576,
+        "confirmSeed": 15324832,
+        "extraSeed": 15325088,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "hold:000000",
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "approx95": null
+            }
+          ],
+          "leader": "hold:000000",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "hold:003000"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "hold:003000"
+        },
+        "baseMs": 112,
+        "extraMs": 0,
+        "trajectories": 64
+      },
+      "exactNomineeDirection": -1,
+      "exactNomineeGain": -0.0030332045633164753
+    },
+    {
+      "seed": 604007,
+      "remaining": 8,
+      "rollsRemaining": 1,
+      "baseline": "hold:000200",
+      "comparison": {
+        "baseline": "hold:000200",
+        "nominee": "hold:000201",
+        "screenSeed": 15326624,
+        "confirmSeed": 15326880,
+        "extraSeed": 15327136,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "hold:000201",
+              "mean": 0.125,
+              "min": 0,
+              "max": 4,
+              "approx95": [
+                -0.12,
+                0.37
+              ]
+            }
+          ],
+          "leader": "hold:000201",
+          "trajectories": 128,
+          "confirmed": {
+            "n": 32,
+            "mean": 0.03125,
+            "min": -4,
+            "max": 4,
+            "approx95": [
+              -0.33674362010160425,
+              0.39924362010160425
+            ]
+          },
+          "chosen": "hold:000200"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "hold:000200"
+        },
+        "baseMs": 208,
+        "extraMs": 0,
+        "trajectories": 128
+      },
+      "exactNomineeDirection": 1,
+      "exactNomineeGain": 0.006917559106489001
+    },
+    {
+      "seed": 604007,
+      "remaining": 9,
+      "rollsRemaining": 0,
+      "baseline": "score:straight:15",
+      "comparison": {
+        "baseline": "score:straight:15",
+        "nominee": "score:fours:4",
+        "screenSeed": 15328672,
+        "confirmSeed": 15328928,
+        "extraSeed": 15329184,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "score:fours:4",
+              "mean": -2.25,
+              "min": -11,
+              "max": 2,
+              "approx95": [
+                -3.414217860113154,
+                -1.085782139886846
+              ]
+            }
+          ],
+          "leader": "score:fours:4",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "score:straight:15"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "score:straight:15"
+        },
+        "baseMs": 131,
+        "extraMs": 0,
+        "trajectories": 64
+      },
+      "exactNomineeDirection": -1,
+      "exactNomineeGain": -1.7609533067705656
+    }
+  ],
+  "middle": [
+    {
+      "seed": 613000,
+      "remaining": 19,
+      "rollsRemaining": 0,
+      "baseline": "score:choice:26",
+      "comparison": {
+        "baseline": "score:choice:26",
+        "nominee": "score:sixes:18",
+        "screenSeed": 15400000,
+        "confirmSeed": 15400256,
+        "extraSeed": 15400512,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "score:sixes:18",
+              "mean": -0.75,
+              "min": -6,
+              "max": 3,
+              "approx95": [
+                -1.4485307160678924,
+                -0.05146928393210759
+              ]
+            }
+          ],
+          "leader": "score:sixes:18",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "score:choice:26"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "score:choice:26"
+        },
+        "baseMs": 319,
+        "extraMs": 0,
+        "trajectories": 64
+      }
+    },
+    {
+      "seed": 613000,
+      "remaining": 17,
+      "rollsRemaining": 2,
+      "baseline": "hold:000020",
+      "ineligible": "V1_NOT_POSITIVE_SCORE"
+    },
+    {
+      "seed": 613000,
+      "remaining": 14,
+      "rollsRemaining": 2,
+      "baseline": "hold:000002",
+      "ineligible": "V1_NOT_POSITIVE_SCORE"
+    },
+    {
+      "seed": 613000,
+      "remaining": 11,
+      "rollsRemaining": 2,
+      "baseline": "hold:000020",
+      "ineligible": "V1_NOT_POSITIVE_SCORE"
+    },
+    {
+      "seed": 613001,
+      "remaining": 19,
+      "rollsRemaining": 2,
+      "baseline": "hold:000020",
+      "ineligible": "V1_NOT_POSITIVE_SCORE"
+    },
+    {
+      "seed": 613001,
+      "remaining": 17,
+      "rollsRemaining": 1,
+      "baseline": "score:fullHouse:26",
+      "ineligible": "NOMINEE_NOT_POSITIVE_SCORE"
+    },
+    {
+      "seed": 613001,
+      "remaining": 14,
+      "rollsRemaining": 1,
+      "baseline": "hold:000400",
+      "ineligible": "V1_NOT_POSITIVE_SCORE"
+    },
+    {
+      "seed": 613001,
+      "remaining": 11,
+      "rollsRemaining": 1,
+      "baseline": "hold:000001",
+      "ineligible": "V1_NOT_POSITIVE_SCORE"
+    },
+    {
+      "seed": 613002,
+      "remaining": 19,
+      "rollsRemaining": 1,
+      "baseline": "hold:000030",
+      "ineligible": "V1_NOT_POSITIVE_SCORE"
+    },
+    {
+      "seed": 613002,
+      "remaining": 17,
+      "rollsRemaining": 1,
+      "baseline": "score:fullHouse:23",
+      "ineligible": "NOMINEE_NOT_POSITIVE_SCORE"
+    },
+    {
+      "seed": 613002,
+      "remaining": 14,
+      "rollsRemaining": 0,
+      "baseline": "score:fives:15",
+      "ineligible": "NOMINEE_NOT_POSITIVE_SCORE"
+    },
+    {
+      "seed": 613002,
+      "remaining": 11,
+      "rollsRemaining": 2,
+      "baseline": "score:straight:15",
+      "ineligible": "NOMINEE_NOT_POSITIVE_SCORE"
+    },
+    {
+      "seed": 613003,
+      "remaining": 19,
+      "rollsRemaining": 0,
+      "baseline": "score:fives:15",
+      "ineligible": "NOMINEE_NOT_POSITIVE_SCORE"
+    },
+    {
+      "seed": 613003,
+      "remaining": 17,
+      "rollsRemaining": 2,
+      "baseline": "hold:000110",
+      "ineligible": "V1_NOT_POSITIVE_SCORE"
+    },
+    {
+      "seed": 613003,
+      "remaining": 14,
+      "rollsRemaining": 2,
+      "baseline": "hold:003000",
+      "ineligible": "V1_NOT_POSITIVE_SCORE"
+    },
+    {
+      "seed": 613003,
+      "remaining": 11,
+      "rollsRemaining": 2,
+      "baseline": "hold:000030",
+      "ineligible": "V1_NOT_POSITIVE_SCORE"
+    },
+    {
+      "seed": 613004,
+      "remaining": 19,
+      "rollsRemaining": 2,
+      "baseline": "hold:000000",
+      "ineligible": "V1_NOT_POSITIVE_SCORE"
+    },
+    {
+      "seed": 613004,
+      "remaining": 17,
+      "rollsRemaining": 1,
+      "baseline": "hold:000202",
+      "ineligible": "V1_NOT_POSITIVE_SCORE"
+    },
+    {
+      "seed": 613004,
+      "remaining": 14,
+      "rollsRemaining": 1,
+      "baseline": "hold:000040",
+      "ineligible": "V1_NOT_POSITIVE_SCORE"
+    },
+    {
+      "seed": 613004,
+      "remaining": 11,
+      "rollsRemaining": 1,
+      "baseline": "score:fullHouse:28",
+      "ineligible": "NOMINEE_NOT_POSITIVE_SCORE"
+    },
+    {
+      "seed": 613005,
+      "remaining": 19,
+      "rollsRemaining": 1,
+      "baseline": "score:fullHouse:21",
+      "ineligible": "NOMINEE_NOT_POSITIVE_SCORE"
+    },
+    {
+      "seed": 613005,
+      "remaining": 17,
+      "rollsRemaining": 0,
+      "baseline": "score:straight:15",
+      "comparison": {
+        "baseline": "score:straight:15",
+        "nominee": "score:fours:4",
+        "screenSeed": 15443008,
+        "confirmSeed": 15443264,
+        "extraSeed": 15443520,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "score:fours:4",
+              "mean": -2.09375,
+              "min": -8,
+              "max": 6,
+              "approx95": [
+                -3.158445715087558,
+                -1.029054284912442
+              ]
+            }
+          ],
+          "leader": "score:fours:4",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "score:straight:15"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "score:straight:15"
+        },
+        "baseMs": 335,
+        "extraMs": 0,
+        "trajectories": 64
+      }
+    },
+    {
+      "seed": 613005,
+      "remaining": 14,
+      "rollsRemaining": 0,
+      "baseline": "score:fours:0",
+      "ineligible": "V1_NOT_POSITIVE_SCORE"
+    },
+    {
+      "seed": 613005,
+      "remaining": 11,
+      "rollsRemaining": 0,
+      "baseline": "score:straight:15",
+      "comparison": {
+        "baseline": "score:straight:15",
+        "nominee": "score:fours:4",
+        "screenSeed": 15447104,
+        "confirmSeed": 15447360,
+        "extraSeed": 15447616,
+        "previous": {
+          "screeningPairs": 32,
+          "screening": [
+            {
+              "id": "score:fours:4",
+              "mean": -1.59375,
+              "min": -6,
+              "max": 2,
+              "approx95": [
+                -2.324042383724359,
+                -0.863457616275641
+              ]
+            }
+          ],
+          "leader": "score:fours:4",
+          "trajectories": 64,
+          "confirmed": null,
+          "chosen": "score:straight:15"
+        },
+        "next": {
+          "status": "NO_EXTRA",
+          "chosen": "score:straight:15"
+        },
+        "baseMs": 160,
+        "extraMs": 0,
+        "trajectories": 64
+      }
+    }
+  ],
+  "archivedBoundary": [
+    {
+      "seed": 604000,
+      "remaining": 8,
+      "baseline": "hold:000001",
+      "nominee": "hold:000101",
+      "priorMean": 0,
+      "previous": "hold:000001",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "hold:000001"
+      },
+      "extraSeed": 15500000,
+      "extraMs": 0,
+      "exactNomineeGain": -0.03842304025801253
+    },
+    {
+      "seed": 604001,
+      "remaining": 8,
+      "baseline": "hold:000003",
+      "nominee": "hold:000013",
+      "priorMean": -0.34375,
+      "previous": "hold:000003",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "hold:000003"
+      },
+      "extraSeed": 15501024,
+      "extraMs": 0,
+      "exactNomineeGain": 0.004861259629510889
+    },
+    {
+      "seed": 604002,
+      "remaining": 8,
+      "baseline": "score:fives:15",
+      "nominee": "score:straight:0",
+      "priorMean": -0.15625,
+      "previous": "score:fives:15",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "score:fives:15"
+      },
+      "extraSeed": 15502048,
+      "extraMs": 0,
+      "exactNomineeGain": -0.059074232056422156
+    },
+    {
+      "seed": 604002,
+      "remaining": 9,
+      "baseline": "hold:000004",
+      "nominee": "score:sixes:24",
+      "priorMean": null,
+      "previous": "hold:000004",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "hold:000004"
+      },
+      "extraSeed": 15503072,
+      "extraMs": 0,
+      "exactNomineeGain": -0.3285884039640604
+    },
+    {
+      "seed": 604003,
+      "remaining": 8,
+      "baseline": "score:straight:20",
+      "nominee": "hold:000011",
+      "priorMean": null,
+      "previous": "score:straight:20",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "score:straight:20"
+      },
+      "extraSeed": 15504096,
+      "extraMs": 0,
+      "exactNomineeGain": 0.0037963312038635467
+    },
+    {
+      "seed": 604003,
+      "remaining": 9,
+      "baseline": "hold:000300",
+      "nominee": "hold:010300",
+      "priorMean": null,
+      "previous": "hold:000300",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "hold:000300"
+      },
+      "extraSeed": 15505120,
+      "extraMs": 0,
+      "exactNomineeGain": -0.08015764709736779
+    },
+    {
+      "seed": 604003,
+      "remaining": 10,
+      "baseline": "score:straight:0",
+      "nominee": "score:fours:0",
+      "priorMean": 0.125,
+      "previous": "score:straight:0",
+      "next": {
+        "status": "REJECT_EXTRA",
+        "chosen": "score:straight:0",
+        "independent": {
+          "mean": -0.025390625,
+          "min": -5,
+          "max": 3,
+          "approx95": [
+            -0.10601208297760759,
+            0.055230832977607586
+          ],
+          "interval": [
+            -0.13151478907256509,
+            0.08073353907256509
+          ],
+          "pairs": 512
+        }
+      },
+      "extraSeed": 15506144,
+      "extraMs": 2154,
+      "exactNomineeGain": -0.04798135763894605
+    },
+    {
+      "seed": 604004,
+      "remaining": 8,
+      "baseline": "hold:011011",
+      "nominee": "hold:000012",
+      "priorMean": 0.34375,
+      "previous": "hold:011011",
+      "next": {
+        "status": "REJECT_EXTRA",
+        "chosen": "hold:011011",
+        "independent": {
+          "mean": -0.166015625,
+          "min": -8,
+          "max": 7,
+          "approx95": [
+            -0.35695225994447055,
+            0.02492100994447058
+          ],
+          "interval": [
+            -0.41735058324323165,
+            0.08531933324323165
+          ],
+          "pairs": 512
+        }
+      },
+      "extraSeed": 15507168,
+      "extraMs": 1392,
+      "exactNomineeGain": 0.04614841506298967
+    },
+    {
+      "seed": 604004,
+      "remaining": 9,
+      "baseline": "score:fours:16",
+      "nominee": "score:balut:0",
+      "priorMean": null,
+      "previous": "score:fours:16",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "score:fours:16"
+      },
+      "extraSeed": 15508192,
+      "extraMs": 0,
+      "exactNomineeGain": -0.39577746135691083
+    },
+    {
+      "seed": 604005,
+      "remaining": 8,
+      "baseline": "score:straight:20",
+      "nominee": "hold:011110",
+      "priorMean": null,
+      "previous": "score:straight:20",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "score:straight:20"
+      },
+      "extraSeed": 15509216,
+      "extraMs": 0,
+      "exactNomineeGain": -0.975816997709942
+    },
+    {
+      "seed": 604005,
+      "remaining": 9,
+      "baseline": "hold:000010",
+      "nominee": "hold:001010",
+      "priorMean": null,
+      "previous": "hold:000010",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "hold:000010"
+      },
+      "extraSeed": 15510240,
+      "extraMs": 0,
+      "exactNomineeGain": -0.012565085815245722
+    },
+    {
+      "seed": 604006,
+      "remaining": 8,
+      "baseline": "hold:000000",
+      "nominee": "hold:000010",
+      "priorMean": 0.1875,
+      "previous": "hold:000000",
+      "next": {
+        "status": "REJECT_EXTRA",
+        "chosen": "hold:000000",
+        "independent": {
+          "mean": 0.0546875,
+          "min": -3,
+          "max": 5,
+          "approx95": [
+            -0.004485880192222312,
+            0.11386088019222232
+          ],
+          "interval": [
+            -0.023203990253027343,
+            0.13257899025302733
+          ],
+          "pairs": 512
+        }
+      },
+      "extraSeed": 15511264,
+      "extraMs": 1159,
+      "exactNomineeGain": 0.01170583598325341
+    },
+    {
+      "seed": 604006,
+      "remaining": 9,
+      "baseline": "hold:003000",
+      "nominee": "hold:000000",
+      "priorMean": 0.03125,
+      "previous": "hold:003000",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "hold:003000"
+      },
+      "extraSeed": 15512288,
+      "extraMs": 0,
+      "exactNomineeGain": -0.0030332045633164753
+    },
+    {
+      "seed": 604007,
+      "remaining": 8,
+      "baseline": "hold:000200",
+      "nominee": "hold:000201",
+      "priorMean": null,
+      "previous": "hold:000200",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "hold:000200"
+      },
+      "extraSeed": 15513312,
+      "extraMs": 0,
+      "exactNomineeGain": 0.006917559106489001
+    },
+    {
+      "seed": 604007,
+      "remaining": 9,
+      "baseline": "score:straight:15",
+      "nominee": "score:fours:4",
+      "priorMean": null,
+      "previous": "score:straight:15",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "score:straight:15"
+      },
+      "extraSeed": 15514336,
+      "extraMs": 0,
+      "exactNomineeGain": -1.7609533067705656
+    }
+  ],
+  "archivedMiddle": [
+    {
+      "seed": 610000,
+      "remaining": 19,
+      "baseline": "score:fullHouse:28",
+      "nominee": "score:choice:28",
+      "priorMean": null,
+      "previous": "score:fullHouse:28",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "score:fullHouse:28"
+      },
+      "extraSeed": 15600000,
+      "extraMs": 0
+    },
+    {
+      "seed": 610002,
+      "remaining": 19,
+      "baseline": "score:fullHouse:14",
+      "nominee": "score:fours:12",
+      "priorMean": null,
+      "previous": "score:fullHouse:14",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "score:fullHouse:14"
+      },
+      "extraSeed": 15601024,
+      "extraMs": 0
+    },
+    {
+      "seed": 610005,
+      "remaining": 19,
+      "baseline": "score:fullHouse:23",
+      "nominee": "score:fives:15",
+      "priorMean": null,
+      "previous": "score:fullHouse:23",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "score:fullHouse:23"
+      },
+      "extraSeed": 15602048,
+      "extraMs": 0
+    },
+    {
+      "seed": 610006,
+      "remaining": 17,
+      "baseline": "score:sixes:24",
+      "nominee": "score:choice:29",
+      "priorMean": 0.5,
+      "previous": "score:sixes:24",
+      "next": {
+        "status": "REJECT_EXTRA",
+        "chosen": "score:sixes:24",
+        "independent": {
+          "mean": 0.39453125,
+          "min": -10,
+          "max": 11,
+          "approx95": [
+            0.15454779346646794,
+            0.634514706533532
+          ],
+          "interval": [
+            0.07863465925688129,
+            0.7104278407431187
+          ],
+          "pairs": 512
+        }
+      },
+      "extraSeed": 15603072,
+      "extraMs": 5763
+    },
+    {
+      "seed": 610007,
+      "remaining": 19,
+      "baseline": "score:fives:10",
+      "nominee": "score:choice:24",
+      "priorMean": 0.53125,
+      "previous": "score:fives:10",
+      "next": {
+        "status": "ACCEPT_EXTRA",
+        "chosen": "score:choice:24",
+        "independent": {
+          "mean": 0.45703125,
+          "min": -8,
+          "max": 10,
+          "approx95": [
+            0.2637950490478704,
+            0.6502674509521296
+          ],
+          "interval": [
+            0.20266931201199267,
+            0.7113931879880073
+          ],
+          "pairs": 512
+        }
+      },
+      "extraSeed": 15604096,
+      "extraMs": 6549
+    },
+    {
+      "seed": 610009,
+      "remaining": 14,
+      "baseline": "score:fullHouse:22",
+      "nominee": "score:sixes:18",
+      "priorMean": null,
+      "previous": "score:fullHouse:22",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "score:fullHouse:22"
+      },
+      "extraSeed": 15605120,
+      "extraMs": 0
+    },
+    {
+      "seed": 610013,
+      "remaining": 17,
+      "baseline": "score:sixes:12",
+      "nominee": "score:choice:23",
+      "priorMean": 0.21875,
+      "previous": "score:sixes:12",
+      "next": {
+        "status": "REJECT_EXTRA",
+        "chosen": "score:sixes:12",
+        "independent": {
+          "mean": 0.26953125,
+          "min": -9,
+          "max": 8,
+          "approx95": [
+            0.049714038438159885,
+            0.4893484615618401
+          ],
+          "interval": [
+            -0.01981997746405484,
+            0.5588824774640548
+          ],
+          "pairs": 512
+        }
+      },
+      "extraSeed": 15606144,
+      "extraMs": 5461
+    },
+    {
+      "seed": 610016,
+      "remaining": 19,
+      "baseline": "score:fours:8",
+      "nominee": "score:fives:10",
+      "priorMean": -0.1875,
+      "previous": "score:fours:8",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "score:fours:8"
+      },
+      "extraSeed": 15607168,
+      "extraMs": 0
+    },
+    {
+      "seed": 610017,
+      "remaining": 11,
+      "baseline": "score:choice:28",
+      "nominee": "score:sixes:18",
+      "priorMean": null,
+      "previous": "score:choice:28",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "score:choice:28"
+      },
+      "extraSeed": 15608192,
+      "extraMs": 0
+    },
+    {
+      "seed": 610018,
+      "remaining": 14,
+      "baseline": "score:fullHouse:16",
+      "nominee": "score:fives:10",
+      "priorMean": null,
+      "previous": "score:fullHouse:16",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "score:fullHouse:16"
+      },
+      "extraSeed": 15609216,
+      "extraMs": 0
+    },
+    {
+      "seed": 610019,
+      "remaining": 14,
+      "baseline": "score:fours:8",
+      "nominee": "score:choice:24",
+      "priorMean": 0.625,
+      "previous": "score:choice:24",
+      "next": {
+        "status": "KEEP_INITIAL",
+        "chosen": "score:choice:24"
+      },
+      "extraSeed": 15610240,
+      "extraMs": 0
+    },
+    {
+      "seed": 610021,
+      "remaining": 19,
+      "baseline": "score:balut:40",
+      "nominee": "score:fours:20",
+      "priorMean": null,
+      "previous": "score:balut:40",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "score:balut:40"
+      },
+      "extraSeed": 15611264,
+      "extraMs": 0
+    },
+    {
+      "seed": 610022,
+      "remaining": 17,
+      "baseline": "score:fives:5",
+      "nominee": "score:sixes:6",
+      "priorMean": -0.46875,
+      "previous": "score:fives:5",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "score:fives:5"
+      },
+      "extraSeed": 15612288,
+      "extraMs": 0
+    },
+    {
+      "seed": 610023,
+      "remaining": 17,
+      "baseline": "score:fullHouse:21",
+      "nominee": "score:sixes:12",
+      "priorMean": null,
+      "previous": "score:fullHouse:21",
+      "next": {
+        "status": "NO_EXTRA",
+        "chosen": "score:fullHouse:21"
+      },
+      "extraSeed": 15613312,
+      "extraMs": 0
+    }
+  ],
+  "summary": {
+    "boundary": {
+      "roots": 15,
+      "tested": 15,
+      "expanded": 0,
+      "baselineOverrides": 0,
+      "extraOverrides": 0,
+      "exactGains": 0,
+      "exactLosses": 0,
+      "exactTies": 0,
+      "baseMs": 2407,
+      "extraMs": 0,
+      "trajectories": 1280
+    },
+    "middle": {
+      "roots": 24,
+      "tested": 3,
+      "expanded": 0,
+      "baselineOverrides": 0,
+      "extraOverrides": 0,
+      "exactGains": 0,
+      "exactLosses": 0,
+      "exactTies": 0,
+      "baseMs": 814,
+      "extraMs": 0,
+      "trajectories": 192
+    }
+  }
+}
