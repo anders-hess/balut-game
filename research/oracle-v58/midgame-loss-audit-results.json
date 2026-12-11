@@ -1,0 +1,452 @@
+[
+  {
+    "seed": 3920000352,
+    "which": "min",
+    "full": -5.950271033476039,
+    "firstOnly": -1.8668785123261626,
+    "laterAfterFirst": -4.083392521149876,
+    "audit": [
+      {
+        "t": 17,
+        "from": "fullHouse",
+        "to": "fours",
+        "dice": [
+          4,
+          5,
+          4,
+          4,
+          5
+        ],
+        "card": {
+          "fours": [
+            12,
+            null,
+            null,
+            16
+          ],
+          "fives": [
+            15,
+            null,
+            null,
+            20
+          ],
+          "sixes": [
+            12,
+            0,
+            null,
+            null
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            11,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            50,
+            40,
+            0,
+            null
+          ]
+        },
+        "originalMargin": 0.38501208398352493,
+        "independent": {
+          "start": 4030000000,
+          "n": 128,
+          "mean": -0.497027070922152,
+          "min": -2.1501290812958977,
+          "max": 0.4906812081655746,
+          "approx95": [
+            -0.8432025040030804,
+            -0.15085163784122363
+          ]
+        },
+        "sameV1DecisionState": true
+      },
+      {
+        "t": 15,
+        "from": "fives",
+        "to": "sixes",
+        "dice": [
+          5,
+          4,
+          5,
+          4,
+          6
+        ],
+        "card": {
+          "fours": [
+            12,
+            12,
+            null,
+            16
+          ],
+          "fives": [
+            15,
+            null,
+            null,
+            20
+          ],
+          "sixes": [
+            12,
+            0,
+            null,
+            null
+          ],
+          "straight": [
+            15,
+            15,
+            null,
+            null
+          ],
+          "fullHouse": [
+            11,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            50,
+            40,
+            0,
+            null
+          ]
+        },
+        "originalMargin": 0.7336554551891864,
+        "independent": {
+          "start": 4030000128,
+          "n": 128,
+          "mean": 0.23394849732189052,
+          "min": -0.9816160433596868,
+          "max": 1.390964619936052,
+          "approx95": [
+            -0.08169591702096338,
+            0.5495929116647444
+          ]
+        },
+        "sameV1DecisionState": false
+      }
+    ]
+  },
+  {
+    "seed": 3920000049,
+    "which": "max",
+    "full": 6.388638732551415,
+    "firstOnly": 6.388638732551415,
+    "laterAfterFirst": 0,
+    "audit": [
+      {
+        "t": 18,
+        "from": "fours",
+        "to": "fives",
+        "dice": [
+          5,
+          3,
+          3,
+          4,
+          2
+        ],
+        "card": {
+          "fours": [
+            12,
+            8,
+            null,
+            null
+          ],
+          "fives": [
+            10,
+            10,
+            15,
+            null
+          ],
+          "sixes": [
+            12,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            0,
+            null
+          ]
+        },
+        "originalMargin": 0.5226345869402684,
+        "independent": {
+          "start": 4030001024,
+          "n": 128,
+          "mean": -0.05624349730184182,
+          "min": -1.0989928995645921,
+          "max": 1.130901991061207,
+          "approx95": [
+            -0.36434195766723443,
+            0.2518549630635508
+          ]
+        },
+        "sameV1DecisionState": true
+      }
+    ]
+  },
+  {
+    "seed": 3930000960,
+    "which": "min",
+    "full": -6.736062421804765,
+    "firstOnly": -6.741334421582009,
+    "laterAfterFirst": 0.005271999777243036,
+    "audit": [
+      {
+        "t": 18,
+        "from": "fives",
+        "to": "choice",
+        "dice": [
+          5,
+          5,
+          2,
+          3,
+          1
+        ],
+        "card": {
+          "fours": [
+            12,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            null,
+            null,
+            20
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            22,
+            19,
+            19,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            25,
+            50,
+            0,
+            null
+          ]
+        },
+        "originalMargin": 0.42938968743525285,
+        "independent": {
+          "start": 4030002048,
+          "n": 128,
+          "mean": 0.24196248839042692,
+          "min": -1.1312081068275006,
+          "max": 2.131576503658704,
+          "approx95": [
+            -0.1310423428144141,
+            0.614967319595268
+          ]
+        },
+        "sameV1DecisionState": true
+      },
+      {
+        "t": 15,
+        "from": "fives",
+        "to": "choice",
+        "dice": [
+          5,
+          3,
+          3,
+          2,
+          5
+        ],
+        "card": {
+          "fours": [
+            12,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            null,
+            null,
+            20
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            20,
+            20
+          ],
+          "fullHouse": [
+            22,
+            19,
+            19,
+            28
+          ],
+          "choice": [
+            16,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            25,
+            50,
+            0,
+            null
+          ]
+        },
+        "originalMargin": 0.5945308812820035,
+        "independent": {
+          "start": 4030002176,
+          "n": 128,
+          "mean": 0.5131721025239661,
+          "min": -0.6229423736151187,
+          "max": 1.1052126029163596,
+          "approx95": [
+            0.318124364225263,
+            0.7082198408226691
+          ]
+        },
+        "sameV1DecisionState": false
+      }
+    ]
+  },
+  {
+    "seed": 3930000012,
+    "which": "max",
+    "full": 6.812208949634828,
+    "firstOnly": 6.812208949634828,
+    "laterAfterFirst": 0,
+    "audit": [
+      {
+        "t": 17,
+        "from": "sixes",
+        "to": "choice",
+        "dice": [
+          6,
+          3,
+          6,
+          5,
+          4
+        ],
+        "card": {
+          "fours": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            15,
+            10,
+            15,
+            10
+          ],
+          "sixes": [
+            12,
+            null,
+            null,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            24,
+            17,
+            24,
+            null
+          ],
+          "choice": [
+            27,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "originalMargin": 0.8660386962672026,
+        "independent": {
+          "start": 4030003072,
+          "n": 128,
+          "mean": 0.5713311170823312,
+          "min": -0.4341213166650885,
+          "max": 2.1374949406970614,
+          "approx95": [
+            0.2704018770054328,
+            0.8722603571592296
+          ]
+        },
+        "sameV1DecisionState": true
+      }
+    ]
+  }
+]
