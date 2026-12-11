@@ -26,12 +26,13 @@ export function checkSixRoot(binary,root,holds,q) {
     for(let face=1;face<=6;face++) draws([...held,face],visit);
   }
   draws([],successors);
-  const {numerators,denominator}=boundaryBatchValues(binary,cards,5,{mode:'cold'});
-  assert.equal(denominator,6n**75n);
+  const tail=root.turnsRemaining-1;
+  const {numerators,denominator}=boundaryBatchValues(binary,cards,tail,{mode:'cold'});
+  assert.equal(denominator,6n**BigInt(15*tail));
   for(const [i,h] of holds.entries()) {
     let value=0n;
     draws(h,d=>{value+=successors(d).map(j=>numerators[j]).reduce((a,b)=>a>b?a:b);});
     assert.equal(value*6n**BigInt(h.length),BigInt(q[i]));
   }
-  assert.equal(denominator*6n**5n,7776n**16n);
+  assert.equal(denominator*6n**5n,7776n**BigInt(3*tail+1));
 }
