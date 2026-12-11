@@ -1,3 +1,5 @@
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
 import {CATEGORIES,BIG_POINT_RULES} from '../../src/logic/gameConstants.js';
 import {calculateScore} from '../../src/logic/scoring.js';
@@ -9,13 +11,21 @@ import {prefix} from './five-turn-scoring-prefix.mjs';
 import {options} from './causal-score-panels.mjs';
 import {pooledPick} from './pooled-score-pick.mjs';
 import {boundaryBatchValues} from './boundary-batch-values.mjs';
-import {features,delta} from './afterstate-score-model.mjs';
+import {features,delta,predict} from './afterstate-score-model.mjs';
 
 const [binary,split,from,to]=process.argv.slice(2);
-assert(['train','test'].includes(split));
-assert(Number.isInteger(+from)&&Number.isInteger(+to)&&+from>=0&&+from<+to&&+to<=64);
-const test=split==='test', rootBase=test?4258862000:4258861000;
-const labelBase=test?4237911000:4237901000, proposeBase=4237921000, count=test?12:8;
+const replication=['replication','parity'].includes(split),fresh=split==='replication';
+assert(replication||['train','test'].includes(split));
+let artifact;
+if(replication){
+  const raw=readFileSync(new URL('./direct-midgame-afterstate-model.json',import.meta.url));
+  assert.equal(createHash('sha256').update(raw).digest('hex'),'8783962b2f2752198685bb99830c080900caf86c79153fac2e6255d513495bc0');
+  artifact=JSON.parse(raw);
+}
+let checked=false;
+assert(Number.isInteger(+from)&&Number.isInteger(+to)&&+from>=0&&+from<+to&&+to<=(fresh?128:64));
+const test=split!=='train', rootBase=fresh?4258871000:test?4258862000:4258861000;
+const labelBase=fresh?4237931000:test?4237911000:4237901000, proposeBase=fresh?4237941000:4237921000, count=fresh?16:test?12:8;
 const D=7776n**21n;
 const {guide}=cachedV1Guide(512);
 
@@ -73,6 +83,21 @@ for(let i=+from;i<+to;i++) {
   const acts=[a,...all], base=enriched(applyScore(p.scorecard,p.currentDice,a),t);
   const x=acts.map(b=>delta(enriched(applyScore(p.scorecard,p.currentDice,b),t),base));
   const pooled=test?actionId(pooledPick(binary,options(p.scorecard,p.currentDice).filter(b=>b.score>0),a,p.scorecard,p.currentDice,t,proposeBase+32*i,guide)):null;
+  if(replication){
+    const fit=x.map(v=>predict(artifact.model,v));
+    const top=fit.reduce((best,v,j)=>v>fit[best]?j:best,0);
+    const direct=fit[top]>=artifact.threshold?top:0;
+    const ids=acts.map(actionId),pi=ids.indexOf(pooled);
+    assert(pi>=0);
+    const selected=[...new Set([0,direct,pi])];
+    const cold=selected.length>1&&!checked;
+    const sums=selected.length===1?['0']:label(p,selected.map(j=>acts[j]),labelBase+32*i,cold);
+    checked ||= cold;
+    console.log(JSON.stringify({seed,t,eligible:true,base:ids[0],choice:ids[direct],pooled,
+      gap:fit[direct],count,cold,actions: selected.map(j=>ids[j]),sums,
+      d:sums[selected.indexOf(direct)],p:sums[selected.indexOf(pi)]}));
+    continue;
+  }
   const y=label(p,acts,labelBase+32*i,i===+from);
   console.log(JSON.stringify({seed,t,eligible:true,count,acts:acts.map(actionId),pooled,x,y}));
 }
