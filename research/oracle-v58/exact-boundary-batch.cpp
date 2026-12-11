@@ -16,7 +16,7 @@ int main(int argc,char** argv){
 #else
  constexpr size_t hardCap=200000;
  constexpr int maxPerBoard=100000;
- const auto validHorizon=[](int n){return n==4||n==7;};
+ const auto validHorizon=[](int n){return n==4||n==5||n==7;};
 #endif
  ios::sync_with_stdio(false);
  init();

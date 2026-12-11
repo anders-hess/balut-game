@@ -16,7 +16,7 @@ export class ExactBoundaryLimit extends Error {
 
 // Turn-start values only, with every query kept on the same horizon.
 export function boundaryBatchValues(binary,cards,tail,opts={}){
-  assert([4,7].includes(tail));
+  assert([4,5,7].includes(tail));
   return query(binary,cards,tail,{...opts,deep:false});
 }
 

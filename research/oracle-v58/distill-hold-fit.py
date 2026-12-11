@@ -58,16 +58,17 @@ def evaluate(rows,w,margin):
                             regret=str(max(q)-q[pick]),gain=str(q[pick]-q[ref])))
     return records
 
-train, dev = load('train'), load('dev')
-models = []
-for dim in (3,31):
-    w = fit(train,dim)
-    margins = (0,0.05,0.10)
-    margin = max(margins,key=lambda m:sum(int(z['gain']) for z in evaluate(dev,w,m)))
-    models.append((w,margin))
-test = load('test')
-out = dict(denominator=str(DEN),eligible=list(map(len,(train,dev,test))),models=[])
-for w,margin in models:
-    rows = evaluate(test,w,margin)
-    out['models'].append(dict(weights=w.tolist(),margin=margin,rows=rows))
-print(json.dumps(out,separators=(',',':')))
+if __name__ == '__main__':
+    train, dev = load('train'), load('dev')
+    models = []
+    for dim in (3,31):
+        w = fit(train,dim)
+        margins = (0,0.05,0.10)
+        margin = max(margins,key=lambda m:sum(int(z['gain']) for z in evaluate(dev,w,m)))
+        models.append((w,margin))
+    test = load('test')
+    out = dict(denominator=str(DEN),eligible=list(map(len,(train,dev,test))),models=[])
+    for w,margin in models:
+        rows = evaluate(test,w,margin)
+        out['models'].append(dict(weights=w.tolist(),margin=margin,rows=rows))
+    print(json.dumps(out,separators=(',',':')))

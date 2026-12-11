@@ -8,6 +8,9 @@ import {cachedV1Guide} from './fast-v1-guide.mjs';
 import {nativeProbe} from './native-tail-probe.mjs';
 import {actionId} from './rollout-screen.mjs';
 
+import {checkSixRoot} from './six-root-check.mjs';
+const transfer=process.argv[4]==='six';
+const blocks=transfer?[['six',3990000000,128]]:[['train',3981000000,96],['dev',3982000000,48],['test',3983000000,128]];
 const key=d=>[...d].sort().join('');
 const rolls=DIST[5].map(x=>x.values);
 const index=new Map(rolls.map((d,i)=>[key(d),i]));
@@ -38,14 +41,14 @@ function features(card,c,score) {
   return f;
 }
 
-for(const [name,start,count] of [['train',3981000000,96],['dev',3982000000,48],['test',3983000000,128]]) {
+for(const [name,start,count] of blocks) {
   const rows=[];
   for(let seed=start;seed<start+count;seed++) {
     const {guide}=cachedV1Guide(256);
     let root,base;
     prefix(seed,p=>{
       const a=guide(p);
-      if(p.turnsRemaining===5&&p.rollsRemaining===1&&a.type==='REROLL') {root=p;base=a;}
+      if(p.turnsRemaining===(transfer?6:5)&&p.rollsRemaining===1&&a.type==='REROLL') {root=p;base=a;}
       return a;
     });
     if(!root) continue;
@@ -69,7 +72,8 @@ for(const [name,start,count] of [['train',3981000000,96],['dev',3982000000,48],[
       assert.equal(v,probe.actions[actionId({type:'REROLL',held:holds[i]})]); return String(v);
     });
     const ref=holds.map(key).indexOf(key(base.held)); assert(ref>=0);
-    rows.push({seed,ref,holds:holds.map(key),feats,choices,weights,q});
+    if(transfer && rows.length===0) checkSixRoot(process.argv[5],root,holds,q);
+    rows.push({...(transfer?{dice:root.currentDice,card:root.scorecard}:{}),seed,ref,holds:holds.map(key),feats,choices,weights,q});
   }
   writeFileSync(process.argv[3]+'/'+name+'.json',JSON.stringify(rows));
 }

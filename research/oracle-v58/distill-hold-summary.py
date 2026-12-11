@@ -6,7 +6,7 @@ from scipy.stats import t
 
 data = json.load(open(sys.argv[1]))
 den = int(data['denominator'])
-print('Eligible train, development, test:', data['eligible'])
+print('Eligible roots:', data['eligible'])
 gains = []
 for model in data['models']:
     rows = model['rows']
@@ -15,6 +15,8 @@ for model in data['models']:
     changed = np.array([r['pick'] != r['base'] for r in rows])
     assert np.all(regret >= 0) and np.all(gain[~changed] == 0)
     worst = rows[gain.argmin()]
+    best = rows[gain.argmax()]
+    print('best change, seed:', gain.max(), best['seed'])
     gains.append(gain)
     print('dimensions, margin, baseline regret, policy regret, changes, wins, losses, worst, seed:',
           len(model['weights']), model['margin'], (regret+gain).mean(), regret.mean(),
