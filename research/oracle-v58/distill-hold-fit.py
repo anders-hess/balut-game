@@ -37,8 +37,8 @@ def fit(rows, dim):
             v = values(r,w,jac)
             contrast = v-v[r['ref']]
             if not jac:
-                contrast -= [(q-r['q'][r['ref']])/DEN for q in r['q']]
-            pieces.append(contrast / np.sqrt(len(v)))
+                contrast -= [(q-r['q'][r['ref']])/r.get('denominator',DEN) for q in r['q']]
+            pieces.append(contrast / np.sqrt(len(v)/r.get('weight',1)))
         pieces.append(0.1*(np.eye(dim) if jac else w))
         return np.concatenate(pieces)
     w = np.zeros(dim)

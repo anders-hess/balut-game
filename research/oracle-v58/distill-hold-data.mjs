@@ -10,9 +10,17 @@ import {boundaryBatchValues} from './boundary-batch-values.mjs';
 import {actionId,applyScore} from './rollout-screen.mjs';
 
 import {checkSixRoot} from './six-root-check.mjs';
-const eight=process.argv[4]==='eight';
+const mode=process.argv[4];
+const namedBlocks={
+  eight:['eight',4100000000,64], six:['six',3990000000,128],
+  mixedFive:['mixedFive',3981000000,96], mixedEight:['mixedEight',4110000000,64],
+  matched:['matched',4110200000,112], blind:['blind',4110100000,64],
+};
+const eight=['eight','mixedEight','matched','blind'].includes(mode);
 const transfer=eight||process.argv[4]==='six';
-const blocks=eight?[['eight',4100000000,64]]:transfer?[['six',3990000000,128]]:[['train',3981000000,96],['dev',3982000000,48],['test',3983000000,128]];
+const blocks=namedBlocks[mode]?[namedBlocks[mode]]:[
+  ['train',3981000000,96],['dev',3982000000,48],['test',3983000000,128],
+];
 const key=d=>[...d].sort().join('');
 const rolls=DIST[5].map(x=>x.values);
 const index=new Map(rolls.map((d,i)=>[key(d),i]));
@@ -54,6 +62,7 @@ for(const [name,start,count] of blocks) {
       return a;
     });
     if(!root) continue;
+    if(mode==='matched' && rows.length===84) break;
     const probe=eight?null:nativeProbe(process.argv[2],root,100000,120000,{withStopValues:true});
     if(probe) assert.equal(probe.status,'SOLVED_INTEGER');
     const cats=CATEGORIES.filter(c=>root.scorecard[c].includes(null));
