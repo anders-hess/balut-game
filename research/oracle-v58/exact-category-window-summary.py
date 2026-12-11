@@ -7,7 +7,9 @@ from statistics import mean, stdev
 from scipy.stats import t
 
 rows = [json.loads(line) for line in open(sys.argv[1])]
-assert [r['seed'] for r in rows] == list(range(4258811000,4258811064))
+replication = sys.argv[2:] == ['replication']
+first, count = (4258821000,128) if replication else (4258811000,64)
+assert [r['seed'] for r in rows] == list(range(first,first+count))
 den = 7776**21
 for a,b in [('ten','v1'),('window','v1'),('window','ten')]:
     vals = [(int(r[a]['q'])-int(r[b]['q']))/den for r in rows]
@@ -26,3 +28,11 @@ for turn in (10,9,8):
 switch_counts=Counter(sum(s['chosen']!=s['v1'] for s in r['window']['steps']) for r in rows)
 print('switches per window game',switch_counts)
 assert all(r['ten']['steps'][0]==r['window']['steps'][0] for r in rows)
+
+if replication:
+    for kind in ('positive','scratch'):
+        group = [r for r in rows if r['initialType']==kind]
+        print('initial',kind,len(group),'mean full window vs v1',
+              mean((int(r['window']['q'])-int(r['v1']['q']))/den for r in group))
+    worst = min(rows,key=lambda r:int(r['window']['q'])-int(r['v1']['q']))
+    print('worst full window seed and decisions',worst['seed'],worst['window']['steps'])

@@ -8,8 +8,8 @@ import {fairRollStream,applyReroll} from './paired-benchmark.mjs';
 import {prefix} from './five-turn-scoring-prefix.mjs';
 import {extendedBoundaryBatchValues,ExactBoundaryLimit} from './boundary-batch-values.mjs';
 
-const [binary,startText,countText]=process.argv.slice(2);
-const start=Number(startText),count=Number(countText),first=4258811000,total=64;
+const [binary,startText,countText,mode]=process.argv.slice(2);
+const start=Number(startText),count=Number(countText),first=mode==='replication'?4258821000:4258811000,total=mode==='replication'?128:64;
 assert(Number.isInteger(start)&&Number.isInteger(count)&&start>=0&&count>0&&start+count<=total);
 const maxima=[20,25,30,20,28,30,50];
 const key=card=>JSON.stringify(card);
@@ -79,5 +79,6 @@ for(let offset=start;offset<start+count;offset++) {
     assert.equal(end.status,'exact');
     return {steps,q:end.lo.toString()};
   }
-  console.log(JSON.stringify({seed,v1:run('v1'),ten:run('ten'),window:run('window')}));
+  const initialType=initial.a.smallPoints>0||initial.a.score>0?'positive':'scratch';
+  console.log(JSON.stringify({seed,...(mode==='replication'?{initialType}:{}),v1:run('v1'),ten:run('ten'),window:run('window')}));
 }
