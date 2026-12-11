@@ -11,8 +11,11 @@ import {pooledPick} from './pooled-score-pick.mjs';
 import {makeDeepSolver} from './deep-paired-benchmark.mjs';
 import {extendedBoundaryBatchValues,ExactBoundaryLimit} from './boundary-batch-values.mjs';
 
-const [native,batch,startText,countText]=process.argv.slice(2);
-const start=Number(startText),count=Number(countText),first=4258831000,total=32,scenario=4237831000;
+const [native,batch,startText,countText,mode]=process.argv.slice(2);
+assert(mode===undefined||mode==='replication');
+const replication=mode==='replication';
+const start=Number(startText),count=Number(countText),first=replication?4258841000:4258831000,
+  total=replication?128:32,scenario=replication?4237841000:4237831000;
 assert(Number.isInteger(start)&&Number.isInteger(count)&&start>=0&&count>0&&start+count<=total);
 assert(scenario+64*total<first);
 const maxima=[20,25,30,20,28,30,50];
@@ -77,12 +80,12 @@ for(let i=start;i<start+count;i++){
             assert(best.lower>=orig.lower);
             if(best.lower>orig.lower){a=best;exactFlip++;}
           }else fallback.push([t,left,q.status]);
-        }else if(variant==='candidate'&&v.type==='SCORE_NOW'){
-          if(v.smallPoints>0&&t>=22&&t<=24){
+        }else if((variant==='candidate'||variant==='window')&&v.type==='SCORE_NOW'){
+          if(variant==='candidate'&&v.smallPoints>0&&t>=22&&t<=24){
             const proposed=pickScoring({scorecard:card,currentDice:dice},v).choice;
             if(proposed.smallPoints>0) a=proposed;
           }
-          if(v.smallPoints>0&&t>=15&&t<=18){
+          if(variant==='candidate'&&v.smallPoints>0&&t>=15&&t<=18){
             const positive=options(card,dice).filter(x=>x.score>0);
             if(positive.length>1) a=pooledPick(batch,positive,v,card,dice,t,scenario+64*i+16*(18-t),guide);
           }
@@ -106,5 +109,7 @@ for(let i=start;i<start+count;i++){
   const v1=run('v1'),tail7=run('tail7'),candidate=run('candidate');
   assert.equal(v1.endpoint,tail7.endpoint);
   if(!candidate.changes.length) assert.deepEqual([candidate.bp,candidate.endpoint],[tail7.bp,tail7.endpoint]);
-  console.log(JSON.stringify({seed,v1,tail7,candidate}));
+  const window=replication?run('window'):null;
+  if(window&&!window.changes.length) assert.deepEqual([window.bp,window.endpoint],[tail7.bp,tail7.endpoint]);
+  console.log(JSON.stringify({seed,v1,tail7,candidate,...(window?{window}:{})}));
 }
