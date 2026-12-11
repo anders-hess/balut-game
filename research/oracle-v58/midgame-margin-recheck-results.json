@@ -1,0 +1,924 @@
+{
+  "first": 3950000000,
+  "n": 128,
+  "propose": 4040000000,
+  "confirm": 4050000000,
+  "evaluate": 4060000000,
+  "eligible": 128,
+  "pooledSwitches": 15,
+  "rechecked": 10,
+  "retained": 4,
+  "rejected": 6,
+  "avoidedEstimatedLosses": 4,
+  "lostEstimatedGains": 2,
+  "avoidedLossSum": 1.7740495277031334,
+  "lostGainSum": 0.7047887958232572,
+  "pool": {
+    "better": 11,
+    "worse": 4,
+    "mean": 0.012116335254095766,
+    "min": -0.5465789697343899,
+    "max": 0.5537805283885122,
+    "approx95": [
+      -0.009833120112646433,
+      0.03406579062083796
+    ]
+  },
+  "candidate": {
+    "better": 9,
+    "worse": 0,
+    "mean": 0.0204699347219073,
+    "min": 0,
+    "max": 0.4615158509510412,
+    "approx95": [
+      0.006251430571070705,
+      0.03468843887274389
+    ]
+  },
+  "paired": {
+    "better": 4,
+    "worse": 2,
+    "mean": 0.008353599467811534,
+    "min": -0.5537805283885122,
+    "max": 0.5465789697343899,
+    "approx95": [
+      -0.008055781311938485,
+      0.02476298024756155
+    ]
+  },
+  "rows": [
+    {
+      "seed": 3950000000,
+      "t": 18,
+      "eligible": true,
+      "pooled": true,
+      "recheck": true,
+      "accepted": false,
+      "original": 0.47307369380663417,
+      "validation": -0.7714536005451502,
+      "pool": -0.30664960427830806,
+      "candidate": 0,
+      "delta": 0.30664960427830806
+    },
+    {
+      "seed": 3950000001,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000002,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000003,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000004,
+      "t": 18,
+      "eligible": true,
+      "pooled": true,
+      "recheck": false,
+      "accepted": true,
+      "original": 0.7046943221059301,
+      "validation": null,
+      "pool": 0.2393879212864256,
+      "candidate": 0.2393879212864256,
+      "delta": 0
+    },
+    {
+      "seed": 3950000005,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000006,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000007,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000008,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000009,
+      "t": 18,
+      "eligible": true,
+      "pooled": true,
+      "recheck": false,
+      "accepted": true,
+      "original": 0.7987397021353484,
+      "validation": null,
+      "pool": 0.09854715967180634,
+      "candidate": 0.09854715967180634,
+      "delta": 0
+    },
+    {
+      "seed": 3950000010,
+      "t": 17,
+      "eligible": true,
+      "pooled": true,
+      "recheck": true,
+      "accepted": false,
+      "original": 0.26079073387396995,
+      "validation": -0.5151862231931229,
+      "pool": -0.42767564170521266,
+      "candidate": 0,
+      "delta": 0.42767564170521266
+    },
+    {
+      "seed": 3950000011,
+      "t": 17,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000012,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000013,
+      "t": 17,
+      "eligible": true,
+      "pooled": true,
+      "recheck": true,
+      "accepted": false,
+      "original": 0.4943074422483754,
+      "validation": 0.07400543480484448,
+      "pool": 0.5537805283885122,
+      "candidate": 0,
+      "delta": -0.5537805283885122
+    },
+    {
+      "seed": 3950000014,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000015,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000016,
+      "t": 18,
+      "eligible": true,
+      "pooled": true,
+      "recheck": true,
+      "accepted": true,
+      "original": 0.29817277163769423,
+      "validation": 0.252340846298687,
+      "pool": 0.45035858742574,
+      "candidate": 0.45035858742574,
+      "delta": 0
+    },
+    {
+      "seed": 3950000017,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000018,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000019,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000020,
+      "t": 18,
+      "eligible": true,
+      "pooled": true,
+      "recheck": false,
+      "accepted": true,
+      "original": 0.8074354925381144,
+      "validation": null,
+      "pool": 0.27991451202595174,
+      "candidate": 0.27991451202595174,
+      "delta": 0
+    },
+    {
+      "seed": 3950000021,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000022,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000023,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000024,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000025,
+      "t": 17,
+      "eligible": true,
+      "pooled": true,
+      "recheck": true,
+      "accepted": true,
+      "original": 0.3666677149199895,
+      "validation": 0.35941300638234136,
+      "pool": 0.43515772445719136,
+      "candidate": 0.43515772445719136,
+      "delta": 0
+    },
+    {
+      "seed": 3950000026,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000027,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000028,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000029,
+      "t": 17,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000030,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000031,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000032,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000033,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000034,
+      "t": 17,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000035,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000036,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000037,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000038,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000039,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000040,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000041,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000042,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000043,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000044,
+      "t": 16,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000045,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000046,
+      "t": 18,
+      "eligible": true,
+      "pooled": true,
+      "recheck": true,
+      "accepted": true,
+      "original": 0.46285431653241144,
+      "validation": 0.45428562139196305,
+      "pool": 0.4615158509510412,
+      "candidate": 0.4615158509510412,
+      "delta": 0
+    },
+    {
+      "seed": 3950000047,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000048,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000049,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000050,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000051,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000052,
+      "t": 18,
+      "eligible": true,
+      "pooled": true,
+      "recheck": false,
+      "accepted": true,
+      "original": 0.9871849856018354,
+      "validation": null,
+      "pool": 0.31026684830216505,
+      "candidate": 0.31026684830216505,
+      "delta": 0
+    },
+    {
+      "seed": 3950000053,
+      "t": 17,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000054,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000055,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000056,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000057,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000058,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000059,
+      "t": 17,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000060,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000061,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000062,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000063,
+      "t": 18,
+      "eligible": true,
+      "pooled": true,
+      "recheck": false,
+      "accepted": true,
+      "original": 0.6288663362168383,
+      "validation": null,
+      "pool": 0.2097980079467405,
+      "candidate": 0.2097980079467405,
+      "delta": 0
+    },
+    {
+      "seed": 3950000064,
+      "t": 18,
+      "eligible": true,
+      "pooled": true,
+      "recheck": true,
+      "accepted": true,
+      "original": 0.48027862613025285,
+      "validation": 0.31614222611312576,
+      "pool": 0.13520503233707323,
+      "candidate": 0.13520503233707323,
+      "delta": 0
+    },
+    {
+      "seed": 3950000065,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000066,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000067,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000068,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000069,
+      "t": 17,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000070,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000071,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000072,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000073,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000074,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000075,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000076,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000077,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000078,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000079,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000080,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000081,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000082,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000083,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000084,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000085,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000086,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000087,
+      "t": 18,
+      "eligible": true,
+      "pooled": true,
+      "recheck": true,
+      "accepted": false,
+      "original": 0.33675160057686393,
+      "validation": 0.11312449983131326,
+      "pool": -0.5465789697343899,
+      "candidate": 0,
+      "delta": 0.5465789697343899
+    },
+    {
+      "seed": 3950000088,
+      "t": 17,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000089,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000090,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000091,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000092,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000093,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000094,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000095,
+      "t": 17,
+      "eligible": true,
+      "pooled": true,
+      "recheck": true,
+      "accepted": false,
+      "original": 0.2954308745147217,
+      "validation": -0.22197050504119567,
+      "pool": -0.4931453119852227,
+      "candidate": 0,
+      "delta": 0.4931453119852227
+    },
+    {
+      "seed": 3950000096,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000097,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000098,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000099,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000100,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000101,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000102,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000103,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000104,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000105,
+      "t": 17,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000106,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000107,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000108,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000109,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000110,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000111,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000112,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000113,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000114,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000115,
+      "t": 17,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000116,
+      "t": 17,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000117,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000118,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000119,
+      "t": 17,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000120,
+      "t": 18,
+      "eligible": true,
+      "pooled": true,
+      "recheck": true,
+      "accepted": false,
+      "original": 0.30727678360646804,
+      "validation": -0.34814897762702224,
+      "pool": 0.1510082674347449,
+      "candidate": 0,
+      "delta": -0.1510082674347449
+    },
+    {
+      "seed": 3950000121,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000122,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000123,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000124,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000125,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000126,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    },
+    {
+      "seed": 3950000127,
+      "t": 18,
+      "eligible": true,
+      "pooled": false
+    }
+  ]
+}
