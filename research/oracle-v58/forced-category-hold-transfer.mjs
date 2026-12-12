@@ -75,6 +75,8 @@ function nominate(p,a){
   return {holds,ref,original:pick(ceilings),aligned:pick(align),actions,eligible,forced,weights};
 }
 
+export {position,nominate,guide};
+if (import.meta.main) {
 if(mode==='parity'){
   const prior=JSON.parse(readFileSync(new URL('./eight-transfer-results.json',import.meta.url)));
   assert.deepEqual(prior.models[1].weights,model.weights);
@@ -149,4 +151,6 @@ if(mode==='parity'){
       [m,summarize(rr.map(r=>bp(r,m,'optimalScoring')))]));
   }
   console.log(JSON.stringify(out,null,2));
+}
+
 }
