@@ -1,0 +1,62 @@
+{
+  "n": 48,
+  "cfg": {
+    "windows": [
+      0,
+      1000,
+      3000,
+      5000,
+      7500,
+      10000,
+      15000
+    ],
+    "cap": 250000
+  },
+  "fullyPrepared": {
+    "exact": 34,
+    "better": 11,
+    "meanGain": 0.021894308528482707
+  },
+  "medianPrepMs": 2966.123144000001,
+  "medianLookupAndRenderMs": 218.2740082499995,
+  "medianPrepImprovedMs": 3462.550669,
+  "coldParityActions": 790,
+  "disagreements": [],
+  "windows": {
+    "0": {
+      "exact": 0,
+      "better": 0,
+      "meanGain": 0
+    },
+    "1000": {
+      "exact": 2,
+      "better": 1,
+      "meanGain": 0.001225937074512777
+    },
+    "3000": {
+      "exact": 17,
+      "better": 5,
+      "meanGain": 0.004747480468543179
+    },
+    "5000": {
+      "exact": 26,
+      "better": 7,
+      "meanGain": 0.007480451851710736
+    },
+    "7500": {
+      "exact": 34,
+      "better": 11,
+      "meanGain": 0.021894308528482707
+    },
+    "10000": {
+      "exact": 34,
+      "better": 11,
+      "meanGain": 0.021894308528482707
+    },
+    "15000": {
+      "exact": 34,
+      "better": 11,
+      "meanGain": 0.021894308528482707
+    }
+  }
+}

@@ -12,7 +12,7 @@ export function exactImpactVsV1(position,solve) {
   const legal=evaluate({...position,lookahead:1});
   assert(legal.actions.some(a=>a.id===v1ActionId),'v1 action must be legal');
   const result=solve(position,legal.remaining);
-  if(['STATE_LIMIT','TIMEOUT','OUTSIDE_EXACT_WINDOW'].includes(result.status)) {
+  if(['STATE_LIMIT','TIMEOUT','OUTSIDE_EXACT_WINDOW','PREPARATION_PENDING','STALE_PREPARATION'].includes(result.status)) {
     return {objective:'expected-final-big-points',method:'unavailable',
       reason:result.status,v1ActionId,recommendedId:v1ActionId,certifiedBest:[],
       fallback:actionIdentity(legal.actions.find(a=>a.id===v1ActionId))};
@@ -39,9 +39,14 @@ export function nativeImpactVsV1(binary,position,{cap=250000,timeoutMs=60000,max
 
 export function renderImpactVsV1Danish(report) {
   if(report.method!=='unavailable')return renderDanish(report);
-  const reason=report.reason==='OUTSIDE_EXACT_WINDOW'
-    ? 'Denne stilling er uden for området med eksakt beregning.'
-    : 'Den eksakte beregning nåede sit loft.';
+  const reason={
+    OUTSIDE_EXACT_WINDOW:'Denne stilling er uden for området med eksakt beregning.',
+    PREPARATION_PENDING:'Den eksakte beregning er ikke klar endnu.',
+    STALE_PREPARATION:'Det forberedte resultat gælder et andet scorekort.',
+    STATE_LIMIT:'Den eksakte beregning nåede sit loft.',
+    TIMEOUT:'Den eksakte beregning nåede sin tidsgrænse.',
+  }[report.reason];
+  assert(reason);
   return 'Eksakte pointforskelle er ikke tilgængelige. '+reason+
     ' V1’s råd: '+actionLabelDanish(report.fallback)+'. Rådet er ikke bevist optimalt.\n';
 }
