@@ -17,7 +17,7 @@ const idx=new Map(rolls.map((d,i)=>[key(d),i]));
 const variants=['V1','category','hold','categoryHold','timing','categoryTiming','holdTiming','joint'];
 const mx=a=>a.reduce((b,v)=>v>b?v:b);
 const pop=x=>[1,2,4].filter(i=>x&i).length;
-function root(seed){
+function root(seed,includeFirstBank=false){
   let card=Object.fromEntries(CATEGORIES.map(c=>[c,Array(4).fill(null)]));
   const stream=fairRollStream(seed);
   for(let turn=0;turn<=28-cfg.t;turn++){
@@ -27,7 +27,7 @@ function root(seed){
       const a=guide(p);
       if(turn===28-cfg.t&&j===1)return {p,a};
       if(a.type==='SCORE_NOW'){
-        if(turn===28-cfg.t)return null;
+        if(turn===28-cfg.t)return includeFirstBank?{p,a}:null;
         card=applyScore(card,dice,a);break;
       }
       dice=applyReroll(dice,a.held,stream[turn][j+1]);
@@ -35,15 +35,17 @@ function root(seed){
   }
   throw Error('missing target turn');
 }
-function solve(bin,{p,a},audit,rootBin){
+function solve(bin,{p,a},audit,rootBin,withPlan=false){
   assert.equal(actionId(recommend(p).actions[0]),actionId(a));
   const open=CATEGORIES.filter(c=>p.scorecard[c].includes(null));
-  const cards=[],byId=new Map();
+  const cards=[],scoring=[],byId=new Map();
   function add(c,d){
     const sc=calculateScore(c,d)??0,id='score:'+c+':'+sc;
     if(!byId.has(id)){
       byId.set(id,cards.length);
-      cards.push(applyScore(p.scorecard,d,{type:'SCORE_NOW',category:c,score:sc}));
+      const score={type:'SCORE_NOW',category:c,score:sc};
+      scoring.push(score);
+      cards.push(applyScore(p.scorecard,d,score));
     }
     return byId.get(id);
   }
@@ -102,11 +104,28 @@ function solve(bin,{p,a},audit,rootBin){
     assert.equal(Q[7],mx(Object.values(expected)));nativeChecks=Object.keys(expected).length;
   }
   const bestR=mx(R[1]);
+  if(withPlan){
+    const bestIds=(ids,value,v1)=>ids.slice().sort((i,j)=>actionId(value(i)).localeCompare(actionId(value(j))))
+      .sort((i,j)=>Number(j===v1)-Number(i===v1));
+    const bestScore=i=>{
+      const ids=eligible[i].filter(j=>q[j]===vals[1][i]);
+      return scoring[bestIds(ids,j=>scoring[j],forced[i])[0]];
+    };
+    const rollActions=holds.map(held=>({type:'REROLL',held}));
+    const ids=rollActions.flatMap((_,i)=>R[1][i]===bestR?[i]:[]);
+    const bestHold=rollActions[bestIds(ids,i=>rollActions[i],h0)[0]];
+    const bestBank=bestScore(idx.get(key(p.currentDice)));
+    const jointAction=bestR>B[1]||bestR===B[1]&&!stopped?bestHold:bestBank;
+    return {gain:Q.map(v=>v-Q[0]),baseValue:Q[0],jointAction,bestBank,
+      chooseScore:d=>bestScore(idx.get(key(d))),resolved:cards.length,cold:audit?cards.length:0};
+  }
   return {stopped,dice:p.currentDice,baseline:actionId(a),
     exactTiming:bestR>B[1]?'roll':bestR<B[1]?'bank':'tie',
     n:cards.length,cold:audit?cards.length:0,...(rootBin?{nativeChecks}:{}),d:Q.map(v=>String(v-Q[0]))};
 }
 
+export {root,solve};
+if(import.meta.main){
 const [mode,...args]=process.argv.slice(2);
 if(mode==='audit-native'){
   const [bin,rootBin]=args;let roots=0,actions=0;
@@ -151,4 +170,5 @@ if(mode==='audit-native'){
   for(const r of rs){const v=V(r);assert.equal([1,2,4].reduce((s,b)=>s+share(v,b),0n),6n*v[7]);}
   out.shapley=Object.fromEntries([1,2,4].map(b=>[variants[b],summarize(rs.map(r=>bp(share(V(r),b),6n*den)))]));
   console.log(JSON.stringify(out,null,2));
+}
 }
