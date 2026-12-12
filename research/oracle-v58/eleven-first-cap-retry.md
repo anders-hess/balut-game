@@ -1,0 +1,9 @@
+# One retry after the first capped scoring successor
+
+Frozen design: use all 48 archived V1 stops with 11 turns left, in original category order. Carry forward the 37 complete roots. Reconstruct all legal successors of each of the other 11 roots, rerun the entire retained-memo first pass, check statuses, exact numerators and memo sizes against the archive, then append exactly its first capped successor. There is no further retry, reranking of partial rows or root replacement. A separate fresh process solves the same successor cold. Both matched arms get one additional 250,000-state allowance per incomplete root. The diagnostic spends up to 500,000 on that successor alone in the standalone cold solver. It has a larger incremental budget and is excluded from the matched comparison.
+
+The existing batch solver reserves unfinished recursive frames against the cap and caches only completed Bellman values. Each warm row starts with at most 250,000 retained entries because the unchanged 500,000 hard cap forces a clear if the entire new allowance would not fit. Thus a warm retry may actually start cold. The cold arm shares the identical first pass by construction and discards the memo for its retry. Each row has a 90-second safety timeout; a worker error invalidates the run. Two roots run concurrently. Timings are summed wall times of individual worker rows, not CPU-state counts; the first row includes process initialization. Control roots are archived, not retimed.
+
+For each fully solved stop compare exact integer numerators over the common denominator 7776^30, retaining V1 on ties. All unresolved stops keep V1, with zero intervention effect and unknown optimality gap. The estimand is the original fixed 48-stop cohort under optimal continuation after the category decision, not observed end-to-end play.
+
+From this directory run `bash run_eleven_first_cap_retry.sh /tmp/first-cap-retry` with a dedicated absolute output directory.
