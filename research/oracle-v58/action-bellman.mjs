@@ -403,3 +403,28 @@ export function evaluateThreeAdaptiveStopTable({scorecard, scoreIds}) {
   return {denominator:FOCUS_TURN_DENOMINATOR**BigInt(remaining-1),scores,
     states:memo.map(x=>x.size)};
 }
+
+// One-turn CDF envelope: optimize each score threshold separately. Different
+// thresholds may favor different policies; the resulting distribution is a
+// stochastic upper environment, not the distribution of a feasible policy.
+export function optimisticTurnScoreMass(categories) {
+  const idx=categories.map(c=>CATEGORIES.indexOf(c));
+  if(!idx.length||idx.some(x=>x<0)) throw new RangeError('Need legal scoring categories');
+  const bestScores=SCORES.map(row=>Math.max(...idx.map(i=>row[i])));
+  const support=[...new Set(bestScores)].sort((a,b)=>a-b);
+  const maxScore=support.at(-1),survival=Array(maxScore+2).fill(0n);
+  for(const v of support){
+    const stop=bestScores.map(n=>n>=v?1n:0n);
+    const once=advance(stop.map(n=>n*D),stop);
+    const twice=advance(stop.map(n=>n*D**2n),once);
+    survival[v]=twice.reduce((a,n,i)=>a+n*FIRST[i],0n);
+  }
+  const result=Array(maxScore+1).fill(0n);
+  support.forEach((v,i)=>{
+    const mass=survival[v]-(i+1<support.length?survival[support[i+1]]:0n);
+    if(mass<0n)throw Error('Non-monotone survival envelope');
+    result[v]=mass;
+  });
+  if(result.reduce((a,b)=>a+b,0n)!==FOCUS_TURN_DENOMINATOR)throw Error('Invalid optimistic score mass');
+  return result;
+}

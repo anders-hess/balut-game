@@ -1,0 +1,4 @@
+exact numerator rows evaluated: 200
+cap 250 counts [37, 0, 0, 0, 0] structural/cdf median unresolved gaps 10.877813615013558 4.074373130212481 smallest cdf gap 3.067155369601445
+cap 100 counts [6, 0, 0, 0, 0] structural/cdf median unresolved gaps 12.484681636055292 5.957643881997809 smallest cdf gap 2.503072390213411
+cap 25 counts [0, 0, 0, 0, 0] structural/cdf median unresolved gaps 13.583516354649426 6.9176517553118275 smallest cdf gap 3.136150918951639
