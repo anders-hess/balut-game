@@ -5,7 +5,7 @@ import {calculateScore} from '../../src/logic/scoring.js';
 import {DIST,uniqueSubsets} from '../../src/logic/oracle/probabilities.js';
 import {recommend} from '../../src/logic/oracle/index.js';
 import {nativeProbe} from './native-tail-probe.mjs';
-import {boundaryBatchValues} from './boundary-batch-values.mjs';
+import {boundaryBatchValues,extendedBoundaryBatchValues} from './boundary-batch-values.mjs';
 import {guide} from './forced-category-hold-transfer.mjs';
 import {actionId,applyScore} from './rollout-screen.mjs';
 import {applyReroll,fairRollStream,summarize} from './paired-benchmark.mjs';
@@ -17,17 +17,18 @@ const idx=new Map(rolls.map((d,i)=>[key(d),i]));
 const variants=['V1','category','hold','categoryHold','timing','categoryTiming','holdTiming','joint'];
 const mx=a=>a.reduce((b,v)=>v>b?v:b);
 const pop=x=>[1,2,4].filter(i=>x&i).length;
-function root(seed,includeFirstBank=false){
+function root(seed,includeFirstBank=false,horizon=cfg.t){
+  assert([8,9].includes(horizon));
   let card=Object.fromEntries(CATEGORIES.map(c=>[c,Array(4).fill(null)]));
   const stream=fairRollStream(seed);
-  for(let turn=0;turn<=28-cfg.t;turn++){
+  for(let turn=0;turn<=28-horizon;turn++){
     let dice=stream[turn][0];
     for(let j=0;j<3;j++){
       const p={scorecard:card,currentDice:dice,turnsRemaining:28-turn,rollsRemaining:2-j};
       const a=guide(p);
-      if(turn===28-cfg.t&&j===1)return {p,a};
+      if(turn===28-horizon&&j===1)return {p,a};
       if(a.type==='SCORE_NOW'){
-        if(turn===28-cfg.t)return includeFirstBank?{p,a}:null;
+        if(turn===28-horizon)return includeFirstBank?{p,a}:null;
         card=applyScore(card,dice,a);break;
       }
       dice=applyReroll(dice,a.held,stream[turn][j+1]);
@@ -36,6 +37,12 @@ function root(seed,includeFirstBank=false){
   throw Error('missing target turn');
 }
 function solve(bin,{p,a},audit,rootBin,withPlan=false){
+  const tail=p.turnsRemaining-1;
+  assert([7,8].includes(tail));
+  const expectedDenominator=D**BigInt(3*tail), rootDenominator=D*expectedDenominator;
+  const batchValues=tail===7
+    ? opts=>boundaryBatchValues(bin,cards,tail,opts)
+    : opts=>extendedBoundaryBatchValues(bin,cards,tail,{cap:250000,timeout:180000,...opts});
   assert.equal(actionId(recommend(p).actions[0]),actionId(a));
   const open=CATEGORIES.filter(c=>p.scorecard[c].includes(null));
   const cards=[],scoring=[],byId=new Map();
@@ -55,9 +62,9 @@ function solve(bin,{p,a},audit,rootBin,withPlan=false){
     if(audit)assert.equal(actionId(v),actionId(recommend({...p,currentDice:d,rollsRemaining:0}).actions[0]));
     return add(v.category,d);
   });
-  const result=boundaryBatchValues(bin,cards,cfg.tail);
-  assert.equal(result.denominator,T);
-  if(audit)assert.deepEqual(boundaryBatchValues(bin,cards,cfg.tail,{mode:'cold'}),result);
+  const result=batchValues();
+  assert.equal(result.denominator,expectedDenominator);
+  if(audit)assert.deepEqual(batchValues({mode:'cold'}),result);
   const q=result.numerators;
   const vals=[forced.map(i=>q[i]),eligible.map(ids=>mx(ids.map(i=>q[i])))];
   const holds=uniqueSubsets(p.currentDice).filter(h=>h.length<5);
@@ -95,7 +102,7 @@ function solve(bin,{p,a},audit,rootBin,withPlan=false){
   if(rootBin){
     const ref=nativeProbe(rootBin,p,250000,30000,{maxTurns:10});
     assert.equal(ref.status,'SOLVED_INTEGER');
-    assert.equal(ref.denominator,den);
+    assert.equal(ref.denominator,rootDenominator);
     const expected=Object.fromEntries([
       ...open.map(c=>['score:'+c+':'+(calculateScore(c,p.currentDice)??0),q[add(c,p.currentDice)]*D]),
       ...holds.map((h,i)=>[actionId({type:'REROLL',held:h}),R[1][i]]),
