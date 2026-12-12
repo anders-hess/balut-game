@@ -70,12 +70,18 @@ def measure(task):
         if 'n' in value(r) and 'n' in diagnostic:
             assert diagnostic == value(r)
     def evidence(r):
+        # Legacy cold mode emits only a status for capped rows. It is
+        # launched with one row in a fresh process, so its initial memo is empty.
+        if r is cold and r.get('status') == 'STATE_LIMIT':
+            return dict(value(r), before=0, cleared=True, ms=r['ms'])
         return dict(value(r), before=r['memoBefore'], cleared=r['cleared'], ms=r['ms'])
     result = dict(seed=seed, index=j, firstMs=sum(r['ms'] for r in shared[:-1]),
                   cold=evidence(cold), warm=evidence(shared[-1]), cold500=dict(diagnostic,ms=elapsed))
     (out/f'{seed}.json').write_text(json.dumps(result)+'\n')
     return result
 
-with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+workers = int(sys.argv[2]) if len(sys.argv)>2 else 4
+assert 1<=workers<=8
+with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
     for result in pool.map(measure, inputs):
         print(json.dumps(result),flush=True)

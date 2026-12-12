@@ -36,3 +36,27 @@ for arm in ('cold','warm','cold500'):
     print(arm,'retry exact',sum('n' in r for r in rr),'sum worker seconds',sum(r['ms'] for r in rr)/1000)
 print('first pass seconds on replayed roots',sum(r['firstMs'] for r in retry.values())/1000)
 print('warm retries with nonempty memo',sum(r['warm']['before']>0 for r in retry.values()))
+
+if len(sys.argv)>2:
+    diagnostic = {r['seed']:r for r in rows(sys.argv[2])}
+    assert set(diagnostic)=={a['seed'] for a in archive
+                             if sum('limit' in v for v in a['values'])==2}
+    solved = []
+    for a,r in zip(archive,roots,strict=True):
+        if a['seed'] not in diagnostic:
+            continue
+        d=diagnostic[a['seed']]
+        i,j=[i for i,v in enumerate(a['values']) if 'limit' in v]
+        assert (i,j)==(d['first'],d['second'])
+        v=a['values'].copy()
+        v[i]=retry[a['seed']]['cold500']
+        v[j]=d['secondValue']
+        if not all('n' in x for x in v):
+            print('two-cap unresolved',a['seed'])
+            continue
+        n=[int(x['n']) for x in v]
+        old=r['v1']
+        best=old if n[old]==max(n) else n.index(max(n))
+        solved.append((a['seed'],r['open'][old],r['scores'][old],
+                       r['open'][best],r['scores'][best],(n[best]-n[old])/den))
+    print('two-cap diagnostic',solved)

@@ -10,4 +10,5 @@ g++ "${flags[@]}" -DORACLE_RESEARCH_DEEP_BATCH exact-boundary-batch.cpp -o "$out
 g++ "${flags[@]}" ../oracle-v47/exact_reachable.cpp -o "$out/single"
 node eleven-first-cap-input.mjs > "$out/inputs"
 python3 eleven-first-cap-retry.py "$out" > "$out/results.jsonl"
-python3 eleven-first-cap-report.py "$out/results.jsonl"
+python3 eleven-two-cap-diagnostic.py "$out" > "$out/two-cap.jsonl"
+python3 eleven-first-cap-report.py "$out/results.jsonl" "$out/two-cap.jsonl"
