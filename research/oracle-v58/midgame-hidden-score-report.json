@@ -1,0 +1,328 @@
+{
+  "cfg": {
+    "n": 128,
+    "root": 4259371000,
+    "propose": 2193700000,
+    "eval": 3193700000,
+    "stride": 128,
+    "nPick": 24,
+    "nEval": 48,
+    "margin": 0.25,
+    "tail": 7
+  },
+  "groups": [
+    {
+      "roots": 128,
+      "eligible": 72,
+      "hasHidden": 76,
+      "shownChanged": 1,
+      "allChanged": 8,
+      "allHidden": 7,
+      "visibleVsV1": {
+        "mean": 0.002584556148857573,
+        "min": 0,
+        "max": 0.33082318705376934,
+        "approx95": [
+          -0.002481173902903271,
+          0.007650286200618417
+        ]
+      },
+      "allVsV1": {
+        "mean": -0.008209646618069647,
+        "min": -0.61104539456824,
+        "max": 0.42439841462595135,
+        "approx95": [
+          -0.02695574514034802,
+          0.01053645190420873
+        ]
+      },
+      "allVsVisible": {
+        "mean": -0.010794202766927219,
+        "min": -0.61104539456824,
+        "max": 0.42439841462595135,
+        "approx95": [
+          -0.02879605856713303,
+          0.007207653033278593
+        ]
+      },
+      "hiddenChoices": [
+        {
+          "seed": 4259371000,
+          "v1": "score:fullHouse:13",
+          "choice": "score:fives:10",
+          "dice": [
+            1,
+            5,
+            1,
+            1,
+            5
+          ],
+          "shown": "score:fullHouse:13",
+          "predicted": 0.4583333333333333,
+          "estimated": -0.5380353878027396
+        },
+        {
+          "seed": 4259371002,
+          "v1": "score:fours:4",
+          "choice": "score:choice:16",
+          "dice": [
+            4,
+            2,
+            2,
+            5,
+            3
+          ],
+          "shown": "score:fours:4",
+          "predicted": 0.4166666666666667,
+          "estimated": -0.61104539456824
+        },
+        {
+          "seed": 4259371028,
+          "v1": "score:fives:15",
+          "choice": "score:choice:25",
+          "dice": [
+            6,
+            4,
+            5,
+            5,
+            5
+          ],
+          "shown": "score:fives:15",
+          "predicted": 1.1666666666666667,
+          "estimated": 0.3408914565499508
+        },
+        {
+          "seed": 4259371048,
+          "v1": "score:fives:15",
+          "choice": "score:choice:22",
+          "dice": [
+            5,
+            5,
+            5,
+            1,
+            6
+          ],
+          "shown": "score:fives:15",
+          "predicted": 0.5,
+          "estimated": -0.10884375561934212
+        },
+        {
+          "seed": 4259371080,
+          "v1": "score:sixes:18",
+          "choice": "score:choice:25",
+          "dice": [
+            6,
+            2,
+            5,
+            6,
+            6
+          ],
+          "shown": "score:sixes:18",
+          "predicted": 0.375,
+          "estimated": 0.42439841462595135
+        },
+        {
+          "seed": 4259371104,
+          "v1": "score:sixes:18",
+          "choice": "score:choice:21",
+          "dice": [
+            6,
+            1,
+            2,
+            6,
+            6
+          ],
+          "shown": "score:sixes:18",
+          "predicted": 0.2916666666666667,
+          "estimated": -0.5445557258768651
+        },
+        {
+          "seed": 4259371120,
+          "v1": "score:fullHouse:24",
+          "choice": "score:choice:24",
+          "dice": [
+            4,
+            6,
+            4,
+            6,
+            4
+          ],
+          "shown": "score:fullHouse:24",
+          "predicted": 0.3333333333333333,
+          "estimated": -0.3444675614753995
+        }
+      ]
+    },
+    {
+      "roots": 64,
+      "eligible": 41,
+      "hasHidden": 44,
+      "shownChanged": 1,
+      "allChanged": 8,
+      "allHidden": 7,
+      "visibleVsV1": {
+        "mean": 0.005169112297715146,
+        "min": 0,
+        "max": 0.33082318705376934,
+        "approx95": [
+          -0.0049623478058065384,
+          0.01530057240123683
+        ]
+      },
+      "allVsV1": {
+        "mean": -0.016419293236139294,
+        "min": -0.61104539456824,
+        "max": 0.42439841462595135,
+        "approx95": [
+          -0.05395063097613924,
+          0.021112044503860655
+        ]
+      },
+      "allVsVisible": {
+        "mean": -0.021588405533854438,
+        "min": -0.61104539456824,
+        "max": 0.42439841462595135,
+        "approx95": [
+          -0.05753761213872637,
+          0.014360801071017497
+        ]
+      },
+      "hiddenChoices": [
+        {
+          "seed": 4259371000,
+          "v1": "score:fullHouse:13",
+          "choice": "score:fives:10",
+          "dice": [
+            1,
+            5,
+            1,
+            1,
+            5
+          ],
+          "shown": "score:fullHouse:13",
+          "predicted": 0.4583333333333333,
+          "estimated": -0.5380353878027396
+        },
+        {
+          "seed": 4259371002,
+          "v1": "score:fours:4",
+          "choice": "score:choice:16",
+          "dice": [
+            4,
+            2,
+            2,
+            5,
+            3
+          ],
+          "shown": "score:fours:4",
+          "predicted": 0.4166666666666667,
+          "estimated": -0.61104539456824
+        },
+        {
+          "seed": 4259371028,
+          "v1": "score:fives:15",
+          "choice": "score:choice:25",
+          "dice": [
+            6,
+            4,
+            5,
+            5,
+            5
+          ],
+          "shown": "score:fives:15",
+          "predicted": 1.1666666666666667,
+          "estimated": 0.3408914565499508
+        },
+        {
+          "seed": 4259371048,
+          "v1": "score:fives:15",
+          "choice": "score:choice:22",
+          "dice": [
+            5,
+            5,
+            5,
+            1,
+            6
+          ],
+          "shown": "score:fives:15",
+          "predicted": 0.5,
+          "estimated": -0.10884375561934212
+        },
+        {
+          "seed": 4259371080,
+          "v1": "score:sixes:18",
+          "choice": "score:choice:25",
+          "dice": [
+            6,
+            2,
+            5,
+            6,
+            6
+          ],
+          "shown": "score:sixes:18",
+          "predicted": 0.375,
+          "estimated": 0.42439841462595135
+        },
+        {
+          "seed": 4259371104,
+          "v1": "score:sixes:18",
+          "choice": "score:choice:21",
+          "dice": [
+            6,
+            1,
+            2,
+            6,
+            6
+          ],
+          "shown": "score:sixes:18",
+          "predicted": 0.2916666666666667,
+          "estimated": -0.5445557258768651
+        },
+        {
+          "seed": 4259371120,
+          "v1": "score:fullHouse:24",
+          "choice": "score:choice:24",
+          "dice": [
+            4,
+            6,
+            4,
+            6,
+            4
+          ],
+          "shown": "score:fullHouse:24",
+          "predicted": 0.3333333333333333,
+          "estimated": -0.3444675614753995
+        }
+      ]
+    },
+    {
+      "roots": 64,
+      "eligible": 31,
+      "hasHidden": 32,
+      "shownChanged": 0,
+      "allChanged": 0,
+      "allHidden": 0,
+      "visibleVsV1": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      },
+      "allVsV1": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      },
+      "allVsVisible": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      },
+      "hiddenChoices": []
+    }
+  ],
+  "endpoints": 768,
+  "cold": 32
+}
