@@ -6,8 +6,11 @@
 int main(int argc,char** argv){
  using integer_tail::memo;
  using integer_tail::active;
- if(argc!=2||(string(argv[1])!="cold"&&string(argv[1])!="shared"))return 2;
- const bool shared=string(argv[1])=="shared";
+ if(argc!=2)return 2;
+ const string mode=argv[1];
+ if(mode!="cold"&&mode!="shared"&&mode!="shared-keep-completed")return 2;
+ const bool shared=mode!="cold";
+ const bool keepCompleted=mode=="shared-keep-completed";
 #ifdef ORACLE_RESEARCH_DEEP_BATCH
  static_assert(integer_tail::MAX_TURNS>=10);
  constexpr size_t hardCap=500000;
@@ -50,8 +53,18 @@ int main(int argc,char** argv){
   }catch(const runtime_error& e){
    cout.rdbuf(old);
    if(string(e.what())!="EXACT_RESOURCE_LIMIT_NO_FALLBACK"){cerr<<e.what()<<'\n';return 2;}
-   memo.clear();active=0;depth=0;
-   cout<<"{\"status\":\"STATE_LIMIT\"}\n";
+   // The recursive solver inserts only after a complete exact Bellman reduction.
+   // Unwinding discards unfinished stack frames; active is only a counter.
+   // The next row still clears on horizon change or insufficient hard-cap room.
+   if(!active||memo.size()+active!=size_t(limitStates)||memo.size()<before)return 2;
+   active=0;
+   if(keepCompleted){
+    cout<<"{\"status\":\"STATE_LIMIT\",\"memoBefore\":"<<before
+        <<",\"memoRetained\":"<<memo.size()<<",\"cleared\":"<<(cleared?"true":"false")<<"}\n";
+   }else{
+    memo.clear();depth=0;
+    cout<<"{\"status\":\"STATE_LIMIT\"}\n";
+   }
    continue;
   }catch(...){cout.rdbuf(old);throw;}
   cout.rdbuf(old);
