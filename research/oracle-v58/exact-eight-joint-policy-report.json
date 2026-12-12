@@ -1,0 +1,234 @@
+{
+  "cfg": {
+    "n": 72,
+    "seed": 4259131000,
+    "t": 8,
+    "tail": 7
+  },
+  "reached": 69,
+  "stopped": 3,
+  "n": 3343,
+  "cold": 378,
+  "variants": {
+    "category": {
+      "mean": 0.03594988104952956,
+      "min": 0,
+      "max": 0.14358822906816504,
+      "approx95": [
+        0.026773003138957044,
+        0.04512675896010207
+      ],
+      "positive": 53,
+      "negative": 0
+    },
+    "hold": {
+      "mean": 0.008965396480919794,
+      "min": 0,
+      "max": 0.11439545920842926,
+      "approx95": [
+        0.003312449494307172,
+        0.014618343467532416
+      ],
+      "positive": 15,
+      "negative": 0
+    },
+    "categoryHold": {
+      "mean": 0.05024919224181482,
+      "min": 0,
+      "max": 0.19699923312968384,
+      "approx95": [
+        0.03885300544703618,
+        0.061645379036593465
+      ],
+      "positive": 56,
+      "negative": 0
+    },
+    "timing": {
+      "mean": 0,
+      "min": 0,
+      "max": 0,
+      "approx95": null,
+      "positive": 0,
+      "negative": 0
+    },
+    "categoryTiming": {
+      "mean": 0.03594988104952956,
+      "min": 0,
+      "max": 0.14358822906816504,
+      "approx95": [
+        0.026773003138957044,
+        0.04512675896010207
+      ],
+      "positive": 53,
+      "negative": 0
+    },
+    "holdTiming": {
+      "mean": 0.008965396480919794,
+      "min": 0,
+      "max": 0.11439545920842926,
+      "approx95": [
+        0.003312449494307172,
+        0.014618343467532416
+      ],
+      "positive": 15,
+      "negative": 0
+    },
+    "joint": {
+      "mean": 0.05024919224181482,
+      "min": 0,
+      "max": 0.19699923312968384,
+      "approx95": [
+        0.03885300544703618,
+        0.061645379036593465
+      ],
+      "positive": 56,
+      "negative": 0
+    }
+  },
+  "byV1Timing": {
+    "roll": {
+      "n": 66,
+      "joint": {
+        "mean": 0.054817300627434354,
+        "min": 0,
+        "max": 0.19699923312968384,
+        "approx95": [
+          0.04298690980863078,
+          0.06664769144623793
+        ],
+        "positive": 56,
+        "negative": 0
+      },
+      "category": {
+        "mean": 0.03921805205403225,
+        "min": 0,
+        "max": 0.14358822906816504,
+        "approx95": [
+          0.02958600737331752,
+          0.048850096734746974
+        ],
+        "positive": 53,
+        "negative": 0
+      },
+      "hold": {
+        "mean": 0.009780432524639775,
+        "min": 0,
+        "max": 0.11439545920842926,
+        "approx95": [
+          0.0036479217322444597,
+          0.01591294331703509
+        ],
+        "positive": 15,
+        "negative": 0
+      },
+      "timing": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null,
+        "positive": 0,
+        "negative": 0
+      },
+      "strictJointTimingSwitch": 0
+    },
+    "bank": {
+      "n": 3,
+      "joint": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null,
+        "positive": 0,
+        "negative": 0
+      },
+      "category": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null,
+        "positive": 0,
+        "negative": 0
+      },
+      "hold": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null,
+        "positive": 0,
+        "negative": 0
+      },
+      "timing": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null,
+        "positive": 0,
+        "negative": 0
+      },
+      "strictJointTimingSwitch": 0
+    }
+  },
+  "interactions": {
+    "categoryHold": {
+      "mean": 0.005333914711365474,
+      "min": -0.021361614691548375,
+      "max": 0.05324540949607917,
+      "approx95": [
+        0.002282521183150675,
+        0.008385308239580273
+      ],
+      "positive": 17,
+      "negative": 2
+    },
+    "categoryTiming": {
+      "mean": 0,
+      "min": 0,
+      "max": 0,
+      "approx95": null,
+      "positive": 0,
+      "negative": 0
+    },
+    "holdTiming": {
+      "mean": 0,
+      "min": 0,
+      "max": 0,
+      "approx95": null,
+      "positive": 0,
+      "negative": 0
+    },
+    "joint": {
+      "mean": 0,
+      "min": 0,
+      "max": 0,
+      "approx95": null,
+      "positive": 0,
+      "negative": 0
+    }
+  },
+  "shapley": {
+    "category": {
+      "mean": 0.038616838405212295,
+      "min": 0,
+      "max": 0.1419843300915555,
+      "approx95": [
+        0.029536627921542602,
+        0.04769704888888199
+      ]
+    },
+    "hold": {
+      "mean": 0.011632353836602532,
+      "min": 0,
+      "max": 0.1199412140758389,
+      "approx95": [
+        0.005568087274738865,
+        0.0176966203984662
+      ]
+    },
+    "timing": {
+      "mean": 0,
+      "min": 0,
+      "max": 0,
+      "approx95": null
+    }
+  }
+}
