@@ -30,6 +30,8 @@ function exact(binary,p,z,cold){
   const values=z.weights.map(w=>w.reduce((s,[j,n])=>s+roll[j]*BigInt(n),0n));
   return {d:values.map(v=>v-values[z.ref]),n:cards.length,cold:cold?cards.length:0};
 }
+export {setup};
+if (import.meta.main) {
 if(mode==='parity'){
   let n=0;
   for(const [t,start,count] of [[8,C.trainSeed,C.nTrain],...C.phases.map((t,i)=>[t,C.testSeed+i*C.nTest,C.nTest])]){
@@ -107,4 +109,6 @@ if(mode==='parity'){
     }
   }
   console.log(JSON.stringify(out,null,2));
+}
+
 }
