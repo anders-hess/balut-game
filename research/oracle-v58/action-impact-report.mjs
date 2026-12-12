@@ -116,14 +116,24 @@ function displayRange([a,b], method, gap=false) {
   assert.equal(method,'bounded');
   return decimal(a,'down')+' til '+decimal(b,'up');
 }
+export function signedExactDelta(value) {
+  const n=exactInteger(value.numerator), d=exactInteger(value.denominator);
+  assert(d>0n);
+  if(!n)return '0,00';
+  const sign=n>0n?'+':'−';
+  const magnitude=n>0n?n:-n;
+  if(100n*magnitude<d)return sign+'<0,01';
+  return sign+decimal(fraction(magnitude,d));
+}
 const da=new Intl.NumberFormat('da-DK',{minimumFractionDigits:2,maximumFractionDigits:2});
-function label(a) {
+export function actionLabelDanish(a) {
   if(a.kind==='hold')return a.held.length?'Behold '+a.held.join(', '):'Kast alle terninger igen';
   if(a.kind==='scratch')return 'Streg '+CATEGORY_LABELS[a.category];
   return a.smallPoints+' i '+CATEGORY_LABELS[a.category];
 }
 export function renderDanish(report) {
   const method=report.method;
+  const compareV1=method==='exact' && typeof report.v1ActionId==='string';
   const fallbackLabel=report.boundaryFallback
     ? ' Otte slutture overskred beregningsloftet, så alle valg er beregnet på samme grundlag med syv.' : '';
   const continuationLabel=report.continuation==='v1-exact-ending'
@@ -135,10 +145,12 @@ export function renderDanish(report) {
     estimated:continuationLabel+' Intervallerne viser stikprøveusikkerhed, ikke usikkerhed om strategien.',
   }[method];
   assert(header);
-  const out=['## Forventede Big Points ved spillets afslutning','',header,'',
-    '| Valg | Forventede Big Points | '+(method==='estimated'?'Big Points bag højeste estimat':'Big Points bag bedste valg')+' |','| --- | ---: | ---: |'];
+  const extra=compareV1?' Big Points sammenlignes med v1’s valg nu; derefter beregnes alle valg med samme optimale fortsættelse.':'';
+  const out=['## Forventede Big Points ved spillets afslutning','',header+extra,'',
+    '| Valg | Forventede Big Points | '+(method==='estimated'?'Big Points bag højeste estimat':'Big Points bag bedste valg')+' |'+(compareV1?' Forskel fra v1 |':''),'| --- | ---: | ---: |'+(compareV1?' ---: |':'')];
   for(const a of report.rows){
-    let name=label(a);
+    let name=actionLabelDanish(a);
+    if(compareV1&&a.id===report.v1ActionId)name+=' (v1’s valg)';
     if(a.proof==='optimal')name+=' (optimalt)';
     const expected=method==='estimated'?
       da.format(a.finalBP)+(a.marginal95?' ('+a.marginal95.map(v=>da.format(v)).join(' til ')+')':''):
@@ -146,7 +158,7 @@ export function renderDanish(report) {
     const delta=method==='estimated'?
       (a.gapToLeadingEstimateBP>0&&a.gapToLeadingEstimateBP<0.01?'<0,01':da.format(a.gapToLeadingEstimateBP)):
       displayRange(a.gapToBestBP,method,true);
-    out.push('| '+name+' | '+expected+' | '+delta+' |');
+    out.push('| '+name+' | '+expected+' | '+delta+' |'+(compareV1?' '+signedExactDelta(a.deltaVsV1BP)+' |':''));
   }
   return out.join('\n')+'\n';
 }
