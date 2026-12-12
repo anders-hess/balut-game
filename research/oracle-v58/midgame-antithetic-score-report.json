@@ -1,0 +1,86 @@
+{
+  "cfg": {
+    "n": 64,
+    "root": 4259341000,
+    "propose": 2193400000,
+    "validate": 3193400000,
+    "stride": 128,
+    "turns": 16,
+    "nPropose": 16,
+    "nEval": 32,
+    "margin": 0.25
+  },
+  "eligible": 25,
+  "arms": [
+    {
+      "selected": 4,
+      "holdout": {
+        "mean": 0.0107421875,
+        "min": -0.21875,
+        "max": 1.03125,
+        "approx95": [
+          -0.022258268821977838,
+          0.04374264382197784
+        ]
+      },
+      "realized": {
+        "mean": 0.078125,
+        "min": -2,
+        "max": 5,
+        "approx95": [
+          -0.09814039038399519,
+          0.2543903903839952
+        ]
+      },
+      "holdoutSigns": [
+        2,
+        2,
+        60
+      ]
+    },
+    {
+      "selected": 5,
+      "holdout": {
+        "mean": 0.0078125,
+        "min": -0.21875,
+        "max": 1.03125,
+        "approx95": [
+          -0.025181788094683903,
+          0.0408067880946839
+        ]
+      },
+      "realized": {
+        "mean": 0.03125,
+        "min": 0,
+        "max": 2,
+        "approx95": [
+          -0.03,
+          0.0925
+        ]
+      },
+      "holdoutSigns": [
+        1,
+        4,
+        59
+      ]
+    }
+  ],
+  "rootPairedAntitheticMinusOrdinary": {
+    "mean": -0.0029296875,
+    "min": -0.125,
+    "max": 0.1875,
+    "approx95": [
+      -0.0113076705048527,
+      0.0054482955048527
+    ]
+  },
+  "varianceEqualBudget": [
+    1.629821428571429,
+    1.6030357142857143
+  ],
+  "switches": {
+    "both": 2,
+    "antitheticOnly": 3,
+    "ordinaryOnly": 2
+  }
+}
