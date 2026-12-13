@@ -1,0 +1,162 @@
+{
+  "cfg": {
+    "priced": false,
+    "base": 921001000,
+    "games": 4096,
+    "workers": 8,
+    "tail": 7,
+    "opening": [
+      22,
+      24
+    ],
+    "midgame": [
+      15,
+      18
+    ],
+    "cap": 100000
+  },
+  "comparison": {
+    "combinedMinusOpening": {
+      "mean": 0,
+      "min": 0,
+      "max": 0,
+      "approx95": null
+    },
+    "combinedMinusMidgame": {
+      "mean": 0,
+      "min": 0,
+      "max": 0,
+      "approx95": null
+    },
+    "interaction": {
+      "mean": 0,
+      "min": 0,
+      "max": 0,
+      "approx95": null
+    }
+  },
+  "incidence": {},
+  "unique": 0,
+  "denominator": "5080205616336551365807863517421057612496829492637697081118927610489209772128075776",
+  "summary": {
+    "opening": {
+      "changedGames": 0,
+      "switches": 0,
+      "won": 0,
+      "lost": 0,
+      "tied": 4096,
+      "gaps": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      },
+      "worst": [],
+      "topSwitches": []
+    },
+    "midgame": {
+      "changedGames": 0,
+      "switches": 0,
+      "won": 0,
+      "lost": 0,
+      "tied": 4096,
+      "gaps": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      },
+      "worst": [],
+      "topSwitches": []
+    },
+    "combined": {
+      "changedGames": 0,
+      "switches": 0,
+      "won": 0,
+      "lost": 0,
+      "tied": 4096,
+      "gaps": {
+        "mean": 0,
+        "min": 0,
+        "max": 0,
+        "approx95": null
+      },
+      "worst": [],
+      "topSwitches": []
+    }
+  },
+  "blocks": [
+    {
+      "firstSeed": 921001000,
+      "games": 512,
+      "sums": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "firstSeed": 921001512,
+      "games": 512,
+      "sums": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "firstSeed": 921002024,
+      "games": 512,
+      "sums": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "firstSeed": 921002536,
+      "games": 512,
+      "sums": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "firstSeed": 921003048,
+      "games": 512,
+      "sums": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "firstSeed": 921003560,
+      "games": 512,
+      "sums": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "firstSeed": 921004072,
+      "games": 512,
+      "sums": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "firstSeed": 921004584,
+      "games": 512,
+      "sums": [
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  ]
+}
