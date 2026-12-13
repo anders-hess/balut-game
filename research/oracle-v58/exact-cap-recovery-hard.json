@@ -1,0 +1,2181 @@
+{
+  "seed": 4259511183,
+  "suites": [
+    {
+      "arm": "base",
+      "retry": false,
+      "total": 13,
+      "rows": [
+        {
+          "turns": 9,
+          "dice": [
+            5,
+            6,
+            5,
+            2,
+            4
+          ],
+          "rolls": 2,
+          "low": "STATE_LIMIT",
+          "final": "STATE_LIMIT",
+          "route": "V1_FALLBACK",
+          "v1": "hold:000020",
+          "selected": "hold:000020",
+          "firstMs": 6261.539051000001,
+          "totalMs": 6261.597699
+        },
+        {
+          "turns": 9,
+          "dice": [
+            5,
+            4,
+            5,
+            3,
+            4
+          ],
+          "rolls": 1,
+          "low": "STATE_LIMIT",
+          "final": "STATE_LIMIT",
+          "route": "V1_FALLBACK",
+          "v1": "hold:000220",
+          "selected": "hold:000220",
+          "firstMs": 6651.5746899999995,
+          "totalMs": 6651.61484
+        },
+        {
+          "turns": 9,
+          "dice": [
+            5,
+            4,
+            5,
+            5,
+            4
+          ],
+          "rolls": 0,
+          "low": "STATE_LIMIT",
+          "final": "STATE_LIMIT",
+          "route": "V1_FALLBACK",
+          "v1": "score:fullHouse:23",
+          "selected": "score:fullHouse:23",
+          "firstMs": 6376.771825999998,
+          "totalMs": 6376.923492
+        },
+        {
+          "turns": 8,
+          "dice": [
+            3,
+            3,
+            2,
+            3,
+            4
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000100",
+          "selected": "hold:000100",
+          "states": 90235,
+          "gain": 0,
+          "firstMs": 2042.2210909999994,
+          "totalMs": 2042.5838719999992
+        },
+        {
+          "turns": 8,
+          "dice": [
+            4,
+            2,
+            3,
+            3,
+            4
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000200",
+          "selected": "hold:000200",
+          "states": 90235,
+          "gain": 0,
+          "firstMs": 2023.367253999997,
+          "totalMs": 2023.4724709999973
+        },
+        {
+          "turns": 8,
+          "dice": [
+            4,
+            6,
+            5,
+            3,
+            4
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:fours:8",
+          "selected": "score:choice:22",
+          "states": 72170,
+          "gain": 0.36805723595040046,
+          "firstMs": 1503.853755,
+          "totalMs": 1503.9316010000002
+        },
+        {
+          "turns": 7,
+          "dice": [
+            4,
+            5,
+            5,
+            5,
+            1
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000030",
+          "selected": "hold:000030",
+          "states": 32799,
+          "gain": 0,
+          "firstMs": 712.9422750000012,
+          "totalMs": 713.0922680000003
+        },
+        {
+          "turns": 7,
+          "dice": [
+            2,
+            5,
+            5,
+            5,
+            1
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000030",
+          "selected": "hold:000030",
+          "states": 32799,
+          "gain": 0,
+          "firstMs": 718.3664600000011,
+          "totalMs": 718.612046000002
+        },
+        {
+          "turns": 7,
+          "dice": [
+            4,
+            5,
+            5,
+            5,
+            4
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:fives:15",
+          "selected": "score:fives:15",
+          "states": 24569,
+          "gain": 0,
+          "firstMs": 505.00291300000026,
+          "totalMs": 505.05114500000127
+        },
+        {
+          "turns": 6,
+          "dice": [
+            1,
+            3,
+            2,
+            1,
+            1
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:300000",
+          "selected": "hold:300000",
+          "states": 10698,
+          "gain": 0,
+          "firstMs": 226.0151470000019,
+          "totalMs": 226.14601200000106
+        },
+        {
+          "turns": 6,
+          "dice": [
+            1,
+            2,
+            1,
+            1,
+            1
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:400000",
+          "selected": "hold:400000",
+          "states": 10698,
+          "gain": 0,
+          "firstMs": 239.76920099999916,
+          "totalMs": 240.0873449999999
+        },
+        {
+          "turns": 6,
+          "dice": [
+            1,
+            6,
+            1,
+            1,
+            1
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:sixes:6",
+          "selected": "score:sixes:6",
+          "states": 6098,
+          "gain": 0,
+          "firstMs": 184.41131600000153,
+          "totalMs": 184.48275300000023
+        },
+        {
+          "turns": 5,
+          "dice": [
+            4,
+            4,
+            2,
+            4,
+            3
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000300",
+          "selected": "hold:000300",
+          "states": 2628,
+          "gain": 0,
+          "firstMs": 57.24748100000215,
+          "totalMs": 57.334240000000136
+        },
+        {
+          "turns": 5,
+          "dice": [
+            4,
+            4,
+            6,
+            4,
+            5
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000300",
+          "selected": "hold:000300",
+          "states": 2628,
+          "gain": 0,
+          "firstMs": 50.85670299999765,
+          "totalMs": 50.938084999997955
+        },
+        {
+          "turns": 5,
+          "dice": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:balut:40",
+          "selected": "score:balut:40",
+          "states": 1319,
+          "gain": 0,
+          "firstMs": 26.82021199999872,
+          "totalMs": 26.841613999997207
+        },
+        {
+          "turns": 4,
+          "dice": [
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000000",
+          "selected": "hold:000000",
+          "states": 453,
+          "gain": 0,
+          "firstMs": 11.635726000000432,
+          "totalMs": 11.678029000002425
+        },
+        {
+          "turns": 4,
+          "dice": [
+            1,
+            1,
+            4,
+            3,
+            2
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000100",
+          "selected": "hold:000100",
+          "states": 453,
+          "gain": 0,
+          "firstMs": 11.468495999997685,
+          "totalMs": 11.552881999999954
+        },
+        {
+          "turns": 4,
+          "dice": [
+            2,
+            2,
+            4,
+            4,
+            3
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:fours:8",
+          "selected": "score:fours:8",
+          "states": 208,
+          "gain": 0,
+          "firstMs": 5.953033999998297,
+          "totalMs": 5.9664840000004915
+        },
+        {
+          "turns": 3,
+          "dice": [
+            3,
+            4,
+            2,
+            2,
+            2
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000100",
+          "selected": "hold:000000",
+          "states": 132,
+          "gain": 0.04273473142487952,
+          "firstMs": 5.924672999997711,
+          "totalMs": 6.014196000000084
+        },
+        {
+          "turns": 3,
+          "dice": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000010",
+          "selected": "hold:000010",
+          "states": 132,
+          "gain": 0,
+          "firstMs": 5.265328999998019,
+          "totalMs": 5.35583399999814
+        },
+        {
+          "turns": 3,
+          "dice": [
+            5,
+            1,
+            4,
+            6,
+            5
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:fours:4",
+          "selected": "score:fours:4",
+          "states": 42,
+          "gain": 0,
+          "firstMs": 3.2192789999971865,
+          "totalMs": 3.2295849999973143
+        },
+        {
+          "turns": 2,
+          "dice": [
+            2,
+            1,
+            3,
+            2,
+            5
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000010",
+          "selected": "hold:000010",
+          "states": 26,
+          "gain": 0,
+          "firstMs": 3.3780449999976554,
+          "totalMs": 3.4542789999977686
+        },
+        {
+          "turns": 2,
+          "dice": [
+            5,
+            1,
+            6,
+            6,
+            5
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000022",
+          "selected": "hold:000022",
+          "states": 26,
+          "gain": 0,
+          "firstMs": 3.6205079999999725,
+          "totalMs": 3.81058099999791
+        },
+        {
+          "turns": 2,
+          "dice": [
+            5,
+            1,
+            6,
+            6,
+            5
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:choice:23",
+          "selected": "score:choice:23",
+          "states": 1,
+          "gain": 0,
+          "firstMs": 2.699344000000565,
+          "totalMs": 2.70656500000041
+        },
+        {
+          "turns": 1,
+          "dice": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000000",
+          "selected": "hold:000000",
+          "states": 0,
+          "gain": 0,
+          "firstMs": 2.9477440000009665,
+          "totalMs": 2.97117900000012
+        },
+        {
+          "turns": 1,
+          "dice": [
+            4,
+            5,
+            4,
+            3,
+            4
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000010",
+          "selected": "hold:000010",
+          "states": 0,
+          "gain": 0,
+          "firstMs": 2.6723039999997127,
+          "totalMs": 2.885792000000947
+        },
+        {
+          "turns": 1,
+          "dice": [
+            3,
+            5,
+            5,
+            1,
+            1
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:choice:15",
+          "selected": "score:choice:15",
+          "states": 0,
+          "gain": 0,
+          "firstMs": 2.616149999998015,
+          "totalMs": 2.6241320000008272
+        }
+      ]
+    },
+    {
+      "arm": "base",
+      "retry": true,
+      "total": 12,
+      "rows": [
+        {
+          "turns": 9,
+          "dice": [
+            5,
+            6,
+            5,
+            2,
+            4
+          ],
+          "rolls": 2,
+          "low": "STATE_LIMIT",
+          "final": "SOLVED_INTEGER",
+          "route": "RETRY_EXACT",
+          "v1": "hold:000020",
+          "selected": "hold:000021",
+          "states": 297121,
+          "gain": 0.04697544985015049,
+          "firstMs": 6119.050031999999,
+          "totalMs": 13439.683312000001
+        },
+        {
+          "turns": 9,
+          "dice": [
+            5,
+            6,
+            5,
+            3,
+            4
+          ],
+          "rolls": 1,
+          "low": "STATE_LIMIT",
+          "final": "SOLVED_INTEGER",
+          "route": "RETRY_EXACT",
+          "v1": "hold:000020",
+          "selected": "hold:000121",
+          "states": 297121,
+          "gain": 0.09053034101942727,
+          "firstMs": 6070.037322000004,
+          "totalMs": 13380.162641000003
+        },
+        {
+          "turns": 9,
+          "dice": [
+            5,
+            6,
+            5,
+            5,
+            4
+          ],
+          "rolls": 0,
+          "low": "STATE_LIMIT",
+          "final": "SOLVED_INTEGER",
+          "route": "RETRY_EXACT",
+          "v1": "score:fives:15",
+          "selected": "score:choice:25",
+          "states": 255706,
+          "gain": 0.3675484505407247,
+          "firstMs": 5552.231408,
+          "totalMs": 11302.860749
+        },
+        {
+          "turns": 8,
+          "dice": [
+            3,
+            3,
+            2,
+            3,
+            4
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:003000",
+          "selected": "hold:003000",
+          "states": 123382,
+          "gain": 0,
+          "firstMs": 2625.0249630000035,
+          "totalMs": 2625.2219669999904
+        },
+        {
+          "turns": 8,
+          "dice": [
+            3,
+            3,
+            3,
+            3,
+            6
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:004000",
+          "selected": "hold:004000",
+          "states": 123382,
+          "gain": 0,
+          "firstMs": 2627.5038090000016,
+          "totalMs": 2627.586362000002
+        },
+        {
+          "turns": 8,
+          "dice": [
+            3,
+            3,
+            3,
+            3,
+            2
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:fours:0",
+          "selected": "score:fives:0",
+          "states": 90118,
+          "gain": 0.21036550341426424,
+          "firstMs": 1866.9391009999963,
+          "totalMs": 1866.9707280000002
+        },
+        {
+          "turns": 7,
+          "dice": [
+            4,
+            5,
+            5,
+            5,
+            1
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000030",
+          "selected": "hold:000030",
+          "states": 47983,
+          "gain": 0,
+          "firstMs": 951.0528550000017,
+          "totalMs": 951.1979019999999
+        },
+        {
+          "turns": 7,
+          "dice": [
+            2,
+            5,
+            5,
+            5,
+            1
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000030",
+          "selected": "hold:000030",
+          "states": 47983,
+          "gain": 0,
+          "firstMs": 946.6154990000068,
+          "totalMs": 946.7167300000001
+        },
+        {
+          "turns": 7,
+          "dice": [
+            4,
+            5,
+            5,
+            5,
+            4
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:fullHouse:23",
+          "selected": "score:fullHouse:23",
+          "states": 34392,
+          "gain": 0,
+          "firstMs": 666.0068030000111,
+          "totalMs": 666.0411340000137
+        },
+        {
+          "turns": 6,
+          "dice": [
+            1,
+            3,
+            2,
+            1,
+            1
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:300000",
+          "selected": "hold:300000",
+          "states": 12177,
+          "gain": 0,
+          "firstMs": 228.36378300000797,
+          "totalMs": 228.4661860000051
+        },
+        {
+          "turns": 6,
+          "dice": [
+            1,
+            2,
+            1,
+            1,
+            1
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:400000",
+          "selected": "hold:400000",
+          "states": 12177,
+          "gain": 0,
+          "firstMs": 226.15456199999608,
+          "totalMs": 226.23439100000542
+        },
+        {
+          "turns": 6,
+          "dice": [
+            1,
+            6,
+            1,
+            1,
+            1
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:sixes:6",
+          "selected": "score:sixes:6",
+          "states": 6727,
+          "gain": 0,
+          "firstMs": 124.66716799999995,
+          "totalMs": 124.6840830000001
+        },
+        {
+          "turns": 5,
+          "dice": [
+            4,
+            4,
+            2,
+            4,
+            3
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000300",
+          "selected": "hold:000300",
+          "states": 2863,
+          "gain": 0,
+          "firstMs": 53.136324000006425,
+          "totalMs": 53.19959800000652
+        },
+        {
+          "turns": 5,
+          "dice": [
+            4,
+            4,
+            6,
+            4,
+            5
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000300",
+          "selected": "hold:000300",
+          "states": 2863,
+          "gain": 0,
+          "firstMs": 52.55836199999612,
+          "totalMs": 52.65537700000277
+        },
+        {
+          "turns": 5,
+          "dice": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:balut:40",
+          "selected": "score:balut:40",
+          "states": 1522,
+          "gain": 0,
+          "firstMs": 27.46352200000547,
+          "totalMs": 27.47435800000676
+        },
+        {
+          "turns": 4,
+          "dice": [
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000000",
+          "selected": "hold:000000",
+          "states": 495,
+          "gain": 0,
+          "firstMs": 11.326966000007815,
+          "totalMs": 11.355137999998988
+        },
+        {
+          "turns": 4,
+          "dice": [
+            1,
+            1,
+            4,
+            3,
+            2
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000100",
+          "selected": "hold:000100",
+          "states": 495,
+          "gain": 0,
+          "firstMs": 10.856014000004507,
+          "totalMs": 10.94168200000422
+        },
+        {
+          "turns": 4,
+          "dice": [
+            2,
+            2,
+            4,
+            4,
+            3
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:fours:8",
+          "selected": "score:fours:8",
+          "states": 271,
+          "gain": 0,
+          "firstMs": 7.440262000003713,
+          "totalMs": 7.4504069999966305
+        },
+        {
+          "turns": 3,
+          "dice": [
+            3,
+            4,
+            2,
+            2,
+            2
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000100",
+          "selected": "hold:000100",
+          "states": 163,
+          "gain": 0,
+          "firstMs": 5.860745999991195,
+          "totalMs": 5.90876799999387
+        },
+        {
+          "turns": 3,
+          "dice": [
+            1,
+            4,
+            2,
+            4,
+            5
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000200",
+          "selected": "hold:000210",
+          "states": 163,
+          "gain": 0.036101107193541974,
+          "firstMs": 5.38404599999194,
+          "totalMs": 5.4347409999900265
+        },
+        {
+          "turns": 3,
+          "dice": [
+            5,
+            4,
+            4,
+            4,
+            5
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:fours:12",
+          "selected": "score:choice:22",
+          "states": 54,
+          "gain": 0.19995242314295247,
+          "firstMs": 3.708067999992636,
+          "totalMs": 3.716610999996192
+        },
+        {
+          "turns": 2,
+          "dice": [
+            2,
+            1,
+            3,
+            2,
+            5
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000010",
+          "selected": "hold:000010",
+          "states": 27,
+          "gain": 0,
+          "firstMs": 3.3202799999999115,
+          "totalMs": 3.5138089999963995
+        },
+        {
+          "turns": 2,
+          "dice": [
+            5,
+            1,
+            6,
+            6,
+            5
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000022",
+          "selected": "hold:000022",
+          "states": 27,
+          "gain": 0,
+          "firstMs": 3.1600319999997737,
+          "totalMs": 3.210866999987047
+        },
+        {
+          "turns": 2,
+          "dice": [
+            5,
+            1,
+            6,
+            6,
+            5
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:fours:0",
+          "selected": "score:fours:0",
+          "states": 2,
+          "gain": 0,
+          "firstMs": 2.4948500000027707,
+          "totalMs": 2.5009290000016335
+        },
+        {
+          "turns": 1,
+          "dice": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000000",
+          "selected": "hold:000000",
+          "states": 0,
+          "gain": 0,
+          "firstMs": 2.8247410000039963,
+          "totalMs": 2.8441299999976764
+        },
+        {
+          "turns": 1,
+          "dice": [
+            4,
+            5,
+            4,
+            3,
+            4
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000010",
+          "selected": "hold:000010",
+          "states": 0,
+          "gain": 0,
+          "firstMs": 2.5826899999956368,
+          "totalMs": 2.6115629999985686
+        },
+        {
+          "turns": 1,
+          "dice": [
+            3,
+            5,
+            5,
+            1,
+            1
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:choice:15",
+          "selected": "score:choice:15",
+          "states": 0,
+          "gain": 0,
+          "firstMs": 2.3147310000058496,
+          "totalMs": 2.3202190000010887
+        }
+      ]
+    },
+    {
+      "arm": "patched",
+      "retry": false,
+      "total": 13,
+      "rows": [
+        {
+          "turns": 9,
+          "dice": [
+            5,
+            6,
+            5,
+            2,
+            4
+          ],
+          "rolls": 2,
+          "low": "STATE_LIMIT",
+          "final": "STATE_LIMIT",
+          "route": "V1_FALLBACK",
+          "v1": "hold:000020",
+          "selected": "hold:000020",
+          "firstMs": 5223.303799999994,
+          "totalMs": 5223.410239000004
+        },
+        {
+          "turns": 9,
+          "dice": [
+            5,
+            4,
+            5,
+            3,
+            4
+          ],
+          "rolls": 1,
+          "low": "STATE_LIMIT",
+          "final": "STATE_LIMIT",
+          "route": "V1_FALLBACK",
+          "v1": "hold:000220",
+          "selected": "hold:000220",
+          "firstMs": 5368.633808999992,
+          "totalMs": 5368.685767000003
+        },
+        {
+          "turns": 9,
+          "dice": [
+            5,
+            4,
+            5,
+            5,
+            4
+          ],
+          "rolls": 0,
+          "low": "STATE_LIMIT",
+          "final": "STATE_LIMIT",
+          "route": "V1_FALLBACK",
+          "v1": "score:fullHouse:23",
+          "selected": "score:fullHouse:23",
+          "firstMs": 5239.780765999996,
+          "totalMs": 5239.79278399999
+        },
+        {
+          "turns": 8,
+          "dice": [
+            3,
+            3,
+            2,
+            3,
+            4
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000100",
+          "selected": "hold:000100",
+          "states": 102047,
+          "gain": 0,
+          "firstMs": 2011.137143,
+          "totalMs": 2011.6337639999983
+        },
+        {
+          "turns": 8,
+          "dice": [
+            4,
+            2,
+            3,
+            3,
+            4
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000200",
+          "selected": "hold:000200",
+          "states": 102047,
+          "gain": 0,
+          "firstMs": 2007.6425679999957,
+          "totalMs": 2007.7104799999943
+        },
+        {
+          "turns": 8,
+          "dice": [
+            4,
+            6,
+            5,
+            3,
+            4
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:fours:8",
+          "selected": "score:choice:22",
+          "states": 79549,
+          "gain": 0.43656927026626496,
+          "firstMs": 1550.9680910000025,
+          "totalMs": 1550.9936799999996
+        },
+        {
+          "turns": 7,
+          "dice": [
+            4,
+            5,
+            5,
+            5,
+            1
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000030",
+          "selected": "hold:000030",
+          "states": 17217,
+          "gain": 0,
+          "firstMs": 306.13525999999547,
+          "totalMs": 306.1980939999921
+        },
+        {
+          "turns": 7,
+          "dice": [
+            2,
+            5,
+            5,
+            5,
+            1
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000030",
+          "selected": "hold:000030",
+          "states": 17217,
+          "gain": 0,
+          "firstMs": 309.1860180000076,
+          "totalMs": 309.3961910000071
+        },
+        {
+          "turns": 7,
+          "dice": [
+            4,
+            5,
+            5,
+            5,
+            4
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:fives:15",
+          "selected": "score:fives:15",
+          "states": 13411,
+          "gain": 0,
+          "firstMs": 239.03543300001184,
+          "totalMs": 239.06476600001042
+        },
+        {
+          "turns": 6,
+          "dice": [
+            1,
+            3,
+            2,
+            1,
+            1
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:300000",
+          "selected": "hold:300000",
+          "states": 6456,
+          "gain": 0,
+          "firstMs": 116.03157099999953,
+          "totalMs": 116.0881459999946
+        },
+        {
+          "turns": 6,
+          "dice": [
+            1,
+            2,
+            1,
+            1,
+            1
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:400000",
+          "selected": "hold:400000",
+          "states": 6456,
+          "gain": 0,
+          "firstMs": 116.90767700001015,
+          "totalMs": 116.96906800000579
+        },
+        {
+          "turns": 6,
+          "dice": [
+            1,
+            6,
+            1,
+            1,
+            1
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:sixes:6",
+          "selected": "score:sixes:6",
+          "states": 4071,
+          "gain": 0,
+          "firstMs": 70.63186899998982,
+          "totalMs": 70.66040199999406
+        },
+        {
+          "turns": 5,
+          "dice": [
+            4,
+            4,
+            2,
+            4,
+            3
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000300",
+          "selected": "hold:000300",
+          "states": 2052,
+          "gain": 0,
+          "firstMs": 38.86390900000697,
+          "totalMs": 38.92382799999905
+        },
+        {
+          "turns": 5,
+          "dice": [
+            4,
+            4,
+            6,
+            4,
+            5
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000300",
+          "selected": "hold:000300",
+          "states": 2052,
+          "gain": 0,
+          "firstMs": 38.00480399999651,
+          "totalMs": 38.09264499999699
+        },
+        {
+          "turns": 5,
+          "dice": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:balut:40",
+          "selected": "score:balut:40",
+          "states": 1212,
+          "gain": 0,
+          "firstMs": 25.32819400000153,
+          "totalMs": 25.371278000005987
+        },
+        {
+          "turns": 4,
+          "dice": [
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000000",
+          "selected": "hold:000000",
+          "states": 461,
+          "gain": 0,
+          "firstMs": 11.78689299999678,
+          "totalMs": 11.82770399999572
+        },
+        {
+          "turns": 4,
+          "dice": [
+            1,
+            1,
+            4,
+            3,
+            2
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000100",
+          "selected": "hold:000100",
+          "states": 461,
+          "gain": 0,
+          "firstMs": 10.76952600000368,
+          "totalMs": 10.811417999997502
+        },
+        {
+          "turns": 4,
+          "dice": [
+            2,
+            2,
+            4,
+            4,
+            3
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:fours:8",
+          "selected": "score:fours:8",
+          "states": 213,
+          "gain": 0,
+          "firstMs": 6.18164500000421,
+          "totalMs": 6.1923510000051465
+        },
+        {
+          "turns": 3,
+          "dice": [
+            3,
+            4,
+            2,
+            2,
+            2
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000000",
+          "selected": "hold:000000",
+          "states": 104,
+          "gain": 0,
+          "firstMs": 4.951160999989952,
+          "totalMs": 4.983428999999887
+        },
+        {
+          "turns": 3,
+          "dice": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000110",
+          "selected": "hold:000110",
+          "states": 104,
+          "gain": 0,
+          "firstMs": 4.422028000000864,
+          "totalMs": 4.470719999997527
+        },
+        {
+          "turns": 3,
+          "dice": [
+            5,
+            1,
+            4,
+            4,
+            5
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:fours:8",
+          "selected": "score:fours:8",
+          "states": 49,
+          "gain": 0,
+          "firstMs": 7.397257000004174,
+          "totalMs": 7.412259999997332
+        },
+        {
+          "turns": 2,
+          "dice": [
+            2,
+            1,
+            3,
+            2,
+            5
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000010",
+          "selected": "hold:000010",
+          "states": 21,
+          "gain": 0,
+          "firstMs": 3.5985249999939697,
+          "totalMs": 3.6419999999925494
+        },
+        {
+          "turns": 2,
+          "dice": [
+            5,
+            1,
+            6,
+            6,
+            5
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000022",
+          "selected": "hold:000022",
+          "states": 21,
+          "gain": 0,
+          "firstMs": 3.217025999998441,
+          "totalMs": 3.2612320000043837
+        },
+        {
+          "turns": 2,
+          "dice": [
+            5,
+            1,
+            6,
+            6,
+            5
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:sixes:12",
+          "selected": "score:sixes:12",
+          "states": 2,
+          "gain": 0,
+          "firstMs": 3.158527999999933,
+          "totalMs": 3.166940999988583
+        },
+        {
+          "turns": 1,
+          "dice": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000000",
+          "selected": "hold:000000",
+          "states": 0,
+          "gain": 0,
+          "firstMs": 2.955686000001151,
+          "totalMs": 2.9986899999930756
+        },
+        {
+          "turns": 1,
+          "dice": [
+            4,
+            5,
+            4,
+            3,
+            4
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000010",
+          "selected": "hold:000010",
+          "states": 0,
+          "gain": 0,
+          "firstMs": 3.0767869999981485,
+          "totalMs": 3.1566559999919264
+        },
+        {
+          "turns": 1,
+          "dice": [
+            3,
+            5,
+            5,
+            1,
+            1
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:choice:15",
+          "selected": "score:choice:15",
+          "states": 0,
+          "gain": 0,
+          "firstMs": 2.8114610000047833,
+          "totalMs": 2.8185320000047795
+        }
+      ]
+    },
+    {
+      "arm": "patched",
+      "retry": true,
+      "total": 13,
+      "rows": [
+        {
+          "turns": 9,
+          "dice": [
+            5,
+            6,
+            5,
+            2,
+            4
+          ],
+          "rolls": 2,
+          "low": "STATE_LIMIT",
+          "final": "SOLVED_INTEGER",
+          "route": "RETRY_EXACT",
+          "v1": "hold:000020",
+          "selected": "hold:000021",
+          "states": 349409,
+          "gain": 0.01874907727042702,
+          "firstMs": 5456.179728000003,
+          "totalMs": 13177.783620000002
+        },
+        {
+          "turns": 9,
+          "dice": [
+            5,
+            6,
+            5,
+            3,
+            4
+          ],
+          "rolls": 1,
+          "low": "STATE_LIMIT",
+          "final": "SOLVED_INTEGER",
+          "route": "RETRY_EXACT",
+          "v1": "hold:000020",
+          "selected": "hold:000021",
+          "states": 349409,
+          "gain": 0.05241035300224993,
+          "firstMs": 5318.967082999996,
+          "totalMs": 12962.117011999988
+        },
+        {
+          "turns": 9,
+          "dice": [
+            5,
+            6,
+            5,
+            5,
+            6
+          ],
+          "rolls": 0,
+          "low": "STATE_LIMIT",
+          "final": "SOLVED_INTEGER",
+          "route": "RETRY_EXACT",
+          "v1": "score:fullHouse:27",
+          "selected": "score:fullHouse:27",
+          "states": 287404,
+          "gain": 0,
+          "firstMs": 5400.59300399998,
+          "totalMs": 11673.465857999996
+        },
+        {
+          "turns": 8,
+          "dice": [
+            3,
+            3,
+            2,
+            3,
+            4
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000100",
+          "selected": "hold:000100",
+          "states": 101759,
+          "gain": 0,
+          "firstMs": 2081.879068999988,
+          "totalMs": 2081.9506349999865
+        },
+        {
+          "turns": 8,
+          "dice": [
+            4,
+            2,
+            3,
+            3,
+            4
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000200",
+          "selected": "hold:000200",
+          "states": 101759,
+          "gain": 0,
+          "firstMs": 2022.2218960000027,
+          "totalMs": 2022.2873240000044
+        },
+        {
+          "turns": 8,
+          "dice": [
+            4,
+            6,
+            5,
+            3,
+            4
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:fours:8",
+          "selected": "score:choice:22",
+          "states": 79440,
+          "gain": 0.41693987891940976,
+          "firstMs": 1536.3126800000027,
+          "totalMs": 1536.3371869999974
+        },
+        {
+          "turns": 7,
+          "dice": [
+            4,
+            5,
+            5,
+            5,
+            1
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000030",
+          "selected": "hold:000030",
+          "states": 17139,
+          "gain": 0,
+          "firstMs": 301.4228379999986,
+          "totalMs": 301.7555239999783
+        },
+        {
+          "turns": 7,
+          "dice": [
+            2,
+            5,
+            5,
+            5,
+            1
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000030",
+          "selected": "hold:000030",
+          "states": 17139,
+          "gain": 0,
+          "firstMs": 302.59794000000693,
+          "totalMs": 302.65259100002004
+        },
+        {
+          "turns": 7,
+          "dice": [
+            4,
+            5,
+            5,
+            5,
+            4
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:fives:15",
+          "selected": "score:fives:15",
+          "states": 13376,
+          "gain": 0,
+          "firstMs": 230.8732510000118,
+          "totalMs": 230.89322100000572
+        },
+        {
+          "turns": 6,
+          "dice": [
+            1,
+            3,
+            2,
+            1,
+            1
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000000",
+          "selected": "hold:300000",
+          "states": 6415,
+          "gain": 0.026541581648530876,
+          "firstMs": 110.2812649999978,
+          "totalMs": 110.36910599999828
+        },
+        {
+          "turns": 6,
+          "dice": [
+            1,
+            2,
+            1,
+            1,
+            1
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:400000",
+          "selected": "hold:400000",
+          "states": 6415,
+          "gain": 0,
+          "firstMs": 110.43002699999488,
+          "totalMs": 110.46091299998807
+        },
+        {
+          "turns": 6,
+          "dice": [
+            1,
+            6,
+            1,
+            1,
+            1
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:sixes:6",
+          "selected": "score:sixes:6",
+          "states": 4063,
+          "gain": 0,
+          "firstMs": 69.73998899999424,
+          "totalMs": 69.75004399998579
+        },
+        {
+          "turns": 5,
+          "dice": [
+            4,
+            4,
+            2,
+            4,
+            3
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000300",
+          "selected": "hold:000300",
+          "states": 2048,
+          "gain": 0,
+          "firstMs": 36.75773400001344,
+          "totalMs": 36.799216000013985
+        },
+        {
+          "turns": 5,
+          "dice": [
+            4,
+            4,
+            6,
+            4,
+            5
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000300",
+          "selected": "hold:000300",
+          "states": 2048,
+          "gain": 0,
+          "firstMs": 38.14459199999692,
+          "totalMs": 38.20273799999268
+        },
+        {
+          "turns": 5,
+          "dice": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:balut:40",
+          "selected": "score:balut:40",
+          "states": 1215,
+          "gain": 0,
+          "firstMs": 21.483540999994148,
+          "totalMs": 21.496008999994956
+        },
+        {
+          "turns": 4,
+          "dice": [
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000000",
+          "selected": "hold:000000",
+          "states": 469,
+          "gain": 0,
+          "firstMs": 10.000170000013895,
+          "totalMs": 10.02691000001505
+        },
+        {
+          "turns": 4,
+          "dice": [
+            1,
+            1,
+            4,
+            3,
+            2
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000100",
+          "selected": "hold:000100",
+          "states": 469,
+          "gain": 0,
+          "firstMs": 10.545833000011044,
+          "totalMs": 10.585422000003746
+        },
+        {
+          "turns": 4,
+          "dice": [
+            2,
+            2,
+            4,
+            4,
+            3
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:fours:8",
+          "selected": "score:fours:8",
+          "states": 207,
+          "gain": 0,
+          "firstMs": 5.476686000009067,
+          "totalMs": 5.485639000020456
+        },
+        {
+          "turns": 3,
+          "dice": [
+            3,
+            4,
+            2,
+            2,
+            2
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000000",
+          "selected": "hold:000000",
+          "states": 107,
+          "gain": 0,
+          "firstMs": 4.215705000009621,
+          "totalMs": 4.242735000007087
+        },
+        {
+          "turns": 3,
+          "dice": [
+            1,
+            3,
+            2,
+            4,
+            5
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000010",
+          "selected": "hold:000110",
+          "states": 107,
+          "gain": 0.0054583813867572035,
+          "firstMs": 4.411137000017334,
+          "totalMs": 4.452168000017991
+        },
+        {
+          "turns": 3,
+          "dice": [
+            5,
+            1,
+            4,
+            4,
+            5
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:fours:8",
+          "selected": "score:fours:8",
+          "states": 43,
+          "gain": 0,
+          "firstMs": 3.3062389999977313,
+          "totalMs": 3.314461999980267
+        },
+        {
+          "turns": 2,
+          "dice": [
+            2,
+            1,
+            3,
+            2,
+            5
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000010",
+          "selected": "hold:000010",
+          "states": 16,
+          "gain": 0,
+          "firstMs": 2.9757969999918714,
+          "totalMs": 3.006863999995403
+        },
+        {
+          "turns": 2,
+          "dice": [
+            5,
+            1,
+            6,
+            6,
+            5
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000022",
+          "selected": "hold:000022",
+          "states": 16,
+          "gain": 0,
+          "firstMs": 3.035024999990128,
+          "totalMs": 3.068284999986645
+        },
+        {
+          "turns": 2,
+          "dice": [
+            5,
+            1,
+            6,
+            6,
+            5
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:sixes:12",
+          "selected": "score:sixes:12",
+          "states": 2,
+          "gain": 0,
+          "firstMs": 2.4729870000155643,
+          "totalMs": 2.478484999999637
+        },
+        {
+          "turns": 1,
+          "dice": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "rolls": 2,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000000",
+          "selected": "hold:000000",
+          "states": 0,
+          "gain": 0,
+          "firstMs": 2.870809999993071,
+          "totalMs": 2.889448000001721
+        },
+        {
+          "turns": 1,
+          "dice": [
+            4,
+            5,
+            4,
+            3,
+            4
+          ],
+          "rolls": 1,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "hold:000010",
+          "selected": "hold:000010",
+          "states": 0,
+          "gain": 0,
+          "firstMs": 3.301703000004636,
+          "totalMs": 3.3272310000029393
+        },
+        {
+          "turns": 1,
+          "dice": [
+            3,
+            5,
+            5,
+            1,
+            1
+          ],
+          "rolls": 0,
+          "low": "SOLVED_INTEGER",
+          "final": "SOLVED_INTEGER",
+          "route": "DIRECT_EXACT",
+          "v1": "score:choice:15",
+          "selected": "score:choice:15",
+          "states": 0,
+          "gain": 0,
+          "firstMs": 2.4902230000006966,
+          "totalMs": 2.4953500000119675
+        }
+      ]
+    }
+  ]
+}

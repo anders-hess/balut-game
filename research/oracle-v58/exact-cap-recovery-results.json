@@ -1,0 +1,107 @@
+{
+  "design": {
+    "hardSeed": 4259511183,
+    "freshSeed": 4259541000,
+    "n": 32,
+    "capLow": 250000,
+    "capHigh": 1000000,
+    "timeoutMs": 60000
+  },
+  "hard": [
+    {
+      "arm": "base",
+      "retry": false,
+      "total": 13,
+      "routes": {
+        "DIRECT_EXACT": 24,
+        "RETRY_EXACT": 0,
+        "V1_FALLBACK": 3
+      },
+      "better": 2,
+      "worstMs": 6651.61484,
+      "meanObservedActionGain": 0.015214517310195555,
+      "maxObservedActionGain": 0.36805723595040046
+    },
+    {
+      "arm": "base",
+      "retry": true,
+      "total": 12,
+      "routes": {
+        "DIRECT_EXACT": 24,
+        "RETRY_EXACT": 3,
+        "V1_FALLBACK": 0
+      },
+      "better": 6,
+      "worstMs": 13439.683312000001,
+      "meanObservedActionGain": 0.035239750931891155,
+      "maxObservedActionGain": 0.3675484505407247
+    },
+    {
+      "arm": "patched",
+      "retry": false,
+      "total": 13,
+      "routes": {
+        "DIRECT_EXACT": 24,
+        "RETRY_EXACT": 0,
+        "V1_FALLBACK": 3
+      },
+      "better": 1,
+      "worstMs": 5368.685767000003,
+      "meanObservedActionGain": 0.01616923223208389,
+      "maxObservedActionGain": 0.43656927026626496
+    },
+    {
+      "arm": "patched",
+      "retry": true,
+      "total": 13,
+      "routes": {
+        "DIRECT_EXACT": 24,
+        "RETRY_EXACT": 3,
+        "V1_FALLBACK": 0
+      },
+      "better": 5,
+      "worstMs": 13177.783620000002,
+      "meanObservedActionGain": 0.01926293600842129,
+      "maxObservedActionGain": 0.41693987891940976
+    }
+  ],
+  "fresh": {
+    "9": {
+      "routes": {
+        "DIRECT_EXACT": 32,
+        "RETRY_EXACT": 0,
+        "V1_FALLBACK": 0
+      },
+      "better": 13,
+      "worstMs": 4789.753837,
+      "expectedImprovement": {
+        "mean": 0.03259546416292744,
+        "min": 0,
+        "max": 0.19999815413505098,
+        "approx95": [
+          0.013223943176800736,
+          0.051966985149054144
+        ]
+      }
+    },
+    "10": {
+      "routes": {
+        "DIRECT_EXACT": 22,
+        "RETRY_EXACT": 0,
+        "V1_FALLBACK": 10
+      },
+      "better": 7,
+      "worstMs": 6702.482421000001,
+      "expectedImprovement": {
+        "mean": 0.01606580536931338,
+        "min": 0,
+        "max": 0.12181311459825653,
+        "approx95": [
+          0.0038183981775355286,
+          0.028313212561091233
+        ]
+      }
+    }
+  },
+  "coldActions": 161
+}
