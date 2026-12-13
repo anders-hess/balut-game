@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="da">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balut · Oracle i prøverum</title>
+<style>
+:root{color-scheme:light;font:16px/1.5 system-ui;color:#172131;background:#f4f6f9}
+main{max-width:680px;margin:auto;padding:20px} h1{font-size:clamp(25px,6vw,36px);line-height:1.15;margin:6px 0}
+p{margin:8px 0}.eyebrow{font-size:.77rem;letter-spacing:.1em;color:#405a6b}
+#card{margin-top:16px;background:white;border-radius:14px;padding:14px}
+label,button,select{font:inherit} button,select{margin:4px 0;padding:7px;min-height:44px}
+#dice{font:bold 1.15rem ui-monospace;letter-spacing:.2em;color:#0b6558}.table{overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:.86rem} th,td{padding:7px;text-align:left;border-bottom:1px solid #e3e7ed}
+.is-best{background:#e2f5ee} .subtle{font-size:.85rem;color:#405a6b}
+</style>
+<main>
+<p class="eyebrow">BALUT · ISOLERET PRØVERUM</p>
+<h1>Oracle: Hvad er valget værd?</h1>
+<p>Se rådgivning på udvalgte scorekort. Det rigtige spil ændres ikke.</p>
+<label for="example">Prøvescorekort</label>
+<select id="example"><option value="0">Ni ture tilbage</option><option value="1">Ti ture tilbage</option></select>
+<button id="prepare">Klargør scorekort</button>
+<section id="card">
+<label for="stage">Kast</label>
+<select id="stage" disabled><option value="0">Første</option><option value="1">Andet</option><option value="2">Tredje</option></select>
+<button id="show" disabled>Vis råd</button>
+<p id="dice"></p>
+<p id="status" role="status">Vælg et scorekort, og klargør det.</p>
+<p id="recommendation"></p>
+<div id="numbers" class="table" hidden>
+<p class="subtle">Big Points ved spillets afslutning. Forskellen mod v1 gælder valget lige nu med samme optimale fortsættelse.</p>
+<table><thead><tr><th>Valg</th><th>Forventede Big Points</th><th>Mod v1</th></tr></thead><tbody></tbody></table>
+</div>
+</section>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+let request=0, revision=null;
+function reset(status){el('status').textContent=status;el('dice').textContent='';
+  el('recommendation').textContent='';el('numbers').hidden=true;document.querySelector('tbody').replaceChildren();}
+function render(r){
+  el('dice').textContent=r.dice.join(' · ');
+  el('status').textContent=r.message;
+  el('recommendation').textContent='Anbefalet valg: '+r.recommended;
+  if(r.method!=='exact')return;
+  for(const a of r.rows){
+    const tr=document.createElement('tr');if(a.recommended)tr.className='is-best';
+    for(const text of [a.label+(a.baseline?' (v1’s valg)':''),a.expected,a.delta]){
+      const td=document.createElement('td');td.textContent=text;tr.append(td);}
+    document.querySelector('tbody').append(tr);
+  }
+  el('numbers').hidden=false;
+}
+el('example').onchange=()=>{request++;revision=null;el('show').disabled=true;el('stage').disabled=true;reset('Klargør det nye scorekort.');};
+el('stage').onchange=()=>{request++;reset('Vis et nyt råd for dette kast.');};
+el('prepare').onclick=async()=>{
+  const id=++request,index=el('example').value;revision=null;el('show').disabled=true;el('stage').disabled=true;reset('Klargør scorekort …');
+  try{
+    const r=await fetch('/prepare?eksempel='+index,{method:'POST'});
+    if(id!==request)return;if(!r.ok)throw Error('prepare');
+    const result=await r.json();if(id!==request)return;
+    revision=result.revision;el('show').disabled=false;el('stage').disabled=false;
+    reset('Oracle forbereder rådet. Du kan allerede bede om v1’s råd.');
+  }catch{if(id===request)reset('Klargøringen kunne ikke starte.');}
+};
+el('show').onclick=async()=>{
+  const id=++request, index=el('example').value,roll=el('stage').value;
+  reset('Henter råd …');
+  try{
+    const r=await fetch('/advice?eksempel='+index+'&kast='+roll+'&revision='+revision);
+    if(id!==request)return;
+    if(r.status===409){reset('Vis rådet igen for det aktuelle kast.');return;}
+    if(!r.ok)throw Error('advice');
+    const result=await r.json();if(id===request)render(result);
+  }catch{if(id===request)reset('Rådet kunne ikke hentes.');}
+};
+</script>
+</html>

@@ -1,0 +1,7 @@
+# Isolated Oracle player preview (not deployed)
+
+This single-user loopback preview shows two fixed Balut scorecards, with nine or ten turns left, and three illustrative roll stages per card. It uses the real background worker and V1 fallback. A table reports expected final Big Points and differences from V1 only after the current scorecard and roll have a matching exact result. Changing rolls removes the previous point table immediately; late responses cannot bring it back. The preparation state is independent of the existing app.
+
+Run `bash run_prepared_cap_preview.sh`, then open the printed loopback address on that same computer. Use `bash run_prepared_cap_preview.sh --check` for the HTTP/native-worker and scripted client checks. The prototype is single-user test code: it binds only to loopback, offers fixed fixtures, rejects foreign origins and stale revisions, and is not suitable for public hosting or direct integration.
+
+Verified both checks. The HTTP test exercised a real local worker from pending to exact at three roll stages, then switched the board and verified stale rejection and a forced cap without numbers. The client test ran the actual page script against an instrumented DOM and covered clearing the table, suppressing late responses, and keeping numeric fields hidden on fallback. Opening the private loopback address from the separate cloud browser was not possible; a visual or mobile test remains open. Nothing was deployed or changed in the app.
