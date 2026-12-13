@@ -1,0 +1,394 @@
+{
+  "design": {
+    "freshSeed": 4259571000,
+    "n": 12,
+    "hardSeed": 4259511183,
+    "capLow": 250000,
+    "capNine": 400000,
+    "windows": [
+      0,
+      1000,
+      3000,
+      5000,
+      7500,
+      10000,
+      15000
+    ]
+  },
+  "checkedNumerators": 412,
+  "hard": {
+    "original": {
+      "windows": {
+        "0": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "1000": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "3000": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "5000": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "7500": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "10000": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "15000": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        }
+      },
+      "solved": 0,
+      "worstMs": 7006.337152
+    },
+    "adaptive": {
+      "windows": {
+        "0": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "1000": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "3000": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "5000": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "7500": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "10000": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "15000": {
+          "exact": 1,
+          "better": 1,
+          "perStartGain": 0.00937453863521351
+        }
+      },
+      "solved": 2,
+      "worstMs": 15030.391422
+    },
+    "upfront": {
+      "windows": {
+        "0": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "1000": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "3000": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "5000": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "7500": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "10000": {
+          "exact": 2,
+          "better": 2,
+          "perStartGain": 0.032862263560288756
+        },
+        "15000": {
+          "exact": 2,
+          "better": 2,
+          "perStartGain": 0.032862263560288756
+        }
+      },
+      "solved": 2,
+      "worstMs": 8643.616341
+    }
+  },
+  "fresh9": {
+    "original": {
+      "windows": {
+        "0": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "1000": {
+          "exact": 5,
+          "better": 1,
+          "perStartGain": 0.0004076508854934952
+        },
+        "3000": {
+          "exact": 10,
+          "better": 3,
+          "perStartGain": 0.012355965459077044
+        },
+        "5000": {
+          "exact": 12,
+          "better": 3,
+          "perStartGain": 0.012355965459077044
+        },
+        "7500": {
+          "exact": 12,
+          "better": 3,
+          "perStartGain": 0.012355965459077044
+        },
+        "10000": {
+          "exact": 12,
+          "better": 3,
+          "perStartGain": 0.012355965459077044
+        },
+        "15000": {
+          "exact": 12,
+          "better": 3,
+          "perStartGain": 0.012355965459077044
+        }
+      },
+      "solved": 12,
+      "worstMs": 3564.2598390000003
+    },
+    "adaptive": {
+      "windows": {
+        "0": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "1000": {
+          "exact": 5,
+          "better": 1,
+          "perStartGain": 0.0004076508854934952
+        },
+        "3000": {
+          "exact": 10,
+          "better": 3,
+          "perStartGain": 0.012355965459077044
+        },
+        "5000": {
+          "exact": 12,
+          "better": 3,
+          "perStartGain": 0.012355965459077044
+        },
+        "7500": {
+          "exact": 12,
+          "better": 3,
+          "perStartGain": 0.012355965459077044
+        },
+        "10000": {
+          "exact": 12,
+          "better": 3,
+          "perStartGain": 0.012355965459077044
+        },
+        "15000": {
+          "exact": 12,
+          "better": 3,
+          "perStartGain": 0.012355965459077044
+        }
+      },
+      "solved": 12,
+      "worstMs": 3564.2598390000003
+    },
+    "upfront": {
+      "windows": {
+        "0": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "1000": {
+          "exact": 6,
+          "better": 2,
+          "perStartGain": 0.006846637562062478
+        },
+        "3000": {
+          "exact": 10,
+          "better": 3,
+          "perStartGain": 0.012355965459077044
+        },
+        "5000": {
+          "exact": 12,
+          "better": 3,
+          "perStartGain": 0.012355965459077044
+        },
+        "7500": {
+          "exact": 12,
+          "better": 3,
+          "perStartGain": 0.012355965459077044
+        },
+        "10000": {
+          "exact": 12,
+          "better": 3,
+          "perStartGain": 0.012355965459077044
+        },
+        "15000": {
+          "exact": 12,
+          "better": 3,
+          "perStartGain": 0.012355965459077044
+        }
+      },
+      "solved": 12,
+      "worstMs": 3288.3508410000013
+    }
+  },
+  "fresh10": {
+    "original": {
+      "windows": {
+        "0": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "1000": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "3000": {
+          "exact": 5,
+          "better": 2,
+          "perStartGain": 0.017835410928321506
+        },
+        "5000": {
+          "exact": 8,
+          "better": 3,
+          "perStartGain": 0.023672033027000012
+        },
+        "7500": {
+          "exact": 11,
+          "better": 3,
+          "perStartGain": 0.023672033027000012
+        },
+        "10000": {
+          "exact": 11,
+          "better": 3,
+          "perStartGain": 0.023672033027000012
+        },
+        "15000": {
+          "exact": 11,
+          "better": 3,
+          "perStartGain": 0.023672033027000012
+        }
+      },
+      "solved": 11,
+      "worstMs": 6793.714698
+    },
+    "adaptive": {
+      "windows": {
+        "0": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "1000": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "3000": {
+          "exact": 5,
+          "better": 2,
+          "perStartGain": 0.017835410928321506
+        },
+        "5000": {
+          "exact": 8,
+          "better": 3,
+          "perStartGain": 0.023672033027000012
+        },
+        "7500": {
+          "exact": 11,
+          "better": 3,
+          "perStartGain": 0.023672033027000012
+        },
+        "10000": {
+          "exact": 11,
+          "better": 3,
+          "perStartGain": 0.023672033027000012
+        },
+        "15000": {
+          "exact": 11,
+          "better": 3,
+          "perStartGain": 0.023672033027000012
+        }
+      },
+      "solved": 11,
+      "worstMs": 6793.714698
+    },
+    "upfront": {
+      "windows": {
+        "0": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "1000": {
+          "exact": 0,
+          "better": 0,
+          "perStartGain": 0
+        },
+        "3000": {
+          "exact": 5,
+          "better": 2,
+          "perStartGain": 0.017835410928321506
+        },
+        "5000": {
+          "exact": 8,
+          "better": 3,
+          "perStartGain": 0.023672033027000012
+        },
+        "7500": {
+          "exact": 11,
+          "better": 3,
+          "perStartGain": 0.023672033027000012
+        },
+        "10000": {
+          "exact": 11,
+          "better": 3,
+          "perStartGain": 0.023672033027000012
+        },
+        "15000": {
+          "exact": 11,
+          "better": 3,
+          "perStartGain": 0.023672033027000012
+        }
+      },
+      "solved": 11,
+      "worstMs": 6793.714698
+    }
+  }
+}
