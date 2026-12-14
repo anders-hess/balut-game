@@ -1,0 +1,83 @@
+{
+  "seed": 922604236,
+  "base": 922701000,
+  "paths": 128,
+  "tail": 7,
+  "p": {
+    "scorecard": {
+      "fours": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "fives": [
+        15,
+        null,
+        20,
+        20
+      ],
+      "sixes": [
+        12,
+        null,
+        null,
+        null
+      ],
+      "straight": [
+        null,
+        null,
+        20,
+        20
+      ],
+      "fullHouse": [
+        14,
+        18,
+        null,
+        null
+      ],
+      "choice": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "balut": [
+        50,
+        0,
+        0,
+        null
+      ]
+    },
+    "currentDice": [
+      2,
+      2,
+      1,
+      2,
+      2
+    ],
+    "rollsRemaining": 0,
+    "turnsRemaining": 17
+  },
+  "a": {
+    "type": "SCORE_NOW",
+    "category": "fours",
+    "smallPoints": 0,
+    "bpiv": -0.28238611848457107
+  },
+  "b": {
+    "type": "SCORE_NOW",
+    "category": "sixes",
+    "smallPoints": 0
+  },
+  "denominator": "5080205616336551365807863517421057612496829492637697081118927610489209772128075776",
+  "sum": "121926554920438789345307316479322306025145271842390436609401160108286857214730924176",
+  "estimate": {
+    "mean": 0.18750249148435727,
+    "min": -3.754582284085565,
+    "max": 4.170285267845096,
+    "approx95": [
+      -0.01644801699082743,
+      0.39145299995954197
+    ]
+  }
+}
