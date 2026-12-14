@@ -8,8 +8,10 @@ import {actionId,applyScore,suffixBoundary} from './rollout-screen.mjs';
 import {expanded,band} from './local-two-roll-zero-risk.mjs';
 import {boundaryBatchValues} from './boundary-batch-values.mjs';
 
+const independentContrast=process.env.ORACLE_CONTRAST_FRESH==="1";
 const cfg={tail:7,workers:8,rootsPerStratum:6,train:32,test:64,gap:.22,margin:.08,
-  rootBase:923401000,suffixBase:923501000};
+  rootBase:independentContrast?923801000:923401000,
+  suffixBase:independentContrast?923901000:923501000};
 const den=36n*7776n**BigInt(3*cfg.tail);
 const bp=n=>Number(n)/Number(den);
 const same=(a,b)=>actionId(a)===actionId(b);
