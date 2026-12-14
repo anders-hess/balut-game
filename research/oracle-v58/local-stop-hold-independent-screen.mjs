@@ -2,14 +2,15 @@ import assert from 'node:assert/strict';
 import {Worker,isMainThread,parentPort,workerData} from 'node:worker_threads';
 import {CATEGORIES} from '../../src/logic/gameConstants.js';
 import {DIST,uniqueSubsets} from '../../src/logic/oracle/probabilities.js';
-import {cachedV1Guide} from './fast-v1-guide.mjs';
+import {cachedV1Guide,firstRollControl} from './fast-v1-guide.mjs';
 import {fairRollStream,applyReroll,summarize} from './paired-benchmark.mjs';
 import {actionId,applyScore,suffixBoundary} from './rollout-screen.mjs';
 import {expanded,band} from './local-two-roll-zero-risk.mjs';
 import {boundaryBatchValues} from './boundary-batch-values.mjs';
 
+const useCV=process.env.ORACLE_NEXT_ROLL_CONTROL==='1';
 const cfg={tail:7,workers:8,rootsPerStratum:8,train:32,test:64,gap:.22,margin:.08,
-  rootBase:924501000,suffixBase:924601000};
+  rootBase:useCV?924701000:924501000,suffixBase:useCV?924801000:924601000};
 // The first 16 paths nominate an alternative. The next 16 paths confirm
 // only that nominated alternative; the final 64 are never used to switch.
 const nominateMin=.06, confirmMin=.02, oneSidedZ=1.645;
@@ -92,9 +93,12 @@ function audit(bin,input){
       return [...byScore];
     });
     const after=[...groups].map(([key,{p,score}])=>({key,card:applyScore(p.scorecard,p.currentDice,score)}));
+    const controls=useCV?after.map(x=>firstRollControl(x.card,r.p.turnsRemaining-1)):null;
+    const next=[];
     const cards=new Map(),seq=[],paths=cfg.train+cfg.test;
     for(let j=0;j<paths;j++){
       const stream=fairRollStream(cfg.suffixBase+128*r.i+j);
+      if(controls)next.push(controls.map(f=>f(stream[29-r.p.turnsRemaining][0])));
       seq.push([...groups.values()].map(({p,score})=>{
         const card=suffixBoundary(p,score,stream,cfg.tail,continuation),key=JSON.stringify(card);
         if(!cards.has(key))cards.set(key,{i:cards.size,card});
@@ -116,7 +120,22 @@ function audit(bin,input){
       const train=summarize(ds.slice(0,cfg.train).map(bp)),test=summarize(ds.slice(cfg.train).map(bp));
       const [m,n]=[ds.slice(0,cfg.train),ds.slice(cfg.train)].map(x=>x.reduce((s,v)=>s+v,0n));
       assert(Math.abs(bp(m)/cfg.train-train.mean)<1e-12&&Math.abs(bp(n)/cfg.test-test.mean)<1e-12);
-      return {...a,train,test,trainSum:String(m),testSum:String(n),
+      let control;
+      if(useCV&&i){
+        const x=next.map(v=>{
+          const ev=arm=>arm.reduce((s,[z,w])=>s+w*v[z]/36,0);
+          return ev(branches[i])-ev(branches[0]);
+        });
+        const y=ds.map(bp);
+        const mean=a=>a.reduce((s,z)=>s+z,0)/a.length;
+        const x0=mean(x.slice(0,cfg.train)),y0=mean(y.slice(0,cfg.train));
+        const sxx=x.slice(0,cfg.train).reduce((s,z)=>s+(z-x0)**2,0);
+        const sxy=x.slice(0,cfg.train).reduce((s,z,j)=>s+(z-x0)*(y[j]-y0),0);
+        const beta=sxx>1e-14?sxy/sxx:0;
+        const corrected=summarize(y.slice(cfg.train).map((z,j)=>z-beta*x[cfg.train+j]));
+        control={beta,raw:test,corrected,checkXMean:mean(x.slice(cfg.train))};
+      }
+      return {...a,train,test,control,trainSum:String(m),testSum:String(n),
         nominate:summarize(ds.slice(0,16).map(bp)),
         confirm:summarize(ds.slice(16,32).map(bp))};
     });
@@ -158,6 +177,17 @@ else{
     }
     return [m,{roots:g.length,eligible:g.filter(r=>r.eligible).length,confirmed:result('pick'),naive:result('raw')}];
   }));
-  console.log(JSON.stringify({cfg,nominateMin,confirmMin,oneSidedZ,denominator:String(den),scanned,summary,
+  const controlSummary=useCV?Object.fromEntries(['opening','midgame','combined'].map((m,h)=>{
+    const g=rows.filter(r=>h===2||r.h===h);
+    function sed(s){return ((s.approx95[1]-s.mean)/1.96)**2;}
+    const rg=g.map(r=>r.actions.slice(1).map(a=>a.control));
+    const means=rg.map(a=>a.reduce((s,x)=>s+sed(x.corrected)-sed(x.raw),0)/a.length);
+    const all=rg.flat(), total=k=>all.reduce((s,x)=>s+sed(x[k]),0);
+    return [m,{roots:g.length,comparisons:all.length,
+      rawVariance:total('raw'),correctedVariance:total('corrected'),
+      improved:all.filter(x=>sed(x.corrected)<sed(x.raw)).length,
+      perRootDelta:summarize(means)}];
+  })):undefined;
+  console.log(JSON.stringify({cfg,controlSummary,nominateMin,confirmMin,oneSidedZ,denominator:String(den),scanned,summary,
     endpoints:rows.reduce((s,r)=>s+r.endpoints,0),labels:rows.reduce((s,r)=>s+r.labels,0)},null,2).slice(0,-2)+',\n  "rows":[\n'+rows.map(x=>'    '+JSON.stringify(x)).join(',\n')+'\n  ]\n}');
 }

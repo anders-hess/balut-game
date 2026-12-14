@@ -162,3 +162,23 @@ export function cachedV1Guide(maxBoards = 256) {
   }
   return { guide, metrics };
 }
+
+// Offline lookup for all next-turn opening rolls. This is v1's within-turn
+// heuristic value, not expected final Big Points.
+export function firstRollControl(scorecard, turnsRemaining) {
+  const values = CATEGORIES.map(() => []);
+  const open = CATEGORIES.map((cat,c)=>scorecard[cat].includes(null)?c:-1).filter(c=>c>=0);
+  assert(open.length);
+  const stops=ROLLS.map((dice,i)=>Math.max(...open.map(c=>{
+    const score=ROLL_SCORE[i][c];
+    return values[c][score] ??= bpivScoreNow(CATEGORIES[c],dice,scorecard,turnsRemaining).bpiv;
+  })));
+  const advance=stopsOrOne=>{
+    const holds=holdQ(stopsOrOne);
+    return stops.map((s,i)=>Math.max(s,...HOLDS_BY_ROLL[i].map(h=>holds[h])));
+  };
+  const lookup=advance(advance(stops));
+  const mean=DIST[5].reduce((s,r,i)=>s+r.prob*lookup[i],0);
+  assert(Math.abs(DIST[5].reduce((s,r,i)=>s+r.prob*(lookup[i]-mean),0))<1e-12);
+  return dice=>lookup[ROLL_ID.get(rollKey(dice))]-mean;
+}
