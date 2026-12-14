@@ -9,8 +9,9 @@ import {phase} from './local-choice-quota-model.mjs';
 import {fix} from './local-score-aware-hold-model.mjs';
 import {boundaryBatchValues} from './boundary-batch-values.mjs';
 
+const fresh=process.env.ORACLE_TEACHER_FRESH==='1';
 const cfg={tail:7,workers:8,rootsPerStratum:8,train:24,test:48,gap:.22,margin:.08,
-  rootBase:922201000,suffixBase:922301000};
+  rootBase:fresh?922401000:922201000,suffixBase:fresh?922501000:922301000};
 const den=36n*7776n**BigInt(3*cfg.tail);
 const bp=n=>Number(n)/Number(den);
 const same=(a,b)=>actionId(a)===actionId(b);
