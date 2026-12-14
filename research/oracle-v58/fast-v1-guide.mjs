@@ -165,7 +165,7 @@ export function cachedV1Guide(maxBoards = 256) {
 
 // Offline lookup for all next-turn opening rolls. This is v1's within-turn
 // heuristic value, not expected final Big Points.
-export function firstRollControl(scorecard, turnsRemaining) {
+export function firstRollValueTable(scorecard, turnsRemaining) {
   const values = CATEGORIES.map(() => []);
   const open = CATEGORIES.map((cat,c)=>scorecard[cat].includes(null)?c:-1).filter(c=>c>=0);
   assert(open.length);
@@ -180,5 +180,10 @@ export function firstRollControl(scorecard, turnsRemaining) {
   const lookup=advance(advance(stops));
   const mean=DIST[5].reduce((s,r,i)=>s+r.prob*lookup[i],0);
   assert(Math.abs(DIST[5].reduce((s,r,i)=>s+r.prob*(lookup[i]-mean),0))<1e-12);
-  return dice=>lookup[ROLL_ID.get(rollKey(dice))]-mean;
+  return {mean,value:dice=>lookup[ROLL_ID.get(rollKey(dice))]};
+}
+
+export function firstRollControl(scorecard, turnsRemaining) {
+  const {mean,value}=firstRollValueTable(scorecard,turnsRemaining);
+  return dice=>value(dice)-mean;
 }

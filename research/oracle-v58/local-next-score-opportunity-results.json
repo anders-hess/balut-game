@@ -1,0 +1,334 @@
+{
+  "cfg": {
+    "rootBase": 924901000,
+    "suffixBase": 925001000,
+    "n": 6,
+    "workers": 8,
+    "tail": 7,
+    "display": 32,
+    "check": 64
+  },
+  "denominator": "5080205616336551365807863517421057612496829492637697081118927610489209772128075776",
+  "scanned": [
+    {
+      "h": "opening",
+      "k": false,
+      "seeds": 6
+    },
+    {
+      "h": "opening",
+      "k": true,
+      "seeds": 19
+    },
+    {
+      "h": "midgame",
+      "k": false,
+      "seeds": 6
+    },
+    {
+      "h": "midgame",
+      "k": true,
+      "seeds": 10
+    }
+  ],
+  "summary": {
+    "opening": {
+      "oneStepRMSE": 0.5372652482306572,
+      "changes": 6,
+      "lossPoints": 4,
+      "acrossRoots": {
+        "mean": -0.08511330463507556,
+        "min": -0.6430170995255585,
+        "max": 0.11243175167257581,
+        "approx95": [
+          -0.2073231670209294,
+          0.037096557750778275
+        ]
+      },
+      "onSwitch": {
+        "mean": -0.17022660927015112,
+        "min": -0.6430170995255585,
+        "max": 0.11243175167257581,
+        "approx95": [
+          -0.40385721488952886,
+          0.06340399634922664
+        ]
+      },
+      "worst": [
+        {
+          "seed": 924901029,
+          "turns": 24,
+          "from": "score:choice:24",
+          "to": "score:sixes:12",
+          "predicted": 0.1334631247946264,
+          "check": {
+            "mean": -0.6430170995255585,
+            "min": -4.718035525460293,
+            "max": 3.3385967850590603,
+            "approx95": [
+              -0.9488524268764806,
+              -0.33718177217463646
+            ]
+          }
+        },
+        {
+          "seed": 924901073,
+          "turns": 22,
+          "from": "score:choice:25",
+          "to": "score:sixes:18",
+          "predicted": 0.11200171973939926,
+          "check": {
+            "mean": -0.37783685672683953,
+            "min": -2.7546145272298443,
+            "max": 1.4990925684018008,
+            "approx95": [
+              -0.5424485465257356,
+              -0.2132251669279435
+            ]
+          }
+        },
+        {
+          "seed": 924901033,
+          "turns": 22,
+          "from": "score:choice:25",
+          "to": "score:fives:15",
+          "predicted": 0.10039126054001035,
+          "check": {
+            "mean": -0.15750500662832592,
+            "min": -3.082166166938524,
+            "max": 4.925096073948753,
+            "approx95": [
+              -0.4490973967699672,
+              0.1340873835133153
+            ]
+          }
+        }
+      ],
+      "roots": 12,
+      "comparisons": 27,
+      "directional": 16,
+      "sameSign": 16,
+      "sameSignResolved": 15,
+      "oppositeResolved": 0,
+      "oldRMSE": 0.5670655908966419,
+      "pairedRMSE": 0.4921253896224197,
+      "switchedVsV1": {
+        "mean": 0.17022660927015112,
+        "min": -0.11243175167257581,
+        "max": 0.6430170995255585,
+        "approx95": [
+          -0.06340399634922664,
+          0.40385721488952886
+        ]
+      }
+    },
+    "midgame": {
+      "oneStepRMSE": 0.5109588591768092,
+      "changes": 4,
+      "lossPoints": 3,
+      "acrossRoots": {
+        "mean": -0.08314391191126104,
+        "min": -0.5034060409696752,
+        "max": 0.02232708545046076,
+        "approx95": [
+          -0.1772946736098614,
+          0.011006849787339304
+        ]
+      },
+      "onSwitch": {
+        "mean": -0.2494317357337831,
+        "min": -0.5034060409696752,
+        "max": 0.02232708545046076,
+        "approx95": [
+          -0.4601323632252117,
+          -0.038731108242354484
+        ]
+      },
+      "worst": [
+        {
+          "seed": 924901023,
+          "turns": 17,
+          "from": "score:choice:27",
+          "to": "score:sixes:24",
+          "predicted": 0.05368921997728637,
+          "check": {
+            "mean": -0.5034060409696752,
+            "min": -3.117840132424906,
+            "max": 3.0036145563769856,
+            "approx95": [
+              -0.7628259910167683,
+              -0.2439860909225821
+            ]
+          }
+        },
+        {
+          "seed": 924901011,
+          "turns": 14,
+          "from": "score:choice:24",
+          "to": "score:fives:15",
+          "predicted": 0.20601219925300523,
+          "check": {
+            "mean": -0.2673205727684312,
+            "min": -1.8677759972612582,
+            "max": 2.3818213363677905,
+            "approx95": [
+              -0.45354288605511694,
+              -0.08109825948174543
+            ]
+          }
+        },
+        {
+          "seed": 924901015,
+          "turns": 13,
+          "from": "score:choice:27",
+          "to": "score:sixes:18",
+          "predicted": 0.3898301300318866,
+          "check": {
+            "mean": -0.24932741464748678,
+            "min": -1.8777250410822055,
+            "max": 1.7306616990718706,
+            "approx95": [
+              -0.43103794061226697,
+              -0.06761688868270657
+            ]
+          }
+        }
+      ],
+      "roots": 12,
+      "comparisons": 23,
+      "directional": 14,
+      "sameSign": 14,
+      "sameSignResolved": 12,
+      "oppositeResolved": 0,
+      "oldRMSE": 0.5492223305194288,
+      "pairedRMSE": 0.2896297599310615,
+      "switchedVsV1": {
+        "mean": 0.210557550920315,
+        "min": -0.02232708545046076,
+        "max": 0.5034060409696752,
+        "approx95": [
+          0.06355502867442012,
+          0.35756007316620986
+        ]
+      }
+    },
+    "combined": {
+      "oneStepRMSE": 0.5253279461547914,
+      "changes": 10,
+      "lossPoints": 7,
+      "acrossRoots": {
+        "mean": -0.0841286082731683,
+        "min": -0.6430170995255585,
+        "max": 0.11243175167257581,
+        "approx95": [
+          -0.15956980768476114,
+          -0.008687408861575444
+        ]
+      },
+      "onSwitch": {
+        "mean": -0.2019086598556039,
+        "min": -0.6430170995255585,
+        "max": 0.11243175167257581,
+        "approx95": [
+          -0.35925029359813654,
+          -0.04456702611307131
+        ]
+      },
+      "worst": [
+        {
+          "seed": 924901029,
+          "turns": 24,
+          "from": "score:choice:24",
+          "to": "score:sixes:12",
+          "predicted": 0.1334631247946264,
+          "check": {
+            "mean": -0.6430170995255585,
+            "min": -4.718035525460293,
+            "max": 3.3385967850590603,
+            "approx95": [
+              -0.9488524268764806,
+              -0.33718177217463646
+            ]
+          }
+        },
+        {
+          "seed": 924901023,
+          "turns": 17,
+          "from": "score:choice:27",
+          "to": "score:sixes:24",
+          "predicted": 0.05368921997728637,
+          "check": {
+            "mean": -0.5034060409696752,
+            "min": -3.117840132424906,
+            "max": 3.0036145563769856,
+            "approx95": [
+              -0.7628259910167683,
+              -0.2439860909225821
+            ]
+          }
+        },
+        {
+          "seed": 924901073,
+          "turns": 22,
+          "from": "score:choice:25",
+          "to": "score:sixes:18",
+          "predicted": 0.11200171973939926,
+          "check": {
+            "mean": -0.37783685672683953,
+            "min": -2.7546145272298443,
+            "max": 1.4990925684018008,
+            "approx95": [
+              -0.5424485465257356,
+              -0.2132251669279435
+            ]
+          }
+        }
+      ],
+      "roots": 24,
+      "comparisons": 50,
+      "directional": 30,
+      "sameSign": 30,
+      "sameSignResolved": 27,
+      "oppositeResolved": 0,
+      "oldRMSE": 0.5589284435431657,
+      "pairedRMSE": 0.41154401772508264,
+      "switchedVsV1": {
+        "mean": 0.19039208009523303,
+        "min": -0.11243175167257581,
+        "max": 0.6430170995255585,
+        "approx95": [
+          0.058261058458654674,
+          0.3225231017318114
+        ]
+      }
+    }
+  },
+  "endpoints": 7104,
+  "revertsToV1": 10,
+  "roots":[
+    {"seed":924901000,"phase":"opening","turns":27,"base":"score:sixes:12","selected":"score:sixes:12","v1":"score:sixes:12","predicted":0,"check":0,"interval":null},
+    {"seed":924901004,"phase":"opening","turns":27,"base":"score:fullHouse:17","selected":"score:fullHouse:17","v1":"score:fullHouse:17","predicted":0,"check":0,"interval":null},
+    {"seed":924901008,"phase":"opening","turns":28,"base":"score:fives:15","selected":"score:fives:15","v1":"score:fives:15","predicted":0,"check":0,"interval":null},
+    {"seed":924901012,"phase":"opening","turns":28,"base":"score:straight:15","selected":"score:straight:15","v1":"score:straight:15","predicted":0,"check":0,"interval":null},
+    {"seed":924901016,"phase":"opening","turns":28,"base":"score:fives:15","selected":"score:fives:15","v1":"score:fives:15","predicted":0,"check":0,"interval":null},
+    {"seed":924901020,"phase":"opening","turns":28,"base":"score:fullHouse:26","selected":"score:fullHouse:26","v1":"score:fullHouse:26","predicted":0,"check":0,"interval":null},
+    {"seed":924901013,"phase":"opening","turns":25,"base":"score:choice:25","selected":"score:fives:15","v1":"score:fives:15","predicted":0.24705785578059541,"check":0.07445255669576634,"interval":[-0.2746256761541186,0.42353078954565127]},
+    {"seed":924901017,"phase":"opening","turns":28,"base":"score:choice:29","selected":"score:sixes:24","v1":"score:sixes:24","predicted":0.0443115611029502,"check":-0.029885001108524833,"interval":[-0.48238105556764327,0.4226110533505936]},
+    {"seed":924901029,"phase":"opening","turns":24,"base":"score:choice:24","selected":"score:sixes:12","v1":"score:sixes:12","predicted":0.1334631247946264,"check":-0.6430170995255585,"interval":[-0.9488524268764806,-0.33718177217463646]},
+    {"seed":924901033,"phase":"opening","turns":22,"base":"score:choice:25","selected":"score:fives:15","v1":"score:fives:15","predicted":0.10039126054001035,"check":-0.15750500662832592,"interval":[-0.4490973967699672,0.1340873835133153]},
+    {"seed":924901065,"phase":"opening","turns":27,"base":"score:choice:23","selected":"score:sixes:12","v1":"score:sixes:12","predicted":0.3491753051816233,"check":0.11243175167257581,"interval":[-0.22750792526111913,0.4523714286062707]},
+    {"seed":924901073,"phase":"opening","turns":22,"base":"score:choice:25","selected":"score:sixes:18","v1":"score:sixes:18","predicted":0.11200171973939926,"check":-0.37783685672683953,"interval":[-0.5424485465257356,-0.2132251669279435]},
+    {"seed":924901002,"phase":"midgame","turns":20,"base":"score:fullHouse:20","selected":"score:fullHouse:20","v1":"score:fullHouse:20","predicted":0,"check":0,"interval":null},
+    {"seed":924901006,"phase":"midgame","turns":21,"base":"score:sixes:24","selected":"score:sixes:24","v1":"score:sixes:24","predicted":0,"check":0,"interval":null},
+    {"seed":924901010,"phase":"midgame","turns":21,"base":"score:fives:10","selected":"score:fives:10","v1":"score:fives:10","predicted":0,"check":0,"interval":null},
+    {"seed":924901014,"phase":"midgame","turns":20,"base":"score:fives:20","selected":"score:fives:20","v1":"score:fives:20","predicted":0,"check":0,"interval":null},
+    {"seed":924901018,"phase":"midgame","turns":21,"base":"score:fullHouse:16","selected":"score:fullHouse:16","v1":"score:fullHouse:16","predicted":0,"check":0,"interval":null},
+    {"seed":924901022,"phase":"midgame","turns":21,"base":"score:fullHouse:21","selected":"score:fullHouse:21","v1":"score:fullHouse:21","predicted":0,"check":0,"interval":null},
+    {"seed":924901011,"phase":"midgame","turns":14,"base":"score:choice:24","selected":"score:fives:15","v1":"score:fives:15","predicted":0.20601219925300523,"check":-0.2673205727684312,"interval":[-0.45354288605511694,-0.08109825948174543]},
+    {"seed":924901015,"phase":"midgame","turns":13,"base":"score:choice:27","selected":"score:sixes:18","v1":"score:sixes:18","predicted":0.3898301300318866,"check":-0.24932741464748678,"interval":[-0.43103794061226697,-0.06761688868270657]},
+    {"seed":924901023,"phase":"midgame","turns":17,"base":"score:choice:27","selected":"score:sixes:24","v1":"score:sixes:24","predicted":0.05368921997728637,"check":-0.5034060409696752,"interval":[-0.7628259910167683,-0.2439860909225821]},
+    {"seed":924901027,"phase":"midgame","turns":17,"base":"score:fours:4","selected":"score:fours:4","v1":"score:fives:10","predicted":0,"check":0,"interval":null},
+    {"seed":924901031,"phase":"midgame","turns":16,"base":"score:sixes:6","selected":"score:sixes:6","v1":"score:fives:10","predicted":0,"check":0,"interval":null},
+    {"seed":924901039,"phase":"midgame","turns":18,"base":"score:choice:28","selected":"score:sixes:24","v1":"score:sixes:24","predicted":0.2159765071171909,"check":0.02232708545046076,"interval":[-0.33708277924059604,0.38173695014151754]}
+  ]
+}
