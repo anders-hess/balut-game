@@ -11,7 +11,8 @@ import {choose} from './local-choice-quota-model.mjs';
 import {slotOption} from './local-slot-option.mjs';
 import {boundaryBatchValues} from './boundary-batch-values.mjs';
 
-const cfg={games:4096,workers:8,tail:7,base:922801000};
+const replicate=process.env.ORACLE_WINDOW_REPLICATION==='1';
+const cfg={games:replicate?8192:4096,workers:8,tail:7,base:replicate?922901000:922801000};
 const den=7776n**BigInt(3*cfg.tail);
 const windows={first:[25,28,0],gap:[19,21,1],later:[12,14,1]};
 const modes=['v1','joint',...Object.keys(windows),'combined'];
@@ -63,11 +64,18 @@ function run(bin,w){
     rows.push({seed,indices,switches:all.slice(2).map(x=>x.switches)});
   }
   const input=[...cards.values()].map(x=>x.card);
-  const ex=boundaryBatchValues(bin,input,cfg.tail,{mode:'shared',cap:100000,timeout:180000});
-  const cold=boundaryBatchValues(bin,input.slice(0,2),cfg.tail,{mode:'cold',cap:100000});
-  assert.equal(ex.denominator,den);
-  assert.deepEqual(ex.numerators.slice(0,2),cold.numerators);
-  return {endpoints:input.length,rows:rows.map(({indices,...r})=>({...r,values:indices.map(i=>String(ex.numerators[i]))}))};
+  const numerators=[];
+  const maxBatch=replicate?600:input.length;
+  for(let j=0;j<input.length;j+=maxBatch){
+    const part=input.slice(j,j+maxBatch);
+    const ex=boundaryBatchValues(bin,part,cfg.tail,{mode:'shared',cap:100000,timeout:180000});
+    const cold=boundaryBatchValues(bin,part.slice(0,2),cfg.tail,{mode:'cold',cap:100000});
+    assert.equal(ex.denominator,den);
+    assert.deepEqual(ex.numerators.slice(0,2),cold.numerators);
+    numerators.push(...ex.numerators);
+  }
+  assert.equal(input.length,numerators.length);
+  return {endpoints:input.length,cold:Math.floor(input.length/maxBatch)*2+Math.min(input.length%maxBatch,2),rows:rows.map(({indices,...r})=>({...r,values:indices.map(i=>String(numerators[i]))}))};
 }
 if(!isMainThread)parentPort.postMessage(run(...workerData));
 else{
@@ -91,5 +99,5 @@ else{
       worst:rows.map(r=>({seed:r.seed,gap:gap(r,j,1),switches:r.switches[j-2]})).filter(r=>r.gap<0).sort((a,b)=>a.gap-b.gap).slice(0,3)});
     return [m,info];
   }));
-  console.log(JSON.stringify({cfg,windows,denominator:String(den),summary,endpoints:chunks.reduce((s,c)=>s+c.endpoints,0)},null,2));
+  console.log(JSON.stringify({cfg,windows,denominator:String(den),summary,endpoints:chunks.reduce((s,c)=>s+c.endpoints,0),cold:chunks.reduce((s,c)=>s+c.cold,0)},null,2));
 }

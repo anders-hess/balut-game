@@ -1,0 +1,268 @@
+{
+  "base": 923001000,
+  "paths": 128,
+  "tail": 7,
+  "out": [
+    {
+      "name": "first",
+      "seed": 922802476,
+      "t": 26,
+      "h": 0,
+      "expected": [
+        "score:sixes:18",
+        "score:choice:25"
+      ],
+      "p": {
+        "scorecard": {
+          "fours": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            10,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            21,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          6,
+          4,
+          3,
+          6
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 26
+      },
+      "a": {
+        "type": "SCORE_NOW",
+        "category": "sixes",
+        "smallPoints": 18,
+        "bpiv": 0.1811600447406868
+      },
+      "b": {
+        "type": "SCORE_NOW",
+        "category": "choice",
+        "smallPoints": 25,
+        "value": -0.0011893681974183279
+      },
+      "sum": "131696267465936413544778959992421555346748042013220579793865596702436064730248536642",
+      "estimate": {
+        "mean": 0.20252666275338163,
+        "min": -4.451588679797666,
+        "max": 10.755408368852192,
+        "approx95": [
+          -0.11860443555437786,
+          0.5236577610611411
+        ]
+      }
+    },
+    {
+      "name": "gap",
+      "seed": 922802298,
+      "t": 20,
+      "h": 1,
+      "expected": [
+        "score:sixes:18",
+        "score:choice:24"
+      ],
+      "p": {
+        "scorecard": {
+          "fours": [
+            12,
+            12,
+            null,
+            null
+          ],
+          "fives": [
+            5,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            26,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            40,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          6,
+          1,
+          6,
+          6
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 20
+      },
+      "a": {
+        "type": "SCORE_NOW",
+        "category": "sixes",
+        "smallPoints": 18,
+        "bpiv": 0.11029943200493686
+      },
+      "b": {
+        "type": "SCORE_NOW",
+        "category": "choice",
+        "smallPoints": 24,
+        "value": -0.16141976119942936
+      },
+      "sum": "102473312623911213146467374260565603178897858293295319869593737043490802570209168985",
+      "estimate": {
+        "mean": 0.15758668355861094,
+        "min": -2.783766230985686,
+        "max": 2.728995806778638,
+        "approx95": [
+          -0.009471602370999005,
+          0.32464496948822086
+        ]
+      }
+    },
+    {
+      "name": "later",
+      "seed": 922804622,
+      "t": 14,
+      "h": 1,
+      "expected": [
+        "score:fives:20",
+        "score:choice:26"
+      ],
+      "p": {
+        "scorecard": {
+          "fours": [
+            8,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            10,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            12,
+            18,
+            24,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            18,
+            24,
+            20,
+            21
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            45,
+            0,
+            0,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          5,
+          5,
+          5,
+          6
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 14
+      },
+      "a": {
+        "type": "SCORE_NOW",
+        "category": "fives",
+        "smallPoints": 20,
+        "bpiv": 0.4408983906698094
+      },
+      "b": {
+        "type": "SCORE_NOW",
+        "category": "choice",
+        "smallPoints": 26,
+        "value": 0.16114135820156195
+      },
+      "sum": "71356385917157211923150013997805888724420533534582649805694050562895076297753775304",
+      "estimate": {
+        "mean": 0.10973409485338818,
+        "min": -2.615788380486258,
+        "max": 5.132643358867175,
+        "approx95": [
+          -0.10530387606600818,
+          0.32477206577278456
+        ]
+      }
+    }
+  ]
+}
