@@ -1,0 +1,425 @@
+{
+  "cfg": {
+    "rootBase": 925101000,
+    "suffixBase": 925201000,
+    "n": 8,
+    "workers": 8,
+    "tail": 7,
+    "display": 32,
+    "check": 64
+  },
+  "gating": {
+    "critical": {
+      "8": 3.128,
+      "16": 2.694,
+      "32": 2.531
+    },
+    "floor": 0.02
+  },
+  "denominator": "5080205616336551365807863517421057612496829492637697081118927610489209772128075776",
+  "scanned": [
+    {
+      "h": "opening",
+      "k": false,
+      "seeds": 8
+    },
+    {
+      "h": "opening",
+      "k": true,
+      "seeds": 29
+    },
+    {
+      "h": "midgame",
+      "k": false,
+      "seeds": 8
+    },
+    {
+      "h": "midgame",
+      "k": true,
+      "seeds": 11
+    }
+  ],
+  "summary": {
+    "opening": {
+      "gateStats": {
+        "8": {
+          "gate": {
+            "changes": 0,
+            "lossPoints": 0,
+            "lossesResolved": 0,
+            "winsResolved": 0,
+            "acrossRoots": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "approx95": null
+            }
+          },
+          "naive": {
+            "changes": 4,
+            "lossPoints": 3,
+            "lossesResolved": 1,
+            "winsResolved": 0,
+            "acrossRoots": {
+              "mean": -0.056454393258964834,
+              "min": -0.6230192881909093,
+              "max": 0.019818077398957114,
+              "approx95": [
+                -0.13476522336047136,
+                0.021856436842541703
+              ]
+            }
+          }
+        },
+        "16": {
+          "gate": {
+            "changes": 0,
+            "lossPoints": 0,
+            "lossesResolved": 0,
+            "winsResolved": 0,
+            "acrossRoots": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "approx95": null
+            }
+          },
+          "naive": {
+            "changes": 2,
+            "lossPoints": 1,
+            "lossesResolved": 1,
+            "winsResolved": 0,
+            "acrossRoots": {
+              "mean": -0.03770007567449701,
+              "min": -0.6230192881909093,
+              "max": 0.019818077398957114,
+              "approx95": [
+                -0.11422013601218452,
+                0.03881998466319049
+              ]
+            }
+          }
+        },
+        "32": {
+          "gate": {
+            "changes": 0,
+            "lossPoints": 0,
+            "lossesResolved": 0,
+            "winsResolved": 0,
+            "acrossRoots": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "approx95": null
+            }
+          },
+          "naive": {
+            "changes": 2,
+            "lossPoints": 1,
+            "lossesResolved": 0,
+            "winsResolved": 0,
+            "acrossRoots": {
+              "mean": -0.011098878387825783,
+              "min": -0.19740013160416964,
+              "max": 0.019818077398957114,
+              "approx95": [
+                -0.035562462789692315,
+                0.01336470601404075
+              ]
+            }
+          }
+        }
+      },
+      "roots": 16,
+      "comparisons": 34,
+      "directional": 11,
+      "sameSign": 10,
+      "sameSignResolved": 9,
+      "oppositeResolved": 0,
+      "oldRMSE": 0.4601691038932646,
+      "pairedRMSE": 0.42046881832194705,
+      "switchedVsV1": {
+        "mean": 0.11743923786075215,
+        "min": -0.24464507972170876,
+        "max": 0.31079517979825555,
+        "approx95": [
+          -0.011906411931148955,
+          0.24678488765265327
+        ]
+      }
+    },
+    "midgame": {
+      "gateStats": {
+        "8": {
+          "gate": {
+            "changes": 0,
+            "lossPoints": 0,
+            "lossesResolved": 0,
+            "winsResolved": 0,
+            "acrossRoots": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "approx95": null
+            }
+          },
+          "naive": {
+            "changes": 5,
+            "lossPoints": 1,
+            "lossesResolved": 0,
+            "winsResolved": 1,
+            "acrossRoots": {
+              "mean": 0.031067456595330212,
+              "min": -0.04455811418691364,
+              "max": 0.24074441189400486,
+              "approx95": [
+                -0.004824716050185782,
+                0.06695962924084621
+              ]
+            }
+          }
+        },
+        "16": {
+          "gate": {
+            "changes": 1,
+            "lossPoints": 0,
+            "lossesResolved": 0,
+            "winsResolved": 0,
+            "acrossRoots": {
+              "mean": 0.010066008476111853,
+              "min": 0,
+              "max": 0.16105613561778964,
+              "approx95": [
+                -0.009663368137067377,
+                0.029795385089291082
+              ]
+            }
+          },
+          "naive": {
+            "changes": 4,
+            "lossPoints": 1,
+            "lossesResolved": 0,
+            "winsResolved": 1,
+            "acrossRoots": {
+              "mean": 0.025977572325305506,
+              "min": -0.04455811418691364,
+              "max": 0.24074441189400486,
+              "approx95": [
+                -0.009468870741217068,
+                0.06142401539182808
+              ]
+            }
+          }
+        },
+        "32": {
+          "gate": {
+            "changes": 0,
+            "lossPoints": 0,
+            "lossesResolved": 0,
+            "winsResolved": 0,
+            "acrossRoots": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "approx95": null
+            }
+          },
+          "naive": {
+            "changes": 2,
+            "lossPoints": 0,
+            "lossesResolved": 0,
+            "winsResolved": 1,
+            "acrossRoots": {
+              "mean": 0.025112534219487156,
+              "min": 0,
+              "max": 0.24074441189400486,
+              "approx95": [
+                -0.009258959429712464,
+                0.05948402786868678
+              ]
+            }
+          }
+        }
+      },
+      "roots": 16,
+      "comparisons": 27,
+      "directional": 15,
+      "sameSign": 15,
+      "sameSignResolved": 12,
+      "oppositeResolved": 0,
+      "oldRMSE": 0.5808648298129606,
+      "pairedRMSE": 0.3055785409009066,
+      "switchedVsV1": {
+        "mean": 0.053599625882714066,
+        "min": -0.2927386356895653,
+        "max": 0.46235074605606397,
+        "approx95": [
+          -0.13597462608514999,
+          0.2431738778505781
+        ]
+      }
+    },
+    "combined": {
+      "gateStats": {
+        "8": {
+          "gate": {
+            "changes": 0,
+            "lossPoints": 0,
+            "lossesResolved": 0,
+            "winsResolved": 0,
+            "acrossRoots": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "approx95": null
+            }
+          },
+          "naive": {
+            "changes": 9,
+            "lossPoints": 4,
+            "lossesResolved": 1,
+            "winsResolved": 1,
+            "acrossRoots": {
+              "mean": -0.012693468331817311,
+              "min": -0.6230192881909093,
+              "max": 0.24074441189400486,
+              "approx95": [
+                -0.05777868925860716,
+                0.03239175259497254
+              ]
+            }
+          }
+        },
+        "16": {
+          "gate": {
+            "changes": 1,
+            "lossPoints": 0,
+            "lossesResolved": 0,
+            "winsResolved": 0,
+            "acrossRoots": {
+              "mean": 0.005033004238055926,
+              "min": 0,
+              "max": 0.16105613561778964,
+              "approx95": [
+                -0.00483168406853369,
+                0.014897692544645543
+              ]
+            }
+          },
+          "naive": {
+            "changes": 6,
+            "lossPoints": 2,
+            "lossesResolved": 1,
+            "winsResolved": 1,
+            "acrossRoots": {
+              "mean": -0.005861251674595754,
+              "min": -0.6230192881909093,
+              "max": 0.24074441189400486,
+              "approx95": [
+                -0.048828810997382815,
+                0.03710630764819131
+              ]
+            }
+          }
+        },
+        "32": {
+          "gate": {
+            "changes": 0,
+            "lossPoints": 0,
+            "lossesResolved": 0,
+            "winsResolved": 0,
+            "acrossRoots": {
+              "mean": 0,
+              "min": 0,
+              "max": 0,
+              "approx95": null
+            }
+          },
+          "naive": {
+            "changes": 4,
+            "lossPoints": 1,
+            "lossesResolved": 0,
+            "winsResolved": 1,
+            "acrossRoots": {
+              "mean": 0.007006827915830687,
+              "min": -0.19740013160416964,
+              "max": 0.24074441189400486,
+              "approx95": [
+                -0.014701160270801043,
+                0.028714816102462414
+              ]
+            }
+          }
+        }
+      },
+      "roots": 32,
+      "comparisons": 61,
+      "directional": 26,
+      "sameSign": 25,
+      "sameSignResolved": 21,
+      "oppositeResolved": 0,
+      "oldRMSE": 0.517078761890927,
+      "pairedRMSE": 0.373995036566352,
+      "switchedVsV1": {
+        "mean": 0.08551943187173308,
+        "min": -0.2927386356895653,
+        "max": 0.46235074605606397,
+        "approx95": [
+          -0.02650870026957458,
+          0.19754756401304074
+        ]
+      }
+    }
+  },
+  "endpoints": 8928,
+  "singleAdmitted16PathCase": {
+    "seed": 925101039,
+    "turns": 17,
+    "from": "score:choice:24",
+    "to": "score:fours:4",
+    "lower": 0.043163715989403384,
+    "check": {
+      "mean": 0.16105613561778964,
+      "min": -3.0365976112738657,
+      "max": 3.0836470965339227,
+      "approx95": [
+        -0.1249611774219499,
+        0.4470734486575292
+      ]
+    }
+  },
+  "roots":[
+    {"seed":925101000,"phase":"opening","turns":28,"base":"score:sixes:24","choices":{"8":{"gate":"score:sixes:24","naive":"score:sixes:24","gateGap":0,"naiveGap":0},"16":{"gate":"score:sixes:24","naive":"score:sixes:24","gateGap":0,"naiveGap":0},"32":{"gate":"score:sixes:24","naive":"score:sixes:24","gateGap":0,"naiveGap":0}}},
+    {"seed":925101004,"phase":"opening","turns":28,"base":"score:straight:15","choices":{"8":{"gate":"score:straight:15","naive":"score:straight:15","gateGap":0,"naiveGap":0},"16":{"gate":"score:straight:15","naive":"score:straight:15","gateGap":0,"naiveGap":0},"32":{"gate":"score:straight:15","naive":"score:straight:15","gateGap":0,"naiveGap":0}}},
+    {"seed":925101008,"phase":"opening","turns":27,"base":"score:fullHouse:20","choices":{"8":{"gate":"score:fullHouse:20","naive":"score:fullHouse:20","gateGap":0,"naiveGap":0},"16":{"gate":"score:fullHouse:20","naive":"score:fullHouse:20","gateGap":0,"naiveGap":0},"32":{"gate":"score:fullHouse:20","naive":"score:fullHouse:20","gateGap":0,"naiveGap":0}}},
+    {"seed":925101012,"phase":"opening","turns":27,"base":"score:fives:15","choices":{"8":{"gate":"score:fives:15","naive":"score:fives:15","gateGap":0,"naiveGap":0},"16":{"gate":"score:fives:15","naive":"score:fives:15","gateGap":0,"naiveGap":0},"32":{"gate":"score:fives:15","naive":"score:fives:15","gateGap":0,"naiveGap":0}}},
+    {"seed":925101016,"phase":"opening","turns":28,"base":"score:fours:12","choices":{"8":{"gate":"score:fours:12","naive":"score:fours:12","gateGap":0,"naiveGap":0},"16":{"gate":"score:fours:12","naive":"score:fours:12","gateGap":0,"naiveGap":0},"32":{"gate":"score:fours:12","naive":"score:fours:12","gateGap":0,"naiveGap":0}}},
+    {"seed":925101020,"phase":"opening","turns":28,"base":"score:fives:15","choices":{"8":{"gate":"score:fives:15","naive":"score:fives:15","gateGap":0,"naiveGap":0},"16":{"gate":"score:fives:15","naive":"score:fives:15","gateGap":0,"naiveGap":0},"32":{"gate":"score:fives:15","naive":"score:fives:15","gateGap":0,"naiveGap":0}}},
+    {"seed":925101024,"phase":"opening","turns":28,"base":"score:fives:15","choices":{"8":{"gate":"score:fives:15","naive":"score:fives:15","gateGap":0,"naiveGap":0},"16":{"gate":"score:fives:15","naive":"score:fives:15","gateGap":0,"naiveGap":0},"32":{"gate":"score:fives:15","naive":"score:fives:15","gateGap":0,"naiveGap":0}}},
+    {"seed":925101028,"phase":"opening","turns":28,"base":"score:choice:25","choices":{"8":{"gate":"score:choice:25","naive":"score:fours:8","gateGap":0,"naiveGap":-0.6230192881909093},"16":{"gate":"score:choice:25","naive":"score:fours:8","gateGap":0,"naiveGap":-0.6230192881909093},"32":{"gate":"score:choice:25","naive":"score:choice:25","gateGap":0,"naiveGap":0}}},
+    {"seed":925101021,"phase":"opening","turns":27,"base":"score:choice:25","choices":{"8":{"gate":"score:choice:25","naive":"score:choice:25","gateGap":0,"naiveGap":0},"16":{"gate":"score:choice:25","naive":"score:choice:25","gateGap":0,"naiveGap":0},"32":{"gate":"score:choice:25","naive":"score:sixes:18","gateGap":0,"naiveGap":-0.19740013160416964}}},
+    {"seed":925101045,"phase":"opening","turns":28,"base":"score:choice:23","choices":{"8":{"gate":"score:choice:23","naive":"score:sixes:6","gateGap":0,"naiveGap":-0.1333903892776479},"16":{"gate":"score:choice:23","naive":"score:choice:23","gateGap":0,"naiveGap":0},"32":{"gate":"score:choice:23","naive":"score:choice:23","gateGap":0,"naiveGap":0}}},
+    {"seed":925101057,"phase":"opening","turns":26,"base":"score:choice:29","choices":{"8":{"gate":"score:choice:29","naive":"score:choice:29","gateGap":0,"naiveGap":0},"16":{"gate":"score:choice:29","naive":"score:choice:29","gateGap":0,"naiveGap":0},"32":{"gate":"score:choice:29","naive":"score:choice:29","gateGap":0,"naiveGap":0}}},
+    {"seed":925101061,"phase":"opening","turns":24,"base":"score:choice:23","choices":{"8":{"gate":"score:choice:23","naive":"score:sixes:12","gateGap":0,"naiveGap":0.019818077398957114},"16":{"gate":"score:choice:23","naive":"score:sixes:12","gateGap":0,"naiveGap":0.019818077398957114},"32":{"gate":"score:choice:23","naive":"score:sixes:12","gateGap":0,"naiveGap":0.019818077398957114}}},
+    {"seed":925101081,"phase":"opening","turns":27,"base":"score:choice:26","choices":{"8":{"gate":"score:choice:26","naive":"score:sixes:18","gateGap":0,"naiveGap":-0.16667869207383723},"16":{"gate":"score:choice:26","naive":"score:choice:26","gateGap":0,"naiveGap":0},"32":{"gate":"score:choice:26","naive":"score:choice:26","gateGap":0,"naiveGap":0}}},
+    {"seed":925101093,"phase":"opening","turns":23,"base":"score:choice:24","choices":{"8":{"gate":"score:choice:24","naive":"score:choice:24","gateGap":0,"naiveGap":0},"16":{"gate":"score:choice:24","naive":"score:choice:24","gateGap":0,"naiveGap":0},"32":{"gate":"score:choice:24","naive":"score:choice:24","gateGap":0,"naiveGap":0}}},
+    {"seed":925101101,"phase":"opening","turns":27,"base":"score:choice:23","choices":{"8":{"gate":"score:choice:23","naive":"score:choice:23","gateGap":0,"naiveGap":0},"16":{"gate":"score:choice:23","naive":"score:choice:23","gateGap":0,"naiveGap":0},"32":{"gate":"score:choice:23","naive":"score:choice:23","gateGap":0,"naiveGap":0}}},
+    {"seed":925101113,"phase":"opening","turns":24,"base":"score:choice:29","choices":{"8":{"gate":"score:choice:29","naive":"score:choice:29","gateGap":0,"naiveGap":0},"16":{"gate":"score:choice:29","naive":"score:choice:29","gateGap":0,"naiveGap":0},"32":{"gate":"score:choice:29","naive":"score:choice:29","gateGap":0,"naiveGap":0}}},
+    {"seed":925101002,"phase":"midgame","turns":21,"base":"score:fives:15","choices":{"8":{"gate":"score:fives:15","naive":"score:fives:15","gateGap":0,"naiveGap":0},"16":{"gate":"score:fives:15","naive":"score:fives:15","gateGap":0,"naiveGap":0},"32":{"gate":"score:fives:15","naive":"score:fives:15","gateGap":0,"naiveGap":0}}},
+    {"seed":925101006,"phase":"midgame","turns":21,"base":"score:fives:10","choices":{"8":{"gate":"score:fives:10","naive":"score:fives:10","gateGap":0,"naiveGap":0},"16":{"gate":"score:fives:10","naive":"score:fives:10","gateGap":0,"naiveGap":0},"32":{"gate":"score:fives:10","naive":"score:fives:10","gateGap":0,"naiveGap":0}}},
+    {"seed":925101010,"phase":"midgame","turns":21,"base":"score:choice:26","choices":{"8":{"gate":"score:choice:26","naive":"score:choice:26","gateGap":0,"naiveGap":0},"16":{"gate":"score:choice:26","naive":"score:choice:26","gateGap":0,"naiveGap":0},"32":{"gate":"score:choice:26","naive":"score:choice:26","gateGap":0,"naiveGap":0}}},
+    {"seed":925101014,"phase":"midgame","turns":21,"base":"score:fullHouse:9","choices":{"8":{"gate":"score:fullHouse:9","naive":"score:fullHouse:9","gateGap":0,"naiveGap":0},"16":{"gate":"score:fullHouse:9","naive":"score:fullHouse:9","gateGap":0,"naiveGap":0},"32":{"gate":"score:fullHouse:9","naive":"score:fullHouse:9","gateGap":0,"naiveGap":0}}},
+    {"seed":925101018,"phase":"midgame","turns":21,"base":"score:sixes:18","choices":{"8":{"gate":"score:sixes:18","naive":"score:sixes:18","gateGap":0,"naiveGap":0},"16":{"gate":"score:sixes:18","naive":"score:sixes:18","gateGap":0,"naiveGap":0},"32":{"gate":"score:sixes:18","naive":"score:sixes:18","gateGap":0,"naiveGap":0}}},
+    {"seed":925101022,"phase":"midgame","turns":21,"base":"score:fives:15","choices":{"8":{"gate":"score:fives:15","naive":"score:fives:15","gateGap":0,"naiveGap":0},"16":{"gate":"score:fives:15","naive":"score:fives:15","gateGap":0,"naiveGap":0},"32":{"gate":"score:fives:15","naive":"score:fives:15","gateGap":0,"naiveGap":0}}},
+    {"seed":925101026,"phase":"midgame","turns":21,"base":"score:fullHouse:22","choices":{"8":{"gate":"score:fullHouse:22","naive":"score:fullHouse:22","gateGap":0,"naiveGap":0},"16":{"gate":"score:fullHouse:22","naive":"score:fullHouse:22","gateGap":0,"naiveGap":0},"32":{"gate":"score:fullHouse:22","naive":"score:fullHouse:22","gateGap":0,"naiveGap":0}}},
+    {"seed":925101030,"phase":"midgame","turns":21,"base":"score:fours:8","choices":{"8":{"gate":"score:fours:8","naive":"score:fours:8","gateGap":0,"naiveGap":0},"16":{"gate":"score:fours:8","naive":"score:fours:8","gateGap":0,"naiveGap":0},"32":{"gate":"score:fours:8","naive":"score:fours:8","gateGap":0,"naiveGap":0}}},
+    {"seed":925101003,"phase":"midgame","turns":17,"base":"score:choice:23","choices":{"8":{"gate":"score:choice:23","naive":"score:fives:10","gateGap":0,"naiveGap":0.05839872388000719},"16":{"gate":"score:choice:23","naive":"score:fives:10","gateGap":0,"naiveGap":0.05839872388000719},"32":{"gate":"score:choice:23","naive":"score:choice:23","gateGap":0,"naiveGap":0}}},
+    {"seed":925101007,"phase":"midgame","turns":14,"base":"score:choice:24","choices":{"8":{"gate":"score:choice:24","naive":"score:choice:24","gateGap":0,"naiveGap":0},"16":{"gate":"score:choice:24","naive":"score:choice:24","gateGap":0,"naiveGap":0},"32":{"gate":"score:choice:24","naive":"score:choice:24","gateGap":0,"naiveGap":0}}},
+    {"seed":925101011,"phase":"midgame","turns":12,"base":"score:choice:29","choices":{"8":{"gate":"score:choice:29","naive":"score:sixes:24","gateGap":0,"naiveGap":0.24074441189400486},"16":{"gate":"score:choice:29","naive":"score:sixes:24","gateGap":0,"naiveGap":0.24074441189400486},"32":{"gate":"score:choice:29","naive":"score:sixes:24","gateGap":0,"naiveGap":0.24074441189400486}}},
+    {"seed":925101015,"phase":"midgame","turns":12,"base":"score:choice:24","choices":{"8":{"gate":"score:choice:24","naive":"score:choice:24","gateGap":0,"naiveGap":0},"16":{"gate":"score:choice:24","naive":"score:choice:24","gateGap":0,"naiveGap":0},"32":{"gate":"score:choice:24","naive":"score:choice:24","gateGap":0,"naiveGap":0}}},
+    {"seed":925101019,"phase":"midgame","turns":12,"base":"score:choice:28","choices":{"8":{"gate":"score:choice:28","naive":"score:sixes:18","gateGap":0,"naiveGap":0.08143814832039532},"16":{"gate":"score:choice:28","naive":"score:choice:28","gateGap":0,"naiveGap":0},"32":{"gate":"score:choice:28","naive":"score:choice:28","gateGap":0,"naiveGap":0}}},
+    {"seed":925101027,"phase":"midgame","turns":18,"base":"score:choice:25","choices":{"8":{"gate":"score:choice:25","naive":"score:choice:25","gateGap":0,"naiveGap":0},"16":{"gate":"score:choice:25","naive":"score:choice:25","gateGap":0,"naiveGap":0},"32":{"gate":"score:choice:25","naive":"score:choice:25","gateGap":0,"naiveGap":0}}},
+    {"seed":925101039,"phase":"midgame","turns":17,"base":"score:choice:24","choices":{"8":{"gate":"score:choice:24","naive":"score:fours:4","gateGap":0,"naiveGap":0.16105613561778964},"16":{"gate":"score:fours:4","naive":"score:fours:4","gateGap":0.16105613561778964,"naiveGap":0.16105613561778964},"32":{"gate":"score:choice:24","naive":"score:fours:4","gateGap":0,"naiveGap":0.16105613561778964}}},
+    {"seed":925101043,"phase":"midgame","turns":17,"base":"score:choice:25","choices":{"8":{"gate":"score:choice:25","naive":"score:fives:15","gateGap":0,"naiveGap":-0.04455811418691364},"16":{"gate":"score:choice:25","naive":"score:fives:15","gateGap":0,"naiveGap":-0.04455811418691364},"32":{"gate":"score:choice:25","naive":"score:choice:25","gateGap":0,"naiveGap":0}}}
+  ]
+}
