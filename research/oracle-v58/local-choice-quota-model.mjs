@@ -64,8 +64,7 @@ const fitted=[false,true].map(add=>[0,1].map(h=>trainRidge(panels.rows.filter(x=
   assert.equal(f.base,base);
   return {x:feat(p,...[f.choices[base],f.choices[1-base]],base,add),y:row.holdout.mean,w:1};
 }),.20)));
-export function choose(p,a,model){
-  const h=phase(p.turnsRemaining);
+export function choose(p,a,model,h=phase(p.turnsRemaining)){
   assert(h>=0&&[0,1].includes(model));
   const f=options(p,a);
   if(!f)return a;
