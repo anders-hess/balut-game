@@ -1,0 +1,15 @@
+# Score Full House or a live number row?
+
+Test a different decision family from small number-row scores. A natural incumbent stops with a valid Full House, no existing scratch or closed Full House row, and at least one alternative positive score of two or more matching dice in a number row that can still reach its threshold. Fix dice and stopping. Compare moving from Full House to the best such number option, or from the incumbent number score to Full House. Cap at four independent scorecards in each of four cells: opening/midgame by incumbent House/number. This measures the downstream cost of using a roll on one objective rather than the other, instead of assuming that taking three prospective Big Points is always better than improving a two-point number threshold.
+
+Seeds 929401000+ for natural prefixes, then 16 paired fit paths 929501000+ and 96 independent control paths 929601000+, using 1024 offsets by root. Both arms share the frozen scoring continuation plus exact seven-turn solver, with cold validation. Local admission requires fit ≥ +0.04 and control mean minus 3.3 SE > +0.04 BP; no general advantage is inferred from quota-sampled panels.
+
+## Local screen
+
+338 prefixes filled all four cells, 16 independent roots and 21 alternatives. 3,641 exact endpoint queries and 64 cold matches. No single position cleared the conservative local gate. However the same direction repeated across the sampled midgame positions: selecting Full House instead of the incumbent number score was positive in all four, average +0.333 BP in this quota group. In the opening this direction was positive in two of four, average +0.041. The reverse direction was negative in 8/8, across both stages. This justifies a pre-specified whole-game policy test, not picking rules from individual scorecards.
+
+## Paired whole-game test
+
+Freeze the switch to a valid Full House whenever the baseline would score at least two matching dice into a still viable number row and its Full House row remains unsullied and open. Test opening and midgame rules separately over 2,048 new whole-game prefixes at 929701000+, pairing fair rolls and solving the exact same final seven turns on both arms. Leave all other decisions intact; report overall gain, changes, and extreme paired differences separately. A realised negative gap can be downstream variation, not proof of conditional harm.
+
+The midgame-only intervention (t12–21) gained +0.02869 BP/game versus the frozen v2 baseline (paired normal 95% +0.01343 to +0.04394). It changed 107 of 2,048 games (118 switches), with 71 higher, 35 lower, one exact tie among changed games; 2,196 exact boundary queries and 16 cold matches across both experiments. The opening-only gain +0.00805 (−0.00371 to +0.01981) is inconclusive, and had a larger worst paired loss (−6.023). The worst middle paired difference was −4.510 after Fives 15 → Full House 21 at t21; validate on independent suffixes rather than interpret that path as expected regret. This is a midgame research candidate only. Replicate on larger fresh games and audit severe loss positions before promotion. No changes to the draft PR or live app.
