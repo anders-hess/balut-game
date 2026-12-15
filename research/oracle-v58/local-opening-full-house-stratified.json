@@ -1,0 +1,186 @@
+{
+  "cfg": {
+    "prefixSeed": 930901000,
+    "controlSeed": 931201000,
+    "workers": 3,
+    "tail": 7,
+    "reps": 48,
+    "quota": 3,
+    "prefixCap": 1024
+  },
+  "scanned": 87,
+  "counts": {
+    "stop": 3,
+    "tripleHold": 3
+  },
+  "odds": {
+    "sameNonTriple": 5,
+    "oneTriple": 10,
+    "twoTriple": 1,
+    "total": 36
+  },
+  "rows": [
+    {
+      "seed": 930901086,
+      "group": "tripleHold",
+      "turnsRemaining": 22,
+      "dice": [
+        5,
+        2,
+        5,
+        5,
+        2
+      ],
+      "bank": "score:fullHouse:19",
+      "hold": "hold:000030",
+      "bankVsHold": {
+        "mean": -0.07360495087727155,
+        "min": -4.419054102802745,
+        "max": 3.3484116127153856,
+        "approx95": [
+          -0.5605347899641353,
+          0.4133248882095922
+        ]
+      },
+      "strongLower": -0.6946889293043936,
+      "strongUpper": 0.5474790275498504,
+      "cells": {
+        "house": {
+          "weight": 5,
+          "mean": -0.050156911322194464
+        },
+        "four": {
+          "weight": 10,
+          "mean": -0.3654956892082455
+        },
+        "five": {
+          "weight": 1,
+          "mean": -2.167836714560359
+        },
+        "other": {
+          "weight": 20,
+          "mean": 0.17118999658360068
+        }
+      },
+      "options": {
+        "score:fullHouse:17": 1,
+        "score:fives:15": 20,
+        "score:fives:20": 10,
+        "score:fullHouse:19": 1,
+        "score:fullHouse:21": 1,
+        "score:fullHouse:23": 1,
+        "score:balut:45": 1,
+        "score:fullHouse:27": 1
+      }
+    },
+    {
+      "seed": 930901028,
+      "group": "tripleHold",
+      "turnsRemaining": 24,
+      "dice": [
+        4,
+        1,
+        1,
+        4,
+        4
+      ],
+      "bank": "score:fullHouse:14",
+      "hold": "hold:000300",
+      "bankVsHold": {
+        "mean": -0.4737271432132026,
+        "min": -2.9298426294012745,
+        "max": 2.375117732257025,
+        "approx95": [
+          -0.8237471480745531,
+          -0.12370713835185215
+        ]
+      },
+      "strongLower": -0.9201812310465577,
+      "strongUpper": -0.027273055379847477,
+      "cells": {
+        "house": {
+          "weight": 5,
+          "mean": -0.08455879009155841
+        },
+        "four": {
+          "weight": 10,
+          "mean": -0.6040158728949255
+        },
+        "five": {
+          "weight": 1,
+          "mean": -2.860835413375865
+        },
+        "other": {
+          "weight": 20,
+          "mean": -0.3865194531446194
+        }
+      },
+      "options": {
+        "score:fullHouse:14": 1,
+        "score:fours:12": 20,
+        "score:fours:16": 10,
+        "score:fullHouse:16": 1,
+        "score:fullHouse:18": 1,
+        "score:balut:40": 1,
+        "score:fullHouse:22": 1,
+        "score:fullHouse:24": 1
+      }
+    },
+    {
+      "seed": 930901002,
+      "group": "stop",
+      "turnsRemaining": 26,
+      "dice": [
+        1,
+        1,
+        5,
+        5,
+        5
+      ],
+      "bank": "score:fullHouse:17",
+      "hold": "hold:000030",
+      "bankVsHold": {
+        "mean": 0.3508880045943505,
+        "min": -2.9433147800480177,
+        "max": 4.187812940686955,
+        "approx95": [
+          -0.06008147147382498,
+          0.761857480662526
+        ]
+      },
+      "strongLower": -0.1733077556966897,
+      "strongUpper": 0.8750837648853906,
+      "cells": {
+        "house": {
+          "weight": 5,
+          "mean": -0.09554845700409138
+        },
+        "four": {
+          "weight": 10,
+          "mean": -0.22713466612898137
+        },
+        "five": {
+          "weight": 1,
+          "mean": -2.0979693398098624
+        },
+        "other": {
+          "weight": 20,
+          "mean": 0.8739513225758374
+        }
+      },
+      "options": {
+        "score:fullHouse:17": 1,
+        "score:fives:15": 18,
+        "score:fives:20": 10,
+        "score:fullHouse:19": 1,
+        "score:fullHouse:21": 1,
+        "score:fullHouse:23": 1,
+        "score:choice:25": 2,
+        "score:balut:45": 1,
+        "score:fullHouse:27": 1
+      }
+    }
+  ],
+  "endpoints": 1187,
+  "cold": 18
+}
