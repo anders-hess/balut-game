@@ -1,0 +1,376 @@
+{
+  "cfg": {
+    "prefixSeed": 930301000,
+    "fitSeed": 930401000,
+    "controlSeed": 930501000,
+    "workers": 8,
+    "tail": 7,
+    "fit": 32,
+    "control": 192,
+    "quota": 4,
+    "prefixCap": 4096
+  },
+  "scanned": 4096,
+  "counts": {
+    "opening:choice": 0,
+    "opening:fullHouse": 4,
+    "midgame:choice": 0,
+    "midgame:fullHouse": 4
+  },
+  "rows": [
+    {
+      "id": 0,
+      "seed": 930301002,
+      "group": "midgame:fullHouse",
+      "context": {
+        "dice": [
+          4,
+          6,
+          6,
+          4,
+          4
+        ],
+        "rollsRemaining": 1,
+        "numberGap": 100,
+        "numberSlots": 4,
+        "closesNow": false,
+        "houseSlots": 2,
+        "totalSmall": 91
+      },
+      "turnsRemaining": 20,
+      "from": "score:fullHouse:24",
+      "to": "score:choice:24",
+      "fit": {
+        "mean": -0.3181119378794773,
+        "min": -3.445240917528581,
+        "max": 2.7171601832444345,
+        "approx95": [
+          -0.8538705374229487,
+          0.2176466616639942
+        ]
+      },
+      "control": {
+        "mean": -0.3610694593410488,
+        "min": -6.141091031879372,
+        "max": 4.221925548467839,
+        "approx95": [
+          -0.5697145415881563,
+          -0.15242437709394127
+        ]
+      },
+      "nominated": false,
+      "strongLower": -0.627198390778686,
+      "strongUpper": -0.09494052790341162
+    },
+    {
+      "id": 1,
+      "seed": 930301003,
+      "group": "midgame:fullHouse",
+      "context": {
+        "dice": [
+          5,
+          3,
+          5,
+          3,
+          5
+        ],
+        "rollsRemaining": 0,
+        "numberGap": 100,
+        "numberSlots": 4,
+        "closesNow": false,
+        "houseSlots": 3,
+        "totalSmall": 130
+      },
+      "turnsRemaining": 16,
+      "from": "score:fullHouse:21",
+      "to": "score:choice:21",
+      "fit": {
+        "mean": -1.5505793435513653,
+        "min": -4.072767337837797,
+        "max": 0.11515139435539813,
+        "approx95": [
+          -1.857797721266397,
+          -1.2433609658363336
+        ]
+      },
+      "control": {
+        "mean": -1.4366938600727446,
+        "min": -4.058419015163746,
+        "max": 1.1506521688544848,
+        "approx95": [
+          -1.5538286928087475,
+          -1.3195590273367417
+        ]
+      },
+      "nominated": false,
+      "strongLower": -1.5861005344809116,
+      "strongUpper": -1.2872871856645776
+    },
+    {
+      "id": 2,
+      "seed": 930301004,
+      "group": "opening:fullHouse",
+      "context": {
+        "dice": [
+          4,
+          6,
+          4,
+          4,
+          6
+        ],
+        "rollsRemaining": 0,
+        "numberGap": 100,
+        "numberSlots": 4,
+        "closesNow": false,
+        "houseSlots": 4,
+        "totalSmall": 30
+      },
+      "turnsRemaining": 26,
+      "from": "score:fullHouse:24",
+      "to": "score:choice:24",
+      "fit": {
+        "mean": -0.37233702104955724,
+        "min": -4.436842844381849,
+        "max": 5.3866837480527145,
+        "approx95": [
+          -1.0062505884284045,
+          0.26157654632929006
+        ]
+      },
+      "control": {
+        "mean": -0.5952919278122014,
+        "min": -6.555908671032947,
+        "max": 5.526333478059702,
+        "approx95": [
+          -0.8354619355237506,
+          -0.35512192010065224
+        ]
+      },
+      "nominated": false,
+      "strongLower": -0.9016312233626468,
+      "strongUpper": -0.28895263226175605
+    },
+    {
+      "id": 3,
+      "seed": 930301004,
+      "group": "midgame:fullHouse",
+      "context": {
+        "dice": [
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "rollsRemaining": 0,
+        "numberGap": 100,
+        "numberSlots": 4,
+        "closesNow": false,
+        "houseSlots": 3,
+        "totalSmall": 193
+      },
+      "turnsRemaining": 13,
+      "from": "score:fullHouse:22",
+      "to": "score:choice:22",
+      "fit": {
+        "mean": -1.185067437726696,
+        "min": -2.5025741063290483,
+        "max": 0.08029000584922807,
+        "approx95": [
+          -1.3879815333868912,
+          -0.9821533420665008
+        ]
+      },
+      "control": {
+        "mean": -1.086698990027276,
+        "min": -3.652462955361055,
+        "max": 1.638867618264636,
+        "approx95": [
+          -1.189527700709202,
+          -0.9838702793453501
+        ]
+      },
+      "nominated": false,
+      "strongLower": -1.2178580597746307,
+      "strongUpper": -0.9555399202799215
+    },
+    {
+      "id": 4,
+      "seed": 930301005,
+      "group": "midgame:fullHouse",
+      "context": {
+        "dice": [
+          6,
+          6,
+          6,
+          1,
+          1
+        ],
+        "rollsRemaining": 1,
+        "numberGap": 100,
+        "numberSlots": 4,
+        "closesNow": false,
+        "houseSlots": 1,
+        "totalSmall": 197
+      },
+      "turnsRemaining": 13,
+      "from": "score:fullHouse:20",
+      "to": "score:choice:20",
+      "fit": {
+        "mean": -1.4048265140312912,
+        "min": -4.106321861829433,
+        "max": 1.0934632948824368,
+        "approx95": [
+          -1.886250580594033,
+          -0.9234024474685494
+        ]
+      },
+      "control": {
+        "mean": -0.9209557331187663,
+        "min": -4.5466216570406335,
+        "max": 2.701058417490404,
+        "approx95": [
+          -1.0777275236435826,
+          -0.7641839425939501
+        ]
+      },
+      "nominated": false,
+      "strongLower": -1.1209197516453178,
+      "strongUpper": -0.7209917145922149
+    },
+    {
+      "id": 5,
+      "seed": 930301008,
+      "group": "opening:fullHouse",
+      "context": {
+        "dice": [
+          3,
+          6,
+          6,
+          3,
+          6
+        ],
+        "rollsRemaining": 0,
+        "numberGap": 100,
+        "numberSlots": 4,
+        "closesNow": false,
+        "houseSlots": 4,
+        "totalSmall": 0
+      },
+      "turnsRemaining": 28,
+      "from": "score:fullHouse:24",
+      "to": "score:choice:24",
+      "fit": {
+        "mean": -0.7359631771257452,
+        "min": -4.594561016806777,
+        "max": 4.117134091767007,
+        "approx95": [
+          -1.4180656447377058,
+          -0.05386070951378452
+        ]
+      },
+      "control": {
+        "mean": -0.6226584315963052,
+        "min": -6.881361081081366,
+        "max": 3.9916914241088763,
+        "approx95": [
+          -0.8813905023755455,
+          -0.3639263608170649
+        ]
+      },
+      "nominated": false,
+      "strongLower": -0.9526738279983973,
+      "strongUpper": -0.29264303519421303
+    },
+    {
+      "id": 6,
+      "seed": 930301008,
+      "group": "opening:fullHouse",
+      "context": {
+        "dice": [
+          2,
+          2,
+          6,
+          6,
+          6
+        ],
+        "rollsRemaining": 0,
+        "numberGap": 100,
+        "numberSlots": 4,
+        "closesNow": false,
+        "houseSlots": 2,
+        "totalSmall": 84
+      },
+      "turnsRemaining": 23,
+      "from": "score:fullHouse:22",
+      "to": "score:choice:22",
+      "fit": {
+        "mean": -0.8306015410123427,
+        "min": -5.024789472664137,
+        "max": 4.11784886101387,
+        "approx95": [
+          -1.4981258404877138,
+          -0.16307724153697167
+        ]
+      },
+      "control": {
+        "mean": -1.1179078596305996,
+        "min": -7.3266354777370095,
+        "max": 4.500333688149877,
+        "approx95": [
+          -1.3844412604670926,
+          -0.8513744587941066
+        ]
+      },
+      "nominated": false,
+      "strongLower": -1.4578739321261263,
+      "strongUpper": -0.7779417871350728
+    },
+    {
+      "id": 7,
+      "seed": 930301009,
+      "group": "opening:fullHouse",
+      "context": {
+        "dice": [
+          6,
+          3,
+          3,
+          6,
+          6
+        ],
+        "rollsRemaining": 1,
+        "numberGap": 100,
+        "numberSlots": 4,
+        "closesNow": false,
+        "houseSlots": 4,
+        "totalSmall": 22
+      },
+      "turnsRemaining": 26,
+      "from": "score:fullHouse:24",
+      "to": "score:choice:24",
+      "fit": {
+        "mean": -0.984797103137888,
+        "min": -6.443332977941375,
+        "max": 2.6167299405461835,
+        "approx95": [
+          -1.6702883423536965,
+          -0.2993058639220796
+        ]
+      },
+      "control": {
+        "mean": -0.37125204239374204,
+        "min": -6.748768026665735,
+        "max": 5.095850023703458,
+        "approx95": [
+          -0.6338701261213714,
+          -0.1086339586661127
+        ]
+      },
+      "nominated": false,
+      "strongLower": -0.7062240879646979,
+      "strongUpper": -0.03627999682278621
+    }
+  ],
+  "endpoints": 3534,
+  "cold": 40
+}
