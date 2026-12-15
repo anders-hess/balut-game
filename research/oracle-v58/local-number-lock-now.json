@@ -1,0 +1,1015 @@
+{
+  "cfg": {
+    "base": 928401000,
+    "suffix": 928501000,
+    "controlSeed": 928601000,
+    "groups": 2,
+    "perGroup": 8,
+    "workers": 8,
+    "tail": 7,
+    "fit": 16,
+    "control": 80,
+    "rootLimit": 8192,
+    "margin": 0.04
+  },
+  "scanned": 8192,
+  "counts": [
+    8,
+    0
+  ],
+  "denominator": "5080205616336551365807863517421057612496829492637697081118927610489209772128075776",
+  "summary": {
+    "lastSlot": {
+      "n": 8,
+      "nominated": 3,
+      "admitted": 0,
+      "controlPositive": 0,
+      "controlNegative": 3,
+      "rootAveragedControl": {
+        "mean": -0.11557411797682074,
+        "min": -0.6858883715000018,
+        "max": 0,
+        "approx95": [
+          -0.2798234947187093,
+          0.04867525876506784
+        ]
+      },
+      "worst": -0.6858883715000018
+    },
+    "spareSlots": {
+      "n": 0,
+      "nominated": 0,
+      "admitted": 0,
+      "controlPositive": 0,
+      "controlNegative": 0,
+      "rootAveragedControl": null,
+      "worst": null
+    },
+    "all": {
+      "n": 8,
+      "nominated": 3,
+      "admitted": 0,
+      "controlPositive": 0,
+      "controlNegative": 3,
+      "rootAveragedControl": {
+        "mean": -0.11557411797682074,
+        "min": -0.6858883715000018,
+        "max": 0,
+        "approx95": [
+          -0.2798234947187093,
+          0.04867525876506784
+        ]
+      },
+      "worst": -0.6858883715000018
+    }
+  },
+  "endpointQueries": 1514,
+  "cold": 32,
+  "alternatives": 8,
+  "rows": [
+    {
+      "seed": 928401063,
+      "p": {
+        "scorecard": {
+          "fours": [
+            null,
+            16,
+            16,
+            16
+          ],
+          "fives": [
+            15,
+            null,
+            null,
+            20
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            16,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          4,
+          5,
+          5,
+          5,
+          6
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 22
+      },
+      "a": {
+        "type": "SCORE_NOW",
+        "category": "fives",
+        "smallPoints": 15,
+        "bpiv": 0.7161065836477819
+      },
+      "alt": [
+        {
+          "bpiv": -0.12293903794439898,
+          "breakdown": {
+            "categoryBigDelta": 0.006850000000000023,
+            "bonusBigDelta": -0.129789037944399
+          },
+          "smallPoints": 4,
+          "type": "SCORE_NOW",
+          "category": "fours"
+        }
+      ],
+      "context": {
+        "fives": {
+          "slots": 2,
+          "gap": 30,
+          "live": true,
+          "closes": false
+        },
+        "fours": {
+          "slots": 1,
+          "gap": 4,
+          "live": true,
+          "closes": true
+        }
+      },
+      "g": 0,
+      "phase": 0,
+      "id": 0,
+      "from": "score:fives:15",
+      "nominee": "score:fours:4",
+      "fit": [
+        {
+          "mean": 0.08095702958793909,
+          "min": -2.357429382786269,
+          "max": 2.911296376084984,
+          "approx95": [
+            -0.7134806738659241,
+            0.8753947330418022
+          ]
+        }
+      ],
+      "fitBest": 0.08095702958793909,
+      "control": {
+        "mean": -0.6858883715000018,
+        "min": -5.540124891130969,
+        "max": 2.3822117139433296,
+        "approx95": [
+          -1.0339258955704336,
+          -0.33785084742957
+        ]
+      },
+      "conservative": -1.27186991712879,
+      "admitted": false
+    },
+    {
+      "seed": 928401142,
+      "p": {
+        "scorecard": {
+          "fours": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            null,
+            20,
+            20,
+            20
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            9,
+            11,
+            null,
+            null
+          ],
+          "choice": [
+            23,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          3,
+          6,
+          2,
+          5,
+          6
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 21
+      },
+      "a": {
+        "type": "SCORE_NOW",
+        "category": "sixes",
+        "smallPoints": 12,
+        "bpiv": -0.044122379004782886
+      },
+      "alt": [
+        {
+          "bpiv": -0.15691800249618293,
+          "breakdown": {
+            "categoryBigDelta": 0.0028999999999999027,
+            "bonusBigDelta": -0.15981800249618283
+          },
+          "smallPoints": 5,
+          "type": "SCORE_NOW",
+          "category": "fives"
+        }
+      ],
+      "context": {
+        "sixes": {
+          "slots": 4,
+          "gap": 78,
+          "live": true,
+          "closes": false
+        },
+        "fives": {
+          "slots": 1,
+          "gap": 5,
+          "live": true,
+          "closes": true
+        }
+      },
+      "g": 0,
+      "phase": 1,
+      "id": 1,
+      "from": "score:sixes:12",
+      "nominee": "score:fives:5",
+      "fit": [
+        {
+          "mean": 0.05686866104480692,
+          "min": -4.790924806412181,
+          "max": 2.943605642661009,
+          "approx95": [
+            -0.8517421912214801,
+            0.9654795133110939
+          ]
+        }
+      ],
+      "fitBest": 0.05686866104480692,
+      "control": {
+        "mean": -0.09496528098445647,
+        "min": -3.2270684378210466,
+        "max": 3.3718917506416632,
+        "approx95": [
+          -0.36555412594875236,
+          0.17562356397983944
+        ]
+      },
+      "conservative": -0.550548540363118,
+      "admitted": false
+    },
+    {
+      "seed": 928401175,
+      "p": {
+        "scorecard": {
+          "fours": [
+            8,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            20
+          ],
+          "sixes": [
+            null,
+            24,
+            24,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            22,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            25,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          5,
+          6,
+          5,
+          1
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 21
+      },
+      "a": {
+        "type": "SCORE_NOW",
+        "category": "fives",
+        "smallPoints": 15,
+        "bpiv": 0.5495264613473194
+      },
+      "alt": [
+        {
+          "bpiv": -0.15924017659404444,
+          "breakdown": {
+            "categoryBigDelta": 0.004899999999999904,
+            "bonusBigDelta": -0.16414017659404434
+          },
+          "smallPoints": 6,
+          "type": "SCORE_NOW",
+          "category": "sixes"
+        }
+      ],
+      "context": {
+        "fives": {
+          "slots": 3,
+          "gap": 45,
+          "live": true,
+          "closes": false
+        },
+        "sixes": {
+          "slots": 1,
+          "gap": 6,
+          "live": true,
+          "closes": true
+        }
+      },
+      "g": 0,
+      "phase": 1,
+      "id": 2,
+      "from": "score:fives:15",
+      "nominee": "score:sixes:6",
+      "fit": [
+        {
+          "mean": -1.0919088173753682,
+          "min": -4.03032468188461,
+          "max": 1.163391287343848,
+          "approx95": [
+            -1.9760425271243538,
+            -0.20777510762638252
+          ]
+        }
+      ],
+      "fitBest": -1.0919088173753682,
+      "control": {
+        "mean": -0.3970673497885704,
+        "min": -5.302598801155967,
+        "max": 4.56411193435615,
+        "approx95": [
+          -0.7929144356775853,
+          -0.0012202638995554294
+        ]
+      },
+      "conservative": -1.0635445862343609,
+      "admitted": false
+    },
+    {
+      "seed": 928401254,
+      "p": {
+        "scorecard": {
+          "fours": [
+            12,
+            null,
+            null,
+            null
+          ],
+          "fives": [
+            null,
+            20,
+            20,
+            20
+          ],
+          "sixes": [
+            12,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            23,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          5,
+          5,
+          1,
+          6
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 21
+      },
+      "a": {
+        "type": "SCORE_NOW",
+        "category": "sixes",
+        "smallPoints": 12,
+        "bpiv": -0.04409016304162916
+      },
+      "alt": [
+        {
+          "bpiv": -0.057138960228371505,
+          "breakdown": {
+            "categoryBigDelta": 0.0028999999999999027,
+            "bonusBigDelta": -0.06003896022837141
+          },
+          "smallPoints": 10,
+          "type": "SCORE_NOW",
+          "category": "fives"
+        }
+      ],
+      "context": {
+        "sixes": {
+          "slots": 3,
+          "gap": 66,
+          "live": true,
+          "closes": false
+        },
+        "fives": {
+          "slots": 1,
+          "gap": 5,
+          "live": true,
+          "closes": true
+        }
+      },
+      "g": 0,
+      "phase": 1,
+      "id": 3,
+      "from": "score:sixes:12",
+      "nominee": "score:fives:10",
+      "fit": [
+        {
+          "mean": -0.10487924620473629,
+          "min": -2.3043332748092786,
+          "max": 1.928278489119331,
+          "approx95": [
+            -0.5853815103844707,
+            0.3756230179749981
+          ]
+        }
+      ],
+      "fitBest": -0.10487924620473629,
+      "control": {
+        "mean": -0.09606401726774257,
+        "min": -4.649394512720862,
+        "max": 3.219964369970454,
+        "approx95": [
+          -0.37198549493660826,
+          0.17985746040112316
+        ]
+      },
+      "conservative": -0.5606256888530776,
+      "admitted": false
+    },
+    {
+      "seed": 928401309,
+      "p": {
+        "scorecard": {
+          "fours": [
+            null,
+            16,
+            16,
+            16
+          ],
+          "fives": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            21,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            25,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          3,
+          6,
+          4,
+          1
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 23
+      },
+      "a": {
+        "type": "SCORE_NOW",
+        "category": "sixes",
+        "smallPoints": 12,
+        "bpiv": -0.044112941613942636
+      },
+      "alt": [
+        {
+          "bpiv": -0.12282486266925696,
+          "breakdown": {
+            "categoryBigDelta": 0.006850000000000023,
+            "bonusBigDelta": -0.12967486266925699
+          },
+          "smallPoints": 4,
+          "type": "SCORE_NOW",
+          "category": "fours"
+        }
+      ],
+      "context": {
+        "sixes": {
+          "slots": 4,
+          "gap": 78,
+          "live": true,
+          "closes": false
+        },
+        "fours": {
+          "slots": 1,
+          "gap": 4,
+          "live": true,
+          "closes": true
+        }
+      },
+      "g": 0,
+      "phase": 0,
+      "id": 4,
+      "from": "score:sixes:12",
+      "nominee": "score:fours:4",
+      "fit": [
+        {
+          "mean": -0.3751261615313837,
+          "min": -3.5175357781767485,
+          "max": 2.29568173640421,
+          "approx95": [
+            -1.10262336363431,
+            0.35237104057154256
+          ]
+        }
+      ],
+      "fitBest": -0.3751261615313837,
+      "control": {
+        "mean": 0.16544262637764817,
+        "min": -5.341600316333776,
+        "max": 5.467696609074655,
+        "approx95": [
+          -0.1904145608545893,
+          0.5212998136098856
+        ]
+      },
+      "conservative": -0.433704678656221,
+      "admitted": false
+    },
+    {
+      "seed": 928401434,
+      "p": {
+        "scorecard": {
+          "fours": [
+            null,
+            null,
+            null,
+            16
+          ],
+          "fives": [
+            null,
+            20,
+            20,
+            20
+          ],
+          "sixes": [
+            12,
+            12,
+            null,
+            null
+          ],
+          "straight": [
+            15,
+            null,
+            null,
+            20
+          ],
+          "fullHouse": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "choice": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          3,
+          1,
+          4,
+          4
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 19
+      },
+      "a": {
+        "type": "SCORE_NOW",
+        "category": "fours",
+        "smallPoints": 8,
+        "bpiv": -0.04999844387966723
+      },
+      "alt": [
+        {
+          "bpiv": -0.15728755950917028,
+          "breakdown": {
+            "categoryBigDelta": 0.0028999999999999027,
+            "bonusBigDelta": -0.16018755950917019
+          },
+          "smallPoints": 5,
+          "type": "SCORE_NOW",
+          "category": "fives"
+        }
+      ],
+      "context": {
+        "fours": {
+          "slots": 3,
+          "gap": 36,
+          "live": true,
+          "closes": false
+        },
+        "fives": {
+          "slots": 1,
+          "gap": 5,
+          "live": true,
+          "closes": true
+        }
+      },
+      "g": 0,
+      "phase": 1,
+      "id": 5,
+      "from": "score:fours:8",
+      "nominee": "score:fives:5",
+      "fit": [
+        {
+          "mean": 0.05169710894776078,
+          "min": -4.820543395173535,
+          "max": 5.0856708128747155,
+          "approx95": [
+            -0.9191680745353663,
+            1.022562292430888
+          ]
+        }
+      ],
+      "fitBest": 0.05169710894776078,
+      "control": {
+        "mean": -0.1437392913301076,
+        "min": -4.730666489981252,
+        "max": 3.6536411947257417,
+        "approx95": [
+          -0.4535806983556357,
+          0.1661021156954205
+        ]
+      },
+      "conservative": -0.6654110480567619,
+      "admitted": false
+    },
+    {
+      "seed": 928401789,
+      "p": {
+        "scorecard": {
+          "fours": [
+            12,
+            12,
+            12,
+            null
+          ],
+          "fives": [
+            10,
+            null,
+            null,
+            null
+          ],
+          "sixes": [
+            null,
+            24,
+            24,
+            24
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            20,
+            20,
+            14,
+            null
+          ],
+          "choice": [
+            25,
+            26,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            0,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          5,
+          6,
+          2,
+          5,
+          5
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 14
+      },
+      "a": {
+        "type": "SCORE_NOW",
+        "category": "fives",
+        "smallPoints": 15,
+        "bpiv": 0.1011691155253791
+      },
+      "alt": [
+        {
+          "bpiv": -0.1593334058147503,
+          "breakdown": {
+            "categoryBigDelta": 0.004899999999999904,
+            "bonusBigDelta": -0.1642334058147502
+          },
+          "smallPoints": 6,
+          "type": "SCORE_NOW",
+          "category": "sixes"
+        }
+      ],
+      "context": {
+        "fives": {
+          "slots": 3,
+          "gap": 55,
+          "live": true,
+          "closes": false
+        },
+        "sixes": {
+          "slots": 1,
+          "gap": 6,
+          "live": true,
+          "closes": true
+        }
+      },
+      "g": 0,
+      "phase": 2,
+      "id": 6,
+      "from": "score:fives:15",
+      "nominee": "score:sixes:6",
+      "fit": [
+        {
+          "mean": -0.26046205097093594,
+          "min": -1.6606418311244047,
+          "max": 0.6651623334137413,
+          "approx95": [
+            -0.5122351766172777,
+            -0.008688925324594199
+          ]
+        }
+      ],
+      "fitBest": -0.26046205097093594,
+      "control": {
+        "mean": -0.24824306198095666,
+        "min": -2.094399871545831,
+        "max": 2.5069238338947595,
+        "approx95": [
+          -0.3877743459494258,
+          -0.10871177801248755
+        ]
+      },
+      "conservative": -0.4831681829482771,
+      "admitted": false
+    },
+    {
+      "seed": 928401996,
+      "p": {
+        "scorecard": {
+          "fours": [
+            12,
+            12,
+            12,
+            16
+          ],
+          "fives": [
+            null,
+            20,
+            20,
+            20
+          ],
+          "sixes": [
+            12,
+            null,
+            null,
+            null
+          ],
+          "straight": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "fullHouse": [
+            23,
+            14,
+            8,
+            null
+          ],
+          "choice": [
+            23,
+            28,
+            null,
+            null
+          ],
+          "balut": [
+            0,
+            null,
+            null,
+            null
+          ]
+        },
+        "currentDice": [
+          6,
+          2,
+          6,
+          5,
+          4
+        ],
+        "rollsRemaining": 0,
+        "turnsRemaining": 14
+      },
+      "a": {
+        "type": "SCORE_NOW",
+        "category": "sixes",
+        "smallPoints": 12,
+        "bpiv": -0.044191501722533166
+      },
+      "alt": [
+        {
+          "bpiv": -0.15724300515255762,
+          "breakdown": {
+            "categoryBigDelta": 0.0028999999999999027,
+            "bonusBigDelta": -0.16014300515255753
+          },
+          "smallPoints": 5,
+          "type": "SCORE_NOW",
+          "category": "fives"
+        }
+      ],
+      "context": {
+        "sixes": {
+          "slots": 3,
+          "gap": 66,
+          "live": true,
+          "closes": false
+        },
+        "fives": {
+          "slots": 1,
+          "gap": 5,
+          "live": true,
+          "closes": true
+        }
+      },
+      "g": 0,
+      "phase": 2,
+      "id": 7,
+      "from": "score:sixes:12",
+      "nominee": "score:fives:5",
+      "fit": [
+        {
+          "mean": -0.14793802466000405,
+          "min": -3.2500136044861474,
+          "max": 1.7831137042264373,
+          "approx95": [
+            -0.6465249513839204,
+            0.35064890206391225
+          ]
+        }
+      ],
+      "fitBest": -0.14793802466000405,
+      "control": {
+        "mean": -0.14630055510896245,
+        "min": -3.247369538847092,
+        "max": 2.262785732745689,
+        "approx95": [
+          -0.28517908464934805,
+          -0.007422025568576851
+        ]
+      },
+      "conservative": -0.38012665076369334,
+      "admitted": false
+    }
+  ]
+}
