@@ -1,0 +1,11 @@
+# Independent midgame Full House replication and downside audit
+
+The original 2,048-game benchmark found +0.02869 BP/game by scoring a valid Full House instead of a viable number field in t12–21 while the Full House row remains open and unsullied. Freeze that exact intervention. Use 4,096 disjoint game prefixes at 929801000+, pair fair rolls, and apply the exact same seven-turn solver in both arms. No opening changes; both arms use the established bridge. This tests incremental effect above the frozen candidate, not independent evidence that the whole policy beats v1. Log changed games and all worst paths; a large loss under one stream is not conditional regret.
+
+For the four largest midgame losses from the original screen, replay the original prefix until the first switch (assert both action IDs), then compare that one decision on 160 paired fresh continuations each at 929901000+ with distinct root offsets, sharing the baseline continuation and exact tail in both arms. For the one two-switch path this does not audit the interaction or second decision. Report nominal uncertainty and mean + 2.5 SE as a stricter downside screen, not proof of no loss for all possible positions.
+
+## Results
+
+The frozen midgame switch replicated at **+0.01535 BP/game** (nominal paired 95% +0.00399 to +0.02672), changing 255 games (263 switches). Of 4,096 pairs, 143 were higher, 109 lower and 3,844 tied. Pooled with the disjoint first screen: +0.01980 BP/game over 6,144 pairs (approximately +0.01067 to +0.02892, using the pooled paired variance). Replication 4,349 distinct exact endpoint queries and 16 cold matches.
+
+On the first four worst original trajectories, three of the four first switches were positive in independent continuation estimates: +0.307, +0.236, −0.226, +0.480 BP; 1,274 endpoint queries and 8 cold matches. The negative position (Fours 12 → Full House 18 at t18) has a nominal interval −0.434 to −0.018 but conservative upper +0.040. So aggregate lift is replicated, not a guarantee of better individual recommendations. The worst new four are in the replication JSON. Audit them and inspect the recurring downside shape against matched positive examples without fitting a guardrail on a single board. No policy integration or deployment.
