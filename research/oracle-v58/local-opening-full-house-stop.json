@@ -1,0 +1,341 @@
+{
+  "cfg": {
+    "prefixSeed": 930901000,
+    "fitSeed": 931001000,
+    "controlSeed": 931101000,
+    "workers": 6,
+    "tail": 7,
+    "fit": 32,
+    "control": 96,
+    "quota": 3,
+    "prefixCap": 1024
+  },
+  "scanned": 87,
+  "counts": {
+    "stop": 3,
+    "tripleHold": 3
+  },
+  "odds": {
+    "sameNonTriple": 5,
+    "oneTriple": 10,
+    "twoTriple": 1,
+    "total": 36
+  },
+  "rows": [
+    {
+      "id": 0,
+      "seed": 930901000,
+      "group": "stop",
+      "context": {
+        "dice": [
+          2,
+          2,
+          3,
+          2,
+          3
+        ],
+        "triple": 2,
+        "cleanHouseSlots": 4,
+        "numberRow": null,
+        "choiceRow": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "totalSmall": 33
+      },
+      "turnsRemaining": 26,
+      "from": "score:fullHouse:12",
+      "to": "hold:030000",
+      "fit": {
+        "mean": -0.37582820820723917,
+        "min": -5.705314195844888,
+        "max": 3.7778833205619358,
+        "approx95": [
+          -1.0421968272471813,
+          0.290540410832703
+        ]
+      },
+      "control": {
+        "mean": -0.6156634783182858,
+        "min": -4.439879122082286,
+        "max": 3.2978688846632784,
+        "approx95": [
+          -0.9374588058478304,
+          -0.2938681507887413
+        ]
+      },
+      "nominated": false,
+      "strongLower": -1.0261167022080109,
+      "strongUpper": -0.20521025442856067
+    },
+    {
+      "id": 1,
+      "seed": 930901001,
+      "group": "stop",
+      "context": {
+        "dice": [
+          2,
+          6,
+          6,
+          2,
+          6
+        ],
+        "triple": 6,
+        "cleanHouseSlots": 4,
+        "numberRow": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "choiceRow": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "totalSmall": 15
+      },
+      "turnsRemaining": 27,
+      "from": "score:fullHouse:22",
+      "to": "hold:000003",
+      "fit": {
+        "mean": -0.25283691191246305,
+        "min": -6.169664158818251,
+        "max": 3.059108295726049,
+        "approx95": [
+          -1.0131317091712289,
+          0.5074578853463028
+        ]
+      },
+      "control": {
+        "mean": -0.22911070622644436,
+        "min": -5.752334630541067,
+        "max": 5.035528971624181,
+        "approx95": [
+          -0.6194366926087406,
+          0.16121528015585185
+        ]
+      },
+      "nominated": false,
+      "strongLower": -0.7269754847752916,
+      "strongUpper": 0.26875407232240284
+    },
+    {
+      "id": 2,
+      "seed": 930901002,
+      "group": "stop",
+      "context": {
+        "dice": [
+          1,
+          1,
+          5,
+          5,
+          5
+        ],
+        "triple": 5,
+        "cleanHouseSlots": 4,
+        "numberRow": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "choiceRow": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "totalSmall": 24
+      },
+      "turnsRemaining": 26,
+      "from": "score:fullHouse:17",
+      "to": "hold:000030",
+      "fit": {
+        "mean": 0.04009405207258737,
+        "min": -6.323157498669501,
+        "max": 5.277420531598846,
+        "approx95": [
+          -0.9030078304222384,
+          0.9831959345674133
+        ]
+      },
+      "control": {
+        "mean": -0.1686544365484658,
+        "min": -4.920313745894371,
+        "max": 5.613623072310807,
+        "approx95": [
+          -0.5315158589368565,
+          0.1942069858399249
+        ]
+      },
+      "nominated": true,
+      "strongLower": -0.6314878834724336,
+      "strongUpper": 0.294179010375502
+    },
+    {
+      "id": 3,
+      "seed": 930901028,
+      "group": "tripleHold",
+      "context": {
+        "dice": [
+          4,
+          1,
+          1,
+          4,
+          4
+        ],
+        "triple": 4,
+        "cleanHouseSlots": 3,
+        "numberRow": [
+          null,
+          null,
+          null,
+          16
+        ],
+        "choiceRow": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "totalSmall": 64
+      },
+      "turnsRemaining": 24,
+      "from": "hold:000300",
+      "to": "score:fullHouse:14",
+      "fit": {
+        "mean": -0.34661133260986615,
+        "min": -7.676412864884293,
+        "max": 3.031950473940576,
+        "approx95": [
+          -1.023539615557143,
+          0.33031695033741065
+        ]
+      },
+      "control": {
+        "mean": -0.13614702794175998,
+        "min": -6.697676714063334,
+        "max": 4.501097890149715,
+        "approx95": [
+          -0.48228130582605927,
+          0.2099872499425393
+        ]
+      },
+      "nominated": false,
+      "strongLower": -0.5776448313656111,
+      "strongUpper": 0.30535077548209116
+    },
+    {
+      "id": 4,
+      "seed": 930901072,
+      "group": "tripleHold",
+      "context": {
+        "dice": [
+          4,
+          4,
+          4,
+          3,
+          3
+        ],
+        "triple": 4,
+        "cleanHouseSlots": 2,
+        "numberRow": [
+          12,
+          null,
+          null,
+          null
+        ],
+        "choiceRow": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "totalSmall": 76
+      },
+      "turnsRemaining": 23,
+      "from": "hold:000300",
+      "to": "score:fullHouse:18",
+      "fit": {
+        "mean": -0.41964729377751847,
+        "min": -4.908172590948039,
+        "max": 3.755453416088849,
+        "approx95": [
+          -1.0788299205283718,
+          0.2395353329733349
+        ]
+      },
+      "control": {
+        "mean": -0.219631996631495,
+        "min": -6.6190884043743115,
+        "max": 4.825547144446261,
+        "approx95": [
+          -0.5769975039857456,
+          0.13773351072275555
+        ]
+      },
+      "nominated": false,
+      "strongLower": -0.6754553478486514,
+      "strongUpper": 0.23619135458566135
+    },
+    {
+      "id": 5,
+      "seed": 930901086,
+      "group": "tripleHold",
+      "context": {
+        "dice": [
+          5,
+          2,
+          5,
+          5,
+          2
+        ],
+        "triple": 5,
+        "cleanHouseSlots": 3,
+        "numberRow": [
+          null,
+          null,
+          null,
+          20
+        ],
+        "choiceRow": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "totalSmall": 81
+      },
+      "turnsRemaining": 22,
+      "from": "hold:000030",
+      "to": "score:fullHouse:19",
+      "fit": {
+        "mean": 0.35619794308146974,
+        "min": -5.3189613685955095,
+        "max": 5.561457641664098,
+        "approx95": [
+          -0.3517361010433187,
+          1.0641319872062582
+        ]
+      },
+      "control": {
+        "mean": 0.13372844856711977,
+        "min": -7.296793975434137,
+        "max": 5.567115312908449,
+        "approx95": [
+          -0.28357494473381306,
+          0.5510318418680525
+        ]
+      },
+      "nominated": true,
+      "strongLower": -0.3985462877861109,
+      "strongUpper": 0.6660031849203504
+    }
+  ],
+  "endpoints": 1512,
+  "cold": 18
+}
