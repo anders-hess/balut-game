@@ -1,0 +1,3811 @@
+{
+  "cfg": {
+    "prefixSeed": 934301000,
+    "controlSeed": 934401000,
+    "games": 3072,
+    "workers": 8,
+    "tail": 7,
+    "reps": 96,
+    "perStratum": 4
+  },
+  "firsts": {
+    "opening": 813,
+    "middle": 1140
+  },
+  "bothPhases": 243,
+  "cohort": {
+    "middle:both-kill": 1,
+    "middle:choice-banks": 9,
+    "middle:choice-kills": 8,
+    "middle:neither-kills": 942,
+    "middle:sixes-banks": 21,
+    "middle:sixes-kills": 159,
+    "opening:neither-kills": 795,
+    "opening:sixes-banks": 1,
+    "opening:sixes-kills": 17
+  },
+  "rows": [
+    {
+      "seed": 934303973,
+      "group": "middle:both-kill",
+      "shape": "both-kill",
+      "phase": "middle",
+      "turnsRemaining": 12,
+      "scorecard": {
+        "fours": [
+          8,
+          8,
+          8,
+          null
+        ],
+        "fives": [
+          null,
+          20,
+          20,
+          20
+        ],
+        "sixes": [
+          18,
+          12,
+          18,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          27,
+          11,
+          27,
+          16
+        ],
+        "choice": [
+          23,
+          24,
+          25,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        2,
+        6,
+        6,
+        5,
+        6
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        25,
+        18
+      ],
+      "banks": [
+        false,
+        false
+      ],
+      "before": [
+        {
+          "gap": 28,
+          "slots": 1,
+          "slack": 2,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 30,
+          "slots": 1,
+          "slack": 0,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 3,
+            "slots": 0,
+            "slack": -3,
+            "attainable": false,
+            "closed": false
+          },
+          {
+            "gap": 30,
+            "slots": 1,
+            "slack": 0,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 28,
+            "slots": 1,
+            "slack": 2,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 12,
+            "slots": 0,
+            "slack": -12,
+            "attainable": false,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": 0.38256315064835333,
+        "min": -3.142219750847296,
+        "max": 3.46263701677465,
+        "approx95": [
+          0.1816149017932582,
+          0.5835113995034484
+        ]
+      }
+    },
+    {
+      "seed": 934302796,
+      "group": "middle:choice-kills",
+      "shape": "choice-kills",
+      "phase": "middle",
+      "turnsRemaining": 17,
+      "scorecard": {
+        "fours": [
+          8,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          10,
+          10,
+          null,
+          null
+        ],
+        "sixes": [
+          18,
+          null,
+          null,
+          null
+        ],
+        "straight": [
+          15,
+          null,
+          null,
+          20
+        ],
+        "fullHouse": [
+          21,
+          9,
+          null,
+          null
+        ],
+        "choice": [
+          23,
+          23,
+          null,
+          null
+        ],
+        "balut": [
+          0,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        4,
+        4,
+        6,
+        6,
+        3
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        23,
+        12
+      ],
+      "banks": [
+        false,
+        false
+      ],
+      "before": [
+        {
+          "gap": 54,
+          "slots": 2,
+          "slack": 6,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 60,
+          "slots": 3,
+          "slack": 30,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 31,
+            "slots": 1,
+            "slack": -1,
+            "attainable": false,
+            "closed": false
+          },
+          {
+            "gap": 60,
+            "slots": 3,
+            "slack": 30,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 54,
+            "slots": 2,
+            "slack": 6,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 48,
+            "slots": 2,
+            "slack": 12,
+            "attainable": true,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": -0.1588450616606096,
+        "min": -3.2340879531622435,
+        "max": 2.2653257466550714,
+        "approx95": [
+          -0.33998723026913036,
+          0.022297106947911177
+        ]
+      }
+    },
+    {
+      "seed": 934303094,
+      "group": "middle:sixes-banks",
+      "shape": "neither-kills",
+      "phase": "middle",
+      "turnsRemaining": 18,
+      "scorecard": {
+        "fours": [
+          12,
+          12,
+          null,
+          null
+        ],
+        "fives": [
+          10,
+          null,
+          null,
+          20
+        ],
+        "sixes": [
+          18,
+          null,
+          24,
+          24
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          22,
+          26,
+          null,
+          null
+        ],
+        "choice": [
+          25,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        4,
+        6,
+        6,
+        6,
+        6
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        28,
+        24
+      ],
+      "banks": [
+        false,
+        true
+      ],
+      "before": [
+        {
+          "gap": 75,
+          "slots": 3,
+          "slack": 15,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 12,
+          "slots": 1,
+          "slack": 18,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 47,
+            "slots": 2,
+            "slack": 13,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 12,
+            "slots": 1,
+            "slack": 18,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 75,
+            "slots": 3,
+            "slack": 15,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": -12,
+            "slots": 0,
+            "slack": 12,
+            "attainable": true,
+            "closed": true
+          }
+        ]
+      ],
+      "difference": {
+        "mean": -0.22442063021032913,
+        "min": -4.129677791744941,
+        "max": 6.113984055811932,
+        "approx95": [
+          -0.5397312851991511,
+          0.09089002477849292
+        ]
+      }
+    },
+    {
+      "seed": 934303888,
+      "group": "opening:neither-kills",
+      "shape": "neither-kills",
+      "phase": "opening",
+      "turnsRemaining": 22,
+      "scorecard": {
+        "fours": [
+          8,
+          null,
+          null,
+          16
+        ],
+        "fives": [
+          10,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          12,
+          null,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          0,
+          0,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        6,
+        6,
+        1,
+        5,
+        5
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        23,
+        12
+      ],
+      "banks": [
+        false,
+        false
+      ],
+      "before": [
+        {
+          "gap": 100,
+          "slots": 4,
+          "slack": 20,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 66,
+          "slots": 3,
+          "slack": 24,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 77,
+            "slots": 3,
+            "slack": 13,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 66,
+            "slots": 3,
+            "slack": 24,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 100,
+            "slots": 4,
+            "slack": 20,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 54,
+            "slots": 2,
+            "slack": 6,
+            "attainable": true,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": -0.12006444320908166,
+        "min": -4.99533325082003,
+        "max": 4.199232502388122,
+        "approx95": [
+          -0.3990103178950514,
+          0.1588814314768881
+        ]
+      }
+    },
+    {
+      "seed": 934301490,
+      "group": "middle:choice-banks",
+      "shape": "neither-kills",
+      "phase": "middle",
+      "turnsRemaining": 19,
+      "scorecard": {
+        "fours": [
+          8,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          15,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          12,
+          null,
+          null,
+          24
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          20
+        ],
+        "fullHouse": [
+          21,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          23,
+          29,
+          26,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        6,
+        5,
+        6,
+        3,
+        6
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        26,
+        18
+      ],
+      "banks": [
+        true,
+        false
+      ],
+      "before": [
+        {
+          "gap": 22,
+          "slots": 1,
+          "slack": 8,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 42,
+          "slots": 2,
+          "slack": 18,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": -4,
+            "slots": 0,
+            "slack": 4,
+            "attainable": true,
+            "closed": true
+          },
+          {
+            "gap": 42,
+            "slots": 2,
+            "slack": 18,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 22,
+            "slots": 1,
+            "slack": 8,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 24,
+            "slots": 1,
+            "slack": 6,
+            "attainable": true,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": 0.007074563485751489,
+        "min": -4.773682155932273,
+        "max": 5.199363447640766,
+        "approx95": [
+          -0.3278684542403499,
+          0.34201758121185283
+        ]
+      }
+    },
+    {
+      "seed": 934303384,
+      "group": "middle:neither-kills",
+      "shape": "neither-kills",
+      "phase": "middle",
+      "turnsRemaining": 12,
+      "scorecard": {
+        "fours": [
+          8,
+          8,
+          null,
+          16
+        ],
+        "fives": [
+          10,
+          10,
+          null,
+          null
+        ],
+        "sixes": [
+          12,
+          null,
+          null,
+          null
+        ],
+        "straight": [
+          15,
+          20,
+          20,
+          20
+        ],
+        "fullHouse": [
+          24,
+          20,
+          22,
+          null
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      "dice": [
+        5,
+        6,
+        5,
+        6,
+        2
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        24,
+        12
+      ],
+      "banks": [
+        false,
+        false
+      ],
+      "before": [
+        {
+          "gap": 100,
+          "slots": 4,
+          "slack": 20,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 66,
+          "slots": 3,
+          "slack": 24,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 76,
+            "slots": 3,
+            "slack": 14,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 66,
+            "slots": 3,
+            "slack": 24,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 100,
+            "slots": 4,
+            "slack": 20,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 54,
+            "slots": 2,
+            "slack": 6,
+            "attainable": true,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": -0.2377422147767668,
+        "min": -1.2185469327034306,
+        "max": 0.4429931803882868,
+        "approx95": [
+          -0.28169948626827057,
+          -0.19378494328526302
+        ]
+      }
+    },
+    {
+      "seed": 934301765,
+      "group": "middle:sixes-kills",
+      "shape": "sixes-kills",
+      "phase": "middle",
+      "turnsRemaining": 14,
+      "scorecard": {
+        "fours": [
+          12,
+          12,
+          12,
+          16
+        ],
+        "fives": [
+          10,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          12,
+          12,
+          null,
+          null
+        ],
+        "straight": [
+          15,
+          null,
+          null,
+          20
+        ],
+        "fullHouse": [
+          27,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          23,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          0,
+          45,
+          45,
+          null
+        ]
+      },
+      "dice": [
+        5,
+        2,
+        6,
+        6,
+        6
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        25,
+        18
+      ],
+      "banks": [
+        false,
+        false
+      ],
+      "before": [
+        {
+          "gap": 77,
+          "slots": 3,
+          "slack": 13,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 54,
+          "slots": 2,
+          "slack": 6,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 52,
+            "slots": 2,
+            "slack": 8,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 54,
+            "slots": 2,
+            "slack": 6,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 77,
+            "slots": 3,
+            "slack": 13,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 36,
+            "slots": 1,
+            "slack": -6,
+            "attainable": false,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": -0.2063947137308302,
+        "min": -3.797653588773306,
+        "max": 2.167930549249945,
+        "approx95": [
+          -0.41003029013971437,
+          -0.0027591373219460202
+        ]
+      }
+    },
+    {
+      "seed": 934301196,
+      "group": "opening:sixes-banks",
+      "shape": "neither-kills",
+      "phase": "opening",
+      "turnsRemaining": 22,
+      "scorecard": {
+        "fours": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          10,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          null,
+          24,
+          24,
+          24
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          28,
+          22,
+          null,
+          null
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        4,
+        6,
+        5,
+        6,
+        3
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        24,
+        12
+      ],
+      "banks": [
+        false,
+        true
+      ],
+      "before": [
+        {
+          "gap": 100,
+          "slots": 4,
+          "slack": 20,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 6,
+          "slots": 1,
+          "slack": 24,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 76,
+            "slots": 3,
+            "slack": 14,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 6,
+            "slots": 1,
+            "slack": 24,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 100,
+            "slots": 4,
+            "slack": 20,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": -6,
+            "slots": 0,
+            "slack": 6,
+            "attainable": true,
+            "closed": true
+          }
+        ]
+      ],
+      "difference": {
+        "mean": -0.23524017362677155,
+        "min": -3.2565927053447252,
+        "max": 3.5084274724606463,
+        "approx95": [
+          -0.47651874456111076,
+          0.006038397307567639
+        ]
+      }
+    },
+    {
+      "seed": 934303600,
+      "group": "middle:choice-banks",
+      "shape": "neither-kills",
+      "phase": "middle",
+      "turnsRemaining": 20,
+      "scorecard": {
+        "fours": [
+          12,
+          12,
+          null,
+          null
+        ],
+        "fives": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          12,
+          null,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          20
+        ],
+        "fullHouse": [
+          8,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          25,
+          28,
+          26,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        5,
+        6,
+        6,
+        6,
+        6
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        29,
+        24
+      ],
+      "banks": [
+        true,
+        false
+      ],
+      "before": [
+        {
+          "gap": 21,
+          "slots": 1,
+          "slack": 9,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 66,
+          "slots": 3,
+          "slack": 24,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": -8,
+            "slots": 0,
+            "slack": 8,
+            "attainable": true,
+            "closed": true
+          },
+          {
+            "gap": 66,
+            "slots": 3,
+            "slack": 24,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 21,
+            "slots": 1,
+            "slack": 9,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 42,
+            "slots": 2,
+            "slack": 18,
+            "attainable": true,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": 0.853584633111566,
+        "min": -4.150821193523613,
+        "max": 5.596428101266598,
+        "approx95": [
+          0.5061796072313995,
+          1.2009896589917324
+        ]
+      }
+    },
+    {
+      "seed": 934302579,
+      "group": "middle:neither-kills",
+      "shape": "neither-kills",
+      "phase": "middle",
+      "turnsRemaining": 20,
+      "scorecard": {
+        "fours": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          10,
+          15,
+          null,
+          20
+        ],
+        "sixes": [
+          18,
+          18,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          23,
+          27,
+          null,
+          null
+        ],
+        "balut": [
+          0,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        5,
+        6,
+        5,
+        6,
+        2
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        24,
+        12
+      ],
+      "banks": [
+        false,
+        false
+      ],
+      "before": [
+        {
+          "gap": 50,
+          "slots": 2,
+          "slack": 10,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 42,
+          "slots": 2,
+          "slack": 18,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 26,
+            "slots": 1,
+            "slack": 4,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 42,
+            "slots": 2,
+            "slack": 18,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 50,
+            "slots": 2,
+            "slack": 10,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 30,
+            "slots": 1,
+            "slack": 0,
+            "attainable": true,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": -0.24162385989908042,
+        "min": -5.403512472410413,
+        "max": 4.371935639169795,
+        "approx95": [
+          -0.6391059110481321,
+          0.1558581912499713
+        ]
+      }
+    },
+    {
+      "seed": 934303562,
+      "group": "middle:sixes-kills",
+      "shape": "sixes-kills",
+      "phase": "middle",
+      "turnsRemaining": 12,
+      "scorecard": {
+        "fours": [
+          12,
+          12,
+          12,
+          16
+        ],
+        "fives": [
+          15,
+          10,
+          10,
+          null
+        ],
+        "sixes": [
+          18,
+          12,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          20
+        ],
+        "fullHouse": [
+          14,
+          21,
+          null,
+          null
+        ],
+        "choice": [
+          27,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      "dice": [
+        4,
+        4,
+        4,
+        4,
+        6
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        22,
+        6
+      ],
+      "banks": [
+        false,
+        false
+      ],
+      "before": [
+        {
+          "gap": 73,
+          "slots": 3,
+          "slack": 17,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 48,
+          "slots": 2,
+          "slack": 12,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 51,
+            "slots": 2,
+            "slack": 9,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 48,
+            "slots": 2,
+            "slack": 12,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 73,
+            "slots": 3,
+            "slack": 17,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 42,
+            "slots": 1,
+            "slack": -12,
+            "attainable": false,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": -0.04694571855666276,
+        "min": -3.141953679400096,
+        "max": 2.6061780145609177,
+        "approx95": [
+          -0.21648885194159823,
+          0.12259741482827269
+        ]
+      }
+    },
+    {
+      "seed": 934301914,
+      "group": "opening:sixes-kills",
+      "shape": "sixes-kills",
+      "phase": "opening",
+      "turnsRemaining": 23,
+      "scorecard": {
+        "fours": [
+          12,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          15,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          12,
+          18,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          11,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        5,
+        6,
+        2,
+        5,
+        6
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        24,
+        12
+      ],
+      "banks": [
+        false,
+        false
+      ],
+      "before": [
+        {
+          "gap": 100,
+          "slots": 4,
+          "slack": 20,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 48,
+          "slots": 2,
+          "slack": 12,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 76,
+            "slots": 3,
+            "slack": 14,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 48,
+            "slots": 2,
+            "slack": 12,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 100,
+            "slots": 4,
+            "slack": 20,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 36,
+            "slots": 1,
+            "slack": -6,
+            "attainable": false,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": -0.4183277695831593,
+        "min": -5.079765804614461,
+        "max": 5.614437555710635,
+        "approx95": [
+          -0.7156270545136645,
+          -0.1210284846526542
+        ]
+      }
+    },
+    {
+      "seed": 934302859,
+      "group": "middle:choice-banks",
+      "shape": "neither-kills",
+      "phase": "middle",
+      "turnsRemaining": 12,
+      "scorecard": {
+        "fours": [
+          8,
+          4,
+          null,
+          null
+        ],
+        "fives": [
+          10,
+          15,
+          10,
+          null
+        ],
+        "sixes": [
+          18,
+          null,
+          null,
+          24
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          22,
+          16,
+          26,
+          null
+        ],
+        "choice": [
+          24,
+          26,
+          25,
+          null
+        ],
+        "balut": [
+          40,
+          0,
+          0,
+          null
+        ]
+      },
+      "dice": [
+        4,
+        6,
+        6,
+        6,
+        5
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        27,
+        18
+      ],
+      "banks": [
+        true,
+        false
+      ],
+      "before": [
+        {
+          "gap": 25,
+          "slots": 1,
+          "slack": 5,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 36,
+          "slots": 2,
+          "slack": 24,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": -2,
+            "slots": 0,
+            "slack": 2,
+            "attainable": true,
+            "closed": true
+          },
+          {
+            "gap": 36,
+            "slots": 2,
+            "slack": 24,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 25,
+            "slots": 1,
+            "slack": 5,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 18,
+            "slots": 1,
+            "slack": 12,
+            "attainable": true,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": 0.08955289422734779,
+        "min": -2.340286423005658,
+        "max": 2.49640815992558,
+        "approx95": [
+          -0.05632036917555354,
+          0.2354261576302491
+        ]
+      }
+    },
+    {
+      "seed": 934302698,
+      "group": "middle:neither-kills",
+      "shape": "neither-kills",
+      "phase": "middle",
+      "turnsRemaining": 19,
+      "scorecard": {
+        "fours": [
+          12,
+          12,
+          12,
+          16
+        ],
+        "fives": [
+          10,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          18,
+          null,
+          null,
+          24
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          20
+        ],
+        "fullHouse": [
+          11,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        6,
+        5,
+        6,
+        6,
+        4
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        27,
+        18
+      ],
+      "banks": [
+        false,
+        false
+      ],
+      "before": [
+        {
+          "gap": 100,
+          "slots": 4,
+          "slack": 20,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 36,
+          "slots": 2,
+          "slack": 24,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 73,
+            "slots": 3,
+            "slack": 17,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 36,
+            "slots": 2,
+            "slack": 24,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 100,
+            "slots": 4,
+            "slack": 20,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 18,
+            "slots": 1,
+            "slack": 12,
+            "attainable": true,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": -0.6042617830330897,
+        "min": -7.844246861652445,
+        "max": 3.771487660690308,
+        "approx95": [
+          -0.9348007149079318,
+          -0.2737228511582477
+        ]
+      }
+    },
+    {
+      "seed": 934303706,
+      "group": "middle:sixes-kills",
+      "shape": "sixes-kills",
+      "phase": "middle",
+      "turnsRemaining": 12,
+      "scorecard": {
+        "fours": [
+          8,
+          12,
+          null,
+          16
+        ],
+        "fives": [
+          10,
+          10,
+          null,
+          null
+        ],
+        "sixes": [
+          12,
+          6,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          27,
+          24,
+          7,
+          26
+        ],
+        "choice": [
+          25,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          35,
+          0,
+          0,
+          40
+        ]
+      },
+      "dice": [
+        6,
+        6,
+        2,
+        5,
+        6
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        25,
+        18
+      ],
+      "banks": [
+        false,
+        false
+      ],
+      "before": [
+        {
+          "gap": 75,
+          "slots": 3,
+          "slack": 15,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 60,
+          "slots": 2,
+          "slack": 0,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 50,
+            "slots": 2,
+            "slack": 10,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 60,
+            "slots": 2,
+            "slack": 0,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 75,
+            "slots": 3,
+            "slack": 15,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 42,
+            "slots": 1,
+            "slack": -12,
+            "attainable": false,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": -0.11492640444953665,
+        "min": -1.718136755624644,
+        "max": 1.6840888971615315,
+        "approx95": [
+          -0.19117359253391214,
+          -0.03867921636516117
+        ]
+      }
+    },
+    {
+      "seed": 934301268,
+      "group": "opening:sixes-kills",
+      "shape": "sixes-kills",
+      "phase": "opening",
+      "turnsRemaining": 23,
+      "scorecard": {
+        "fours": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          null,
+          null,
+          null,
+          20
+        ],
+        "sixes": [
+          12,
+          12,
+          null,
+          24
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          26,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        6,
+        6,
+        5,
+        6,
+        2
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        25,
+        18
+      ],
+      "banks": [
+        false,
+        false
+      ],
+      "before": [
+        {
+          "gap": 74,
+          "slots": 3,
+          "slack": 16,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 30,
+          "slots": 1,
+          "slack": 0,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 49,
+            "slots": 2,
+            "slack": 11,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 30,
+            "slots": 1,
+            "slack": 0,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 74,
+            "slots": 3,
+            "slack": 16,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 12,
+            "slots": 0,
+            "slack": -12,
+            "attainable": false,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": -0.5522422578610833,
+        "min": -5.369315385125894,
+        "max": 2.7871185710317383,
+        "approx95": [
+          -0.808929598647929,
+          -0.2955549170742376
+        ]
+      }
+    },
+    {
+      "seed": 934301114,
+      "group": "middle:choice-banks",
+      "shape": "neither-kills",
+      "phase": "middle",
+      "turnsRemaining": 19,
+      "scorecard": {
+        "fours": [
+          8,
+          12,
+          null,
+          null
+        ],
+        "fives": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          18,
+          12,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          9,
+          22,
+          null,
+          null
+        ],
+        "choice": [
+          29,
+          22,
+          25,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        6,
+        1,
+        6,
+        6,
+        6
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        25,
+        24
+      ],
+      "banks": [
+        true,
+        false
+      ],
+      "before": [
+        {
+          "gap": 24,
+          "slots": 1,
+          "slack": 6,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 48,
+          "slots": 2,
+          "slack": 12,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": -1,
+            "slots": 0,
+            "slack": 1,
+            "attainable": true,
+            "closed": true
+          },
+          {
+            "gap": 48,
+            "slots": 2,
+            "slack": 12,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 24,
+            "slots": 1,
+            "slack": 6,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 24,
+            "slots": 1,
+            "slack": 6,
+            "attainable": true,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": 1.008291019654236,
+        "min": -4.553618103684735,
+        "max": 6.077918804405701,
+        "approx95": [
+          0.6377299488842358,
+          1.3788520904242363
+        ]
+      }
+    },
+    {
+      "seed": 934301081,
+      "group": "middle:neither-kills",
+      "shape": "neither-kills",
+      "phase": "middle",
+      "turnsRemaining": 19,
+      "scorecard": {
+        "fours": [
+          12,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          15,
+          10,
+          null,
+          null
+        ],
+        "sixes": [
+          null,
+          null,
+          null,
+          24
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          11,
+          26,
+          26,
+          null
+        ],
+        "choice": [
+          24,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          40,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        6,
+        5,
+        5,
+        2,
+        6
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        24,
+        12
+      ],
+      "banks": [
+        false,
+        false
+      ],
+      "before": [
+        {
+          "gap": 76,
+          "slots": 3,
+          "slack": 14,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 54,
+          "slots": 3,
+          "slack": 36,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 52,
+            "slots": 2,
+            "slack": 8,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 54,
+            "slots": 3,
+            "slack": 36,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 76,
+            "slots": 3,
+            "slack": 14,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 42,
+            "slots": 2,
+            "slack": 18,
+            "attainable": true,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": -0.24080424217660032,
+        "min": -5.023264965841927,
+        "max": 4.8968423447973795,
+        "approx95": [
+          -0.5730830554269133,
+          0.09147457107371268
+        ]
+      }
+    },
+    {
+      "seed": 934301040,
+      "group": "middle:sixes-kills",
+      "shape": "sixes-kills",
+      "phase": "middle",
+      "turnsRemaining": 19,
+      "scorecard": {
+        "fours": [
+          null,
+          null,
+          16,
+          16
+        ],
+        "fives": [
+          10,
+          10,
+          null,
+          null
+        ],
+        "sixes": [
+          12,
+          12,
+          null,
+          24
+        ],
+        "straight": [
+          15,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          19,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        6,
+        6,
+        2,
+        6,
+        4
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        24,
+        18
+      ],
+      "banks": [
+        false,
+        false
+      ],
+      "before": [
+        {
+          "gap": 100,
+          "slots": 4,
+          "slack": 20,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 30,
+          "slots": 1,
+          "slack": 0,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 76,
+            "slots": 3,
+            "slack": 14,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 30,
+            "slots": 1,
+            "slack": 0,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 100,
+            "slots": 4,
+            "slack": 20,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 12,
+            "slots": 0,
+            "slack": -12,
+            "attainable": false,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": -0.37417594139776816,
+        "min": -5.800096051488064,
+        "max": 4.129974367339135,
+        "approx95": [
+          -0.6226623788240238,
+          -0.12568950397151257
+        ]
+      }
+    },
+    {
+      "seed": 934303359,
+      "group": "opening:sixes-kills",
+      "shape": "sixes-kills",
+      "phase": "opening",
+      "turnsRemaining": 24,
+      "scorecard": {
+        "fours": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          15,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          12,
+          12,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          23,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        4,
+        4,
+        6,
+        3,
+        6
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        23,
+        12
+      ],
+      "banks": [
+        false,
+        false
+      ],
+      "before": [
+        {
+          "gap": 100,
+          "slots": 4,
+          "slack": 20,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 54,
+          "slots": 2,
+          "slack": 6,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 77,
+            "slots": 3,
+            "slack": 13,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 54,
+            "slots": 2,
+            "slack": 6,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 100,
+            "slots": 4,
+            "slack": 20,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 42,
+            "slots": 1,
+            "slack": -12,
+            "attainable": false,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": 0.11836846790513296,
+        "min": -3.0563929687052167,
+        "max": 6.137599620243185,
+        "approx95": [
+          -0.1810979161801572,
+          0.4178348519904231
+        ]
+      }
+    },
+    {
+      "seed": 934301732,
+      "group": "middle:choice-kills",
+      "shape": "choice-kills",
+      "phase": "middle",
+      "turnsRemaining": 12,
+      "scorecard": {
+        "fours": [
+          12,
+          12,
+          8,
+          8
+        ],
+        "fives": [
+          10,
+          10,
+          null,
+          null
+        ],
+        "sixes": [
+          12,
+          null,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          20
+        ],
+        "fullHouse": [
+          15,
+          13,
+          28,
+          14
+        ],
+        "choice": [
+          24,
+          23,
+          23,
+          null
+        ],
+        "balut": [
+          0,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        6,
+        6,
+        6,
+        4,
+        2
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        24,
+        18
+      ],
+      "banks": [
+        false,
+        false
+      ],
+      "before": [
+        {
+          "gap": 30,
+          "slots": 1,
+          "slack": 0,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 66,
+          "slots": 3,
+          "slack": 24,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 6,
+            "slots": 0,
+            "slack": -6,
+            "attainable": false,
+            "closed": false
+          },
+          {
+            "gap": 66,
+            "slots": 3,
+            "slack": 24,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 30,
+            "slots": 1,
+            "slack": 0,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 48,
+            "slots": 2,
+            "slack": 12,
+            "attainable": true,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": 0.12506906633468903,
+        "min": -1.5348071731874438,
+        "max": 2.747719702249615,
+        "approx95": [
+          0.0349859107679798,
+          0.21515222190139827
+        ]
+      }
+    },
+    {
+      "seed": 934303424,
+      "group": "middle:sixes-banks",
+      "shape": "choice-kills",
+      "phase": "middle",
+      "turnsRemaining": 13,
+      "scorecard": {
+        "fours": [
+          8,
+          12,
+          8,
+          16
+        ],
+        "fives": [
+          10,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          18,
+          null,
+          24,
+          24
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          20,
+          23,
+          12,
+          null
+        ],
+        "choice": [
+          24,
+          24,
+          23,
+          null
+        ],
+        "balut": [
+          50,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        2,
+        5,
+        6,
+        5,
+        6
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        24,
+        12
+      ],
+      "banks": [
+        false,
+        true
+      ],
+      "before": [
+        {
+          "gap": 29,
+          "slots": 1,
+          "slack": 1,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 12,
+          "slots": 1,
+          "slack": 18,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 5,
+            "slots": 0,
+            "slack": -5,
+            "attainable": false,
+            "closed": false
+          },
+          {
+            "gap": 12,
+            "slots": 1,
+            "slack": 18,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 29,
+            "slots": 1,
+            "slack": 1,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 0,
+            "slots": 0,
+            "slack": 0,
+            "attainable": true,
+            "closed": true
+          }
+        ]
+      ],
+      "difference": {
+        "mean": 0.11330338628366428,
+        "min": -3.8624327088043455,
+        "max": 3.0065264107081884,
+        "approx95": [
+          -0.08652272505807758,
+          0.31312949762540615
+        ]
+      }
+    },
+    {
+      "seed": 934303728,
+      "group": "opening:neither-kills",
+      "shape": "neither-kills",
+      "phase": "opening",
+      "turnsRemaining": 26,
+      "scorecard": {
+        "fours": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          10,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          28,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        5,
+        6,
+        5,
+        1,
+        6
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        23,
+        12
+      ],
+      "banks": [
+        false,
+        false
+      ],
+      "before": [
+        {
+          "gap": 100,
+          "slots": 4,
+          "slack": 20,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 78,
+          "slots": 4,
+          "slack": 42,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 77,
+            "slots": 3,
+            "slack": 13,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 78,
+            "slots": 4,
+            "slack": 42,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 100,
+            "slots": 4,
+            "slack": 20,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 66,
+            "slots": 3,
+            "slack": 24,
+            "attainable": true,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": -0.05737921087976999,
+        "min": -4.834232929005609,
+        "max": 5.353963009207707,
+        "approx95": [
+          -0.3669954472104315,
+          0.2522370254508915
+        ]
+      }
+    },
+    {
+      "seed": 934301103,
+      "group": "opening:sixes-kills",
+      "shape": "sixes-kills",
+      "phase": "opening",
+      "turnsRemaining": 22,
+      "scorecard": {
+        "fours": [
+          12,
+          8,
+          null,
+          null
+        ],
+        "fives": [
+          10,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          12,
+          12,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          13,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        4,
+        6,
+        3,
+        6,
+        4
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        23,
+        12
+      ],
+      "banks": [
+        false,
+        false
+      ],
+      "before": [
+        {
+          "gap": 100,
+          "slots": 4,
+          "slack": 20,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 54,
+          "slots": 2,
+          "slack": 6,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 77,
+            "slots": 3,
+            "slack": 13,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 54,
+            "slots": 2,
+            "slack": 6,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 100,
+            "slots": 4,
+            "slack": 20,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 42,
+            "slots": 1,
+            "slack": -12,
+            "attainable": false,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": -0.10981966679506627,
+        "min": -2.347908754128017,
+        "max": 4.167569935552418,
+        "approx95": [
+          -0.34589538478488646,
+          0.12625605119475392
+        ]
+      }
+    },
+    {
+      "seed": 934303363,
+      "group": "middle:choice-kills",
+      "shape": "choice-kills",
+      "phase": "middle",
+      "turnsRemaining": 21,
+      "scorecard": {
+        "fours": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "straight": [
+          15,
+          null,
+          null,
+          20
+        ],
+        "fullHouse": [
+          19,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          23,
+          23,
+          25,
+          null
+        ],
+        "balut": [
+          0,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        4,
+        6,
+        6,
+        4,
+        5
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        25,
+        12
+      ],
+      "banks": [
+        false,
+        false
+      ],
+      "before": [
+        {
+          "gap": 29,
+          "slots": 1,
+          "slack": 1,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 78,
+          "slots": 4,
+          "slack": 42,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 4,
+            "slots": 0,
+            "slack": -4,
+            "attainable": false,
+            "closed": false
+          },
+          {
+            "gap": 78,
+            "slots": 4,
+            "slack": 42,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 29,
+            "slots": 1,
+            "slack": 1,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 66,
+            "slots": 3,
+            "slack": 24,
+            "attainable": true,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": -0.14267067812642203,
+        "min": -3.458688113630894,
+        "max": 2.933778890249973,
+        "approx95": [
+          -0.3264250315551581,
+          0.04108367530231402
+        ]
+      }
+    },
+    {
+      "seed": 934302708,
+      "group": "middle:sixes-banks",
+      "shape": "neither-kills",
+      "phase": "middle",
+      "turnsRemaining": 16,
+      "scorecard": {
+        "fours": [
+          8,
+          8,
+          null,
+          null
+        ],
+        "fives": [
+          10,
+          10,
+          null,
+          null
+        ],
+        "sixes": [
+          18,
+          null,
+          24,
+          24
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          24,
+          22,
+          12,
+          null
+        ],
+        "choice": [
+          27,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          0,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        6,
+        6,
+        3,
+        5,
+        6
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        26,
+        18
+      ],
+      "banks": [
+        false,
+        true
+      ],
+      "before": [
+        {
+          "gap": 73,
+          "slots": 3,
+          "slack": 17,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 12,
+          "slots": 1,
+          "slack": 18,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 47,
+            "slots": 2,
+            "slack": 13,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 12,
+            "slots": 1,
+            "slack": 18,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 73,
+            "slots": 3,
+            "slack": 17,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": -6,
+            "slots": 0,
+            "slack": 6,
+            "attainable": true,
+            "closed": true
+          }
+        ]
+      ],
+      "difference": {
+        "mean": -0.16037639925375122,
+        "min": -3.3004684154846604,
+        "max": 2.569727054404372,
+        "approx95": [
+          -0.3565317262039969,
+          0.03577892769649449
+        ]
+      }
+    },
+    {
+      "seed": 934301246,
+      "group": "opening:neither-kills",
+      "shape": "neither-kills",
+      "phase": "opening",
+      "turnsRemaining": 26,
+      "scorecard": {
+        "fours": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          18,
+          null,
+          null,
+          24
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        6,
+        2,
+        4,
+        6,
+        5
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        23,
+        12
+      ],
+      "banks": [
+        false,
+        false
+      ],
+      "before": [
+        {
+          "gap": 100,
+          "slots": 4,
+          "slack": 20,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 36,
+          "slots": 2,
+          "slack": 24,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 77,
+            "slots": 3,
+            "slack": 13,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 36,
+            "slots": 2,
+            "slack": 24,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 100,
+            "slots": 4,
+            "slack": 20,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 24,
+            "slots": 1,
+            "slack": 6,
+            "attainable": true,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": -0.4855661425191673,
+        "min": -6.696153893766025,
+        "max": 6.051709539763159,
+        "approx95": [
+          -0.9310941079544457,
+          -0.04003817708388885
+        ]
+      }
+    },
+    {
+      "seed": 934302440,
+      "group": "middle:choice-kills",
+      "shape": "choice-kills",
+      "phase": "middle",
+      "turnsRemaining": 20,
+      "scorecard": {
+        "fours": [
+          8,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          15,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          20
+        ],
+        "fullHouse": [
+          21,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          24,
+          24,
+          23,
+          null
+        ],
+        "balut": [
+          0,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        6,
+        3,
+        5,
+        6,
+        6
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        26,
+        18
+      ],
+      "banks": [
+        false,
+        false
+      ],
+      "before": [
+        {
+          "gap": 29,
+          "slots": 1,
+          "slack": 1,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 78,
+          "slots": 4,
+          "slack": 42,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 3,
+            "slots": 0,
+            "slack": -3,
+            "attainable": false,
+            "closed": false
+          },
+          {
+            "gap": 78,
+            "slots": 4,
+            "slack": 42,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 29,
+            "slots": 1,
+            "slack": 1,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 60,
+            "slots": 3,
+            "slack": 30,
+            "attainable": true,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": 0.10194051360121686,
+        "min": -3.062573724745384,
+        "max": 4.739720873947894,
+        "approx95": [
+          -0.15971158344976943,
+          0.36359261065220316
+        ]
+      }
+    },
+    {
+      "seed": 934303250,
+      "group": "middle:sixes-banks",
+      "shape": "neither-kills",
+      "phase": "middle",
+      "turnsRemaining": 18,
+      "scorecard": {
+        "fours": [
+          null,
+          null,
+          null,
+          16
+        ],
+        "fives": [
+          15,
+          10,
+          null,
+          null
+        ],
+        "sixes": [
+          18,
+          null,
+          24,
+          24
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          20
+        ],
+        "fullHouse": [
+          20,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          0,
+          0,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        4,
+        3,
+        6,
+        5,
+        6
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        24,
+        12
+      ],
+      "banks": [
+        false,
+        true
+      ],
+      "before": [
+        {
+          "gap": 100,
+          "slots": 4,
+          "slack": 20,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 12,
+          "slots": 1,
+          "slack": 18,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 76,
+            "slots": 3,
+            "slack": 14,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 12,
+            "slots": 1,
+            "slack": 18,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 100,
+            "slots": 4,
+            "slack": 20,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 0,
+            "slots": 0,
+            "slack": 0,
+            "attainable": true,
+            "closed": true
+          }
+        ]
+      ],
+      "difference": {
+        "mean": -0.5188793681487849,
+        "min": -6.656751649802787,
+        "max": 3.3327232224171954,
+        "approx95": [
+          -0.8127852281944636,
+          -0.22497350810310612
+        ]
+      }
+    },
+    {
+      "seed": 934303684,
+      "group": "opening:neither-kills",
+      "shape": "neither-kills",
+      "phase": "opening",
+      "turnsRemaining": 23,
+      "scorecard": {
+        "fours": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          null,
+          null,
+          null,
+          20
+        ],
+        "sixes": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "straight": [
+          15,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          16,
+          17,
+          28,
+          null
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        6,
+        2,
+        6,
+        5,
+        6
+      ],
+      "rollsRemaining": 0,
+      "scores": [
+        25,
+        18
+      ],
+      "banks": [
+        false,
+        false
+      ],
+      "before": [
+        {
+          "gap": 100,
+          "slots": 4,
+          "slack": 20,
+          "attainable": true,
+          "closed": false
+        },
+        {
+          "gap": 78,
+          "slots": 4,
+          "slack": 42,
+          "attainable": true,
+          "closed": false
+        }
+      ],
+      "after": [
+        [
+          {
+            "gap": 75,
+            "slots": 3,
+            "slack": 15,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 78,
+            "slots": 4,
+            "slack": 42,
+            "attainable": true,
+            "closed": false
+          }
+        ],
+        [
+          {
+            "gap": 100,
+            "slots": 4,
+            "slack": 20,
+            "attainable": true,
+            "closed": false
+          },
+          {
+            "gap": 60,
+            "slots": 3,
+            "slack": 30,
+            "attainable": true,
+            "closed": false
+          }
+        ]
+      ],
+      "difference": {
+        "mean": -0.03465659519547292,
+        "min": -4.817669390666866,
+        "max": 3.4236070195574793,
+        "approx95": [
+          -0.3187957389798058,
+          0.24948254858885993
+        ]
+      }
+    }
+  ],
+  "endpoints": 5555,
+  "cold": 89
+}
