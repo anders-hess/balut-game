@@ -1,0 +1,847 @@
+{
+  "cfg": {
+    "prefixSeed": 932301000,
+    "controlSeed": 932401000,
+    "games": 2048,
+    "workers": 8,
+    "tail": 7,
+    "reps": 40
+  },
+  "counts": {
+    "opening-pair": 1439,
+    "middle-pair": 1707,
+    "middle-other": 665,
+    "opening-other": 274,
+    "middle-plus": 142,
+    "opening-plus": 5
+  },
+  "games": {
+    "opening-pair": 1070,
+    "middle-pair": 1159,
+    "middle-other": 520,
+    "opening-other": 257,
+    "middle-plus": 132,
+    "opening-plus": 5
+  },
+  "strata": {
+    "predict-plus": 52,
+    "neutral": 88,
+    "predict-pair": 2
+  },
+  "rows": [
+    {
+      "seed": 932301692,
+      "reps": 40,
+      "tag": "predict-pair",
+      "pressure": -0.08890306604021525,
+      "numberRows": {
+        "sixes": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          15,
+          null,
+          20,
+          20
+        ]
+      },
+      "choice": [
+        23,
+        25,
+        24,
+        null
+      ],
+      "fullHouse": [
+        22,
+        17,
+        21,
+        22
+      ],
+      "scoreMix": [
+        {
+          "score:sixes:12": 20,
+          "score:choice:19": 15,
+          "score:sixes:18": 66,
+          "score:choice:20": 18,
+          "score:choice:21": 19,
+          "score:choice:22": 18,
+          "score:choice:23": 15,
+          "score:sixes:24": 9,
+          "score:choice:24": 10,
+          "score:choice:25": 6,
+          "score:choice:26": 3,
+          "score:choice:27": 7,
+          "score:choice:28": 6,
+          "score:choice:29": 3,
+          "score:balut:50": 1
+        },
+        {
+          "score:choice:19": 1,
+          "score:choice:20": 2,
+          "score:choice:21": 3,
+          "score:choice:22": 4,
+          "score:choice:23": 5,
+          "score:sixes:18": 6,
+          "score:choice:24": 4,
+          "score:choice:25": 3,
+          "score:choice:26": 2,
+          "score:choice:27": 3,
+          "score:choice:28": 2,
+          "score:choice:29": 1
+        }
+      ],
+      "id": 0,
+      "stratum": "middle-plus",
+      "turnsRemaining": 12,
+      "dice": [
+        6,
+        4,
+        5,
+        6,
+        3
+      ],
+      "pair": [
+        6,
+        6
+      ],
+      "extra": 5,
+      "distinctScores": [
+        15,
+        12
+      ],
+      "plusVsPair": {
+        "mean": -0.04476512362682904,
+        "min": -0.535870346155697,
+        "max": 0.23031842922879184,
+        "approx95": [
+          -0.08814563745956652,
+          -0.0013846097940915514
+        ]
+      }
+    },
+    {
+      "seed": 932302470,
+      "reps": 40,
+      "tag": "predict-pair",
+      "pressure": -0.17186980957686532,
+      "numberRows": {
+        "fives": [
+          10,
+          15,
+          10,
+          null
+        ],
+        "sixes": [
+          12,
+          18,
+          null,
+          null
+        ]
+      },
+      "choice": [
+        23,
+        24,
+        25,
+        null
+      ],
+      "fullHouse": [
+        14,
+        27,
+        23,
+        18
+      ],
+      "scoreMix": [
+        {
+          "score:fives:10": 32,
+          "score:fives:15": 39,
+          "score:choice:18": 15,
+          "score:choice:17": 12,
+          "score:choice:19": 13,
+          "score:choice:20": 12,
+          "score:choice:21": 12,
+          "score:fives:20": 15,
+          "score:choice:22": 21,
+          "score:choice:23": 18,
+          "score:choice:24": 9,
+          "score:choice:25": 9,
+          "score:fours:12": 1,
+          "score:choice:26": 3,
+          "score:balut:45": 1,
+          "score:choice:27": 3,
+          "score:choice:28": 1
+        },
+        {
+          "score:choice:18": 1,
+          "score:choice:19": 2,
+          "score:choice:20": 3,
+          "score:choice:21": 4,
+          "score:choice:22": 5,
+          "score:choice:23": 6,
+          "score:choice:24": 4,
+          "score:choice:25": 4,
+          "score:fives:10": 1,
+          "score:choice:26": 2,
+          "score:fives:20": 1,
+          "score:choice:27": 2,
+          "score:choice:28": 1
+        }
+      ],
+      "id": 1,
+      "stratum": "middle-plus",
+      "turnsRemaining": 13,
+      "dice": [
+        1,
+        6,
+        5,
+        3,
+        5
+      ],
+      "pair": [
+        5,
+        5
+      ],
+      "extra": 6,
+      "distinctScores": [
+        17,
+        13
+      ],
+      "plusVsPair": {
+        "mean": -0.06541048312890427,
+        "min": -1.567142666273486,
+        "max": 1.0007949055787573,
+        "approx95": [
+          -0.1981506827165007,
+          0.06732971645869215
+        ]
+      }
+    },
+    {
+      "seed": 932302237,
+      "reps": 40,
+      "tag": "predict-plus",
+      "pressure": 0.022964250185048884,
+      "numberRows": {
+        "sixes": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          10,
+          15,
+          null,
+          null
+        ]
+      },
+      "choice": [
+        26,
+        23,
+        null,
+        null
+      ],
+      "fullHouse": [
+        16,
+        16,
+        14,
+        null
+      ],
+      "scoreMix": [
+        {
+          "score:fullHouse:15": 1,
+          "score:sixes:12": 102,
+          "score:fullHouse:20": 3,
+          "score:sixes:18": 36,
+          "score:sixes:24": 3,
+          "score:fullHouse:18": 1,
+          "score:fullHouse:22": 3,
+          "score:choice:24": 9,
+          "score:choice:25": 18,
+          "score:choice:26": 12,
+          "score:fullHouse:21": 1,
+          "score:fullHouse:24": 4,
+          "score:choice:27": 10,
+          "score:fullHouse:26": 3,
+          "score:choice:28": 6,
+          "score:choice:29": 3,
+          "score:balut:50": 1
+        },
+        {
+          "score:sixes:12": 15,
+          "score:sixes:18": 2,
+          "score:choice:24": 4,
+          "score:choice:25": 5,
+          "score:choice:26": 4,
+          "score:choice:27": 3,
+          "score:choice:28": 2,
+          "score:choice:29": 1
+        }
+      ],
+      "id": 2,
+      "stratum": "middle-plus",
+      "turnsRemaining": 14,
+      "dice": [
+        3,
+        6,
+        1,
+        5,
+        6
+      ],
+      "pair": [
+        6,
+        6
+      ],
+      "extra": 5,
+      "distinctScores": [
+        17,
+        8
+      ],
+      "plusVsPair": {
+        "mean": -0.0007583831175704216,
+        "min": -0.4074357115787125,
+        "max": 0.39022676356989866,
+        "approx95": [
+          -0.050374479185504834,
+          0.04885771295036399
+        ]
+      }
+    },
+    {
+      "seed": 932302784,
+      "reps": 40,
+      "tag": "predict-plus",
+      "pressure": 0.028518424530269648,
+      "numberRows": {
+        "sixes": [
+          18,
+          18,
+          18,
+          24
+        ],
+        "fives": [
+          10,
+          null,
+          20,
+          20
+        ]
+      },
+      "choice": [
+        26,
+        23,
+        null,
+        null
+      ],
+      "fullHouse": [
+        16,
+        26,
+        24,
+        null
+      ],
+      "scoreMix": [
+        {
+          "score:fullHouse:15": 1,
+          "score:straight:0": 138,
+          "score:fullHouse:20": 3,
+          "score:fours:8": 9,
+          "score:choice:25": 21,
+          "score:fullHouse:18": 1,
+          "score:fullHouse:22": 3,
+          "score:choice:26": 12,
+          "score:fullHouse:21": 1,
+          "score:fullHouse:24": 4,
+          "score:choice:27": 10,
+          "score:fullHouse:26": 3,
+          "score:choice:28": 6,
+          "score:choice:29": 3,
+          "score:balut:50": 1
+        },
+        {
+          "score:straight:0": 21,
+          "score:choice:25": 5,
+          "score:choice:26": 4,
+          "score:choice:27": 3,
+          "score:choice:28": 2,
+          "score:choice:29": 1
+        }
+      ],
+      "id": 3,
+      "stratum": "middle-plus",
+      "turnsRemaining": 13,
+      "dice": [
+        1,
+        3,
+        6,
+        6,
+        5
+      ],
+      "pair": [
+        6,
+        6
+      ],
+      "extra": 5,
+      "distinctScores": [
+        15,
+        6
+      ],
+      "plusVsPair": {
+        "mean": 0.06241896654052076,
+        "min": -0.27464698857527514,
+        "max": 0.3031030443802336,
+        "approx95": [
+          0.03273203558203895,
+          0.09210589749900257
+        ]
+      }
+    },
+    {
+      "seed": 932301847,
+      "reps": 40,
+      "tag": "predict-plus",
+      "pressure": 0.02144566254181457,
+      "numberRows": {
+        "sixes": [
+          12,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          10,
+          null,
+          null,
+          20
+        ]
+      },
+      "choice": [
+        23,
+        26,
+        null,
+        null
+      ],
+      "fullHouse": [
+        9,
+        17,
+        21,
+        null
+      ],
+      "scoreMix": [
+        {
+          "score:fullHouse:15": 1,
+          "score:sixes:12": 102,
+          "score:fullHouse:20": 3,
+          "score:sixes:18": 36,
+          "score:sixes:24": 3,
+          "score:fullHouse:18": 1,
+          "score:fullHouse:22": 3,
+          "score:choice:24": 9,
+          "score:choice:25": 18,
+          "score:choice:26": 15,
+          "score:fullHouse:21": 1,
+          "score:fullHouse:24": 4,
+          "score:choice:27": 10,
+          "score:choice:28": 6,
+          "score:choice:29": 3,
+          "score:balut:50": 1
+        },
+        {
+          "score:sixes:12": 15,
+          "score:sixes:18": 2,
+          "score:choice:24": 4,
+          "score:choice:25": 5,
+          "score:choice:26": 4,
+          "score:choice:27": 3,
+          "score:choice:28": 2,
+          "score:choice:29": 1
+        }
+      ],
+      "id": 4,
+      "stratum": "middle-plus",
+      "turnsRemaining": 18,
+      "dice": [
+        1,
+        6,
+        3,
+        5,
+        6
+      ],
+      "pair": [
+        6,
+        6
+      ],
+      "extra": 5,
+      "distinctScores": [
+        16,
+        8
+      ],
+      "plusVsPair": {
+        "mean": -0.06967719919346292,
+        "min": -0.5428949444226895,
+        "max": 0.3055725403695709,
+        "approx95": [
+          -0.12671312560367887,
+          -0.01264127278324699
+        ]
+      }
+    },
+    {
+      "seed": 932302191,
+      "reps": 40,
+      "tag": "predict-plus",
+      "pressure": 0.023570407407295213,
+      "numberRows": {
+        "sixes": [
+          12,
+          12,
+          6,
+          18
+        ],
+        "fives": [
+          15,
+          15,
+          null,
+          null
+        ]
+      },
+      "choice": [
+        24,
+        25,
+        null,
+        null
+      ],
+      "fullHouse": [
+        20,
+        17,
+        22,
+        13
+      ],
+      "scoreMix": [
+        {
+          "score:balut:0": 144,
+          "score:fours:8": 9,
+          "score:fives:10": 3,
+          "score:choice:25": 21,
+          "score:choice:24": 3,
+          "score:choice:26": 15,
+          "score:choice:27": 10,
+          "score:fours:12": 1,
+          "score:choice:28": 6,
+          "score:choice:29": 3,
+          "score:balut:50": 1
+        },
+        {
+          "score:balut:0": 17,
+          "score:fives:10": 2,
+          "score:choice:24": 2,
+          "score:choice:25": 5,
+          "score:choice:26": 4,
+          "score:choice:27": 3,
+          "score:choice:28": 2,
+          "score:choice:29": 1
+        }
+      ],
+      "id": 5,
+      "stratum": "middle-plus",
+      "turnsRemaining": 15,
+      "dice": [
+        2,
+        6,
+        6,
+        5,
+        1
+      ],
+      "pair": [
+        6,
+        6
+      ],
+      "extra": 5,
+      "distinctScores": [
+        11,
+        8
+      ],
+      "plusVsPair": {
+        "mean": -0.009578764347894697,
+        "min": -0.4362871697822343,
+        "max": 1.0049818090595688,
+        "approx95": [
+          -0.09283581148727213,
+          0.07367828279148272
+        ]
+      }
+    },
+    {
+      "seed": 932301890,
+      "reps": 40,
+      "tag": "predict-plus",
+      "pressure": 0.20007377897223244,
+      "numberRows": {
+        "sixes": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          10,
+          10,
+          null,
+          20
+        ]
+      },
+      "choice": [
+        27,
+        28,
+        22,
+        null
+      ],
+      "fullHouse": [
+        22,
+        22,
+        26,
+        null
+      ],
+      "scoreMix": [
+        {
+          "score:fullHouse:15": 1,
+          "score:sixes:12": 87,
+          "score:fullHouse:20": 3,
+          "score:sixes:18": 12,
+          "score:choice:23": 27,
+          "score:choice:24": 21,
+          "score:sixes:24": 6,
+          "score:fullHouse:18": 1,
+          "score:fullHouse:22": 3,
+          "score:choice:25": 18,
+          "score:fullHouse:21": 1,
+          "score:fullHouse:24": 3,
+          "score:choice:26": 9,
+          "score:choice:27": 9,
+          "score:fours:12": 1,
+          "score:fullHouse:26": 3,
+          "score:choice:28": 3,
+          "score:fullHouse:27": 1,
+          "score:fullHouse:28": 3,
+          "score:choice:29": 3,
+          "score:balut:50": 1
+        },
+        {
+          "score:sixes:12": 10,
+          "score:choice:23": 5,
+          "score:choice:24": 6,
+          "score:choice:25": 5,
+          "score:choice:26": 4,
+          "score:choice:27": 2,
+          "score:fullHouse:27": 1,
+          "score:fullHouse:28": 2,
+          "score:choice:29": 1
+        }
+      ],
+      "id": 6,
+      "stratum": "middle-plus",
+      "turnsRemaining": 16,
+      "dice": [
+        1,
+        5,
+        3,
+        6,
+        6
+      ],
+      "pair": [
+        6,
+        6
+      ],
+      "extra": 5,
+      "distinctScores": [
+        21,
+        9
+      ],
+      "plusVsPair": {
+        "mean": 0.004146152753682604,
+        "min": -0.3379878456352407,
+        "max": 0.5578811851823003,
+        "approx95": [
+          -0.04695550254663065,
+          0.05524780805399585
+        ]
+      }
+    },
+    {
+      "seed": 932301723,
+      "reps": 40,
+      "tag": "neutral",
+      "pressure": 0.0058985908616405736,
+      "numberRows": {
+        "fives": [
+          15,
+          15,
+          15,
+          20
+        ],
+        "sixes": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "choice": [
+        25,
+        25,
+        null,
+        null
+      ],
+      "fullHouse": [
+        22,
+        11,
+        null,
+        null
+      ],
+      "scoreMix": [
+        {
+          "score:fullHouse:13": 1,
+          "score:straight:0": 108,
+          "score:fullHouse:17": 3,
+          "score:sixes:6": 57,
+          "score:sixes:12": 3,
+          "score:fullHouse:16": 1,
+          "score:fullHouse:19": 4,
+          "score:choice:24": 12,
+          "score:fullHouse:21": 3,
+          "score:choice:25": 9,
+          "score:fullHouse:22": 1,
+          "score:fullHouse:23": 3,
+          "score:choice:26": 6,
+          "score:balut:45": 1,
+          "score:fullHouse:27": 3,
+          "score:fullHouse:28": 1
+        },
+        {
+          "score:sixes:6": 19,
+          "score:sixes:12": 2,
+          "score:choice:24": 5,
+          "score:choice:25": 4,
+          "score:choice:26": 3,
+          "score:fullHouse:27": 2,
+          "score:fullHouse:28": 1
+        }
+      ],
+      "id": 7,
+      "stratum": "middle-plus",
+      "turnsRemaining": 12,
+      "dice": [
+        5,
+        5,
+        4,
+        6,
+        2
+      ],
+      "pair": [
+        5,
+        5
+      ],
+      "extra": 6,
+      "distinctScores": [
+        16,
+        7
+      ],
+      "plusVsPair": {
+        "mean": 0.19812086281635755,
+        "min": -0.3112108681198475,
+        "max": 1.3484202588294534,
+        "approx95": [
+          0.11074940521637766,
+          0.28549232041633743
+        ]
+      }
+    },
+    {
+      "seed": 932302754,
+      "reps": 40,
+      "tag": "neutral",
+      "pressure": 0.018969495662711222,
+      "numberRows": {
+        "sixes": [
+          12,
+          12,
+          12,
+          null
+        ],
+        "fives": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "choice": [
+        25,
+        null,
+        null,
+        null
+      ],
+      "fullHouse": [
+        16,
+        24,
+        13,
+        19
+      ],
+      "scoreMix": [
+        {
+          "score:sixes:12": 105,
+          "score:sixes:18": 45,
+          "score:sixes:24": 3,
+          "score:choice:24": 9,
+          "score:choice:25": 18,
+          "score:choice:26": 15,
+          "score:choice:27": 10,
+          "score:fours:12": 1,
+          "score:choice:28": 6,
+          "score:choice:29": 3,
+          "score:choice:30": 1
+        },
+        {
+          "score:sixes:12": 15,
+          "score:sixes:18": 2,
+          "score:choice:24": 4,
+          "score:choice:25": 5,
+          "score:choice:26": 4,
+          "score:choice:27": 3,
+          "score:choice:28": 2,
+          "score:choice:29": 1
+        }
+      ],
+      "id": 8,
+      "stratum": "middle-plus",
+      "turnsRemaining": 13,
+      "dice": [
+        6,
+        5,
+        2,
+        3,
+        6
+      ],
+      "pair": [
+        6,
+        6
+      ],
+      "extra": 5,
+      "distinctScores": [
+        11,
+        8
+      ],
+      "plusVsPair": {
+        "mean": 0.05542939698231274,
+        "min": -0.13958159725060593,
+        "max": 0.21562843607286625,
+        "approx95": [
+          0.03222675104678015,
+          0.07863204291784533
+        ]
+      }
+    }
+  ],
+  "endpoints": 5006,
+  "cold": 75
+}
