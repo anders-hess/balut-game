@@ -1,0 +1,1068 @@
+{
+  "cfg": {
+    "games": 8192,
+    "workers": 8,
+    "tail": 7,
+    "base": 934701000,
+    "v1Games": 2048
+  },
+  "denominator": "5080205616336551365807863517421057612496829492637697081118927610489209772128075776",
+  "summary": {
+    "candidateVsFrozen": {
+      "mean": 0.002222925229621891,
+      "min": -1.9521582515541136,
+      "max": 2.588465836554946,
+      "approx95": [
+        0.0005605294779022572,
+        0.003885320981341525
+      ],
+      "won": 26,
+      "lost": 7,
+      "tied": 8159
+    },
+    "candidateVsV1": {
+      "mean": 0.28406335938982225,
+      "min": -6.218659435130465,
+      "max": 7.373787543749844,
+      "approx95": [
+        0.22624088735718634,
+        0.34188583142245815
+      ],
+      "won": 1126,
+      "lost": 496,
+      "tied": 426
+    },
+    "frozenVsV1": {
+      "mean": 0.28537964748570177,
+      "min": -6.218659435130465,
+      "max": 7.373787543749844,
+      "approx95": [
+        0.2274695340555176,
+        0.3432897609158859
+      ],
+      "won": 1127,
+      "lost": 496,
+      "tied": 425
+    },
+    "candidateVsFrozenOnV1Subset": {
+      "mean": -0.0013162880958795776,
+      "min": -1.9521582515541136,
+      "max": 0.6314115508930347,
+      "approx95": [
+        -0.003968817885117427,
+        0.0013362416933582718
+      ],
+      "won": 2,
+      "lost": 2,
+      "tied": 2044
+    },
+    "incidence": 33,
+    "totalSwitches": 33,
+    "changedOnly": {
+      "mean": 0.5518243479109858,
+      "min": -1.9521582515541136,
+      "max": 2.588465836554946,
+      "approx95": [
+        0.1787375402956049,
+        0.9249111555263667
+      ],
+      "won": 26,
+      "lost": 7,
+      "tied": 0
+    },
+    "affected": [
+      {
+        "seed": 934702819,
+        "delta": -1.9521582515541136,
+        "switches": [
+          {
+            "turnsRemaining": 16,
+            "choice": 29,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              5,
+              6,
+              6
+            ],
+            "choiceRow": [
+              25,
+              25,
+              27,
+              null
+            ],
+            "sixesRow": [
+              12,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934702312,
+        "delta": -1.811507632848975,
+        "switches": [
+          {
+            "turnsRemaining": 16,
+            "choice": 28,
+            "sixes": 24,
+            "dice": [
+              6,
+              4,
+              6,
+              6,
+              6
+            ],
+            "choiceRow": [
+              25,
+              23,
+              29,
+              null
+            ],
+            "sixesRow": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934705351,
+        "delta": -1.1948363123718349,
+        "switches": [
+          {
+            "turnsRemaining": 19,
+            "choice": 27,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              6,
+              6,
+              3
+            ],
+            "choiceRow": [
+              24,
+              26,
+              25,
+              null
+            ],
+            "sixesRow": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934709100,
+        "delta": -0.9360051923773243,
+        "switches": [
+          {
+            "turnsRemaining": 16,
+            "choice": 26,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              6,
+              6,
+              2
+            ],
+            "choiceRow": [
+              24,
+              28,
+              25,
+              null
+            ],
+            "sixesRow": [
+              18,
+              12,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934706912,
+        "delta": -0.5152989233204418,
+        "switches": [
+          {
+            "turnsRemaining": 17,
+            "choice": 28,
+            "sixes": 24,
+            "dice": [
+              6,
+              4,
+              6,
+              6,
+              6
+            ],
+            "choiceRow": [
+              26,
+              26,
+              25,
+              null
+            ],
+            "sixesRow": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934707693,
+        "delta": -0.09914323828955439,
+        "switches": [
+          {
+            "turnsRemaining": 19,
+            "choice": 26,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              6,
+              2,
+              6
+            ],
+            "choiceRow": [
+              24,
+              25,
+              27,
+              null
+            ],
+            "sixesRow": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934707413,
+        "delta": -0.09072654350220002,
+        "switches": [
+          {
+            "turnsRemaining": 17,
+            "choice": 29,
+            "sixes": 24,
+            "dice": [
+              6,
+              5,
+              6,
+              6,
+              6
+            ],
+            "choiceRow": [
+              25,
+              29,
+              25,
+              null
+            ],
+            "sixesRow": [
+              18,
+              12,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934705966,
+        "delta": 0.07919381311845995,
+        "switches": [
+          {
+            "turnsRemaining": 16,
+            "choice": 28,
+            "sixes": 24,
+            "dice": [
+              4,
+              6,
+              6,
+              6,
+              6
+            ],
+            "choiceRow": [
+              23,
+              29,
+              25,
+              null
+            ],
+            "sixesRow": [
+              12,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934704526,
+        "delta": 0.11744103075604669,
+        "switches": [
+          {
+            "turnsRemaining": 17,
+            "choice": 29,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              5,
+              6,
+              6
+            ],
+            "choiceRow": [
+              29,
+              26,
+              24,
+              null
+            ],
+            "sixesRow": [
+              12,
+              18,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934705887,
+        "delta": 0.16289332331575812,
+        "switches": [
+          {
+            "turnsRemaining": 15,
+            "choice": 27,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              3,
+              6,
+              6
+            ],
+            "choiceRow": [
+              23,
+              25,
+              27,
+              null
+            ],
+            "sixesRow": [
+              18,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934707434,
+        "delta": 0.22551623347744942,
+        "switches": [
+          {
+            "turnsRemaining": 14,
+            "choice": 26,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              6,
+              2,
+              6
+            ],
+            "choiceRow": [
+              24,
+              24,
+              28,
+              null
+            ],
+            "sixesRow": [
+              18,
+              12,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934706327,
+        "delta": 0.236144772767992,
+        "switches": [
+          {
+            "turnsRemaining": 18,
+            "choice": 29,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              6,
+              5,
+              6
+            ],
+            "choiceRow": [
+              23,
+              26,
+              29,
+              null
+            ],
+            "sixesRow": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934705441,
+        "delta": 0.2423218858610125,
+        "switches": [
+          {
+            "turnsRemaining": 13,
+            "choice": 29,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              6,
+              5,
+              6
+            ],
+            "choiceRow": [
+              26,
+              26,
+              24,
+              null
+            ],
+            "sixesRow": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934706520,
+        "delta": 0.3442715766589455,
+        "switches": [
+          {
+            "turnsRemaining": 13,
+            "choice": 29,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              6,
+              6,
+              5
+            ],
+            "choiceRow": [
+              23,
+              26,
+              27,
+              null
+            ],
+            "sixesRow": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934702070,
+        "delta": 0.43649631314867926,
+        "switches": [
+          {
+            "turnsRemaining": 16,
+            "choice": 27,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              3,
+              6,
+              6
+            ],
+            "choiceRow": [
+              26,
+              23,
+              27,
+              null
+            ],
+            "sixesRow": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934705528,
+        "delta": 0.5114454375974101,
+        "switches": [
+          {
+            "turnsRemaining": 13,
+            "choice": 29,
+            "sixes": 24,
+            "dice": [
+              6,
+              5,
+              6,
+              6,
+              6
+            ],
+            "choiceRow": [
+              23,
+              24,
+              28,
+              null
+            ],
+            "sixesRow": [
+              18,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934707704,
+        "delta": 0.6171841121023205,
+        "switches": [
+          {
+            "turnsRemaining": 14,
+            "choice": 29,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              6,
+              5,
+              6
+            ],
+            "choiceRow": [
+              24,
+              25,
+              29,
+              null
+            ],
+            "sixesRow": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934702964,
+        "delta": 0.6314115508930347,
+        "switches": [
+          {
+            "turnsRemaining": 15,
+            "choice": 27,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              3,
+              6,
+              6
+            ],
+            "choiceRow": [
+              24,
+              25,
+              29,
+              null
+            ],
+            "sixesRow": [
+              12,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934708399,
+        "delta": 0.6560467701974437,
+        "switches": [
+          {
+            "turnsRemaining": 13,
+            "choice": 28,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              6,
+              4,
+              6
+            ],
+            "choiceRow": [
+              25,
+              25,
+              25,
+              null
+            ],
+            "sixesRow": [
+              18,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934707886,
+        "delta": 0.7533100729098438,
+        "switches": [
+          {
+            "turnsRemaining": 12,
+            "choice": 29,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              6,
+              6,
+              5
+            ],
+            "choiceRow": [
+              26,
+              23,
+              27,
+              null
+            ],
+            "sixesRow": [
+              18,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934705610,
+        "delta": 0.7571039277068303,
+        "switches": [
+          {
+            "turnsRemaining": 19,
+            "choice": 29,
+            "sixes": 24,
+            "dice": [
+              6,
+              5,
+              6,
+              6,
+              6
+            ],
+            "choiceRow": [
+              23,
+              25,
+              29,
+              null
+            ],
+            "sixesRow": [
+              12,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934706497,
+        "delta": 0.7665052300507194,
+        "switches": [
+          {
+            "turnsRemaining": 15,
+            "choice": 29,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              6,
+              6,
+              5
+            ],
+            "choiceRow": [
+              25,
+              27,
+              27,
+              null
+            ],
+            "sixesRow": [
+              12,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934704640,
+        "delta": 0.7875918963933075,
+        "switches": [
+          {
+            "turnsRemaining": 19,
+            "choice": 27,
+            "sixes": 24,
+            "dice": [
+              3,
+              6,
+              6,
+              6,
+              6
+            ],
+            "choiceRow": [
+              24,
+              25,
+              27,
+              null
+            ],
+            "sixesRow": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934707737,
+        "delta": 0.8521028758341049,
+        "switches": [
+          {
+            "turnsRemaining": 13,
+            "choice": 26,
+            "sixes": 24,
+            "dice": [
+              6,
+              2,
+              6,
+              6,
+              6
+            ],
+            "choiceRow": [
+              28,
+              27,
+              23,
+              null
+            ],
+            "sixesRow": [
+              12,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934705068,
+        "delta": 0.9757573661653424,
+        "switches": [
+          {
+            "turnsRemaining": 17,
+            "choice": 29,
+            "sixes": 24,
+            "dice": [
+              6,
+              5,
+              6,
+              6,
+              6
+            ],
+            "choiceRow": [
+              25,
+              25,
+              25,
+              null
+            ],
+            "sixesRow": [
+              18,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934708501,
+        "delta": 0.9973055417979066,
+        "switches": [
+          {
+            "turnsRemaining": 16,
+            "choice": 27,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              3,
+              6,
+              6
+            ],
+            "choiceRow": [
+              23,
+              29,
+              25,
+              null
+            ],
+            "sixesRow": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934705714,
+        "delta": 1.5452852017748717,
+        "switches": [
+          {
+            "turnsRemaining": 15,
+            "choice": 28,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              6,
+              6,
+              4
+            ],
+            "choiceRow": [
+              25,
+              24,
+              26,
+              null
+            ],
+            "sixesRow": [
+              18,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934707708,
+        "delta": 1.6578732763710327,
+        "switches": [
+          {
+            "turnsRemaining": 14,
+            "choice": 29,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              6,
+              6,
+              5
+            ],
+            "choiceRow": [
+              25,
+              24,
+              27,
+              null
+            ],
+            "sixesRow": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934703590,
+        "delta": 1.9902205594340319,
+        "switches": [
+          {
+            "turnsRemaining": 16,
+            "choice": 29,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              6,
+              5,
+              6
+            ],
+            "choiceRow": [
+              25,
+              28,
+              25,
+              null
+            ],
+            "sixesRow": [
+              18,
+              12,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934703724,
+        "delta": 2.157801718595266,
+        "switches": [
+          {
+            "turnsRemaining": 21,
+            "choice": 28,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              4,
+              6,
+              6
+            ],
+            "choiceRow": [
+              29,
+              25,
+              23,
+              null
+            ],
+            "sixesRow": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934705393,
+        "delta": 2.2512361123933817,
+        "switches": [
+          {
+            "turnsRemaining": 16,
+            "choice": 28,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              6,
+              6,
+              4
+            ],
+            "choiceRow": [
+              29,
+              26,
+              24,
+              null
+            ],
+            "sixesRow": [
+              12,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934708509,
+        "delta": 2.4689531394508397,
+        "switches": [
+          {
+            "turnsRemaining": 14,
+            "choice": 27,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              3,
+              6,
+              6
+            ],
+            "choiceRow": [
+              23,
+              28,
+              26,
+              null
+            ],
+            "sixesRow": [
+              12,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 934707855,
+        "delta": 2.588465836554946,
+        "switches": [
+          {
+            "turnsRemaining": 17,
+            "choice": 27,
+            "sixes": 24,
+            "dice": [
+              6,
+              6,
+              6,
+              3,
+              6
+            ],
+            "choiceRow": [
+              27,
+              25,
+              24,
+              null
+            ],
+            "sixesRow": [
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "endpoints": 3733,
+  "cold": 80
+}
