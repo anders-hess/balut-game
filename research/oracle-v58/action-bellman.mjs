@@ -179,6 +179,22 @@ export function evaluate({ scorecard, currentDice, rollsRemaining, lookahead }) 
 
 // These are frequencies with a common denominator, never rounded probabilities.
 export const FOCUS_TURN_DENOMINATOR = D ** 3n;
+// Exact probability for a different objective than maximizing raw score:
+// finish this dedicated turn with category score at least the threshold.
+export function optimalThresholdMass(category, need) {
+  const cat = CATEGORIES.indexOf(category);
+  if (cat < 0 || !Number.isSafeInteger(need)) throw new RangeError('Illegal target');
+  let previous = SCORES.map(row => BigInt(row[cat] >= need));
+  for (const scale of [D, D ** 2n]) {
+    const held = HOLDS.map(hold => chance(hold, previous));
+    previous = SCORES.map((row, i) => {
+      let best = row[cat] >= need ? scale : 0n;
+      for (const h of VALID_HOLDS[i]) if (held[h] > best) best = held[h];
+      return best;
+    });
+  }
+  return previous.reduce((total, mass, i) => total + mass * FIRST[i], 0n);
+}
 function addMass(out, dist, weight) {
   for (let k = 0; k < dist.length; k++) if (dist[k]) out[k] += dist[k] * weight;
 }

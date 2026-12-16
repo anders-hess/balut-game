@@ -1,0 +1,931 @@
+{
+  "cfg": {
+    "prefixSeed": 933501000,
+    "controlSeed": 933601000,
+    "games": 3072,
+    "workers": 8,
+    "tail": 7,
+    "reps": 64
+  },
+  "focusDen": "470184984576",
+  "counts": {
+    "middle-already-preserves-low": 534,
+    "middle-already-preserves-high": 438,
+    "middle-incumbent-concedes-low": 329,
+    "opening-incumbent-concedes-low": 26,
+    "opening-already-preserves-high": 20,
+    "opening-already-preserves-low": 22
+  },
+  "frequencies": {
+    "middle-already-preserves-low": 424,
+    "middle-already-preserves-high": 314,
+    "middle-incumbent-concedes-low": 317,
+    "opening-incumbent-concedes-low": 26,
+    "opening-already-preserves-high": 16,
+    "opening-already-preserves-low": 22
+  },
+  "rows": [
+    {
+      "seed": 933501980,
+      "id": 0,
+      "group": "middle-already-preserves-high",
+      "turnsRemaining": 13,
+      "dice": [
+        5,
+        5,
+        5,
+        5,
+        2
+      ],
+      "from": "fives",
+      "to": "choice",
+      "number": "fives",
+      "safe": "fives",
+      "doomed": "choice",
+      "focusMass": "311780850432",
+      "gapDoomed": 23,
+      "focusProbability": 0.663102524877853,
+      "feasible": [
+        2,
+        1
+      ],
+      "gaps": [
+        23,
+        50
+      ],
+      "slots": [
+        1,
+        3
+      ],
+      "scores": [
+        22,
+        20
+      ],
+      "realClosing": [
+        0,
+        0
+      ],
+      "difference": {
+        "mean": -2.7827938536979944,
+        "min": -5.251682290450374,
+        "max": -0.29494281435975317,
+        "approx95": [
+          -3.015653491959023,
+          -2.5499342154369655
+        ]
+      }
+    },
+    {
+      "seed": 933501182,
+      "id": 1,
+      "group": "middle-already-preserves-high",
+      "turnsRemaining": 21,
+      "dice": [
+        5,
+        4,
+        5,
+        6,
+        6
+      ],
+      "from": "choice",
+      "to": "fours",
+      "number": "fours",
+      "safe": "choice",
+      "doomed": "fours",
+      "focusMass": "328583422076",
+      "gapDoomed": 8,
+      "focusProbability": 0.6988386121524225,
+      "feasible": [
+        2,
+        1
+      ],
+      "gaps": [
+        100,
+        8
+      ],
+      "slots": [
+        4,
+        1
+      ],
+      "scores": [
+        26,
+        4
+      ],
+      "realClosing": [
+        0,
+        0
+      ],
+      "difference": {
+        "mean": -2.925993777452877,
+        "min": -6.54301156867573,
+        "max": 1.7251493247234904,
+        "approx95": [
+          -3.2606498692342605,
+          -2.591337685671493
+        ]
+      }
+    },
+    {
+      "seed": 933504036,
+      "id": 2,
+      "group": "middle-already-preserves-high",
+      "turnsRemaining": 18,
+      "dice": [
+        6,
+        6,
+        1,
+        5,
+        6
+      ],
+      "from": "choice",
+      "to": "fives",
+      "number": "fives",
+      "safe": "choice",
+      "doomed": "fives",
+      "focusMass": "328583422076",
+      "gapDoomed": 10,
+      "focusProbability": 0.6988386121524225,
+      "feasible": [
+        2,
+        1
+      ],
+      "gaps": [
+        100,
+        10
+      ],
+      "slots": [
+        4,
+        1
+      ],
+      "scores": [
+        24,
+        5
+      ],
+      "realClosing": [
+        0,
+        0
+      ],
+      "difference": {
+        "mean": -2.4672099966861754,
+        "min": -6.963600680865577,
+        "max": -0.1458597644356377,
+        "approx95": [
+          -2.720510692874638,
+          -2.2139093004977126
+        ]
+      }
+    },
+    {
+      "seed": 933503297,
+      "id": 3,
+      "group": "middle-already-preserves-low",
+      "turnsRemaining": 19,
+      "dice": [
+        2,
+        5,
+        2,
+        6,
+        5
+      ],
+      "from": "fives",
+      "to": "choice",
+      "number": "fives",
+      "safe": "fives",
+      "doomed": "choice",
+      "focusMass": "87877737536",
+      "gapDoomed": 27,
+      "focusProbability": 0.1869003486260748,
+      "feasible": [
+        2,
+        1
+      ],
+      "gaps": [
+        27,
+        45
+      ],
+      "slots": [
+        1,
+        3
+      ],
+      "scores": [
+        20,
+        10
+      ],
+      "realClosing": [
+        0,
+        0
+      ],
+      "difference": {
+        "mean": -0.5795786323143336,
+        "min": -6.556878162731939,
+        "max": 3.2778964583199857,
+        "approx95": [
+          -1.0120950170026526,
+          -0.14706224762601472
+        ]
+      }
+    },
+    {
+      "seed": 933503309,
+      "id": 4,
+      "group": "middle-already-preserves-low",
+      "turnsRemaining": 18,
+      "dice": [
+        6,
+        4,
+        5,
+        6,
+        2
+      ],
+      "from": "choice",
+      "to": "fours",
+      "number": "fours",
+      "safe": "choice",
+      "doomed": "fours",
+      "focusMass": "49099672076",
+      "gapDoomed": 16,
+      "focusProbability": 0.10442628685872805,
+      "feasible": [
+        2,
+        1
+      ],
+      "gaps": [
+        100,
+        16
+      ],
+      "slots": [
+        4,
+        1
+      ],
+      "scores": [
+        23,
+        4
+      ],
+      "realClosing": [
+        0,
+        0
+      ],
+      "difference": {
+        "mean": -0.7663459946873734,
+        "min": -4.5785727084404,
+        "max": 3.1891196730091664,
+        "approx95": [
+          -1.1432763481030916,
+          -0.38941564127165523
+        ]
+      }
+    },
+    {
+      "seed": 933501143,
+      "id": 5,
+      "group": "middle-already-preserves-low",
+      "turnsRemaining": 13,
+      "dice": [
+        4,
+        5,
+        5,
+        4,
+        6
+      ],
+      "from": "choice",
+      "to": "fives",
+      "number": "fives",
+      "safe": "choice",
+      "doomed": "fives",
+      "focusMass": "6240321451",
+      "gapDoomed": 25,
+      "focusProbability": 0.013272056011374654,
+      "feasible": [
+        2,
+        1
+      ],
+      "gaps": [
+        77,
+        25
+      ],
+      "slots": [
+        3,
+        1
+      ],
+      "scores": [
+        24,
+        10
+      ],
+      "realClosing": [
+        0,
+        0
+      ],
+      "difference": {
+        "mean": 0.3413091190283477,
+        "min": -1.9589949188501317,
+        "max": 3.05506848375282,
+        "approx95": [
+          0.13090721641081787,
+          0.5517110216458776
+        ]
+      }
+    },
+    {
+      "seed": 933503611,
+      "id": 6,
+      "group": "middle-incumbent-concedes-low",
+      "turnsRemaining": 16,
+      "dice": [
+        4,
+        4,
+        4,
+        4,
+        6
+      ],
+      "from": "fours",
+      "to": "choice",
+      "number": "fours",
+      "safe": "choice",
+      "doomed": "fours",
+      "focusMass": "6240321451",
+      "gapDoomed": 20,
+      "focusProbability": 0.013272056011374654,
+      "feasible": [
+        1,
+        2
+      ],
+      "gaps": [
+        75,
+        20
+      ],
+      "slots": [
+        3,
+        1
+      ],
+      "scores": [
+        22,
+        16
+      ],
+      "realClosing": [
+        0,
+        0
+      ],
+      "difference": {
+        "mean": -0.7380656609211492,
+        "min": -4.989743183454111,
+        "max": 1.3912624288693904,
+        "approx95": [
+          -1.0325025517557864,
+          -0.44362877008651214
+        ]
+      }
+    },
+    {
+      "seed": 933502127,
+      "id": 7,
+      "group": "middle-incumbent-concedes-low",
+      "turnsRemaining": 14,
+      "dice": [
+        6,
+        6,
+        1,
+        2,
+        6
+      ],
+      "from": "sixes",
+      "to": "choice",
+      "number": "sixes",
+      "safe": "choice",
+      "doomed": "sixes",
+      "focusMass": "6240321451",
+      "gapDoomed": 30,
+      "focusProbability": 0.013272056011374654,
+      "feasible": [
+        1,
+        2
+      ],
+      "gaps": [
+        74,
+        30
+      ],
+      "slots": [
+        3,
+        1
+      ],
+      "scores": [
+        21,
+        18
+      ],
+      "realClosing": [
+        0,
+        0
+      ],
+      "difference": {
+        "mean": -0.8868967288712946,
+        "min": -5.220176636680179,
+        "max": 6.186029736782033,
+        "approx95": [
+          -1.3057383823637414,
+          -0.4680550753788478
+        ]
+      }
+    },
+    {
+      "seed": 933501903,
+      "id": 8,
+      "group": "middle-incumbent-concedes-low",
+      "turnsRemaining": 16,
+      "dice": [
+        5,
+        6,
+        6,
+        5,
+        1
+      ],
+      "from": "choice",
+      "to": "fives",
+      "number": "fives",
+      "safe": "fives",
+      "doomed": "choice",
+      "focusMass": "20037337506",
+      "gapDoomed": 29,
+      "focusProbability": 0.042615860062118156,
+      "feasible": [
+        1,
+        2
+      ],
+      "gaps": [
+        29,
+        50
+      ],
+      "slots": [
+        1,
+        3
+      ],
+      "scores": [
+        23,
+        10
+      ],
+      "realClosing": [
+        0,
+        0
+      ],
+      "difference": {
+        "mean": -0.15873394213406203,
+        "min": -3.983345548674708,
+        "max": 4.53578328837054,
+        "approx95": [
+          -0.5308737616575885,
+          0.2134058773894644
+        ]
+      }
+    },
+    {
+      "seed": 933501532,
+      "id": 9,
+      "group": "opening-already-preserves-high",
+      "turnsRemaining": 23,
+      "dice": [
+        5,
+        5,
+        3,
+        3,
+        4
+      ],
+      "from": "fives",
+      "to": "choice",
+      "number": "fives",
+      "safe": "fives",
+      "doomed": "choice",
+      "focusMass": "255355877152",
+      "gapDoomed": 24,
+      "focusProbability": 0.5430966226670828,
+      "feasible": [
+        2,
+        1
+      ],
+      "gaps": [
+        24,
+        65
+      ],
+      "slots": [
+        1,
+        4
+      ],
+      "scores": [
+        20,
+        10
+      ],
+      "realClosing": [
+        0,
+        0
+      ],
+      "difference": {
+        "mean": -1.862996532356291,
+        "min": -6.403992849360086,
+        "max": 3.4005727846564118,
+        "approx95": [
+          -2.332341760232836,
+          -1.393651304479746
+        ]
+      }
+    },
+    {
+      "seed": 933502479,
+      "id": 10,
+      "group": "opening-already-preserves-high",
+      "turnsRemaining": 23,
+      "dice": [
+        6,
+        4,
+        4,
+        5,
+        5
+      ],
+      "from": "choice",
+      "to": "fours",
+      "number": "fours",
+      "safe": "choice",
+      "doomed": "fours",
+      "focusMass": "166845140826",
+      "gapDoomed": 12,
+      "focusProbability": 0.3548499979778308,
+      "feasible": [
+        2,
+        1
+      ],
+      "gaps": [
+        100,
+        12
+      ],
+      "slots": [
+        4,
+        1
+      ],
+      "scores": [
+        24,
+        8
+      ],
+      "realClosing": [
+        0,
+        0
+      ],
+      "difference": {
+        "mean": -1.9021767155921794,
+        "min": -5.581594159119549,
+        "max": 2.9938876283376628,
+        "approx95": [
+          -2.2863165398817924,
+          -1.5180368913025661
+        ]
+      }
+    },
+    {
+      "seed": 933502758,
+      "id": 11,
+      "group": "opening-already-preserves-high",
+      "turnsRemaining": 23,
+      "dice": [
+        6,
+        5,
+        4,
+        3,
+        6
+      ],
+      "from": "choice",
+      "to": "fours",
+      "number": "fours",
+      "safe": "choice",
+      "doomed": "fours",
+      "focusMass": "328583422076",
+      "gapDoomed": 8,
+      "focusProbability": 0.6988386121524225,
+      "feasible": [
+        2,
+        1
+      ],
+      "gaps": [
+        100,
+        8
+      ],
+      "slots": [
+        4,
+        1
+      ],
+      "scores": [
+        24,
+        4
+      ],
+      "realClosing": [
+        0,
+        0
+      ],
+      "difference": {
+        "mean": -2.356876967254397,
+        "min": -5.860537542302408,
+        "max": 2.0006619597847295,
+        "approx95": [
+          -2.7194664433482134,
+          -1.9942874911605812
+        ]
+      }
+    },
+    {
+      "seed": 933502842,
+      "id": 12,
+      "group": "opening-already-preserves-low",
+      "turnsRemaining": 23,
+      "dice": [
+        4,
+        6,
+        5,
+        5,
+        3
+      ],
+      "from": "choice",
+      "to": "fours",
+      "number": "fours",
+      "safe": "choice",
+      "doomed": "fours",
+      "focusMass": "6240321451",
+      "gapDoomed": 20,
+      "focusProbability": 0.013272056011374654,
+      "feasible": [
+        2,
+        1
+      ],
+      "gaps": [
+        100,
+        20
+      ],
+      "slots": [
+        4,
+        1
+      ],
+      "scores": [
+        23,
+        4
+      ],
+      "realClosing": [
+        0,
+        0
+      ],
+      "difference": {
+        "mean": -0.1461844842559072,
+        "min": -3.280201288060741,
+        "max": 4.757922160218195,
+        "approx95": [
+          -0.46013371037139406,
+          0.16776474185957968
+        ]
+      }
+    },
+    {
+      "seed": 933501574,
+      "id": 13,
+      "group": "opening-already-preserves-low",
+      "turnsRemaining": 22,
+      "dice": [
+        6,
+        4,
+        4,
+        4,
+        4
+      ],
+      "from": "fours",
+      "to": "choice",
+      "number": "fours",
+      "safe": "fours",
+      "doomed": "choice",
+      "focusMass": "87877737536",
+      "gapDoomed": 27,
+      "focusProbability": 0.1869003486260748,
+      "feasible": [
+        2,
+        1
+      ],
+      "gaps": [
+        27,
+        36
+      ],
+      "slots": [
+        1,
+        3
+      ],
+      "scores": [
+        22,
+        16
+      ],
+      "realClosing": [
+        0,
+        0
+      ],
+      "difference": {
+        "mean": -1.7972542212196585,
+        "min": -6.199991662470404,
+        "max": 4.610748463601817,
+        "approx95": [
+          -2.3134659803676536,
+          -1.2810424620716632
+        ]
+      }
+    },
+    {
+      "seed": 933502041,
+      "id": 14,
+      "group": "opening-already-preserves-low",
+      "turnsRemaining": 23,
+      "dice": [
+        6,
+        3,
+        5,
+        6,
+        4
+      ],
+      "from": "choice",
+      "to": "fives",
+      "number": "fives",
+      "safe": "choice",
+      "doomed": "fives",
+      "focusMass": "49099672076",
+      "gapDoomed": 20,
+      "focusProbability": 0.10442628685872805,
+      "feasible": [
+        2,
+        1
+      ],
+      "gaps": [
+        77,
+        20
+      ],
+      "slots": [
+        3,
+        1
+      ],
+      "scores": [
+        24,
+        5
+      ],
+      "realClosing": [
+        0,
+        0
+      ],
+      "difference": {
+        "mean": -0.6626970463978799,
+        "min": -5.794048862904896,
+        "max": 5.078570982995038,
+        "approx95": [
+          -1.259638215262547,
+          -0.06575587753321277
+        ]
+      }
+    },
+    {
+      "seed": 933504054,
+      "id": 15,
+      "group": "opening-incumbent-concedes-low",
+      "turnsRemaining": 23,
+      "dice": [
+        2,
+        4,
+        5,
+        3,
+        4
+      ],
+      "from": "fours",
+      "to": "choice",
+      "number": "fours",
+      "safe": "choice",
+      "doomed": "fours",
+      "focusMass": "6240321451",
+      "gapDoomed": 20,
+      "focusProbability": 0.013272056011374654,
+      "feasible": [
+        1,
+        2
+      ],
+      "gaps": [
+        75,
+        20
+      ],
+      "slots": [
+        3,
+        1
+      ],
+      "scores": [
+        18,
+        8
+      ],
+      "realClosing": [
+        0,
+        0
+      ],
+      "difference": {
+        "mean": -1.039303689092973,
+        "min": -3.4691285506474485,
+        "max": 3.7666894069605776,
+        "approx95": [
+          -1.3808161400404746,
+          -0.6977912381454713
+        ]
+      }
+    },
+    {
+      "seed": 933503083,
+      "id": 16,
+      "group": "opening-incumbent-concedes-low",
+      "turnsRemaining": 22,
+      "dice": [
+        6,
+        5,
+        3,
+        4,
+        4
+      ],
+      "from": "fours",
+      "to": "choice",
+      "number": "fours",
+      "safe": "choice",
+      "doomed": "fours",
+      "focusMass": "6240321451",
+      "gapDoomed": 20,
+      "focusProbability": 0.013272056011374654,
+      "feasible": [
+        1,
+        2
+      ],
+      "gaps": [
+        74,
+        20
+      ],
+      "slots": [
+        3,
+        1
+      ],
+      "scores": [
+        22,
+        8
+      ],
+      "realClosing": [
+        0,
+        0
+      ],
+      "difference": {
+        "mean": 0.17728698236408125,
+        "min": -3.7615472155198377,
+        "max": 5.92948951243002,
+        "approx95": [
+          -0.21522286914752425,
+          0.5697968338756867
+        ]
+      }
+    },
+    {
+      "seed": 933503243,
+      "id": 17,
+      "group": "opening-incumbent-concedes-low",
+      "turnsRemaining": 22,
+      "dice": [
+        1,
+        4,
+        4,
+        5,
+        5
+      ],
+      "from": "fours",
+      "to": "choice",
+      "number": "fours",
+      "safe": "choice",
+      "doomed": "fours",
+      "focusMass": "6240321451",
+      "gapDoomed": 20,
+      "focusProbability": 0.013272056011374654,
+      "feasible": [
+        1,
+        2
+      ],
+      "gaps": [
+        100,
+        20
+      ],
+      "slots": [
+        4,
+        1
+      ],
+      "scores": [
+        19,
+        8
+      ],
+      "realClosing": [
+        0,
+        0
+      ],
+      "difference": {
+        "mean": -0.9669470778991655,
+        "min": -5.302735135898919,
+        "max": 5.338855782036223,
+        "approx95": [
+          -1.381322485400783,
+          -0.5525716703975478
+        ]
+      }
+    }
+  ],
+  "endpoints": 2296,
+  "cold": 36
+}
