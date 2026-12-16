@@ -1,0 +1,565 @@
+{
+  "cfg": {
+    "prefixSeed": 933101000,
+    "controlSeed": 933201000,
+    "games": 2048,
+    "workers": 8,
+    "tail": 7,
+    "reps": 48
+  },
+  "counts": {
+    "middle-number-only-closes-number": 94,
+    "middle-choice-only-closes-number": 18,
+    "middle-both-close-number": 4,
+    "middle-choice-only-closes-choice": 33,
+    "middle-number-only-closes-choice": 7,
+    "middle-both-close-choice": 5,
+    "opening-number-only-closes-number": 1
+  },
+  "frequencies": {
+    "middle-number-only-closes-number": 90,
+    "middle-choice-only-closes-number": 16,
+    "middle-both-close-number": 4,
+    "middle-choice-only-closes-choice": 33,
+    "middle-number-only-closes-choice": 7,
+    "middle-both-close-choice": 5,
+    "opening-number-only-closes-number": 1
+  },
+  "rows": [
+    {
+      "seed": 933101567,
+      "id": 0,
+      "group": "middle-both-close-choice",
+      "turnsRemaining": 17,
+      "dice": [
+        5,
+        6,
+        6,
+        2,
+        4
+      ],
+      "from": "choice",
+      "to": "fours",
+      "number": "fours",
+      "gaps": [
+        21,
+        4
+      ],
+      "slots": [
+        1,
+        1
+      ],
+      "scores": [
+        23,
+        4
+      ],
+      "realClosing": [
+        2,
+        2
+      ],
+      "difference": {
+        "mean": -0.3625367993648361,
+        "min": -3.726098756949358,
+        "max": 2.0006813096233715,
+        "approx95": [
+          -0.6115310210552141,
+          -0.11354257767445822
+        ]
+      }
+    },
+    {
+      "seed": 933101544,
+      "id": 1,
+      "group": "middle-both-close-choice",
+      "turnsRemaining": 12,
+      "dice": [
+        6,
+        5,
+        5,
+        4,
+        4
+      ],
+      "from": "choice",
+      "to": "fives",
+      "number": "fives",
+      "gaps": [
+        20,
+        10
+      ],
+      "slots": [
+        1,
+        1
+      ],
+      "scores": [
+        24,
+        10
+      ],
+      "realClosing": [
+        2,
+        2
+      ],
+      "difference": {
+        "mean": -0.11924927701672472,
+        "min": -1.9649766392374302,
+        "max": 2.244953498544302,
+        "approx95": [
+          -0.2895320486295522,
+          0.051033494596102735
+        ]
+      }
+    },
+    {
+      "seed": 933102612,
+      "id": 2,
+      "group": "middle-both-close-number",
+      "turnsRemaining": 12,
+      "dice": [
+        6,
+        3,
+        6,
+        3,
+        6
+      ],
+      "from": "sixes",
+      "to": "choice",
+      "number": "sixes",
+      "gaps": [
+        19,
+        18
+      ],
+      "slots": [
+        1,
+        1
+      ],
+      "scores": [
+        24,
+        18
+      ],
+      "realClosing": [
+        2,
+        2
+      ],
+      "difference": {
+        "mean": -0.5598797565645072,
+        "min": -3.6710327061394037,
+        "max": 1.5365302817672877,
+        "approx95": [
+          -0.8672018127745709,
+          -0.2525577003544435
+        ]
+      }
+    },
+    {
+      "seed": 933101460,
+      "id": 3,
+      "group": "middle-both-close-number",
+      "turnsRemaining": 15,
+      "dice": [
+        6,
+        4,
+        4,
+        4,
+        4
+      ],
+      "from": "fours",
+      "to": "choice",
+      "number": "fours",
+      "gaps": [
+        21,
+        16
+      ],
+      "slots": [
+        1,
+        1
+      ],
+      "scores": [
+        22,
+        16
+      ],
+      "realClosing": [
+        2,
+        2
+      ],
+      "difference": {
+        "mean": -0.9842059581388362,
+        "min": -3.4327420642444824,
+        "max": 3.118711314899875,
+        "approx95": [
+          -1.298878021649593,
+          -0.6695338946280793
+        ]
+      }
+    },
+    {
+      "seed": 933101706,
+      "id": 4,
+      "group": "middle-choice-only-closes-choice",
+      "turnsRemaining": 13,
+      "dice": [
+        5,
+        5,
+        6,
+        6,
+        6
+      ],
+      "from": "choice",
+      "to": "sixes",
+      "number": "sixes",
+      "gaps": [
+        28,
+        48
+      ],
+      "slots": [
+        1,
+        2
+      ],
+      "scores": [
+        28,
+        18
+      ],
+      "realClosing": [
+        2,
+        0
+      ],
+      "difference": {
+        "mean": -1.805358142472756,
+        "min": -4.083423318541771,
+        "max": 0.793832745395651,
+        "approx95": [
+          -2.0413345271928183,
+          -1.569381757752694
+        ]
+      }
+    },
+    {
+      "seed": 933101279,
+      "id": 5,
+      "group": "middle-choice-only-closes-choice",
+      "turnsRemaining": 16,
+      "dice": [
+        6,
+        5,
+        6,
+        5,
+        5
+      ],
+      "from": "choice",
+      "to": "sixes",
+      "number": "sixes",
+      "gaps": [
+        25,
+        42
+      ],
+      "slots": [
+        1,
+        2
+      ],
+      "scores": [
+        27,
+        12
+      ],
+      "realClosing": [
+        2,
+        0
+      ],
+      "difference": {
+        "mean": -1.1232636071679585,
+        "min": -5.256586937970238,
+        "max": 2.73974800298412,
+        "approx95": [
+          -1.5610806560390822,
+          -0.6854465582968348
+        ]
+      }
+    },
+    {
+      "seed": 933101297,
+      "id": 6,
+      "group": "middle-choice-only-closes-number",
+      "turnsRemaining": 13,
+      "dice": [
+        6,
+        6,
+        6,
+        6,
+        4
+      ],
+      "from": "sixes",
+      "to": "choice",
+      "number": "sixes",
+      "gaps": [
+        22,
+        42
+      ],
+      "slots": [
+        1,
+        2
+      ],
+      "scores": [
+        28,
+        24
+      ],
+      "realClosing": [
+        0,
+        2
+      ],
+      "difference": {
+        "mean": -1.298217963313425,
+        "min": -4.811815881183502,
+        "max": 1.6879452985198375,
+        "approx95": [
+          -1.5843664192886817,
+          -1.0120695073381683
+        ]
+      }
+    },
+    {
+      "seed": 933102726,
+      "id": 7,
+      "group": "middle-choice-only-closes-number",
+      "turnsRemaining": 14,
+      "dice": [
+        5,
+        5,
+        3,
+        5,
+        5
+      ],
+      "from": "fives",
+      "to": "choice",
+      "number": "fives",
+      "gaps": [
+        23,
+        25
+      ],
+      "slots": [
+        1,
+        2
+      ],
+      "scores": [
+        23,
+        20
+      ],
+      "realClosing": [
+        0,
+        2
+      ],
+      "difference": {
+        "mean": -0.27672641497305134,
+        "min": -2.7502554668422827,
+        "max": 2.836865599774478,
+        "approx95": [
+          -0.5892349453076584,
+          0.03578211536155568
+        ]
+      }
+    },
+    {
+      "seed": 933101371,
+      "id": 8,
+      "group": "middle-number-only-closes-choice",
+      "turnsRemaining": 14,
+      "dice": [
+        5,
+        6,
+        5,
+        5,
+        5
+      ],
+      "from": "choice",
+      "to": "fives",
+      "number": "fives",
+      "gaps": [
+        49,
+        10
+      ],
+      "slots": [
+        2,
+        1
+      ],
+      "scores": [
+        26,
+        20
+      ],
+      "realClosing": [
+        0,
+        2
+      ],
+      "difference": {
+        "mean": -0.23479947010719973,
+        "min": -4.176766192239053,
+        "max": 3.726921028534005,
+        "approx95": [
+          -0.6411193775633182,
+          0.17152043734891873
+        ]
+      }
+    },
+    {
+      "seed": 933102815,
+      "id": 9,
+      "group": "middle-number-only-closes-choice",
+      "turnsRemaining": 13,
+      "dice": [
+        4,
+        5,
+        6,
+        5,
+        6
+      ],
+      "from": "choice",
+      "to": "fives",
+      "number": "fives",
+      "gaps": [
+        52,
+        10
+      ],
+      "slots": [
+        2,
+        1
+      ],
+      "scores": [
+        26,
+        10
+      ],
+      "realClosing": [
+        0,
+        2
+      ],
+      "difference": {
+        "mean": -0.3038548996978448,
+        "min": -3.4853828127532274,
+        "max": 1.7448898953883012,
+        "approx95": [
+          -0.5275647923088376,
+          -0.08014500708685204
+        ]
+      }
+    },
+    {
+      "seed": 933102590,
+      "id": 10,
+      "group": "middle-number-only-closes-number",
+      "turnsRemaining": 15,
+      "dice": [
+        6,
+        6,
+        3,
+        6,
+        6
+      ],
+      "from": "sixes",
+      "to": "choice",
+      "number": "sixes",
+      "gaps": [
+        48,
+        18
+      ],
+      "slots": [
+        2,
+        1
+      ],
+      "scores": [
+        27,
+        24
+      ],
+      "realClosing": [
+        2,
+        0
+      ],
+      "difference": {
+        "mean": -0.3363720240241354,
+        "min": -3.7358760105033975,
+        "max": 3.5802914191827675,
+        "approx95": [
+          -0.6877463704533562,
+          0.015002322405085422
+        ]
+      }
+    },
+    {
+      "seed": 933102951,
+      "id": 11,
+      "group": "middle-number-only-closes-number",
+      "turnsRemaining": 15,
+      "dice": [
+        5,
+        5,
+        2,
+        5,
+        5
+      ],
+      "from": "fives",
+      "to": "choice",
+      "number": "fives",
+      "gaps": [
+        51,
+        5
+      ],
+      "slots": [
+        2,
+        1
+      ],
+      "scores": [
+        22,
+        20
+      ],
+      "realClosing": [
+        2,
+        0
+      ],
+      "difference": {
+        "mean": -1.7119491938393192,
+        "min": -6.503288388448002,
+        "max": 0.3269085060524142,
+        "approx95": [
+          -2.017414394576296,
+          -1.4064839931023423
+        ]
+      }
+    },
+    {
+      "seed": 933102239,
+      "id": 12,
+      "group": "opening-number-only-closes-number",
+      "turnsRemaining": 22,
+      "dice": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "from": "fours",
+      "to": "choice",
+      "number": "fours",
+      "gaps": [
+        46,
+        16
+      ],
+      "slots": [
+        2,
+        1
+      ],
+      "scores": [
+        17,
+        16
+      ],
+      "realClosing": [
+        2,
+        0
+      ],
+      "difference": {
+        "mean": -2.281620412673941,
+        "min": -6.044762300504928,
+        "max": 2.334371712979045,
+        "approx95": [
+          -2.7522432585496035,
+          -1.8109975667982785
+        ]
+      }
+    }
+  ],
+  "endpoints": 1217,
+  "cold": 26
+}
