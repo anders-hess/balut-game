@@ -1,0 +1,9 @@
+# Retest the two-pair hold with one Full House slot left
+
+Replay the prior nominee 935402737 (14 turns left, dice 6-4-1-1-6, one unspoiled Full House slot and two Sixes slots). Independently sample 4,096 new prefixes (935601000 onward) with 12–21 turns left, one reroll, a low pair of 1–3 plus two sixes, a last unspoiled Full House slot, and V1 holding both pairs. Hash-select at most three distinct games per stratum before payoff: Sixes needs at most 30 and remains live, needs more than 30 and remains live, or its target is already reached/impossible/closed. Across these strata the census found 12, 106, and 33 positions respectively; game counts 11, 105, and 32 are not necessarily mutually exclusive.
+
+Drop the low pair versus hold both. Integrate exact ordered outcomes (216 versus 6), score both using frozen V2 and continue on common fresh dice streams from 935701000. Use 160 continuations for the original and 48 per new root; solve the final seven turns exactly, with 10,999 endpoints and 158 cold checks. A hand that can score Full House need not be scored there.
+
+Dropping the low pair gained +0.0677 estimated final Big Points [0.0354, 0.0999] in the original position, confirming the direction of the prior sample. Seven of the nine new roots favored dropping by point estimate, but only two had unadjusted intervals excluding zero. Two roots in the far-target stratum point the other way. One has the same 54-point deficit and two slots in Sixes as the original position, but a pair of threes instead of ones and a different scorecard. The threshold deficit alone cannot explain the decision. No policy is adopted. A follow-up should isolate the value of the low-pair face on paired scorecards and then verify the result on unseen natural positions.
+
+Run: `node local-two-pairs-last-slot-retest.mjs /path/to/exact-boundary-batch > local-two-pairs-last-slot-retest.json`. Research only.
