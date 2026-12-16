@@ -1,0 +1,238 @@
+{
+  "cfg": {
+    "prefixSeed": 932901000,
+    "controlSeed": 933001000,
+    "games": 1536,
+    "workers": 8,
+    "tail": 7,
+    "reps": 64
+  },
+  "counts": {
+    "middle-both-clean": 248,
+    "middle-incumbent-broken": 104
+  },
+  "frequencies": {
+    "middle-both-clean": 248,
+    "middle-incumbent-broken": 83
+  },
+  "rows": [
+    {
+      "seed": 932901430,
+      "id": 0,
+      "group": "middle-both-clean",
+      "turnsRemaining": 12,
+      "dice": [
+        3,
+        3,
+        3,
+        4,
+        6
+      ],
+      "from": "straight",
+      "to": "fullHouse",
+      "straight": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "fullHouse": [
+        11,
+        14,
+        24,
+        null
+      ],
+      "difference": {
+        "mean": -2.6601772168796116,
+        "min": -4.0503909524302175,
+        "max": 0.13980177949909212,
+        "approx95": [
+          -2.859333136117128,
+          -2.461021297642095
+        ]
+      }
+    },
+    {
+      "seed": 932902474,
+      "id": 1,
+      "group": "middle-both-clean",
+      "turnsRemaining": 12,
+      "dice": [
+        2,
+        5,
+        5,
+        5,
+        4
+      ],
+      "from": "straight",
+      "to": "fullHouse",
+      "straight": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "fullHouse": [
+        12,
+        11,
+        14,
+        null
+      ],
+      "difference": {
+        "mean": -2.8831469196730963,
+        "min": -4.787217952338277,
+        "max": 0.12103320349386953,
+        "approx95": [
+          -3.0695587318044826,
+          -2.69673510754171
+        ]
+      }
+    },
+    {
+      "seed": 932901477,
+      "id": 2,
+      "group": "middle-both-clean",
+      "turnsRemaining": 14,
+      "dice": [
+        5,
+        5,
+        2,
+        5,
+        3
+      ],
+      "from": "straight",
+      "to": "fullHouse",
+      "straight": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "fullHouse": [
+        28,
+        13,
+        18,
+        null
+      ],
+      "difference": {
+        "mean": -3.193706405584619,
+        "min": -6.099284553173826,
+        "max": 2.039843020702654,
+        "approx95": [
+          -3.4245388051734325,
+          -2.9628740059958054
+        ]
+      }
+    },
+    {
+      "seed": 932901510,
+      "id": 3,
+      "group": "middle-incumbent-broken",
+      "turnsRemaining": 12,
+      "dice": [
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "from": "straight",
+      "to": "fullHouse",
+      "straight": [
+        0,
+        null,
+        null,
+        null
+      ],
+      "fullHouse": [
+        26,
+        13,
+        20,
+        null
+      ],
+      "difference": {
+        "mean": -2.92658411273527,
+        "min": -5.780791357050895,
+        "max": 0.06959806474824642,
+        "approx95": [
+          -3.125035362698484,
+          -2.728132862772056
+        ]
+      }
+    },
+    {
+      "seed": 932901176,
+      "id": 4,
+      "group": "middle-incumbent-broken",
+      "turnsRemaining": 12,
+      "dice": [
+        6,
+        3,
+        2,
+        5,
+        2
+      ],
+      "from": "straight",
+      "to": "fullHouse",
+      "straight": [
+        0,
+        null,
+        null,
+        null
+      ],
+      "fullHouse": [
+        28,
+        26,
+        11,
+        null
+      ],
+      "difference": {
+        "mean": -2.856278069449115,
+        "min": -6.651597732571352,
+        "max": -0.6382096710507389,
+        "approx95": [
+          -3.070270550109733,
+          -2.642285588788497
+        ]
+      }
+    },
+    {
+      "seed": 932902144,
+      "id": 5,
+      "group": "middle-incumbent-broken",
+      "turnsRemaining": 12,
+      "dice": [
+        3,
+        3,
+        3,
+        2,
+        5
+      ],
+      "from": "straight",
+      "to": "fullHouse",
+      "straight": [
+        0,
+        null,
+        null,
+        20
+      ],
+      "fullHouse": [
+        24,
+        17,
+        22,
+        null
+      ],
+      "difference": {
+        "mean": -2.6653943764564625,
+        "min": -4.070280917384371,
+        "max": -0.4062309537149666,
+        "approx95": [
+          -2.885398905479109,
+          -2.445389847433816
+        ]
+      }
+    }
+  ],
+  "endpoints": 670,
+  "cold": 12
+}
