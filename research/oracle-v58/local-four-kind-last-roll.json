@@ -1,0 +1,1860 @@
+{
+  "cfg": {
+    "prefixSeed": 935001000,
+    "controlSeed": 935101000,
+    "games": 4096,
+    "workers": 8,
+    "tail": 7,
+    "reps": 48,
+    "perStratum": 4
+  },
+  "counts": {
+    "opening:chase": 1714,
+    "middle:chase": 2088,
+    "middle:stop": 11,
+    "opening:stop": 1
+  },
+  "freq": {
+    "opening:chase": 1417,
+    "middle:chase": 1653,
+    "middle:stop": 11,
+    "opening:stop": 1
+  },
+  "rows": [
+    {
+      "id": 0,
+      "seed": 935002915,
+      "group": "middle:chase",
+      "face": 6,
+      "turnsRemaining": 19,
+      "scorecard": {
+        "fours": [
+          12,
+          null,
+          null,
+          16
+        ],
+        "fives": [
+          15,
+          null,
+          null,
+          20
+        ],
+        "sixes": [
+          18,
+          null,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          20,
+          27,
+          27,
+          null
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          30,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        1,
+        6,
+        6,
+        6,
+        6
+      ],
+      "bank": {
+        "type": "SCORE_NOW",
+        "category": "sixes",
+        "smallPoints": 24,
+        "bpiv": 0.7204703826421517
+      },
+      "outcomes": [
+        [
+          [
+            1,
+            6,
+            6,
+            6,
+            6
+          ],
+          "sixes",
+          24
+        ],
+        [
+          [
+            2,
+            6,
+            6,
+            6,
+            6
+          ],
+          "sixes",
+          24
+        ],
+        [
+          [
+            3,
+            6,
+            6,
+            6,
+            6
+          ],
+          "sixes",
+          24
+        ],
+        [
+          [
+            4,
+            6,
+            6,
+            6,
+            6
+          ],
+          "sixes",
+          24
+        ],
+        [
+          [
+            5,
+            6,
+            6,
+            6,
+            6
+          ],
+          "choice",
+          29
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "balut",
+          50
+        ]
+      ],
+      "difference": {
+        "mean": 0.27195313291946316,
+        "min": -0.9748890732786055,
+        "max": 1.3450501350451065,
+        "approx95": [
+          0.1344323659753931,
+          0.4094738998635332
+        ]
+      }
+    },
+    {
+      "id": 1,
+      "seed": 935002310,
+      "group": "middle:chase",
+      "face": 5,
+      "turnsRemaining": 19,
+      "scorecard": {
+        "fours": [
+          8,
+          8,
+          null,
+          16
+        ],
+        "fives": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          12,
+          null,
+          null,
+          24
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          22,
+          27,
+          24,
+          null
+        ],
+        "choice": [
+          25,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        5,
+        5,
+        1,
+        5,
+        5
+      ],
+      "bank": {
+        "type": "SCORE_NOW",
+        "category": "fives",
+        "smallPoints": 20,
+        "bpiv": 0.7114811647064869
+      },
+      "outcomes": [
+        [
+          [
+            5,
+            5,
+            1,
+            5,
+            5
+          ],
+          "fives",
+          20
+        ],
+        [
+          [
+            5,
+            5,
+            2,
+            5,
+            5
+          ],
+          "fives",
+          20
+        ],
+        [
+          [
+            5,
+            5,
+            3,
+            5,
+            5
+          ],
+          "fives",
+          20
+        ],
+        [
+          [
+            5,
+            5,
+            4,
+            5,
+            5
+          ],
+          "fives",
+          20
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "balut",
+          45
+        ],
+        [
+          [
+            5,
+            5,
+            6,
+            5,
+            5
+          ],
+          "fives",
+          20
+        ]
+      ],
+      "difference": {
+        "mean": 0.31780955570291564,
+        "min": -0.40054014274451044,
+        "max": 0.945499738430248,
+        "approx95": [
+          0.24953678336543023,
+          0.38608232804040105
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "seed": 935002985,
+      "group": "middle:chase",
+      "face": 5,
+      "turnsRemaining": 14,
+      "scorecard": {
+        "fours": [
+          12,
+          12,
+          16,
+          16
+        ],
+        "fives": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          12,
+          12,
+          12,
+          6
+        ],
+        "straight": [
+          15,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          27,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          23,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          0,
+          0,
+          0,
+          null
+        ]
+      },
+      "dice": [
+        5,
+        2,
+        5,
+        5,
+        5
+      ],
+      "bank": {
+        "type": "SCORE_NOW",
+        "category": "fives",
+        "smallPoints": 20,
+        "bpiv": 0.7112380806295343
+      },
+      "outcomes": [
+        [
+          [
+            5,
+            1,
+            5,
+            5,
+            5
+          ],
+          "fives",
+          20
+        ],
+        [
+          [
+            5,
+            2,
+            5,
+            5,
+            5
+          ],
+          "fives",
+          20
+        ],
+        [
+          [
+            5,
+            3,
+            5,
+            5,
+            5
+          ],
+          "fives",
+          20
+        ],
+        [
+          [
+            5,
+            4,
+            5,
+            5,
+            5
+          ],
+          "fives",
+          20
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "balut",
+          45
+        ],
+        [
+          [
+            5,
+            6,
+            5,
+            5,
+            5
+          ],
+          "fives",
+          20
+        ]
+      ],
+      "difference": {
+        "mean": 0.28906363191394296,
+        "min": -0.1537569677283615,
+        "max": 0.7401737373655842,
+        "approx95": [
+          0.23514318081242244,
+          0.3429840830154635
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "seed": 935002078,
+      "group": "middle:chase",
+      "face": 5,
+      "turnsRemaining": 21,
+      "scorecard": {
+        "fours": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          10,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          18,
+          null,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          20,
+          20
+        ],
+        "fullHouse": [
+          26,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          0,
+          0,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        5,
+        5,
+        5,
+        5,
+        6
+      ],
+      "bank": {
+        "type": "SCORE_NOW",
+        "category": "choice",
+        "smallPoints": 26,
+        "value": 0.16083242259534636
+      },
+      "outcomes": [
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            1
+          ],
+          "fives",
+          20
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            2
+          ],
+          "fives",
+          20
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            3
+          ],
+          "fives",
+          20
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            4
+          ],
+          "fives",
+          20
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "balut",
+          45
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            6
+          ],
+          "choice",
+          26
+        ]
+      ],
+      "difference": {
+        "mean": 0.22047349979841124,
+        "min": -3.317134880553273,
+        "max": 2.2091200310505217,
+        "approx95": [
+          -0.12312713286038046,
+          0.564074132457203
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "seed": 935001715,
+      "group": "middle:stop",
+      "face": 6,
+      "turnsRemaining": 15,
+      "scorecard": {
+        "fours": [
+          8,
+          null,
+          null,
+          16
+        ],
+        "fives": [
+          10,
+          null,
+          null,
+          20
+        ],
+        "sixes": [
+          12,
+          12,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          20
+        ],
+        "fullHouse": [
+          15,
+          14,
+          null,
+          null
+        ],
+        "choice": [
+          27,
+          22,
+          24,
+          null
+        ],
+        "balut": [
+          0,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        6,
+        6,
+        5,
+        6,
+        6
+      ],
+      "bank": {
+        "type": "SCORE_NOW",
+        "category": "choice",
+        "smallPoints": 29,
+        "bpiv": 1.524345980189835
+      },
+      "outcomes": [
+        [
+          [
+            6,
+            6,
+            1,
+            6,
+            6
+          ],
+          "sixes",
+          24
+        ],
+        [
+          [
+            6,
+            6,
+            2,
+            6,
+            6
+          ],
+          "sixes",
+          24
+        ],
+        [
+          [
+            6,
+            6,
+            3,
+            6,
+            6
+          ],
+          "choice",
+          27
+        ],
+        [
+          [
+            6,
+            6,
+            4,
+            6,
+            6
+          ],
+          "choice",
+          28
+        ],
+        [
+          [
+            6,
+            6,
+            5,
+            6,
+            6
+          ],
+          "choice",
+          29
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "balut",
+          50
+        ]
+      ],
+      "difference": {
+        "mean": -0.22569028563823412,
+        "min": -1.6595666610113646,
+        "max": 1.475235413957183,
+        "approx95": [
+          -0.4112591315945171,
+          -0.04012143968195117
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "seed": 935002200,
+      "group": "middle:stop",
+      "face": 6,
+      "turnsRemaining": 18,
+      "scorecard": {
+        "fours": [
+          8,
+          4,
+          null,
+          null
+        ],
+        "fives": [
+          10,
+          null,
+          20,
+          20
+        ],
+        "sixes": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          22,
+          27,
+          22,
+          null
+        ],
+        "choice": [
+          23,
+          24,
+          null,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        6,
+        6,
+        6,
+        6,
+        5
+      ],
+      "bank": {
+        "type": "SCORE_NOW",
+        "category": "choice",
+        "smallPoints": 29,
+        "bpiv": 1.4437855559143067
+      },
+      "outcomes": [
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            1
+          ],
+          "sixes",
+          24
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            2
+          ],
+          "sixes",
+          24
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            3
+          ],
+          "choice",
+          27
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            4
+          ],
+          "choice",
+          28
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            5
+          ],
+          "choice",
+          29
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "balut",
+          50
+        ]
+      ],
+      "difference": {
+        "mean": 0.17788820002037917,
+        "min": -1.7714217312138276,
+        "max": 1.7929742717699773,
+        "approx95": [
+          -0.017698899767687043,
+          0.3734752998084454
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "seed": 935002999,
+      "group": "middle:stop",
+      "face": 6,
+      "turnsRemaining": 15,
+      "scorecard": {
+        "fours": [
+          8,
+          4,
+          4,
+          4
+        ],
+        "fives": [
+          10,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "straight": [
+          15,
+          15,
+          null,
+          null
+        ],
+        "fullHouse": [
+          22,
+          27,
+          null,
+          null
+        ],
+        "choice": [
+          23,
+          24,
+          null,
+          null
+        ],
+        "balut": [
+          50,
+          0,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        6,
+        6,
+        6,
+        6,
+        4
+      ],
+      "bank": {
+        "type": "SCORE_NOW",
+        "category": "choice",
+        "smallPoints": 28,
+        "bpiv": 1.3171621334797852
+      },
+      "outcomes": [
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            1
+          ],
+          "sixes",
+          24
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            2
+          ],
+          "sixes",
+          24
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            3
+          ],
+          "choice",
+          27
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            4
+          ],
+          "choice",
+          28
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            5
+          ],
+          "choice",
+          29
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "balut",
+          50
+        ]
+      ],
+      "difference": {
+        "mean": -0.0935497436046312,
+        "min": -1.5066321042190451,
+        "max": 1.2105616762816214,
+        "approx95": [
+          -0.25905390286188035,
+          0.07195441565261795
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "seed": 935002998,
+      "group": "middle:stop",
+      "face": 5,
+      "turnsRemaining": 18,
+      "scorecard": {
+        "fours": [
+          null,
+          null,
+          null,
+          16
+        ],
+        "fives": [
+          15,
+          10,
+          20,
+          20
+        ],
+        "sixes": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          21,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          25,
+          24,
+          26,
+          null
+        ],
+        "balut": [
+          40,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        5,
+        6,
+        5,
+        5,
+        5
+      ],
+      "bank": {
+        "type": "SCORE_NOW",
+        "category": "choice",
+        "smallPoints": 26,
+        "bpiv": 0.5127031615439499
+      },
+      "outcomes": [
+        [
+          [
+            5,
+            1,
+            5,
+            5,
+            5
+          ],
+          "balut",
+          0
+        ],
+        [
+          [
+            5,
+            2,
+            5,
+            5,
+            5
+          ],
+          "balut",
+          0
+        ],
+        [
+          [
+            5,
+            3,
+            5,
+            5,
+            5
+          ],
+          "balut",
+          0
+        ],
+        [
+          [
+            5,
+            4,
+            5,
+            5,
+            5
+          ],
+          "balut",
+          0
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "balut",
+          45
+        ],
+        [
+          [
+            5,
+            6,
+            5,
+            5,
+            5
+          ],
+          "choice",
+          26
+        ]
+      ],
+      "difference": {
+        "mean": 0.040415819132587405,
+        "min": -2.38260966005333,
+        "max": 2.4669215494905,
+        "approx95": [
+          -0.21118276194474855,
+          0.29201440020992336
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "seed": 935004514,
+      "group": "opening:chase",
+      "face": 5,
+      "turnsRemaining": 22,
+      "scorecard": {
+        "fours": [
+          12,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          20
+        ],
+        "fullHouse": [
+          19,
+          12,
+          null,
+          null
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          0,
+          45,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        5,
+        5,
+        5,
+        4,
+        5
+      ],
+      "bank": {
+        "type": "SCORE_NOW",
+        "category": "fives",
+        "smallPoints": 20,
+        "bpiv": 0.7114775350486636
+      },
+      "outcomes": [
+        [
+          [
+            5,
+            5,
+            5,
+            1,
+            5
+          ],
+          "fives",
+          20
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            2,
+            5
+          ],
+          "fives",
+          20
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            3,
+            5
+          ],
+          "fives",
+          20
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            4,
+            5
+          ],
+          "fives",
+          20
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "balut",
+          45
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            6,
+            5
+          ],
+          "fives",
+          20
+        ]
+      ],
+      "difference": {
+        "mean": 0.2564989958782203,
+        "min": -0.5605258199376049,
+        "max": 1.248757010090876,
+        "approx95": [
+          0.15656999830017837,
+          0.3564279934562622
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "seed": 935001804,
+      "group": "opening:chase",
+      "face": 4,
+      "turnsRemaining": 23,
+      "scorecard": {
+        "fours": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          10,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          12,
+          null,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          20
+        ],
+        "fullHouse": [
+          18,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          25,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        4,
+        4,
+        4,
+        2,
+        4
+      ],
+      "bank": {
+        "type": "SCORE_NOW",
+        "category": "fours",
+        "smallPoints": 16,
+        "bpiv": 0.7081358048202187
+      },
+      "outcomes": [
+        [
+          [
+            4,
+            4,
+            4,
+            1,
+            4
+          ],
+          "fours",
+          16
+        ],
+        [
+          [
+            4,
+            4,
+            4,
+            2,
+            4
+          ],
+          "fours",
+          16
+        ],
+        [
+          [
+            4,
+            4,
+            4,
+            3,
+            4
+          ],
+          "fours",
+          16
+        ],
+        [
+          [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "balut",
+          40
+        ],
+        [
+          [
+            4,
+            4,
+            4,
+            5,
+            4
+          ],
+          "fours",
+          16
+        ],
+        [
+          [
+            4,
+            4,
+            4,
+            6,
+            4
+          ],
+          "fours",
+          16
+        ]
+      ],
+      "difference": {
+        "mean": 0.28095588566425106,
+        "min": -0.39263325231987295,
+        "max": 1.3485271245061403,
+        "approx95": [
+          0.18208267260159317,
+          0.37982909872690895
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "seed": 935003154,
+      "group": "opening:chase",
+      "face": 4,
+      "turnsRemaining": 26,
+      "scorecard": {
+        "fours": [
+          12,
+          8,
+          null,
+          null
+        ],
+        "fives": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        4,
+        4,
+        4,
+        1,
+        4
+      ],
+      "bank": {
+        "type": "SCORE_NOW",
+        "category": "fours",
+        "smallPoints": 16,
+        "bpiv": 0.45200168447815015
+      },
+      "outcomes": [
+        [
+          [
+            4,
+            4,
+            4,
+            1,
+            4
+          ],
+          "fours",
+          16
+        ],
+        [
+          [
+            4,
+            4,
+            4,
+            2,
+            4
+          ],
+          "fours",
+          16
+        ],
+        [
+          [
+            4,
+            4,
+            4,
+            3,
+            4
+          ],
+          "fours",
+          16
+        ],
+        [
+          [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "balut",
+          40
+        ],
+        [
+          [
+            4,
+            4,
+            4,
+            5,
+            4
+          ],
+          "fours",
+          16
+        ],
+        [
+          [
+            4,
+            4,
+            4,
+            6,
+            4
+          ],
+          "fours",
+          16
+        ]
+      ],
+      "difference": {
+        "mean": 0.2674080210545698,
+        "min": -0.42938558118644793,
+        "max": 1.1684322436132837,
+        "approx95": [
+          0.18991385441127473,
+          0.34490218769786485
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "seed": 935003702,
+      "group": "opening:chase",
+      "face": 5,
+      "turnsRemaining": 22,
+      "scorecard": {
+        "fours": [
+          null,
+          null,
+          null,
+          16
+        ],
+        "fives": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          12,
+          null,
+          null,
+          null
+        ],
+        "straight": [
+          15,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          21,
+          21,
+          20,
+          null
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        5,
+        5,
+        3,
+        5,
+        5
+      ],
+      "bank": {
+        "type": "SCORE_NOW",
+        "category": "fives",
+        "smallPoints": 20,
+        "bpiv": 0.7114590492794143
+      },
+      "outcomes": [
+        [
+          [
+            5,
+            5,
+            1,
+            5,
+            5
+          ],
+          "fives",
+          20
+        ],
+        [
+          [
+            5,
+            5,
+            2,
+            5,
+            5
+          ],
+          "fives",
+          20
+        ],
+        [
+          [
+            5,
+            5,
+            3,
+            5,
+            5
+          ],
+          "fives",
+          20
+        ],
+        [
+          [
+            5,
+            5,
+            4,
+            5,
+            5
+          ],
+          "fives",
+          20
+        ],
+        [
+          [
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "balut",
+          45
+        ],
+        [
+          [
+            5,
+            5,
+            6,
+            5,
+            5
+          ],
+          "fives",
+          20
+        ]
+      ],
+      "difference": {
+        "mean": 0.38906642416131937,
+        "min": -0.13872402966389596,
+        "max": 1.1770139678929696,
+        "approx95": [
+          0.30613608505576667,
+          0.47199676326687207
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "seed": 935002577,
+      "group": "opening:stop",
+      "face": 6,
+      "turnsRemaining": 25,
+      "scorecard": {
+        "fours": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          27,
+          null,
+          null,
+          null
+        ],
+        "choice": [
+          23,
+          24,
+          null,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "dice": [
+        5,
+        6,
+        6,
+        6,
+        6
+      ],
+      "bank": {
+        "type": "SCORE_NOW",
+        "category": "choice",
+        "smallPoints": 29,
+        "bpiv": 1.443420835276907
+      },
+      "outcomes": [
+        [
+          [
+            1,
+            6,
+            6,
+            6,
+            6
+          ],
+          "sixes",
+          24
+        ],
+        [
+          [
+            2,
+            6,
+            6,
+            6,
+            6
+          ],
+          "sixes",
+          24
+        ],
+        [
+          [
+            3,
+            6,
+            6,
+            6,
+            6
+          ],
+          "choice",
+          27
+        ],
+        [
+          [
+            4,
+            6,
+            6,
+            6,
+            6
+          ],
+          "choice",
+          28
+        ],
+        [
+          [
+            5,
+            6,
+            6,
+            6,
+            6
+          ],
+          "choice",
+          29
+        ],
+        [
+          [
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "balut",
+          50
+        ]
+      ],
+      "difference": {
+        "mean": 0.09114451427124524,
+        "min": -2.1446755027611104,
+        "max": 2.206449943172533,
+        "approx95": [
+          -0.20134290529101356,
+          0.3836319338335041
+        ]
+      }
+    }
+  ],
+  "endpoints": 1936,
+  "cold": 34
+}
