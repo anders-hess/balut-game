@@ -1,0 +1,1359 @@
+{
+  "cfg": {
+    "controlSeed": 935801000,
+    "workers": 8,
+    "tail": 7,
+    "reps": 64,
+    "targetReps": 128
+  },
+  "rows": [
+    {
+      "id": 0,
+      "seed": 935402737,
+      "reps": 128,
+      "group": "original:far",
+      "low": 1,
+      "fifth": 4,
+      "turnsRemaining": 14,
+      "scorecard": {
+        "fours": [
+          8,
+          8,
+          null,
+          null
+        ],
+        "fives": [
+          10,
+          10,
+          10,
+          null
+        ],
+        "sixes": [
+          12,
+          12,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          27,
+          19,
+          23,
+          null
+        ],
+        "choice": [
+          28,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          0,
+          40,
+          0,
+          null
+        ]
+      },
+      "boards": [
+        [
+          6,
+          4,
+          1,
+          1,
+          6
+        ],
+        [
+          6,
+          4,
+          1,
+          1,
+          6
+        ],
+        [
+          6,
+          4,
+          3,
+          3,
+          6
+        ]
+      ],
+      "stats": [
+        {
+          "fullHouses": 20,
+          "baluts": 1,
+          "size": 216,
+          "scoreCategories": {
+            "fullHouse": 20,
+            "sixes": 96,
+            "choice": 99,
+            "balut": 1
+          }
+        },
+        {
+          "fullHouses": 2,
+          "baluts": 0,
+          "size": 6,
+          "scoreCategories": {
+            "fullHouse": 2,
+            "sixes": 4
+          }
+        },
+        {
+          "fullHouses": 2,
+          "baluts": 0,
+          "size": 6,
+          "scoreCategories": {
+            "sixes": 2,
+            "fullHouse": 2,
+            "choice": 2
+          }
+        }
+      ],
+      "dropOnes": {
+        "mean": 0.04755010197541787,
+        "min": -0.7048703532329769,
+        "max": 0.6608766259092544,
+        "approx95": [
+          0.015824895690321375,
+          0.07927530826051436
+        ]
+      },
+      "dropThrees": {
+        "mean": 0.019358869681592773,
+        "min": -0.6042185985845949,
+        "max": 0.6092144514514806,
+        "approx95": [
+          -0.008468184922943475,
+          0.04718592428612902
+        ]
+      },
+      "retainThreesMinusOnes": {
+        "mean": 0.0281912322938251,
+        "min": -0.4711803420270687,
+        "max": 0.29975647458604543,
+        "approx95": [
+          0.008243974183388958,
+          0.04813849040426124
+        ]
+      }
+    },
+    {
+      "id": 1,
+      "seed": 935604706,
+      "reps": 64,
+      "group": "middle:far",
+      "low": 3,
+      "fifth": 2,
+      "turnsRemaining": 12,
+      "scorecard": {
+        "fours": [
+          12,
+          8,
+          12,
+          4
+        ],
+        "fives": [
+          10,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          12,
+          12,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          20,
+          20,
+          20
+        ],
+        "fullHouse": [
+          19,
+          28,
+          21,
+          null
+        ],
+        "choice": [
+          23,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          0,
+          0,
+          null,
+          null
+        ]
+      },
+      "boards": [
+        [
+          6,
+          3,
+          2,
+          3,
+          6
+        ],
+        [
+          6,
+          1,
+          2,
+          1,
+          6
+        ],
+        [
+          6,
+          3,
+          2,
+          3,
+          6
+        ]
+      ],
+      "stats": [
+        {
+          "fullHouses": 20,
+          "baluts": 1,
+          "size": 216,
+          "scoreCategories": {
+            "fullHouse": 20,
+            "sixes": 141,
+            "choice": 54,
+            "balut": 1
+          }
+        },
+        {
+          "fullHouses": 2,
+          "baluts": 0,
+          "size": 6,
+          "scoreCategories": {
+            "fullHouse": 2,
+            "sixes": 4
+          }
+        },
+        {
+          "fullHouses": 2,
+          "baluts": 0,
+          "size": 6,
+          "scoreCategories": {
+            "sixes": 4,
+            "fullHouse": 2
+          }
+        }
+      ],
+      "dropOnes": {
+        "mean": 0.009589448248666562,
+        "min": -0.5448121258487765,
+        "max": 0.35698980888345483,
+        "approx95": [
+          -0.03668962655763616,
+          0.05586852305496928
+        ]
+      },
+      "dropThrees": {
+        "mean": -0.020397654694809177,
+        "min": -0.5830720905889142,
+        "max": 0.35444209953447886,
+        "approx95": [
+          -0.06591499480711951,
+          0.02511968541750117
+        ]
+      },
+      "retainThreesMinusOnes": {
+        "mean": 0.02998710294347575,
+        "min": -0.226085496020005,
+        "max": 0.0669748002337362,
+        "approx95": [
+          0.018734560286057002,
+          0.0412396456008945
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "seed": 935602262,
+      "reps": 64,
+      "group": "middle:far",
+      "low": 3,
+      "fifth": 2,
+      "turnsRemaining": 16,
+      "scorecard": {
+        "fours": [
+          8,
+          8,
+          4,
+          null
+        ],
+        "fives": [
+          15,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          12,
+          null,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          20
+        ],
+        "fullHouse": [
+          22,
+          22,
+          24,
+          null
+        ],
+        "choice": [
+          25,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          0,
+          0,
+          null,
+          null
+        ]
+      },
+      "boards": [
+        [
+          3,
+          2,
+          6,
+          3,
+          6
+        ],
+        [
+          1,
+          2,
+          6,
+          1,
+          6
+        ],
+        [
+          3,
+          2,
+          6,
+          3,
+          6
+        ]
+      ],
+      "stats": [
+        {
+          "fullHouses": 20,
+          "baluts": 1,
+          "size": 216,
+          "scoreCategories": {
+            "fullHouse": 20,
+            "sixes": 144,
+            "choice": 51,
+            "balut": 1
+          }
+        },
+        {
+          "fullHouses": 2,
+          "baluts": 0,
+          "size": 6,
+          "scoreCategories": {
+            "fullHouse": 2,
+            "sixes": 4
+          }
+        },
+        {
+          "fullHouses": 2,
+          "baluts": 0,
+          "size": 6,
+          "scoreCategories": {
+            "sixes": 4,
+            "fullHouse": 2
+          }
+        }
+      ],
+      "dropOnes": {
+        "mean": 0.04721666404318429,
+        "min": -0.8250738091558303,
+        "max": 0.7266655563739348,
+        "approx95": [
+          -0.02157012453669,
+          0.11600345262305858
+        ]
+      },
+      "dropThrees": {
+        "mean": 0.011411986045243929,
+        "min": -0.8458509635027447,
+        "max": 0.700975530532575,
+        "approx95": [
+          -0.05702470167589925,
+          0.07984867376638712
+        ]
+      },
+      "retainThreesMinusOnes": {
+        "mean": 0.03580467799794036,
+        "min": -0.2989301739144958,
+        "max": 0.3825628543195345,
+        "approx95": [
+          0.020717328419476717,
+          0.05089202757640401
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "seed": 935604312,
+      "reps": 64,
+      "group": "middle:far",
+      "low": 3,
+      "fifth": 4,
+      "turnsRemaining": 13,
+      "scorecard": {
+        "fours": [
+          8,
+          16,
+          16,
+          16
+        ],
+        "fives": [
+          10,
+          5,
+          5,
+          10
+        ],
+        "sixes": [
+          12,
+          6,
+          null,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          28,
+          21,
+          14,
+          null
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          25,
+          0,
+          null,
+          null
+        ]
+      },
+      "boards": [
+        [
+          4,
+          6,
+          3,
+          6,
+          3
+        ],
+        [
+          4,
+          6,
+          1,
+          6,
+          1
+        ],
+        [
+          4,
+          6,
+          3,
+          6,
+          3
+        ]
+      ],
+      "stats": [
+        {
+          "fullHouses": 20,
+          "baluts": 1,
+          "size": 216,
+          "scoreCategories": {
+            "fullHouse": 20,
+            "sixes": 114,
+            "choice": 81,
+            "balut": 1
+          }
+        },
+        {
+          "fullHouses": 2,
+          "baluts": 0,
+          "size": 6,
+          "scoreCategories": {
+            "fullHouse": 2,
+            "sixes": 4
+          }
+        },
+        {
+          "fullHouses": 2,
+          "baluts": 0,
+          "size": 6,
+          "scoreCategories": {
+            "sixes": 3,
+            "fullHouse": 2,
+            "choice": 1
+          }
+        }
+      ],
+      "dropOnes": {
+        "mean": 0.11440631312552732,
+        "min": -0.4056449233703167,
+        "max": 1.3180404160608128,
+        "approx95": [
+          0.06181477134008353,
+          0.1669978549109711
+        ]
+      },
+      "dropThrees": {
+        "mean": 0.08183758664992741,
+        "min": -0.30043702319083093,
+        "max": 1.2764508140023587,
+        "approx95": [
+          0.02432489722601109,
+          0.13935027607384373
+        ]
+      },
+      "retainThreesMinusOnes": {
+        "mean": 0.032568726475599954,
+        "min": -0.3031285717770389,
+        "max": 0.2663972223579762,
+        "approx95": [
+          0.008895870490670171,
+          0.05624158246052974
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "seed": 935604571,
+      "reps": 64,
+      "group": "middle:near",
+      "low": 3,
+      "fifth": 4,
+      "turnsRemaining": 12,
+      "scorecard": {
+        "fours": [
+          12,
+          8,
+          8,
+          4
+        ],
+        "fives": [
+          15,
+          10,
+          null,
+          null
+        ],
+        "sixes": [
+          18,
+          18,
+          12,
+          null
+        ],
+        "straight": [
+          15,
+          null,
+          20,
+          20
+        ],
+        "fullHouse": [
+          24,
+          7,
+          14,
+          null
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          0,
+          null,
+          null,
+          null
+        ]
+      },
+      "boards": [
+        [
+          6,
+          4,
+          6,
+          3,
+          3
+        ],
+        [
+          6,
+          4,
+          6,
+          1,
+          1
+        ],
+        [
+          6,
+          4,
+          6,
+          3,
+          3
+        ]
+      ],
+      "stats": [
+        {
+          "fullHouses": 20,
+          "baluts": 1,
+          "size": 216,
+          "scoreCategories": {
+            "fullHouse": 20,
+            "sixes": 114,
+            "choice": 81,
+            "balut": 1
+          }
+        },
+        {
+          "fullHouses": 2,
+          "baluts": 0,
+          "size": 6,
+          "scoreCategories": {
+            "fullHouse": 2,
+            "sixes": 4
+          }
+        },
+        {
+          "fullHouses": 2,
+          "baluts": 0,
+          "size": 6,
+          "scoreCategories": {
+            "sixes": 3,
+            "fullHouse": 2,
+            "choice": 1
+          }
+        }
+      ],
+      "dropOnes": {
+        "mean": 0.07425967814632978,
+        "min": -0.6074964314223704,
+        "max": 0.7528371120634775,
+        "approx95": [
+          0.022024543329434723,
+          0.12649481296322485
+        ]
+      },
+      "dropThrees": {
+        "mean": 0.03317941244527044,
+        "min": -0.6450872947994711,
+        "max": 0.6820896404415754,
+        "approx95": [
+          -0.016625086087672422,
+          0.0829839109782133
+        ]
+      },
+      "retainThreesMinusOnes": {
+        "mean": 0.04108026570105935,
+        "min": -0.28311366500184904,
+        "max": 0.2940838162253995,
+        "approx95": [
+          0.023173500634730133,
+          0.058987030767388565
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "seed": 935602065,
+      "reps": 64,
+      "group": "middle:near",
+      "low": 3,
+      "fifth": 4,
+      "turnsRemaining": 13,
+      "scorecard": {
+        "fours": [
+          8,
+          0,
+          4,
+          null
+        ],
+        "fives": [
+          15,
+          15,
+          null,
+          null
+        ],
+        "sixes": [
+          12,
+          12,
+          null,
+          24
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          22,
+          18,
+          28,
+          null
+        ],
+        "choice": [
+          23,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          0,
+          45,
+          0,
+          null
+        ]
+      },
+      "boards": [
+        [
+          6,
+          3,
+          4,
+          6,
+          3
+        ],
+        [
+          6,
+          1,
+          4,
+          6,
+          1
+        ],
+        [
+          6,
+          3,
+          4,
+          6,
+          3
+        ]
+      ],
+      "stats": [
+        {
+          "fullHouses": 20,
+          "baluts": 1,
+          "size": 216,
+          "scoreCategories": {
+            "fullHouse": 17,
+            "sixes": 141,
+            "choice": 57,
+            "balut": 1
+          }
+        },
+        {
+          "fullHouses": 2,
+          "baluts": 0,
+          "size": 6,
+          "scoreCategories": {
+            "fullHouse": 2,
+            "sixes": 4
+          }
+        },
+        {
+          "fullHouses": 2,
+          "baluts": 0,
+          "size": 6,
+          "scoreCategories": {
+            "sixes": 4,
+            "fullHouse": 2
+          }
+        }
+      ],
+      "dropOnes": {
+        "mean": 0.03167429255073241,
+        "min": -0.32335765248822135,
+        "max": 0.5044957459871561,
+        "approx95": [
+          -0.008448033304370307,
+          0.07179661840583512
+        ]
+      },
+      "dropThrees": {
+        "mean": 0.0026231948064878545,
+        "min": -0.3528340633540671,
+        "max": 0.48270958017803617,
+        "approx95": [
+          -0.0374580398131643,
+          0.042704429426140014
+        ]
+      },
+      "retainThreesMinusOnes": {
+        "mean": 0.029051097744244563,
+        "min": 0.012581897869528557,
+        "max": 0.06421928042420479,
+        "approx95": [
+          0.026662285332572862,
+          0.03143991015591626
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "seed": 935603178,
+      "reps": 64,
+      "group": "middle:near",
+      "low": 1,
+      "fifth": 4,
+      "turnsRemaining": 15,
+      "scorecard": {
+        "fours": [
+          8,
+          12,
+          null,
+          null
+        ],
+        "fives": [
+          15,
+          15,
+          15,
+          20
+        ],
+        "sixes": [
+          null,
+          24,
+          24,
+          24
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          22,
+          18,
+          28,
+          null
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          40,
+          null,
+          null,
+          null
+        ]
+      },
+      "boards": [
+        [
+          4,
+          6,
+          6,
+          1,
+          1
+        ],
+        [
+          4,
+          6,
+          6,
+          1,
+          1
+        ],
+        [
+          4,
+          6,
+          6,
+          3,
+          3
+        ]
+      ],
+      "stats": [
+        {
+          "fullHouses": 20,
+          "baluts": 1,
+          "size": 216,
+          "scoreCategories": {
+            "fullHouse": 20,
+            "sixes": 114,
+            "choice": 81,
+            "balut": 1
+          }
+        },
+        {
+          "fullHouses": 2,
+          "baluts": 0,
+          "size": 6,
+          "scoreCategories": {
+            "fullHouse": 2,
+            "sixes": 4
+          }
+        },
+        {
+          "fullHouses": 2,
+          "baluts": 0,
+          "size": 6,
+          "scoreCategories": {
+            "sixes": 3,
+            "fullHouse": 2,
+            "choice": 1
+          }
+        }
+      ],
+      "dropOnes": {
+        "mean": 0.05813380204071736,
+        "min": -0.6553527299410645,
+        "max": 0.7663709721044943,
+        "approx95": [
+          0.004073571899757537,
+          0.11219403218167717
+        ]
+      },
+      "dropThrees": {
+        "mean": 0.031662753116299854,
+        "min": -0.49415107534198827,
+        "max": 0.7786363214712069,
+        "approx95": [
+          -0.019358570038232194,
+          0.08268407627083191
+        ]
+      },
+      "retainThreesMinusOnes": {
+        "mean": 0.026471048924417533,
+        "min": -0.44730123167894165,
+        "max": 0.35015847732225946,
+        "approx95": [
+          -0.010515423392318202,
+          0.06345752124115327
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "seed": 935604682,
+      "reps": 64,
+      "group": "middle:settled",
+      "low": 2,
+      "fifth": 4,
+      "turnsRemaining": 15,
+      "scorecard": {
+        "fours": [
+          12,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          10,
+          null,
+          null,
+          20
+        ],
+        "sixes": [
+          12,
+          18,
+          12,
+          null
+        ],
+        "straight": [
+          15,
+          20,
+          20,
+          20
+        ],
+        "fullHouse": [
+          24,
+          22,
+          19,
+          null
+        ],
+        "choice": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "boards": [
+        [
+          2,
+          2,
+          6,
+          6,
+          4
+        ],
+        [
+          1,
+          1,
+          6,
+          6,
+          4
+        ],
+        [
+          3,
+          3,
+          6,
+          6,
+          4
+        ]
+      ],
+      "stats": [
+        {
+          "fullHouses": 20,
+          "baluts": 1,
+          "size": 216,
+          "scoreCategories": {
+            "fullHouse": 20,
+            "sixes": 114,
+            "choice": 81,
+            "balut": 1
+          }
+        },
+        {
+          "fullHouses": 2,
+          "baluts": 0,
+          "size": 6,
+          "scoreCategories": {
+            "fullHouse": 2,
+            "sixes": 4
+          }
+        },
+        {
+          "fullHouses": 2,
+          "baluts": 0,
+          "size": 6,
+          "scoreCategories": {
+            "sixes": 3,
+            "fullHouse": 2,
+            "choice": 1
+          }
+        }
+      ],
+      "dropOnes": {
+        "mean": 0.09120055552903364,
+        "min": -0.6949536161805365,
+        "max": 0.7530915327383316,
+        "approx95": [
+          0.033862078409663744,
+          0.14853903264840354
+        ]
+      },
+      "dropThrees": {
+        "mean": 0.02565372543716266,
+        "min": -0.7330664787995359,
+        "max": 0.6422350240909527,
+        "approx95": [
+          -0.02750192880046198,
+          0.0788093796747873
+        ]
+      },
+      "retainThreesMinusOnes": {
+        "mean": 0.06554683009187093,
+        "min": -0.3292876089778214,
+        "max": 0.4656283182687656,
+        "approx95": [
+          0.03310406405549709,
+          0.09798959612824476
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "seed": 935602942,
+      "reps": 64,
+      "group": "middle:settled",
+      "low": 2,
+      "fifth": 4,
+      "turnsRemaining": 14,
+      "scorecard": {
+        "fours": [
+          8,
+          4,
+          4,
+          4
+        ],
+        "fives": [
+          10,
+          null,
+          null,
+          null
+        ],
+        "sixes": [
+          12,
+          18,
+          24,
+          24
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          19,
+          17,
+          17,
+          null
+        ],
+        "choice": [
+          27,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          0,
+          null,
+          null,
+          null
+        ]
+      },
+      "boards": [
+        [
+          4,
+          6,
+          6,
+          2,
+          2
+        ],
+        [
+          4,
+          6,
+          6,
+          1,
+          1
+        ],
+        [
+          4,
+          6,
+          6,
+          3,
+          3
+        ]
+      ],
+      "stats": [
+        {
+          "fullHouses": 20,
+          "baluts": 1,
+          "size": 216,
+          "scoreCategories": {
+            "fullHouse": 20,
+            "straight": 123,
+            "choice": 72,
+            "balut": 1
+          }
+        },
+        {
+          "fullHouses": 2,
+          "baluts": 0,
+          "size": 6,
+          "scoreCategories": {
+            "fullHouse": 2,
+            "straight": 4
+          }
+        },
+        {
+          "fullHouses": 2,
+          "baluts": 0,
+          "size": 6,
+          "scoreCategories": {
+            "straight": 4,
+            "fullHouse": 2
+          }
+        }
+      ],
+      "dropOnes": {
+        "mean": 0.0678875741342446,
+        "min": -0.6008807232573239,
+        "max": 1.616240996043179,
+        "approx95": [
+          -0.003915402647679353,
+          0.13969055091616855
+        ]
+      },
+      "dropThrees": {
+        "mean": 0.04108951057640654,
+        "min": -0.6336575822271543,
+        "max": 1.6042469821135215,
+        "approx95": [
+          -0.03133436589448822,
+          0.11351338704730131
+        ]
+      },
+      "retainThreesMinusOnes": {
+        "mean": 0.02679806355783805,
+        "min": 0.0024149840363953744,
+        "max": 0.06139093412828011,
+        "approx95": [
+          0.02343951610332025,
+          0.030156611012355852
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "seed": 935604169,
+      "reps": 64,
+      "group": "middle:settled",
+      "low": 1,
+      "fifth": 4,
+      "turnsRemaining": 16,
+      "scorecard": {
+        "fours": [
+          12,
+          null,
+          null,
+          null
+        ],
+        "fives": [
+          10,
+          15,
+          null,
+          null
+        ],
+        "sixes": [
+          12,
+          18,
+          12,
+          null
+        ],
+        "straight": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "fullHouse": [
+          24,
+          23,
+          22,
+          null
+        ],
+        "choice": [
+          27,
+          null,
+          null,
+          null
+        ],
+        "balut": [
+          0,
+          45,
+          null,
+          null
+        ]
+      },
+      "boards": [
+        [
+          1,
+          4,
+          1,
+          6,
+          6
+        ],
+        [
+          1,
+          4,
+          1,
+          6,
+          6
+        ],
+        [
+          3,
+          4,
+          3,
+          6,
+          6
+        ]
+      ],
+      "stats": [
+        {
+          "fullHouses": 20,
+          "baluts": 1,
+          "size": 216,
+          "scoreCategories": {
+            "fullHouse": 20,
+            "sixes": 114,
+            "choice": 81,
+            "balut": 1
+          }
+        },
+        {
+          "fullHouses": 2,
+          "baluts": 0,
+          "size": 6,
+          "scoreCategories": {
+            "fullHouse": 2,
+            "sixes": 4
+          }
+        },
+        {
+          "fullHouses": 2,
+          "baluts": 0,
+          "size": 6,
+          "scoreCategories": {
+            "sixes": 3,
+            "fullHouse": 2,
+            "choice": 1
+          }
+        }
+      ],
+      "dropOnes": {
+        "mean": 0.0927025007634978,
+        "min": -1.7853156295052675,
+        "max": 0.5622233190203016,
+        "approx95": [
+          0.017117448435341978,
+          0.1682875530916536
+        ]
+      },
+      "dropThrees": {
+        "mean": 0.040585854080236496,
+        "min": -1.063539592224816,
+        "max": 0.35066235649835964,
+        "approx95": [
+          -0.009564487608251758,
+          0.09073619576872474
+        ]
+      },
+      "retainThreesMinusOnes": {
+        "mean": 0.05211664668326128,
+        "min": -0.7217760372804509,
+        "max": 0.5727093192042889,
+        "approx95": [
+          0.010360223273389604,
+          0.09387307009313296
+        ]
+      }
+    }
+  ],
+  "endpoints": 12686,
+  "cold": 181
+}
