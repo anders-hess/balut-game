@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {pathToFileURL} from 'node:url';
 import {readFileSync} from 'node:fs';
 import {Worker,isMainThread,parentPort,workerData} from 'node:worker_threads';
 import {CATEGORIES,BIG_POINT_RULES} from '../../src/logic/gameConstants.js';
@@ -17,12 +18,12 @@ const cfg={prefixBase:937801000,prefixGames:512,minTurns:12,suffixBase:937901000
   trainPerCell:12,testPerCell:8,paths:40,workers:8,tail:7,ridge:.25};
 const bands=['opening','midgame'], kinds=['route','other','scratch'];
 const band=t=>t>=22?'opening':'midgame';
-function mix(x){
+export function mix(x){
   x=Math.imul(x^(x>>>16),0x45d9f3b);
   x=Math.imul(x^(x>>>16),0x45d9f3b);
   return (x^(x>>>16))>>>0;
 }
-function frozen(p,guide){
+export function frozen(p,guide){
   const a=guide(p);
   if(a.type!=='SCORE_NOW'||p.turnsRemaining<8||p.turnsRemaining>11)return expanded(p,a);
   const c=choose(p,a,0,1);
@@ -132,7 +133,7 @@ function label(bin,rows){
     return {...r,y,values,a,b,endpoints:ordered.length};
   });
 }
-function cardFeatures(c){
+export function cardFeatures(c){
   const x=features(c),t=CATEGORIES.reduce((s,k)=>s+c[k].filter(v=>v===null).length,0);
   const {categoryTotals,totalSmall}=calcTotals(c);
   const free=CATEGORIES.map(k=>c[k].filter(v=>v===null).length);
@@ -181,8 +182,9 @@ function summarizeFits(rows){
     predictions:evals.map(r=>({seed:r.seed,phase:r.phase,kind:r.kind,pred:r.pred,y:r.y.mean}))};
 }
 
-if(!isMainThread)parentPort.postMessage(label(...workerData));
-else if(process.argv[2]==='--refit'){
+if(!isMainThread&&Array.isArray(workerData))parentPort.postMessage(label(...workerData));
+else if(isMainThread&&process.argv[1]&&pathToFileURL(process.argv[1]).href===import.meta.url){
+if(process.argv[2]==='--refit'){
   const source=JSON.parse(readFileSync(process.argv[3],'utf8'));
   const census=source.census;
   const rows=source.rows??process.argv.slice(4).flatMap(f=>JSON.parse(readFileSync(f,'utf8')));
@@ -203,4 +205,5 @@ else if(process.argv[2]==='--refit'){
   const measured=batches.flat().sort((a,b)=>a.index-b.index);
   assert.deepEqual(measured.map(r=>r.seed),rows.map(r=>r.seed));
   console.log(JSON.stringify({cfg,census,...summarizeFits(measured),rows:measured}));
+}
 }
