@@ -1,0 +1,10 @@
+# Whole-game test of the narrow 2-3-5-6-6 opening switch
+17 December 2026. Research only. The broad 5-6-6 switch failed independent replication. Subsequent conditional audits pointed to a more specific opening decision; this benchmark tests only that new hypothesis, without tuning on these outcomes.
+
+**Frozen switch:** 22–28 turns left, one reroll remains, hand 2-3-5-6-6, V1 holds 2-3-5-6, and the unchanged score-aware ranker (fixed +0.15 prior for the Sixes→Choice scoring route, exact fair probabilities) nominates 5-6-6. Change only that hold, keep both arms' scorers and all other policies fixed and use their same exact final seven turns. No changes in midgame or elsewhere. Exact probabilities for immediate outcomes do not make the entire game exact.
+
+49,152 fresh paired schedules (937601000–937650151); 3,880 exact boundary states and 92 matching cold checks. Relative to the unchanged model, **+0.000589 final Big Points per whole game**, approximate paired 95% [+0.000044,+0.001135]. The switch occurred 90 times in 90 games (0.183%, about 1 in 546). Of 90, 54 improved, 26 worsened and 10 had equal exact boundary value. Among affected games, mean +0.322 BP, interval [+0.030,+0.614]. The range of paired trajectories was −4.091 to +6.113; seeds 937608876 and 937613159 were the worst two. These worst realized results are not estimates of action value on those positions. First prespecified 2,048 games relative to hybrid V1 with the same tail: unchanged scoring +0.249 BP and candidate +0.251; this is descriptive and mainly a separate scoring gain.
+
+The new sample supports a small, rare opening effect. The interval narrowly clears zero and this is the first whole-game test of a rule proposed after discovery, not independent replication. Keep out of the frozen model and app. Next replicate the unchanged narrow rule on fresh paired schedules and check negative boards before admission. Do not treat this as an improvement covering all omkast decisions.
+
+Run `node research/oracle-v58/local-route-reprice-566-opening-pocket.mjs <exact-boundary-batch-binary>` using the previous exact integer configuration.
