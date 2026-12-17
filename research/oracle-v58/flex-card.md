@@ -1,0 +1,18 @@
+# Flexibility at the last reroll
+
+Freeze the archived shared scorecard fit, its +0.05 BP gate against V1 and its tie handling. Add 0.5 BP per effective live bonus target and subtract 0.5 BP per unit of paired target competition. The coefficients are design choices fixed before the suffix audit. For an attainable outstanding sum target, use a logistic soft count centered on needing 65% of the maximum score per free slot, with scale 15%. Count an unscratched filled target as 0.7 to the power of its remaining slots, and a Balut opportunity as one minus 0.95 to that power. These proxies express flexibility heuristically. The unchanged competition function from slot-competition.mjs measures how much two quotas compete for natural-roll opportunities. Its earlier fitted policy acts only on positive scoring decisions; the present comparison holds scoring fixed and uses its competition feature directly. The contrast tests the combined correction; it cannot attribute an effect to either component alone.
+
+Screen 192 consecutive frozen prefixes from 938801000, observing the reached last reroll at 22–27 and 12–21 turns remaining. Where V1 banks or rerolls one die, rank banking and every distinct one-die reroll. Use V1 timing and holds elsewhere. Both models use the same frozen scorer for banking and the six equally likely outcomes. In each phase hash-sort actual disagreements separately for model-versus-prior differences and their common overrides of V1. Take the first three in each group, or all if fewer. There is no proximity screen. Evaluate all three actions under identical suffixes (12 per root from 938901000) with frozen play to the exact seven-turn boundary. Sum the six integer numerator differences before division. The intermediate turns are sampled.
+
+The denominator includes reached last-reroll decisions, including ineligible ones. The phase estimates weight each sampled group by its census frequency and assign zero to identical choices. Nominal 95% intervals condition on these prefixes, treating the hash sample like random sampling within each group and accounting for suffix uncertainty. Three sampled roots in a group give limited precision. Results concern one intervention, with no whole-game or deployment inference.
+
+Reproduce in this directory with `bash run_flex_card.sh > /tmp/flex.json`, `cmp /tmp/flex.json flex-card-results.json` and `python3 flex-card-report.py /tmp/flex.json`.
+
+| Phase | Observed / eligible | Prior switches | Flex switches | Flex differs from prior | Flex − V1, BP per observed decision (95%) | Flex − prior (95%) |
+|---|---:|---:|---:|---:|---:|---:|
+| Opening | 1087 / 531 | 5 | 1 | 4 | −0.00002 [−0.00031, +0.00028] | +0.00130 [−0.00036, +0.00296] |
+| Midgame | 1824 / 858 | 44 | 55 | 30 | −0.00326 [−0.01429, +0.00777] | −0.00216 [−0.01146, +0.00714] |
+
+Worst sampled flex minus V1 root was midgame seed 938801109. Rerolling one die instead of banking Full House 18 cost an estimated 0.698 BP [0.038, 1.357]. The largest opening loss was 0.019 BP on seed 938801128; its interval crossed zero. Conversely, the correction withdrew an opening hold change from the prior at 938801165, recovering an estimated 1.168 BP. The mechanism suppressed opening overrides and allowed extra midgame overrides, with no reliable mean improvement. Retain the existing game policy.
+
+Ten roots, 120 independent paired suffixes and all six current faces per suffix. The V1 action IDs at the ten roots matched the reference actions. A second compilation and execution reproduced every sampled row, including the endpoint values expressed as paired BP differences.
