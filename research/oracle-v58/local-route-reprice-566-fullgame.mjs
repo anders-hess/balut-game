@@ -11,7 +11,11 @@ import {choose} from './local-choice-quota-model.mjs';
 import {slotOption} from './local-slot-option.mjs';
 import {boundaryBatchValues} from './boundary-batch-values.mjs';
 
-const cfg={games:24576,workers:8,tail:7,base:937301000,v1Games:2048,shift:.15};
+const defaults={games:24576,workers:8,tail:7,base:937301000,v1Games:2048,shift:.15};
+const cfg=isMainThread?{...defaults,games:Number(process.argv[3]??defaults.games),
+  base:Number(process.argv[4]??defaults.base)}:workerData[2];
+assert(Number.isSafeInteger(cfg.games)&&cfg.games>=cfg.v1Games&&cfg.games<=100000);
+assert(Number.isSafeInteger(cfg.base)&&cfg.base>0&&cfg.base+cfg.games<2**32);
 const den=7776n**BigInt(3*cfg.tail);
 function branchesFor(p,a){
   if(a.type==='SCORE_NOW')return [{dice:p.currentDice,w:36}];
@@ -134,11 +138,11 @@ function run(bin,w){
   assert.equal(input.length,numerators.length);
   return {endpoints:input.length,cold:Math.floor(input.length/maxBatch)*2+Math.min(input.length%maxBatch,2),rows:rows.map(({indices,...r})=>({...r,values:indices?.map(i=>String(numerators[i]))??null}))};
 }
-if(!isMainThread)parentPort.postMessage(run(...workerData));
+if(!isMainThread)parentPort.postMessage(run(workerData[0],workerData[1]));
 else{
   assert(process.argv[2]&&cfg.base>923504000);
   const chunks=await Promise.all(Array.from({length:cfg.workers},(_,w)=>new Promise((res,rej)=>{
-    const worker=new Worker(new URL(import.meta.url),{workerData:[process.argv[2],w]});
+    const worker=new Worker(new URL(import.meta.url),{workerData:[process.argv[2],w,cfg]});
     worker.once('message',res);worker.once('error',rej);worker.once('exit',c=>{if(c)rej(Error('worker '+c));});
   })));
   const rows=chunks.flatMap(c=>c.rows).sort((a,b)=>a.seed-b.seed);
