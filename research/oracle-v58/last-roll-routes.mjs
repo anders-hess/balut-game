@@ -40,7 +40,7 @@ export function price(p,base){
  const chosen=estimates.reduce((best,v,j)=>v>estimates[best]+1e-10?j:best,ref);
  return {opts:options,base:ref,chosen,estimates,moves,weights,route:stop.category};
 }
-function evaluate(bin,s,indices,seed,n){
+export function evaluate(bin,s,indices,seed,n){
  const used=[...new Set(indices.flatMap(i=>s.weights[i].map(([j])=>j)))];
  const cards=[],keys=new Map(),paths=[];
  for(let k=0;k<n;k++){
@@ -64,7 +64,7 @@ function evaluate(bin,s,indices,seed,n){
 }
 
 if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href)run();
-function run(){
+export function selectRoutes(cfg){
 const counts={},groups={},ids=new Set(),rows=[];
 for(let i=0;i<cfg.games;i++){
  const seed=cfg.prefix+i,seq=fairRollStream(seed);
@@ -103,6 +103,10 @@ for(const phase of ['opening','midgame']){
   }
  }
 }
+return {counts,rows};
+}
+function run(){
+const {counts,rows}=selectRoutes(cfg);
 if(process.argv[2]==='--plan'){
  console.log(JSON.stringify({cfg,counts,roots:rows.map(r=>{
   const s=price(r.p,guide(r.p));
