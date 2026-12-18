@@ -1,3 +1,4 @@
+import {pathToFileURL} from 'node:url';
 import assert from 'node:assert/strict';
 import {CATEGORIES} from '../../src/logic/gameConstants.js';
 import {uniqueSubsets} from '../../src/logic/oracle/probabilities.js';
@@ -12,7 +13,7 @@ import {predict} from './afterstate-score-model.mjs';
 import {cardFeatures} from './paired-card-value.mjs';
 const model=JSON.parse(readFileSync(new URL('./paired-card-value-results.json',import.meta.url))).models.shared;
 const cfg={games:512,prefix:943001000,screen:943101000,control:943201000,small:8,large:24};
-function price(p,base){
+export function price(p,base){
  const stop=play({...p,rollsRemaining:0});
  const options=[stop,...uniqueSubsets(p.currentDice).filter(h=>h.length===4).map(held=>({type:'REROLL',held}))];
  const ref=base.type==='SCORE_NOW'?0:options.findIndex(a=>actionId(a)===actionId(base));
@@ -62,6 +63,8 @@ function evaluate(bin,s,indices,seed,n){
  });
 }
 
+if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href)run();
+function run(){
 const counts={},groups={},ids=new Set(),rows=[];
 for(let i=0;i<cfg.games;i++){
  const seed=cfg.prefix+i,seq=fairRollStream(seed);
@@ -115,3 +118,4 @@ for(const [i,r] of rows.entries()){
  }
 }
 console.log(JSON.stringify({cfg,counts,rows}));
+}
