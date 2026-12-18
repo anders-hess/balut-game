@@ -1,3 +1,4 @@
+import {pathToFileURL} from 'node:url';
 import assert from 'node:assert/strict';
 import {CATEGORIES,BIG_POINT_RULES} from '../../src/logic/gameConstants.js';
 import {uniqueSubsets} from '../../src/logic/oracle/probabilities.js';
@@ -42,13 +43,13 @@ function panel(){
  }
  return roots;
 }
-function slate(r){
+export function slate(r){
  const opts=[r.stop,...uniqueSubsets(r.p.currentDice).filter(h=>h.length<5).map(held=>({type:'REROLL',held}))];
  const base=opts.findIndex(x=>actionId(x)===actionId(r.a));assert(base>=0);
  const moves=[],byScore=new Map(),byDice=new Map();
- function successor(dice){
-  const key=dice.join('');if(byDice.has(key))return byDice.get(key);
-  const at={...r.p,currentDice:dice.slice(),rollsRemaining:0},score=play(at),id=actionId(score);
+ function successor(dice,forced){
+  const key=dice.join('')+(forced?actionId(forced):'');if(byDice.has(key))return byDice.get(key);
+  const at={...r.p,currentDice:dice.slice(),rollsRemaining:0},score=forced??play(at),id=actionId(score);
   if(!byScore.has(id)){byScore.set(id,moves.length);moves.push({at,score});}
   const index=byScore.get(id);byDice.set(key,index);return index;
  }
@@ -56,7 +57,7 @@ function slate(r){
   const dice=a.held?applyReroll(r.p.currentDice,a.held,[0,0,0,0,0]):r.p.currentDice.slice();
   const empty=dice.flatMap((x,i)=>x===0?[i]:[]),w=new Map();
   function visit(k){
-   if(k===empty.length){const j=successor(dice);w.set(j,(w.get(j)??0)+6**(5-empty.length));return;}
+   if(k===empty.length){const j=successor(dice,a.held?null:a);w.set(j,(w.get(j)??0)+6**(5-empty.length));return;}
    for(let f=1;f<=6;f++){dice[empty[k]]=f;visit(k+1);}
   }
   visit(0);assert.equal([...w.values()].reduce((a,b)=>a+b,0),7776);
@@ -86,6 +87,8 @@ function evaluate(bin,s,indices,seed,n){
   const ref=values[indices.indexOf(s.base)];return values.map(v=>Number(v-ref)/Number(den*7776n));
  });
 }
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)run();
+function run(){
 const roots=panel(),bin=process.argv[2];assert(bin);
 const rows=roots.map((r,i)=>{
  const s=slate(r),paths=evaluate(bin,s,s.opts.map((_,j)=>j),cfg.screen+i*128,cfg.small);
@@ -100,3 +103,4 @@ for(const [i,r] of rows.entries()){
  r.effect=summarize(r.delta);
 }
 console.log(JSON.stringify({cfg,rows}));
+}
