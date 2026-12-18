@@ -32,13 +32,16 @@ function opportunity(card){
   return [marg.map(x=>x/7776),joint.map(x=>x/7776)];
 }
 const key=c=>JSON.stringify(CATEGORIES.map(k=>[...c[k]].map(x=>x??-1).sort((a,b)=>a-b)));
-function row(r,a,paths){
+export function row(r,a,paths){
   const [u,v]=[r.base,a].map(q=>applyScore(r.p.scorecard,r.p.currentDice,q));
   const [m,j]=opportunity(v),[m0,j0]=opportunity(u);
   return {seed:r.seed, key:key(r.p.scorecard), phase:r.phase, dice:r.p.currentDice, base:r.base.category, alt:a.category,
     margin:a.bpiv-r.base.bpiv, label:summarize(paths).mean,
     x:[...delta(cardFeatures(v),cardFeatures(u)),...delta(m,m0)], j:delta(j,j0)};
 }
+import {pathToFileURL} from 'node:url';
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)run();
+function run(){
 const control=read(process.argv[2]);
 const fresh=control.roots.map(r=>row(r,r.alt,r.control.differences));
 const keys=new Set(fresh.map(r=>r.key));
@@ -54,3 +57,4 @@ const report=z=>Object.fromEntries(['add','joint'].map(k=>[k,{
   worst:z.filter(r=>r[k]>.05).sort((a,b)=>a.label-b.label)[0]??null,
 }]));
 console.log(JSON.stringify({train:train.length,coverage:control.counts,groups:Object.fromEntries(['opening','midgame','all'].map(b=>[b,report(rows.filter(r=>b==='all'||r.phase===b))])),rows},null,2));
+}

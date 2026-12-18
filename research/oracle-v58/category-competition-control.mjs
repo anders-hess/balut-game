@@ -7,7 +7,8 @@ import {actionId,applyScore,suffixBoundary} from './rollout-screen.mjs';
 import {boundaryBatchValues} from './boundary-batch-values.mjs';
 import {mix,frozen} from './paired-card-value.mjs';
 
-const cfg={prefix:945701000,games:256,control:945901000,paths:24,perPhase:6,maxGap:.4};
+const multi=process.argv[3]==='multi';
+const cfg={prefix:multi?946001000:945701000,games:256,control:multi?946201000:945901000,paths:24,perPhase:6,maxGap:.4};
 const {guide}=cachedV1Guide(512),play=p=>frozen(p,guide);
 function select(){
  const pool=[],counts={opening:0,midgame:0};
@@ -30,7 +31,7 @@ function select(){
       const alt=choices.find(q=>q.category!==base.category&&(q.smallPoints===0)===scratch);
       if(alt&&base.bpiv-alt.bpiv<=cfg.maxGap){
        counts[phase]++;
-       pool.push({seed,p,phase,base,alt,frozenChoice:a.category,rank:mix(seed^Math.imul(t,0x972d07))});
+       pool.push({seed,p,phase,base,alt,...(multi?{v1:choices.find(q=>q.category===guide(p).category)}:{}),frozenChoice:a.category,rank:mix((multi?946101000+i:seed)^Math.imul(t,0x972d07))});
       }
      }
      scorecard=applyScore(scorecard,currentDice,a);break;
@@ -56,7 +57,7 @@ function label(r,i,offset,bin){
  const deck=[],index=new Map(),pairs=[];
  for(let j=0;j<cfg.paths;j++){
   const stream=fairRollStream(offset+i*128+j);
-  pairs.push([r.base,r.alt].map(a=>{
+  pairs.push((multi?[r.base,r.alt,r.v1]:[r.base,r.alt]).map(a=>{
    const c=suffixBoundary(r.p,a,stream,7,play),key=JSON.stringify(c);
    if(!index.has(key)){index.set(key,deck.length);deck.push(c);}
    return index.get(key);
@@ -66,7 +67,7 @@ function label(r,i,offset,bin){
  assert.equal(out.denominator,7776n**21n);
  assert.equal(out.numerators[0],boundaryBatchValues(bin,[deck[0]],7,{cap:100000,mode:'cold'}).numerators[0]);
  const differences=pairs.map(([a,b])=>Number(out.numerators[b]-out.numerators[a])/Number(out.denominator));
- return {firstSeed:offset+i*128,distinctEndpoints:deck.length,differences,summary:summarize(differences)};
+ return {...(multi?{v1Differences:pairs.map(([a,,b])=>Number(out.numerators[b]-out.numerators[a])/Number(out.denominator))}:{}),firstSeed:offset+i*128,distinctEndpoints:deck.length,differences,summary:summarize(differences)};
 }
 const {roots,counts}=select();
 console.error(JSON.stringify(roots.map(r=>[r.seed,r.base.category,r.alt.category])));
