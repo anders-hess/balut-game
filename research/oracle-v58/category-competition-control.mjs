@@ -7,8 +7,10 @@ import {actionId,applyScore,suffixBoundary} from './rollout-screen.mjs';
 import {boundaryBatchValues} from './boundary-batch-values.mjs';
 import {mix,frozen} from './paired-card-value.mjs';
 
-const multi=process.argv[3]==='multi';
-const cfg={prefix:multi?946001000:945701000,games:256,control:multi?946201000:945901000,paths:24,perPhase:6,maxGap:.4};
+import {forecast} from './policy-bootstrap.mjs';
+const bootstrap=process.argv[3]==='bootstrap';
+const multi=bootstrap||process.argv[3]==='multi';
+const cfg={prefix:bootstrap?946301000:multi?946001000:945701000,games:256,control:bootstrap?946601000:multi?946201000:945901000,paths:24,perPhase:6,maxGap:.4};
 const {guide}=cachedV1Guide(512),play=p=>frozen(p,guide);
 function select(){
  const pool=[],counts={opening:0,midgame:0};
@@ -31,7 +33,7 @@ function select(){
       const alt=choices.find(q=>q.category!==base.category&&(q.smallPoints===0)===scratch);
       if(alt&&base.bpiv-alt.bpiv<=cfg.maxGap){
        counts[phase]++;
-       pool.push({seed,p,phase,base,alt,...(multi?{v1:choices.find(q=>q.category===guide(p).category)}:{}),frozenChoice:a.category,rank:mix((multi?946101000+i:seed)^Math.imul(t,0x972d07))});
+       pool.push({seed,p,phase,base,alt,...(multi?{v1:choices.find(q=>q.category===guide(p).category)}:{}),frozenChoice:a.category,rank:mix((bootstrap?946401000+i:multi?946101000+i:seed)^Math.imul(t,0x972d07))});
       }
      }
      scorecard=applyScore(scorecard,currentDice,a);break;
@@ -71,6 +73,8 @@ function label(r,i,offset,bin){
 }
 const {roots,counts}=select();
 console.error(JSON.stringify(roots.map(r=>[r.seed,r.base.category,r.alt.category])));
+if(bootstrap)for(const [i,r] of roots.entries())r.forecast=forecast(r,i,play);
+if(bootstrap&&process.argv[4]==='--plan'){console.log(JSON.stringify({cfg,counts,roots}));process.exit(0);}
 for(const [i,r] of roots.entries()){
  r.aftercards=[r.base,r.alt].map(a=>applyScore(r.p.scorecard,r.p.currentDice,a));
  r.control=label(r,i,cfg.control,process.argv[2]);
