@@ -39,7 +39,7 @@ function decision(nn,g){
  return {matched:nn.length,nearest:nn[0]?.d??null,supported:backed,neighbors:near,
   take:backed&&near.every(a=>a.y>g.margin)};
 }
-export function trainLocal(controls){
+export function trainLocal(controls,extra=[],fixed=null){
  const holdout=new Set(controls.map(r=>JSON.stringify(state(r.p.scorecard))));
  const train=[],keys=new Set(),seeds=new Set();
  function add(r){if(!holdout.has(r.key)&&!keys.has(r.key)&&!seeds.has(r.seed)){train.push(r);keys.add(r.key);seeds.add(r.seed);}}
@@ -47,6 +47,7 @@ export function trainLocal(controls){
  for(const file of ['category-competition-control-results','multiturn-control','bootstrapped-control','component-control']){
   for(const r of read('./'+file+'.json').roots)add(make(r,r.alt,r.control.differences));
  }
+ for(const r of extra)add(make(r,r.alt,r.control.differences));
  const candidates=[];
  for(const k of [4,2])for(const radius of [.20,.35])for(const margin of [.10,.02]){
   const g={k,radius,margin};
@@ -55,7 +56,7 @@ export function trainLocal(controls){
  }
  const best=candidates.reduce((a,b)=>b.gain>a.gain+1e-12?b:a);
  const linear=trainRidge(train.map(r=>({x:r.x,y:r.y,w:1})),.25);
- return {train,best,candidates,linear};
+ return {train,best:fixed??best,candidates,linear};
 }
 export function localForecast(r,fit){
  const q=make(r,r.alt);assert(fit.train.every(a=>a.key!==q.key&&a.seed!==q.seed));
