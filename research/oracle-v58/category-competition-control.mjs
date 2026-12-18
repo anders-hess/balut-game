@@ -11,8 +11,10 @@ import {forecast} from './policy-bootstrap.mjs';
 const bootstrap=process.argv[3]==='bootstrap';
 import {fitComponents,componentForecast} from './component-aftercard.mjs';
 const components=process.argv[3]==='components';
-const multi=components||bootstrap||process.argv[3]==='multi';
-const cfg={prefix:components?946701000:bootstrap?946301000:multi?946001000:945701000,games:256,control:components?946901000:bootstrap?946601000:multi?946201000:945901000,paths:24,perPhase:6,maxGap:.4};
+import {trainLocal,localForecast} from './local-aftercard.mjs';
+const local=process.argv[3]==='local';
+const multi=local||components||bootstrap||process.argv[3]==='multi';
+const cfg={prefix:local?947001000:components?946701000:bootstrap?946301000:multi?946001000:945701000,games:256,control:local?947201000:components?946901000:bootstrap?946601000:multi?946201000:945901000,paths:local?16:24,perPhase:local?12:6,maxGap:.4};
 const {guide}=cachedV1Guide(512),play=p=>frozen(p,guide);
 function select(){
  const pool=[],counts={opening:0,midgame:0};
@@ -35,7 +37,7 @@ function select(){
       const alt=choices.find(q=>q.category!==base.category&&(q.smallPoints===0)===scratch);
       if(alt&&base.bpiv-alt.bpiv<=cfg.maxGap){
        counts[phase]++;
-       pool.push({seed,p,phase,base,alt,...(multi?{v1:choices.find(q=>q.category===guide(p).category)}:{}),frozenChoice:a.category,rank:mix((components?seed:bootstrap?946401000+i:multi?946101000+i:seed)^Math.imul(t,0x972d07))});
+       pool.push({seed,p,phase,base,alt,...(multi?{v1:choices.find(q=>q.category===guide(p).category)}:{}),frozenChoice:a.category,rank:mix((local?947101000+i:components?seed:bootstrap?946401000+i:multi?946101000+i:seed)^Math.imul(t,0x972d07))});
       }
      }
      scorecard=applyScore(scorecard,currentDice,a);break;
@@ -75,12 +77,15 @@ function label(r,i,offset,bin){
 }
 const {roots,counts}=select();
 console.error(JSON.stringify(roots.map(r=>[r.seed,r.base.category,r.alt.category])));
+const localFit=local?trainLocal(roots):null;
+if(local)for(const r of roots)r.forecast=localForecast(r,localFit);
+const cv=local?{n:localFit.train.length,best:localFit.best,candidates:localFit.candidates}:null;
 const fit=components?fitComponents(play):null;
 if(components)for(const r of roots)r.forecast=componentForecast(r,fit);
 if(bootstrap)for(const [i,r] of roots.entries())r.forecast=forecast(r,i,play);
-if((bootstrap||components)&&process.argv[4]==='--plan'){console.log(JSON.stringify({cfg,counts,roots,...(components?{fit}:{})}));process.exit(0);}
+if((bootstrap||components||local)&&process.argv[4]==='--plan'){console.log(JSON.stringify({cfg,counts,roots,...(local?{cv}:{}),...(components?{fit}:{})}));process.exit(0);}
 for(const [i,r] of roots.entries()){
  r.aftercards=[r.base,r.alt].map(a=>applyScore(r.p.scorecard,r.p.currentDice,a));
  r.control=label(r,i,cfg.control,process.argv[2]);
 }
-console.log(JSON.stringify({cfg,counts,roots,...(components?{fit}:{})}));
+console.log(JSON.stringify({cfg,counts,roots,...(local?{cv}:{}),...(components?{fit}:{})}));
