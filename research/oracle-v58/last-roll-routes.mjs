@@ -64,7 +64,7 @@ export function evaluate(bin,s,indices,seed,n){
 }
 
 if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href)run();
-export function selectRoutes(cfg){
+export function selectRoutes(cfg,collect){
 const counts={},groups={},ids=new Set(),rows=[];
 for(let i=0;i<cfg.games;i++){
  const seed=cfg.prefix+i,seq=fairRollStream(seed);
@@ -82,6 +82,7 @@ for(let i=0;i<cfg.games;i++){
      const s=price(p,v1),route=s.route,cat=c.byRoute[route]??={eligible:0,changed:0};cat.eligible++;
      if(s.base!==s.chosen){
       c.changed++;cat.changed++;
+      if(collect)collect({phase,route,seed,t,p},s);
       const k=phase+'/'+route;
       (groups[k]??=[]).push({phase,route,seed,t,p,rank:mix(seed^Math.imul(t,0x972d07))});
      }
