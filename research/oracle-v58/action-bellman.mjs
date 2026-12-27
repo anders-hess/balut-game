@@ -453,3 +453,30 @@ export function optimalHandNumerator(utility) {
   const twice = advance(stop.map(x => x * D ** 2n), once);
   return twice.reduce((sum,x,i) => sum + x * FIRST[i], 0n);
 }
+
+// Reserve one Choice slot and one partner slot for the next two turns.
+// Dedicated independent turns may be permuted, hence scheduling the other
+// reserved slot second has exactly the ordinary convolution value.
+export function reservedPairFloor(card, fallback) {
+  const choice = CATEGORIES.indexOf('choice');
+  const open = openCounts(card);
+  if (!open[choice]) return fallback;
+  const partner = open.findIndex((count,i) => count && i !== choice);
+  if (partner < 0) return fallback;
+  const scheduled = newScheduleEvaluator();
+  const turnsAfter = open.reduce((a,b) => a+b,0)-1;
+  function values(c) {
+    const cat = CATEGORIES[c];
+    const remaining = open.slice();
+    remaining[c]--;
+    return new Map([...SPAN[c].scores].map(score => {
+      const row = card[cat].slice();
+      row[getTargetColumn(card,cat,score)] = score;
+      return [score,scheduled({...card,[cat]:row},turnsAfter,remaining)];
+    }));
+  }
+  const first = values(choice), second = values(partner);
+  const adaptive = optimalHandNumerator(scores =>
+    max(first.get(scores[choice]),second.get(scores[partner])));
+  return max(fallback,adaptive);
+}

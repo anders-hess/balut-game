@@ -1,3 +1,4 @@
+import {reservedPairFloor} from './action-bellman.mjs';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {CATEGORIES} from '../../src/logic/gameConstants.js';
@@ -78,7 +79,9 @@ function bounds(p){
       if(separate<upper) upper=separate;
     }
     assert(a.lower<=upper&&upper<=independent);
-    return {cat:a.category,lower:a.lower,upper,independent};
+    const floor=process.argv.includes("--adaptive-pair") ? reservedPairFloor(card,a.lower) : a.lower;
+    assert(floor<=upper);
+    return {cat:a.category,lower:floor,upper,independent};
   });
 }
 assert.equal(optimalHandNumerator(()=>1n),T);
