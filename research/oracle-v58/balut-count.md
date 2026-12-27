@@ -1,0 +1,9 @@
+# Actual Balut count at a frozen stop
+
+Reproduce with `node premium-certificate.mjs --balut-count > /tmp/count.json` and `gzip -dc balut-count-results.json.gz | cmp - /tmp/count.json`. Two fresh processes produced identical bytes.
+
+The before-roll Bellman recursion for the indicator of five equal dice gives p = 21641976576 / 7776³. Conditional on any history a legal policy succeeds with probability at most p, so its success count is stochastically dominated by Binomial(n,p) (couple each sequential conditional indicator using a fresh uniform). For k successes and b vacancies at least max(0,b−k) Balut slots forgo both 2 BP and the structural maximum 50 small points. Subtract those missed category points and recompute the monotone total bonus on the reduced raw ceiling. This ceiling increases with k, so exact binomial averaging is safe. The Straight/Full House block keeps its previous expected ceiling independently by linearity. Take the minimum of this expectation bound and the premium expectation bound; no joint independence of the counts is assumed.
+
+Against the archived premium ceiling, the same 16 opening stops tightened 112/112 actions by 6.937923 BP on average (remaining mean width 20.706415). The 16 midgame stops tightened 96/102 by 4.293489 BP averaged over all 102 (remaining width 14.536811). No strict elimination or certified winner in either phase. Each of 512 archived exact-seven successors still lies inside its integer interval. These are stop-conditional proof widths, not policy gains.
+
+Next change the attainable lower policy: allow an adaptive two-turn assignment between Choice and a second open field before reverting to the dedicated schedule, enumerating outcomes and retaining the better feasible policy at each root. Evaluate the increase in best lower bound and strict eliminations under these frozen upper bounds. This directly targets the inability of the fixed schedule to redirect unexpectedly good hands.

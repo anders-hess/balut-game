@@ -27,12 +27,14 @@ const maxima=CATEGORIES.map(c=>Math.max(...DIST[5].map(r=>calculateScore(c,r.val
 // A premium turn ends in either a Balut or a Choice of at least 25.
 const choice=CATEGORIES.indexOf('choice'),balut=CATEGORIES.indexOf('balut');
 const premium=optimalHandNumerator(row=>BigInt(row[balut]>0 || row[choice]>=25));
-const masses=[[1n]];
-function mass(n){
+const intersect=process.argv.includes('--balut-count');
+const balutProbability=optimalHandNumerator(row=>BigInt(row[balut]>0));
+const premiumMass=[[1n]],balutMass=[[1n]];
+function mass(n,prob=premium,masses=premiumMass){
   while(masses.length<=n){
     const prev=masses.at(-1);
     masses.push(Array.from({length:prev.length+1},(_,k)=>
-      (prev[k]??0n)*(T-premium)+(prev[k-1]??0n)*premium));
+      (prev[k]??0n)*(T-prob)+(prev[k-1]??0n)*prob));
   }
   return masses[n];
 }
@@ -64,7 +66,17 @@ function bounds(p){
     const independent=other+joint(n,i,j);
     const best=calcTotals(optimistic);
     const priorBlock=best.categoryBigPoints.balut+best.categoryBigPoints.choice+calcBonus(best.totalSmall);
-    const upper=independent-BigInt(priorBlock)*den+premiumCap(card,n,optimistic);
+    const oldUpper=independent-BigInt(priorBlock)*den+premiumCap(card,n,optimistic);
+    let upper=oldUpper;
+    if(intersect){
+      const vacancies=card.balut.filter(x=>x===null).length;
+      const separate=mass(n,balutProbability,balutMass).reduce((acc,w,k)=>{
+        const missed=Math.max(0,vacancies-k);
+        const penalty=2*missed+calcBonus(best.totalSmall)-calcBonus(best.totalSmall-50*missed);
+        return acc-w*BigInt(penalty);
+      },independent);
+      if(separate<upper) upper=separate;
+    }
     assert(a.lower<=upper&&upper<=independent);
     return {cat:a.category,lower:a.lower,upper,independent};
   });
@@ -94,4 +106,4 @@ for(const [turns,base] of [[24,951227000],[16,951227100]]){
     options:options.map(x=>({cat:x.cat,lower:String(x.lower),upper:String(x.upper),independent:String(x.independent)})),den:String(den)});
  }
 }
-console.log(JSON.stringify({premium:String(premium),checks,witness:witness.map(x=>[x.cat,String(x.lower),String(x.upper)]),witnessDen:String(T),data}));
+console.log(JSON.stringify({...intersect&&{balutProbability:String(balutProbability)},premium:String(premium),checks,witness:witness.map(x=>[x.cat,String(x.lower),String(x.upper)]),witnessDen:String(T),data}));
