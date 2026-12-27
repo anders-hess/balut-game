@@ -444,3 +444,12 @@ export function optimisticTurnScoreMass(categories) {
   if(result.reduce((a,b)=>a+b,0n)!==FOCUS_TURN_DENOMINATOR)throw Error('Invalid optimistic score mass');
   return result;
 }
+
+// Before the first roll, with two optional rerolls, for an arbitrary integer
+// utility of the final hand. Utilities must have the same denominator.
+export function optimalHandNumerator(utility) {
+  const stop = SCORES.map(row => utility(row));
+  const once = advance(stop.map(x => x * D), stop);
+  const twice = advance(stop.map(x => x * D ** 2n), once);
+  return twice.reduce((sum,x,i) => sum + x * FIRST[i], 0n);
+}

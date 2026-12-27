@@ -1,0 +1,67 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {CATEGORIES} from '../../src/logic/gameConstants.js';
+import {calculateScore,calcTotals} from '../../src/logic/scoring.js';
+import {applyScore} from './rollout-screen.mjs';
+import {prefix} from './five-turn-scoring-prefix.mjs';
+import {cachedV1Guide} from './fast-v1-guide.mjs';
+import {frozen} from './paired-card-value.mjs';
+import {optimalHandNumerator,evaluateFeasibleSchedule,FOCUS_TURN_DENOMINATOR as T} from './action-bellman.mjs';
+
+const memo=new Map(), max=(a,b)=>a>b?a:b;
+const straight=CATEGORIES.indexOf('straight'),house=CATEGORIES.indexOf('fullHouse');
+function joint(n,i,j){
+  if(n===0 || (!i&&!j)) return 0n;
+  const key=[n,i,j].join(',');
+  if(memo.has(key)) return memo.get(key);
+  const skip=joint(n-1,i,j), den=T**BigInt(n-1);
+  const s=i?joint(n-1,i-1,j)+(i===1?4n*den:0n):skip;
+  const h=j?joint(n-1,i,j-1)+(j===1?3n*den:0n):skip;
+  const value=optimalHandNumerator(row=>max(skip,max(row[straight]?s:skip,row[house]?h:skip)));
+  memo.set(key,value);
+  return value;
+}
+// Use the rule engine even for categories whose bonus depends on the raw sum.
+import {DIST} from '../../src/logic/oracle/probabilities.js';
+const maxima=CATEGORIES.map(c=>Math.max(...DIST[5].map(r=>calculateScore(c,r.values)??0)));
+function bounds(p){
+  const n=p.turnsRemaining-1,den=T**BigInt(n);
+  const lower=evaluateFeasibleSchedule({...p,rollsRemaining:0});
+  assert.equal(den,lower.denominator);
+  return lower.actions.map(a=>{
+    const card=applyScore(p.scorecard,p.currentDice,a);
+    const missing=c=>card[c].includes(0)?0:card[c].filter(x=>x===null).length;
+    const i=missing('straight'),j=missing('fullHouse');
+    const optimistic=Object.fromEntries(CATEGORIES.map((c,k)=>[c,card[c].map(x=>x??maxima[k])]));
+    const other=BigInt(calcTotals(optimistic).totalBig-(i?4:0)-(j?3:0))*den;
+    const upper=other+joint(n,i,j), independent=other+joint(n,i,0)+joint(n,0,j);
+    assert(a.lower<=upper&&upper<=independent);
+    return {cat:a.category,lower:a.lower,upper,independent};
+  });
+}
+assert.equal(optimalHandNumerator(()=>1n),T);
+const fixture=readFileSync(new URL('./exact-category-eight-results.jsonl',import.meta.url),'utf8').trim().split('\n').map(JSON.parse);
+const {guide}=cachedV1Guide(512);
+let checks=0;
+for(const row of fixture){
+  const {p}=prefix(row.seed,guide,8);
+  for(const a of bounds(p)){
+    const q=BigInt(row.q[row.open.indexOf(a.cat)]);
+    assert(a.lower<=q&&q<=a.upper); checks++;
+  }
+}
+const synthetic=Object.fromEntries(CATEGORIES.map(c=>[c,[0,0,0,0]]));
+synthetic.straight=[15,15,15,null]; synthetic.fullHouse=[0,0,0,null];
+const witness=bounds({scorecard:synthetic,turnsRemaining:2,currentDice:[1,2,3,4,5]});
+assert(witness.find(a=>a.cat==='straight').lower>witness.find(a=>a.cat==='fullHouse').upper);
+const data=[];
+for(const [turns,base] of [[24,951227000],[16,951227100]]){
+ for(let i=0;i<16;i++){
+  const {p,a}=prefix(base+i,pos=>frozen(pos,guide),turns);
+  const options=bounds(p),den=T**BigInt(turns-1);
+  const winners=options.filter(x=>options.every(y=>x===y||x.lower>=y.upper));
+  data.push({seed:base+i,turns,incumbent:a.category,winners:winners.map(x=>x.cat),
+    options:options.map(x=>({cat:x.cat,lower:String(x.lower),upper:String(x.upper),independent:String(x.independent)})),den:String(den)});
+ }
+}
+console.log(JSON.stringify({checks,witness:witness.map(x=>[x.cat,String(x.lower),String(x.upper)]),witnessDen:String(T),data}));
