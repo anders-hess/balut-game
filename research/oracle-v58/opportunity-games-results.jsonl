@@ -1,0 +1,8 @@
+{"seed":966001000,"arms":{"v1":{"bp":10,"changes":[]},"v2":{"bp":10,"changes":[]},"opening":{"bp":10,"changes":[]},"midgame":{"bp":10,"changes":[]},"both":{"bp":10,"changes":[]}}}
+{"seed":966001001,"arms":{"v1":{"bp":9,"changes":[]},"v2":{"bp":9,"changes":[]},"opening":{"bp":9,"changes":[]},"midgame":{"bp":9,"changes":[]},"both":{"bp":9,"changes":[]}}}
+{"seed":966001002,"arms":{"v1":{"bp":15,"changes":[]},"v2":{"bp":13,"changes":[]},"opening":{"bp":13,"changes":[]},"midgame":{"bp":13,"changes":[]},"both":{"bp":13,"changes":[]}}}
+{"seed":966001003,"arms":{"v1":{"bp":19,"changes":[]},"v2":{"bp":14,"changes":[]},"opening":{"bp":14,"changes":[]},"midgame":{"bp":14,"changes":[]},"both":{"bp":14,"changes":[]}}}
+{"seed":966001004,"arms":{"v1":{"bp":9,"changes":[]},"v2":{"bp":7,"changes":[]},"opening":{"bp":7,"changes":[]},"midgame":{"bp":7,"changes":[]},"both":{"bp":7,"changes":[]}}}
+{"seed":966001005,"arms":{"v1":{"bp":7,"changes":[]},"v2":{"bp":9,"changes":[]},"opening":{"bp":9,"changes":[]},"midgame":{"bp":9,"changes":[]},"both":{"bp":9,"changes":[]}}}
+{"seed":966001006,"arms":{"v1":{"bp":7,"changes":[]},"v2":{"bp":9,"changes":[]},"opening":{"bp":9,"changes":[]},"midgame":{"bp":9,"changes":[]},"both":{"bp":9,"changes":[]}}}
+{"seed":966001007,"arms":{"v1":{"bp":12,"changes":[]},"v2":{"bp":14,"changes":[]},"opening":{"bp":12,"changes":[[24,"sixes","choice"]]},"midgame":{"bp":14,"changes":[]},"both":{"bp":12,"changes":[[24,"sixes","choice"]]}}}
